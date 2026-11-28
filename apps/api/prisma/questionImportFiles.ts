@@ -13,7 +13,8 @@ import { fileURLToPath } from 'node:url'
 // N5 reading B7 (45 on 30) makes 1233; N1 grammar B8 (60) makes 1293;
 // N4 grammar B9 (60) makes 1353; N5 grammar B10 (60) makes 1413;
 // vocabulary B11 (62 per level, N5 to N1) makes 1723. #1364: N1 reading
-// round two B13 (45 questions on 30 passages) makes 1768.
+// round two B13 (45 questions on 30 passages) makes 1768; N2 B13 (45 on 30)
+// makes 1813.
 export const questionImportDirectory = resolve(
   dirname(fileURLToPath(import.meta.url)),
   '../../../content/question-imports'
@@ -55,5 +56,6 @@ export const questionImportFileNames = [
   'n3.b11.v1.json',
   'n2.b11.v1.json',
   'n1.b11.v1.json',
-  'n1.b13.v1.json'
+  'n1.b13.v1.json',
+  'n2.b13.v1.json'
 ] as const
