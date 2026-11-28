@@ -107,6 +107,10 @@
     {
       "name": "20261203090000_drop_question_version_passage",
       "checksum": "eb4d42bef7ddaa744aa24ebc4bc2ccd0c97b4c08f30367eef355752b82b93991"
+    },
+    {
+      "name": "20261204090000_check_function_search_path",
+      "checksum": "10be04fdf7e361aa3d8b6a63796db3f43e6a5c1cc1faf3525d22750ec7ad999d"
     }
   ]
 }

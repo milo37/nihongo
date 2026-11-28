@@ -492,6 +492,25 @@ const withBaselineFingerprintTrigger = (
         definition: row.definition.replace('"passageId"', 'passage')
       }
     : row
+/**
+ * JLP-715: the functions the CHECK constraints call now pin search_path (the
+ * baseline left them unset). Only that exact setting maps back.
+ */
+const PINNED_CHECK_FUNCTIONS = new Set([
+  'account_snapshot_valid',
+  'audit_metadata_valid',
+  'evidence_actor_valid'
+])
+const PINNED_CHECK_PATH = /^search_path=pg_catalog, [^,]+, pg_temp$/u
+const withBaselineCheckFunctionPath = (
+  row: Record<string, unknown>
+): Record<string, unknown> =>
+  PINNED_CHECK_FUNCTIONS.has(String(row.name)) &&
+  Array.isArray(row.config) &&
+  row.config.length === 1 &&
+  PINNED_CHECK_PATH.test(String(row.config[0]))
+    ? { ...row, config: null }
+    : row
 const isAddedReadingPassage = (row: Record<string, unknown>): boolean =>
   row.table === ADDED_READING_PASSAGE_TABLE ||
   (row.table === 'QuestionVersion' &&
@@ -552,8 +571,8 @@ const withBaselineErasureStatus = (
  * access record table, the JLP-852 last sign-in table, the #1042 return
  * count table, the #1085 consent table, the #1090 study goal table, the
  * #1094 stamp ledger, the #1043 rush best table, the #986 reading passage
- * objects, the #1182 furigana table, the #1046 push subscription table and
- * the #702 re-apply function.
+ * objects, the #1182 furigana table, the #1046 push subscription table,
+ * the #702 re-apply function, and the JLP-715 CHECK function search_path.
  */
 export const withoutForwardChanges = (
   catalog: SchemaCatalog
@@ -685,6 +704,7 @@ export const withoutForwardChanges = (
         ? { ...row, source: '(replaced by the forward migration)' }
         : row
     )
+    .map(withBaselineCheckFunctionPath)
 })
 
 /** Each replaced body: the baseline body with exactly the forward strings. */
