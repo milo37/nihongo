@@ -27,6 +27,14 @@ afterAll(async () => {
   await database.disconnect()
 })
 
+const quotedSchema = async (): Promise<string> => {
+  const rows = await database.client.$queryRaw<{ schema: string }[]>`
+    SELECT quote_ident(current_schema()) AS schema`
+  const schema = rows[0]?.schema
+  if (schema === undefined) throw new Error('Current schema is absent.')
+  return schema
+}
+
 describe('database readiness', () => {
   it('PostgreSQL 연결과 baseline migration 적용을 확인한다', async () => {
     await expect(database.checkReadiness()).resolves.toBeUndefined()
@@ -56,6 +64,69 @@ describe('database readiness', () => {
 
     expect(rows.length).toBeGreaterThan(0)
     expect(rows.filter((row) => !row.pinned).map((row) => row.name)).toEqual([])
+  })
+
+  // JLP-715: the functions CHECK constraints call pin search_path too, so a
+  // restore (pg_restore runs COPY with an empty search_path) can evaluate them.
+  it('CHECK가 부르는 함수 3개는 search_path를 고정한다', async () => {
+    const rows = await database.client.$queryRaw<
+      { name: string; config: string[] | null }[]
+    >`
+      SELECT p.proname AS name, p.proconfig::text[] AS config
+      FROM pg_catalog.pg_proc AS p
+      JOIN pg_catalog.pg_namespace AS n ON n.oid = p.pronamespace
+      WHERE n.nspname = current_schema()
+        AND p.proname IN (
+          'account_snapshot_valid', 'audit_metadata_valid', 'evidence_actor_valid'
+        )
+      ORDER BY p.proname`
+    const schema = await quotedSchema()
+    const pinned = [`search_path=pg_catalog, ${schema}, pg_temp`]
+
+    expect(rows).toEqual([
+      { name: 'account_snapshot_valid', config: pinned },
+      { name: 'audit_metadata_valid', config: pinned },
+      { name: 'evidence_actor_valid', config: pinned }
+    ])
+  })
+
+  it('빈 search_path(복원과 같은 조건)에서도 CHECK 함수 결과가 같다', async () => {
+    const schema = await quotedSchema()
+    const results = await database.client.$transaction(async (transaction) => {
+      await transaction.$executeRaw`SELECT set_config('search_path', '', true)`
+      return await transaction.$queryRawUnsafe<Record<string, boolean>[]>(
+        `SELECT
+          ${schema}.evidence_actor_valid(
+            'ACCOUNT'::${schema}."EvidenceActorKind",
+            '00000000-0000-4000-8000-000000000001'::uuid,
+            '00000000-0000-4000-8000-000000000001'::uuid,
+            'ADMIN'::${schema}."EvidenceActorRole",
+            'ACTIVE_ADMIN'::${schema}."AccountActorLabel",
+            NULL::${schema}."SystemActorLabel"
+          ) AS "activeAdmin",
+          ${schema}.evidence_actor_valid(
+            'ACCOUNT'::${schema}."EvidenceActorKind",
+            '00000000-0000-4000-8000-000000000002'::uuid,
+            '00000000-0000-4000-8000-000000000001'::uuid,
+            'ADMIN'::${schema}."EvidenceActorRole",
+            'ACTIVE_ADMIN'::${schema}."AccountActorLabel",
+            NULL::${schema}."SystemActorLabel"
+          ) AS "otherUser",
+          ${schema}.audit_metadata_valid('{"kind":"NONE_V1"}'::jsonb)
+            AS "noneMetadata",
+          ${schema}.audit_metadata_valid('{"kind":"NONE_V1","extra":1}'::jsonb)
+            AS "extraKey"`
+      )
+    })
+
+    expect(results).toEqual([
+      {
+        activeAdmin: true,
+        otherUser: false,
+        noneMetadata: true,
+        extraKey: false
+      }
+    ])
   })
 
   it('non-UTC local session에서도 UTC 자정 경계 bucket을 바꾸지 않는다', async () => {
