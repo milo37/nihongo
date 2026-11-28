@@ -1,6 +1,8 @@
+import { readFileSync } from 'node:fs'
 import { copyFile, mkdtemp, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
-import { join } from 'node:path'
+import { dirname, join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { afterEach, describe, expect, it } from 'vitest'
 import {
   questionImportDirectory,
@@ -24,6 +26,20 @@ const copySet = async (
   return directory
 }
 
+// The host scripts fetch the set files by name; each `for file in … ; do`
+// loop is one list. The API reads the same names, so the two must match (#1364).
+const hostScriptFileLists = (name: string): string[][] =>
+  [
+    ...readFileSync(
+      resolve(
+        dirname(fileURLToPath(import.meta.url)),
+        '../../../../infra/aws/files',
+        name
+      ),
+      'utf8'
+    ).matchAll(/^for file in ([^;]+); do$/gmu)
+  ].map(([, names = '']) => names.split(/[\s\\]+/u).filter(Boolean))
+
 afterEach(async () => {
   for (const directory of directories.splice(0))
     await rm(directory, { recursive: true, force: true })
@@ -32,6 +48,18 @@ afterEach(async () => {
 describe('question set files (JLP-828)', () => {
   it('names the same 40 files as the question import source', () => {
     expect(QUESTION_SET_FILE_NAMES).toEqual(questionImportFileNames)
+  })
+
+  it('names the same files as the host scripts fetch (#1364)', () => {
+    expect(hostScriptFileLists('question-set-publish.sh')).toEqual([
+      [...QUESTION_SET_FILE_NAMES]
+    ])
+    expect(hostScriptFileLists('explanation-ja-publish.sh').flat()).toEqual([
+      ...EXPLANATION_JA_SET_FILE_NAMES
+    ])
+    expect(hostScriptFileLists('explanation-ja-publish.sh')[0]).toEqual([
+      ...EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES
+    ])
   })
 
   it('reads the 1948 questions with a SHA-256 per file', async () => {

@@ -93,7 +93,7 @@ export class QuestionSetInputError extends Error {
 }
 
 /**
- * Reads exactly the named set files (the 35 by default); a missing or extra
+ * Reads exactly the named set files (the 40 by default); a missing or extra
  * file refuses the run.
  */
 export const readQuestionSet = async (
