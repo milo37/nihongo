@@ -176,9 +176,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(false)
     expect(report).toMatchObject({
       execute: false,
-      items: 1723,
+      items: 1768,
       pending: {
-        IMPORT: 1723,
+        IMPORT: 1768,
         REVIEW_REQUEST: 0,
         APPROVAL: 0,
         PUBLICATION: 0
@@ -248,7 +248,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       }))
     })
     expect((await run(false)).pending).toEqual({
-      IMPORT: 1673,
+      IMPORT: 1718,
       REVIEW_REQUEST: 30,
       APPROVAL: 10,
       PUBLICATION: 10
@@ -258,10 +258,10 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(true, runId)
     expect(report).toMatchObject({
       execute: true,
-      imported: 1673,
-      reviewRequested: 1703,
-      approved: 1713,
-      published: 1723,
+      imported: 1718,
+      reviewRequested: 1748,
+      approved: 1758,
+      published: 1768,
       skippedPublished: 0,
       failures: []
     })
@@ -279,8 +279,8 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       )
     ).toMatchObject({
       'IMPORT_APPLY:true': 34,
-      'APPROVAL:true': 1713,
-      'PUBLICATION:true': 1723
+      'APPROVAL:true': 1758,
+      'PUBLICATION:true': 1768
     })
     const published = await database.client.questionVersion.count({
       where: {
@@ -288,7 +288,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         createdByUserId: adminId
       }
     })
-    expect(published).toBe(1723)
+    expect(published).toBe(1768)
   }, 300_000)
 
   it('skips the published set on a rerun', async () => {
@@ -299,7 +299,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       reviewRequested: 0,
       approved: 0,
       published: 0,
-      skippedPublished: 1723,
+      skippedPublished: 1768,
       conflicts: [],
       failures: []
     })
