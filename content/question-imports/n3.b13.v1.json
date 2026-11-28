@@ -1,0 +1,1489 @@
+{
+  "items": [
+    {
+      "clientItemId": "n3-b13-reading-01",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "この店で、今、お弁当を買うとどうなりますか。",
+        "passage": "お客様へ\nいつもご利用ありがとうございます。\n店の電子レンジがこわれたため、ただいま、お弁当を温めることができません。新しい電子レンジは、あさって二十日（金）の朝に届く予定です。\nそれまでの間、温めが必要なお弁当は、一つにつき五十円お安くしております。\nご迷惑をおかけして、申し訳ありません。\nコンビニエンスストア　ひまわり駅前店",
+        "explanationKo": "핵심: 「温めが必要なお弁当は、一つにつき五十円お安くしております」\n전자레인지가 고장 나서 데울 수 없는 대신 50엔 싸게 팝니다. 도시락을 안 판다는 말은 없습니다.",
+        "explanationJa": "ポイント：「温めが必要なお弁当は、一つにつき五十円お安くしております」\n電子レンジがこわれて温められない代わりに、五十円安くしています。お弁当を売らないとは書かれていません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "温めてもらえるが、五十円高くなる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "温めてもらえず、値段も変わらない"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "二十日まで、お弁当は売っていない"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "温めてもらえないが、五十円安く買える"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-02",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "アンナさんが明日休んだ場合、傘はどうなりますか。",
+        "passage": "ミンさん\nきのうは傘を貸してくれて、ありがとう。おかげでぬれずに帰れました。\n明日の授業のときに返そうと思っていたけど、明日は熱があって休むかもしれません。もし休んだら、あさっての午後、ミンさんのアルバイト先のパン屋に持っていきます。ミンさんがいなくても、店長さんに渡しておきますね。\nアンナ",
+        "explanationKo": "핵심: 「もし休んだら、あさっての午後、ミンさんのアルバイト先のパン屋に持っていきます」\n민 씨가 없어도 점장에게 맡깁니다. 모레 수업에서 돌려준다거나 민 씨가 가지러 간다는 말은 없습니다.",
+        "explanationJa": "ポイント：「もし休んだら、あさっての午後、ミンさんのアルバイト先のパン屋に持っていきます」\nミンさんがいなくても店長に渡します。あさっての授業で返す、ミンさんが取りに行くという話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "あさって、ミンさんのアルバイト先に届けられる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "明日、店長がミンさんに返しに来る"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あさっての授業で、ミンさんに返される"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ミンさんが、アンナさんの家に取りに行く"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-03",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "コピー機の使い方が変わるのは、何のためですか。",
+        "passage": "社員のみなさん\n来月一日から、コピー機の使い方が変わります。コピーをするときは、まず社員証をコピー機の横の機械にかざしてください。だれが何枚コピーしたかが分かるようになり、むだな紙を減らすことができます。\n社員証を忘れた場合は、総務課で一日用のカードを借りてください。\n総務課　佐藤",
+        "explanationKo": "핵심: 「だれが何枚コピーしたかが分かるようになり、むだな紙を減らすことができます」\n고장이나 사원증을 잊는 사람 이야기는 이유가 아닙니다. 사원증을 잊으면 총무과에서 카드를 빌립니다.",
+        "explanationJa": "ポイント：「だれが何枚コピーしたかが分かるようになり、むだな紙を減らすことができます」\n故障や、社員証を忘れる人の話は理由ではありません。社員証を忘れたら総務課でカードを借ります。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "コピー機がこわれないようにするため"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "社員証を忘れる人を減らすため"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "むだな紙を減らすため"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "社員以外の人がコピーできるようにするため"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-04",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "パスワードが分からない学生は、どうしなければなりませんか。",
+        "passage": "二年生のみなさんへ\n今週のレポートは、紙ではなく、学校のホームページから出してください。しめきりは金曜日の午後五時です。\nホームページに入るには、学生番号とパスワードが必要です。パスワードが分からない人は、木曜日までに事務室で聞いておいてください。金曜日は事務室が休みです。\n山本",
+        "explanationKo": "핵심: 「パスワードが分からない人は、木曜日までに事務室で聞いておいてください」\n금요일은 사무실이 쉬고, 리포트는 종이가 아니라 홈페이지로 냅니다. 선생님께 메일로 물으라는 말은 없습니다.",
+        "explanationJa": "ポイント：「パスワードが分からない人は、木曜日までに事務室で聞いておいてください」\n金曜日は事務室が休みで、レポートは紙ではなくホームページから出します。先生にメールで聞くようにとは書かれていません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "金曜日に、事務室で聞く"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "レポートを紙で出す"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "木曜日までに、事務室で聞く"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "山本先生にメールで聞く"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-05",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "パンがうまくできなかったのは、なぜだと考えられますか。",
+        "passage": "日曜日に、初めて自分でパンを焼いた。料理の本を見ながら作ったのだが、焼き上がったパンは、店のパンの半分ぐらいの大きさで、とてもかたかった。母に見せたら、「生地を休ませる時間が短かったんじゃない？」と言われた。急いでいたので、本に「一時間」と書いてあったところを、三十分にしてしまったのだ。次は時間をきちんと守って、もう一度作ってみるつもりだ。",
+        "explanationKo": "핵심: 「本に「一時間」と書いてあったところを、三十分にしてしまったのだ」\n책을 보면서 만들었고, 굽는 시간이나 엄마의 설명 이야기는 없습니다.",
+        "explanationJa": "ポイント：「本に「一時間」と書いてあったところを、三十分にしてしまったのだ」\n本を見ながら作り、焼く時間や母の教え方の話はありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "料理の本を見ないで作ったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "焼く時間が長すぎたから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "生地を休ませる時間を、本より短くしたから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "母が作り方をまちがえて教えたから"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-06",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "この人は、これからどうするつもりですか。",
+        "passage": "日曜日に、初めて自分でパンを焼いた。料理の本を見ながら作ったのだが、焼き上がったパンは、店のパンの半分ぐらいの大きさで、とてもかたかった。母に見せたら、「生地を休ませる時間が短かったんじゃない？」と言われた。急いでいたので、本に「一時間」と書いてあったところを、三十分にしてしまったのだ。次は時間をきちんと守って、もう一度作ってみるつもりだ。",
+        "explanationKo": "핵심: 「次は時間をきちんと守って、もう一度作ってみるつもりだ」\n가게에서 사거나 엄마에게 부탁한다는 말은 없습니다.",
+        "explanationJa": "ポイント：「次は時間をきちんと守って、もう一度作ってみるつもりだ」\n店で買う、母に頼むという話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "パンは店で買うことにする"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "母にパンを作ってもらう"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "新しい料理の本を買う"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "時間を守って、もう一度パンを作る"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-07",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "木村さんがめがねを受け取りに行くとき、することは何ですか。",
+        "passage": "木村様\nいつもありがとうございます。めがねのあおやまです。\nご注文いただいためがねが、できあがりました。お店にお越しの際は、この前お渡しした引換券をお持ちください。お受け取りのときに、かけ心地を確かめて、調整いたします。十分ほどお時間をいただきます。\nなお、一か月たってもお受け取りがない場合は、お電話いたします。",
+        "explanationKo": "핵심: 「この前お渡しした引換券をお持ちください」「かけ心地を確かめて、調整いたします」\n한 달은 찾으러 오지 않을 때 가게가 전화한다는 이야기이고, 미리 전화하거나 옛 안경을 가져오라는 말은 없습니다.",
+        "explanationJa": "ポイント：「この前お渡しした引換券をお持ちください」「かけ心地を確かめて、調整いたします」\n一か月は受け取りがないときに店が電話するという話で、前もって電話する、古いめがねを持って行くとは書かれていません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "前の日までに、店に電話をする"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "一か月後に、店に行く"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "引換券を持って行き、店でかけ心地を確かめてもらう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "古いめがねを持って行く"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-08",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "森さんは、中川さんに何をたのんでいますか。",
+        "passage": "二〇三号室の中川さんへ\n明日から一週間、仕事で大阪に行きます。その間に、わたしあての荷物が一つ届く予定です。もし不在票が入っていたら、すみませんが、代わりに受け取っておいていただけないでしょうか。不在票は、わたしの郵便受けに入ると思います。郵便受けのかぎは、このメモといっしょに入れておきます。\n二〇四号室　森",
+        "explanationKo": "핵심: 「代わりに受け取っておいていただけないでしょうか」\n열쇠는 부재표를 꺼내라고 넣어 둔 것이고, 오사카로 보내기·청소 이야기는 없습니다.",
+        "explanationJa": "ポイント：「代わりに受け取っておいていただけないでしょうか」\nかぎは不在票を出すために入れたもので、大阪に送る、そうじをするという話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "大阪に荷物を送ること"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "郵便受けのかぎを新しくすること"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "自分あての荷物を、代わりに受け取ること"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "一週間、部屋のそうじをすること"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-09",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人がピーマンをよく買うようになったのは、なぜですか。",
+        "passage": "子どものころ、ピーマンが大嫌いだった。苦くて、口に入れるとすぐに水を飲んでいた。ところが、大学生になって一人で暮らし始めると、自分で料理をするようになった。安くて量が多いので、ピーマンをよく買うようになり、肉といっしょにいためて食べているうちに、いつのまにか好きになっていた。苦さが、むしろおいしいと感じるようになったのだ。今では、実家に帰ると、母に「あんなに嫌いだったのに」と笑われる。",
+        "explanationKo": "핵심: 「安くて量が多いので、ピーマンをよく買うようになり」\n어릴 때는 싫어했고, 엄마가 먹으라고 했다거나 몸에 좋다는 말은 없습니다.",
+        "explanationJa": "ポイント：「安くて量が多いので、ピーマンをよく買うようになり」\n子どものころは嫌いで、母に言われた、体にいいと聞いたという話はありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "母に食べるように言われたから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "安くて量が多いから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "苦い物が体にいいと聞いたから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "子どものころから好きだったから"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-10",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "今のこの人について、合っているものはどれですか。",
+        "passage": "子どものころ、ピーマンが大嫌いだった。苦くて、口に入れるとすぐに水を飲んでいた。ところが、大学生になって一人で暮らし始めると、自分で料理をするようになった。安くて量が多いので、ピーマンをよく買うようになり、肉といっしょにいためて食べているうちに、いつのまにか好きになっていた。苦さが、むしろおいしいと感じるようになったのだ。今では、実家に帰ると、母に「あんなに嫌いだったのに」と笑われる。",
+        "explanationKo": "핵심: 「苦さが、むしろおいしいと感じるようになったのだ」\n물을 마신 것은 어릴 때 이야기입니다. 엄마에게 요리해 준다거나 고기와 함께가 아니면 못 먹는다는 말은 없습니다.",
+        "explanationJa": "ポイント：「苦さが、むしろおいしいと感じるようになったのだ」\n水を飲んでいたのは子どものころの話です。母に料理を作る、肉といっしょでないと食べられないという話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ピーマンの苦さをおいしいと感じている"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ピーマンを食べるとき、水を飲む"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "実家に帰ると、母にピーマン料理を作る"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ピーマンは、肉といっしょでないと食べられない"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-11",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "明日のシフトを急に休まなければならなくなりました。どうしますか。",
+        "passage": "アルバイトのみなさんへ\nシフトを交代したいときは、自分で交代してくれる人を見つけてから、店長に知らせてください。交代する人が見つからないときは、三日前までに店長に相談してください。前の日や当日に急に休む場合は、メッセージではなく、必ず電話で連絡してください。\n店長　石井",
+        "explanationKo": "핵심: 「前の日や当日に急に休む場合は、メッセージではなく、必ず電話で連絡してください」\n메시지는 안 되고, 상담은 3일 전까지의 이야기입니다.",
+        "explanationJa": "ポイント：「前の日や当日に急に休む場合は、メッセージではなく、必ず電話で連絡してください」\nメッセージではいけません。相談は三日前までの話です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "店長にメッセージを送る"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "交代してくれる人を見つけてから休む"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "三日後に、店長に相談する"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "店長に電話で連絡する"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-12",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "一週間前に電車の中でかさを落としました。今、かさはどこにあると考えられますか。",
+        "passage": "電車の中や駅で落とし物をしたときは、まず駅の窓口に聞いてみてください。落とし物は、見つかった駅で二日間あずかり、そのあと、中央駅の落とし物センターに送られます。センターでは、三か月間あずかります。\nなお、さいふやスマートフォンなど大切な物は、近くの警察にも届けておくと、見つかる可能性が高くなります。",
+        "explanationKo": "핵심: 「見つかった駅で二日間あずかり、そのあと、中央駅の落とし物センターに送られます」\n일주일이 지났으므로 이틀 보관하는 역이 아니라 센터에 있습니다. 경찰은 지갑 같은 중요한 물건 이야기입니다.",
+        "explanationJa": "ポイント：「見つかった駅で二日間あずかり、そのあと、中央駅の落とし物センターに送られます」\n一週間たったので、二日間あずかる駅ではなくセンターにあります。警察はさいふなど大切な物の話です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "かさが見つかった駅の窓口"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "近くの警察"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "中央駅の落とし物センター"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "電車の会社の本社"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-13",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人は今、仕事の連絡をどのようにしていますか。",
+        "passage": "わたしは電話が苦手だ。相手の顔が見えないので、話すタイミングが分からず、二人で同時に話し始めてしまうことがよくある。それで、仕事の連絡もできるだけメールでしていた。しかし、先日、急ぎの用事をメールで送ったら、相手が読んだのは次の日だった。それからは、急ぐ用事のときだけは電話をかけるようにしている。",
+        "explanationKo": "핵심: 「急ぐ用事のときだけは電話をかけるようにしている」\n모두 전화로 바꾼 것이 아니고, 메일로만 하던 것은 예전 이야기입니다.",
+        "explanationJa": "ポイント：「急ぐ用事のときだけは電話をかけるようにしている」\nすべてを電話にしたわけではなく、メールだけにしていたのは前の話です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "すべての連絡を、電話でする"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "すべての連絡を、メールでする"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "急ぐ用事のときは、メールを二回送る"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "急ぐ用事のときは、電話をかける"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-14",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "録音を聞いて、この人は何に気づきましたか。",
+        "passage": "会社で発表の練習をしたとき、先輩が自分の声を録音して聞いてみるようにすすめてくれた。聞いてみて、おどろいた。自分では普通に話しているつもりだったのに、声が小さくて、とても早口だったのだ。これでは、聞いている人は分かりにくかっただろう。それから、発表の前には、必ず録音して聞くことにしている。少し恥ずかしいが、自分では気づかないことが分かるからだ。",
+        "explanationKo": "핵심: 「声が小さくて、とても早口だったのだ」\n목소리가 작았고, 내용이 틀렸다거나 선배 이야기는 없습니다.",
+        "explanationJa": "ポイント：「声が小さくて、とても早口だったのだ」\n声は小さかったので、内容のまちがいや先輩の話し方の話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "声が大きすぎること"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "話す内容がまちがっていること"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "声が小さく、話すのが早すぎること"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "先輩の話し方のほうが分かりにくいこと"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-15",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人が、発表の前に必ず録音して聞くのはなぜですか。",
+        "passage": "会社で発表の練習をしたとき、先輩が自分の声を録音して聞いてみるようにすすめてくれた。聞いてみて、おどろいた。自分では普通に話しているつもりだったのに、声が小さくて、とても早口だったのだ。これでは、聞いている人は分かりにくかっただろう。それから、発表の前には、必ず録音して聞くことにしている。少し恥ずかしいが、自分では気づかないことが分かるからだ。",
+        "explanationKo": "핵심: 「自分では気づかないことが分かるからだ」\n조금 부끄럽다고 했고, 선배에게 들려줘야 한다거나 내용을 외우기 위해서라는 말은 없습니다.",
+        "explanationJa": "ポイント：「自分では気づかないことが分かるからだ」\n少し恥ずかしいと言っていて、先輩に聞かせる、内容を覚えるためという話はありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "先輩に毎回聞かせなければならないから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "録音すると恥ずかしくなくなるから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "発表の内容を覚えられるから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "自分では気づかないことが分かるから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-16",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "スマートフォンを忘れた日の昼休み、この人は何をしましたか。",
+        "passage": "先週の月曜日、スマートフォンを家に忘れて会社に行った。気づいたのは、電車に乗ってからだった。取りに帰る時間はなかったので、その日は一日、スマートフォンなしで過ごすことになった。\n最初は、とても不安だった。大切な連絡が来ていたらどうしよう、と何度も考えた。昼休みも、いつもならスマートフォンでニュースを見ているのに、何もすることがない。しかたがないので、となりの席の人と話をしてみた。同じ部署で二年も働いているのに、ちゃんと話したのは初めてだった。\n家に帰ってスマートフォンを見ると、急ぎの連絡は一つもなかった。不安に思っていたのは、何だったのだろう。それからは、昼休みにはスマートフォンをかばんにしまっておくことにしている。",
+        "explanationKo": "핵심: 「しかたがないので、となりの席の人と話をしてみた」\n가지러 갈 시간은 없었고, 뉴스를 보는 것은 평소 이야기입니다. 급한 연락은 하나도 없었습니다.",
+        "explanationJa": "ポイント：「しかたがないので、となりの席の人と話をしてみた」\n取りに帰る時間はなく、ニュースを見るのはいつもの話です。急ぎの連絡は一つもありませんでした。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "スマートフォンを取りに家に帰った"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "となりの席の人と話をした"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いつものようにニュースを見た"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "会社の電話で、急ぎの連絡をした"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-17",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人は、スマートフォンを忘れた日のことをどう思っていますか。",
+        "passage": "先週の月曜日、スマートフォンを家に忘れて会社に行った。気づいたのは、電車に乗ってからだった。取りに帰る時間はなかったので、その日は一日、スマートフォンなしで過ごすことになった。\n最初は、とても不安だった。大切な連絡が来ていたらどうしよう、と何度も考えた。昼休みも、いつもならスマートフォンでニュースを見ているのに、何もすることがない。しかたがないので、となりの席の人と話をしてみた。同じ部署で二年も働いているのに、ちゃんと話したのは初めてだった。\n家に帰ってスマートフォンを見ると、急ぎの連絡は一つもなかった。不安に思っていたのは、何だったのだろう。それからは、昼休みにはスマートフォンをかばんにしまっておくことにしている。",
+        "explanationKo": "핵심: 「急ぎの連絡は一つもなかった。不安に思っていたのは、何だったのだろう」\n오히려 점심시간에 휴대폰을 가방에 넣어 두게 되었습니다. 연락을 놓쳤다거나 다시 잊지 않겠다는 말은 없습니다.",
+        "explanationJa": "ポイント：「急ぎの連絡は一つもなかった。不安に思っていたのは、何だったのだろう」\nむしろ昼休みにはスマートフォンをかばんにしまうようになりました。連絡を見のがした、二度と忘れないという話はありません。",
+        "tagNames": ["reading.opinion"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "大切な連絡を見のがして、困ったと思っている"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "もう二度と忘れないように注意したいと思っている"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "心配する必要はなかったと思っている"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "会社にもう一台スマートフォンを置くべきだと思っている"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-18",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人は、道に迷ったことについて、どう思っていますか。",
+        "passage": "去年の秋、初めて一人で旅行をした。行き先は、電車で三時間ほどの小さな町だ。古い町並みを見て歩くつもりだったが、地図を見るのが苦手なわたしは、すぐに道に迷ってしまった。\n困っていると、八百屋のおばあさんが「どこに行きたいの？」と声をかけてくれた。行きたいお寺の名前を言うと、おばあさんは店をほかの人にたのんで、わざわざお寺の前まで連れていってくれた。歩きながら、町の歴史や、おいしい店のことも教えてくれた。\n有名なお寺もきれいだったが、今でもいちばんよく思い出すのは、あのおばあさんと歩いた十五分だ。道に迷わなかったら、あの時間はなかったのだと思うと、迷ったのも悪くなかったと思う。",
+        "explanationKo": "핵심: 「道に迷わなかったら、あの時間はなかったのだと思うと、迷ったのも悪くなかったと思う」\n지도를 안 가져갔다는 말은 없고(지도 보기가 서툰 것), 친구와의 여행이나 미안함 이야기도 없습니다.",
+        "explanationJa": "ポイント：「道に迷わなかったら、あの時間はなかったのだと思うと、迷ったのも悪くなかったと思う」\n地図を持っていかなかったのではなく、見るのが苦手なのです。友だちとの旅行や申し訳ないという話はありません。",
+        "tagNames": ["reading.opinion"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "地図を持っていかなかったのが失敗だった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "次は友だちといっしょに旅行したい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "おばあさんに迷惑をかけて、申し訳なかった"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "迷ったおかげで、いい思い出ができた"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-19",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人がノートに量を書いたのは、なぜですか。",
+        "passage": "一人暮らしを始めるとき、祖母にみそ汁の作り方を教わった。祖母のみそ汁は、子どものころから大好きだった。ところが、祖母は「だしは、これぐらい」「みそは、味を見ながら」と言うだけで、何グラム入れるのかは教えてくれない。祖母も、量をはかったことがないのだ。\nしかたがないので、わたしは祖母が入れるのをそばで見て、ノートに量を書いていった。そして、そのとおりに作ってみたが、なぜか祖母の味にならない。何度作っても、少し違うのだ。\n電話で祖母に話すと、「毎日作っていれば、そのうち自分の味になるよ」と笑われた。今では、祖母と同じ味にすることよりも、自分がおいしいと思う味を探すほうが楽しくなっている。",
+        "explanationKo": "핵심: 「何グラム入れるのかは教えてくれない。祖母も、量をはかったことがないのだ」\n할머니가 적으라고 한 것이 아니고, 맛이 매번 달랐다거나 요리책 이야기는 없습니다.",
+        "explanationJa": "ポイント：「何グラム入れるのかは教えてくれない。祖母も、量をはかったことがないのだ」\n祖母が書くように言ったのではなく、毎回味が違った、料理の本という話もありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "祖母が、ノートに書くように言ったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "祖母のみそ汁が、毎回違う味だったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "料理の本に、量が書いていなかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "祖母が、入れる量を言葉で教えてくれなかったから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-20",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人は今、みそ汁を作ることについて、どう感じていますか。",
+        "passage": "一人暮らしを始めるとき、祖母にみそ汁の作り方を教わった。祖母のみそ汁は、子どものころから大好きだった。ところが、祖母は「だしは、これぐらい」「みそは、味を見ながら」と言うだけで、何グラム入れるのかは教えてくれない。祖母も、量をはかったことがないのだ。\nしかたがないので、わたしは祖母が入れるのをそばで見て、ノートに量を書いていった。そして、そのとおりに作ってみたが、なぜか祖母の味にならない。何度作っても、少し違うのだ。\n電話で祖母に話すと、「毎日作っていれば、そのうち自分の味になるよ」と笑われた。今では、祖母と同じ味にすることよりも、自分がおいしいと思う味を探すほうが楽しくなっている。",
+        "explanationKo": "핵심: 「自分がおいしいと思う味を探すほうが楽しくなっている」\n할머니와 같은 맛보다 자기 맛을 찾는 쪽이 즐겁다고 했습니다. 아쉽다거나 그만두고 싶다는 말은 없습니다.",
+        "explanationJa": "ポイント：「自分がおいしいと思う味を探すほうが楽しくなっている」\n祖母と同じ味より、自分の味を探すほうが楽しいと言っています。残念だ、やめたいという話はありません。",
+        "tagNames": ["reading.opinion"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "祖母と同じ味にできないのが残念だ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ノートのとおりに作るのがいちばんだ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "毎日作るのは大変なので、やめたい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "自分の好きな味を探すのが楽しい"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-21",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人によると、日本で電車の中で寝る人が多いのは、なぜですか。",
+        "passage": "日本に来て、いちばんおどろいたのは、電車の中で寝ている人が多いことだった。わたしの国では、電車の中で寝ると、かばんをとられてしまうかもしれないので、みんな起きている。だから、ひざの上にかばんを置いたまま、気持ちよさそうに寝ている人を見たとき、とても心配になった。\nしかし、日本で一年暮らしてみて、その理由が少し分かった。朝早くから夜遅くまで働く人が多く、電車の中が、休める大切な時間なのだ。そして、それができるのは、安心して眠れるほど安全だからだろう。\n先週、わたしも初めて電車の中で眠ってしまい、降りる駅を一つ過ぎてしまった。ちょっと恥ずかしかったが、この国の生活に慣れてきた気もした。",
+        "explanationKo": "핵심: 「電車の中が、休める大切な時間なのだ」「安心して眠れるほど安全だからだろう」\n조용히 해야 한다거나 가방을 바로 찾을 수 있다는 말은 없고, 이 사람은 역을 지나쳤습니다.",
+        "explanationJa": "ポイント：「電車の中が、休める大切な時間なのだ」「安心して眠れるほど安全だからだろう」\n静かにしなければならない、かばんがすぐ見つかるという話はなく、この人は駅を過ぎてしまいました。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "電車の中は静かにしなければならないから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "忙しい人が多く、電車でも安心して休めるから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "かばんをとられても、すぐに見つかるから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "降りる駅を、電車の人が教えてくれるから"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-22",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "医者によると、速く食べるとどうなりますか。",
+        "passage": "わたしは食べるのがとても速い。昼ごはんは、いつも五分ぐらいで終わってしまう。ところが、健康診断で体重が増えていると言われ、医者に「もっとゆっくり、よくかんで食べてください」と注意された。速く食べると、おなかがいっぱいだと感じる前に、たくさん食べてしまうのだそうだ。\nそこで、ひと口ごとにはしを置いて、三十回かむようにしてみた。最初は面倒で、時間がかかってしかたがなかった。しかし、続けているうちに、ご飯や野菜の味がよく分かるようになった。量が少なくても、おなかがいっぱいになる。\n三か月たって、体重は少し減った。でもそれより、毎日の食事が楽しみになったことのほうが、わたしにはうれしい。",
+        "explanationKo": "핵심: 「おなかがいっぱいだと感じる前に、たくさん食べてしまうのだそうだ」\n맛을 알게 된 것은 천천히 먹기 시작한 뒤의 이 사람 경험이고, 의사의 설명이 아닙니다.",
+        "explanationJa": "ポイント：「おなかがいっぱいだと感じる前に、たくさん食べてしまうのだそうだ」\n味が分かるようになったのは、ゆっくり食べ始めてからのこの人の経験で、医者の説明ではありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "食べ物の味がよく分からなくなる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "おなかがいっぱいになる前に、たくさん食べてしまう"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "すぐにおなかがすいてしまう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "昼ごはんを食べる時間がなくなる"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-23",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人が、いちばんうれしいと思っていることは何ですか。",
+        "passage": "わたしは食べるのがとても速い。昼ごはんは、いつも五分ぐらいで終わってしまう。ところが、健康診断で体重が増えていると言われ、医者に「もっとゆっくり、よくかんで食べてください」と注意された。速く食べると、おなかがいっぱいだと感じる前に、たくさん食べてしまうのだそうだ。\nそこで、ひと口ごとにはしを置いて、三十回かむようにしてみた。最初は面倒で、時間がかかってしかたがなかった。しかし、続けているうちに、ご飯や野菜の味がよく分かるようになった。量が少なくても、おなかがいっぱいになる。\n三か月たって、体重は少し減った。でもそれより、毎日の食事が楽しみになったことのほうが、わたしにはうれしい。",
+        "explanationKo": "핵심: 「でもそれより、毎日の食事が楽しみになったことのほうが、わたしにはうれしい」\n체중이 준 것보다 식사가 즐거워진 것이 더 기쁘다고 했습니다. 의사에게 칭찬받았다는 말은 없습니다.",
+        "explanationJa": "ポイント：「でもそれより、毎日の食事が楽しみになったことのほうが、わたしにはうれしい」\n体重が減ったことより、食事が楽しみになったほうがうれしいと言っています。医者にほめられた話はありません。",
+        "tagNames": ["reading.opinion"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "体重が少し減ったこと"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "毎日の食事が楽しみになったこと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "五分で昼ごはんが終わるようになったこと"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "医者にほめられたこと"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-24",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "最初の一年、お金がなかなかたまらなかったのは、なぜですか。",
+        "passage": "三年前から、五百円玉だけをためている。買い物でおつりに五百円玉をもらったら、使わずに、家のびんに入れるのだ。\n始めたきっかけは、友だちの話だった。その友だちは、五百円玉をためたお金で、両親を温泉旅行に連れていったそうだ。わたしもやってみようと思ったが、最初の一年は、なかなかたまらなかった。五百円玉が出るように、わざと千円札で払うのは何か違う気がして、自然に入ってきたものだけにしていたからだ。\nそれでも、びんは少しずつ重くなり、先月、ついにいっぱいになった。数えてみると、八万円以上あった。何に使うかはまだ決めていないが、自分へのごほうびではなく、家族のために使いたいと思っている。",
+        "explanationKo": "핵심: 「自然に入ってきたものだけにしていたからだ」\n일부러 천 엔 지폐로 내는 것은 하지 않았습니다. 온천 여행은 친구 이야기입니다.",
+        "explanationJa": "ポイント：「自然に入ってきたものだけにしていたからだ」\nわざと千円札で払うことはしていません。温泉旅行は友だちの話です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "千円札で払うのをやめたから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "自然にもらった五百円玉だけを入れていたから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ためたお金を、温泉旅行に使ったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "びんが小さくて、たくさん入らなかったから"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-25",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "ジョンさんの質問に、この人がすぐに答えられなかったのは、なぜですか。",
+        "passage": "大学生のとき、アメリカから来た留学生のジョンさんが、一か月、わたしの家にホームステイをした。最初の夜、家族で夕食を食べようとしたとき、ジョンさんが「『いただきます』は、だれに言っているのですか」と聞いた。\nわたしは、すぐに答えられなかった。毎日言っているのに、考えたこともなかったのだ。すると父が、「料理を作った人や、食べ物を育てた人、それから、食べ物そのものの命に、ありがとうと言っているんだよ」と説明した。ジョンさんは「すてきな言葉ですね」と言って、その日から毎回、手を合わせて「いただきます」と言うようになった。\nジョンさんが国に帰ってから、わたしは「いただきます」を前より少していねいに言うようになった。",
+        "explanationKo": "핵심: 「毎日言っているのに、考えたこともなかったのだ」\n영어나 아버지를 기다린 이야기, 존 씨의 일본어를 못 알아들었다는 말은 없습니다.",
+        "explanationJa": "ポイント：「毎日言っているのに、考えたこともなかったのだ」\n英語、父を待っていた、ジョンさんの日本語が分からなかったという話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "英語で説明するのが難しかったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "父が答えるのを待っていたから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "「いただきます」の意味を考えたことがなかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ジョンさんの日本語が分からなかったから"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-26",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "EASY",
+        "questionText": "ジョンさんが国に帰ったあと、この人はどう変わりましたか。",
+        "passage": "大学生のとき、アメリカから来た留学生のジョンさんが、一か月、わたしの家にホームステイをした。最初の夜、家族で夕食を食べようとしたとき、ジョンさんが「『いただきます』は、だれに言っているのですか」と聞いた。\nわたしは、すぐに答えられなかった。毎日言っているのに、考えたこともなかったのだ。すると父が、「料理を作った人や、食べ物を育てた人、それから、食べ物そのものの命に、ありがとうと言っているんだよ」と説明した。ジョンさんは「すてきな言葉ですね」と言って、その日から毎回、手を合わせて「いただきます」と言うようになった。\nジョンさんが国に帰ってから、わたしは「いただきます」を前より少していねいに言うようになった。",
+        "explanationKo": "핵심: 「前より少していねいに言うようになった」\n친구에게 설명한다거나 요리를 하게 되었다는 말은 없습니다. 손을 모은 것은 존 씨입니다.",
+        "explanationJa": "ポイント：「前より少していねいに言うようになった」\n友だちに説明する、料理を作るようになったという話はありません。手を合わせたのはジョンさんです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "「いただきます」の意味を友だちに説明するようになった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "「いただきます」を前よりていねいに言うようになった"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "食事の前に、手を合わせなくなった"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "料理を自分で作るようになった"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-27",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "加藤さんが待ち合わせに早く来るのは、なぜですか。",
+        "passage": "わたしの友だちの加藤さんは、待ち合わせにいつも十分早く来る。わたしは時間ちょうどに着くようにしているが、それでも加藤さんを待たせることになる。悪いと思って「早すぎるよ」と言ったら、加藤さんは笑ってこう答えた。\n「待つのは嫌いじゃないんだ。電車が遅れるかもしれないと心配しながら行くより、早く着いて、本を読みながら待っているほうが、ずっと気持ちが楽だから。」\nそれを聞いて、わたしも一度、十分早く行ってみた。すると、いつものように走らなくてよかったし、まわりの店をゆっくり見ることもできた。加藤さんは、相手のためではなく、自分が楽になるために、早く来ていたのだと分かった。",
+        "explanationKo": "핵심: 「早く着いて、本を読みながら待っているほうが、ずっと気持ちが楽だから」\n상대를 위해서가 아니라 자기가 편해서라고 했습니다. 전철이 자주 늦는다는 것이 아니라 늦을까 봐 걱정하는 것입니다.",
+        "explanationJa": "ポイント：「早く着いて、本を読みながら待っているほうが、ずっと気持ちが楽だから」\n相手のためではなく、自分が楽だからです。電車がよく遅れるのではなく、遅れるかもしれないと心配するのです。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "早く着いて待っているほうが、気持ちが楽だから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "相手を待たせるのは悪いと思っているから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "待ち合わせの場所で本を買いたいから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "電車がよく遅れるから"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-28",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人が、リサイクルショップに行くのが好きなのは、なぜですか。",
+        "passage": "引っ越しをしたとき、本だなと机を、近所のリサイクルショップで買った。新しい物を買うより、ずっと安かったからだ。本だなには小さな傷があったが、使うのには問題がない。机は、前に使っていた人が大切にしていたのか、とてもきれいだった。\nそれからリサイクルショップに行くのが好きになり、休みの日にときどきのぞくようになった。新しい店では見つからない、古いけれどしっかりした家具や、今はもう売っていないデザインの食器があって、見ているだけで楽しい。\nもちろん、すぐにこわれてしまう物もあるので、買う前によく確かめる必要はある。それでも、だれかが使った物を、また別のだれかが使うのは、いいことだと思う。物にも、二回目の人生があっていいのではないだろうか。",
+        "explanationKo": "핵심: 「今はもう売っていないデザインの食器があって、見ているだけで楽しい」\n금방 망가지는 물건도 있어서 잘 확인해야 한다고 했습니다. 점원 이야기는 없습니다.",
+        "explanationJa": "ポイント：「今はもう売っていないデザインの食器があって、見ているだけで楽しい」\nすぐにこわれる物もあるので、よく確かめる必要があると言っています。店の人の話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "どの物も、新しい物と同じぐらいきれいだから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "新しい店にはない物があって、見ていて楽しいから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "買った物が、すぐにこわれることがないから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "店の人が、家具の使い方を教えてくれるから"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-29",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人は、リサイクルショップについてどう考えていますか。",
+        "passage": "引っ越しをしたとき、本だなと机を、近所のリサイクルショップで買った。新しい物を買うより、ずっと安かったからだ。本だなには小さな傷があったが、使うのには問題がない。机は、前に使っていた人が大切にしていたのか、とてもきれいだった。\nそれからリサイクルショップに行くのが好きになり、休みの日にときどきのぞくようになった。新しい店では見つからない、古いけれどしっかりした家具や、今はもう売っていないデザインの食器があって、見ているだけで楽しい。\nもちろん、すぐにこわれてしまう物もあるので、買う前によく確かめる必要はある。それでも、だれかが使った物を、また別のだれかが使うのは、いいことだと思う。物にも、二回目の人生があっていいのではないだろうか。",
+        "explanationKo": "핵심: 「だれかが使った物を、また別のだれかが使うのは、いいことだと思う」\n사기 전에 확인하라고는 했지만 싼 물건이 다 망가진다는 말은 아니고, 언제나 이득이라고도 하지 않았습니다.",
+        "explanationJa": "ポイント：「だれかが使った物を、また別のだれかが使うのは、いいことだと思う」\n買う前に確かめるようにとは言っていますが、安い物がすぐこわれるとは言っておらず、いつも得だとも言っていません。",
+        "tagNames": ["reading.opinion"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "古い物は傷があるので、買わないほうがいい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "だれかが使った物をまた使うのは、いいことだ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "安い物は、すぐにこわれるので気をつけたほうがいい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "新しい物を買うより、いつも得だ"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-30",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人が、犬を交番に連れていったのは、なぜだと考えられますか。",
+        "passage": "日曜日の朝、公園を散歩していると、首輪をつけた小さな犬が、一匹で歩いていた。まわりに飼い主らしい人はいない。名前を呼ぼうと思ったが、首輪には名前も電話番号も書いていなかった。\nどうしようか迷ったが、交番に連れていくことにした。おまわりさんは、「迷子の犬は、飼い主がまず交番や警察に電話してくることが多いんですよ」と言って、犬をあずかってくれた。\nその日の夕方、交番から電話があった。飼い主が見つかったそうだ。庭の門を閉め忘れて、犬が外に出てしまったらしい。電話の最後に、おまわりさんが「首輪に連絡先を書いておくように、飼い主さんに話しておきました」と言っていた。",
+        "explanationKo": "핵심: 「首輪には名前も電話番号も書いていなかった」\n주변에 주인 같은 사람은 없었고, 다쳤다거나 경찰이 데려오라고 했다는 말은 없습니다.",
+        "explanationJa": "ポイント：「首輪には名前も電話番号も書いていなかった」\nまわりに飼い主らしい人はいませんでした。けが、おまわりさんに言われたという話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "首輪に、飼い主の連絡先が書いていなかったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "犬が、けがをしていたから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "近くに、飼い主らしい人が立っていたから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "おまわりさんに、連れてくるように言われたから"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-31",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "HARD",
+        "questionText": "「衣」の字には、だれのどんな気持ちが入っていますか。",
+        "passage": "わたしの名前は「ゆい」で、漢字では「結衣」と書く。電話で名前を伝えるとき、この漢字を説明するのがいつも大変だった。「結ぶの『ゆ』に、衣服の『い』です」と言っても、なかなか分かってもらえないのだ。\nあるとき、母に、どうしてこの漢字にしたのか聞いてみた。母によると、「人と人を結ぶ人になってほしい」という気持ちと、「着る物に困らないように」という祖母の願いを合わせて決めたそうだ。それまでは、ただ説明しにくい名前だと思っていたが、二人の気持ちが入っていると知って、うれしくなった。\n今は、電話で説明するときも、前ほど面倒だと思わない。むしろ、相手に漢字を聞かれると、少しうれしい気持ちになる。",
+        "explanationKo": "핵심: 「着る物に困らないように」\n사람을 잇는 사람이 되라는 것은 「結」에 담긴 엄마의 마음입니다. 옷을 좋아하라거나 설명하기 쉽게라는 말은 없습니다.",
+        "explanationJa": "ポイント：「着る物に困らないように」\n人と人を結ぶ人というのは「結」に入った母の気持ちです。服が好きな子、説明しやすいようにという話はありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "人と人を結ぶ人になってほしいという、祖母の願い"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "服が好きな子になってほしいという、母の願い"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "電話で説明しやすいようにという、母の考え"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "着る物に困らないでほしいという、祖母の願い"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-32",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人は今、自分の名前についてどう感じていますか。",
+        "passage": "わたしの名前は「ゆい」で、漢字では「結衣」と書く。電話で名前を伝えるとき、この漢字を説明するのがいつも大変だった。「結ぶの『ゆ』に、衣服の『い』です」と言っても、なかなか分かってもらえないのだ。\nあるとき、母に、どうしてこの漢字にしたのか聞いてみた。母によると、「人と人を結ぶ人になってほしい」という気持ちと、「着る物に困らないように」という祖母の願いを合わせて決めたそうだ。それまでは、ただ説明しにくい名前だと思っていたが、二人の気持ちが入っていると知って、うれしくなった。\n今は、電話で説明するときも、前ほど面倒だと思わない。むしろ、相手に漢字を聞かれると、少しうれしい気持ちになる。",
+        "explanationKo": "핵심: 「相手に漢字を聞かれると、少しうれしい気持ちになる」\n설명하기 어렵다고 생각한 것은 예전이고, 지금은 전처럼 귀찮지 않다고 했습니다.",
+        "explanationJa": "ポイント：「相手に漢字を聞かれると、少しうれしい気持ちになる」\n説明しにくいと思っていたのは前の話で、今は前ほど面倒だと思わないと言っています。",
+        "tagNames": ["reading.opinion"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "漢字を聞かれると、うれしい気持ちになる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "説明しにくいので、変えたいと思っている"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "電話で名前を言うのが、前より面倒になった"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "母と祖母の気持ちが分からず、残念に思っている"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-33",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この人は、当番表についてどう考えていますか。",
+        "passage": "わたしの家では、今年の春から、家の仕事の当番表を冷蔵庫にはっている。父、母、高校生の兄、中学生のわたしの四人で、料理、皿洗い、ふろそうじ、ごみ出しを一週間ごとに交代するのだ。\nきっかけは、母がかぜで一週間寝ていたことだった。その間、だれも何をすればいいか分からず、家の中はすぐに散らかってしまった。母が元気になってから、家族で話し合って、この表を作った。\n始めてみると、ふろそうじが思っていたよりずっと大変だと分かった。母が毎日していたことだ。兄も同じことを言っていた。当番表は、家の仕事を分けるためだけでなく、家族が母の大変さを知るきっかけにもなったと思う。",
+        "explanationKo": "핵심: 「家族が母の大変さを知るきっかけにもなったと思う」\n가장 힘들다고 한 것은 목욕탕 청소이고, 형도 같은 말을 했습니다. 표는 엄마가 나은 뒤 만들었습니다.",
+        "explanationJa": "ポイント：「家族が母の大変さを知るきっかけにもなったと思う」\n大変だと分かったのはふろそうじで、兄も同じことを言っていました。表は母が元気になってから作りました。",
+        "tagNames": ["reading.opinion"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "母の大変さを知るきっかけにもなった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "料理がいちばん大変な仕事だと分かった"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "兄だけが、ふろそうじを大変だと言っている"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "母がかぜをひかないようにするために作った"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-34",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "小学1年生の妹と小学4年生の兄が、お母さんといっしょに午前の部に参加します。参加費は全部でいくらですか。",
+        "passage": "あさひ市美術館　夏休み こども工作教室\n\n■日時：8月3日（土）・4日（日）\n　午前の部 10:00〜12:00／午後の部 14:00〜16:00\n■内容：紙ねんどで、自分だけの小さな動物を作ります。\n■対象：小学生（1・2年生は、大人がいっしょに参加してください）\n■定員：各回20人\n■参加費：1人 500円（材料費）※いっしょに参加する大人は無料\n■申し込み：7月20日までに、電話で美術館へ。定員をこえた場合は、抽選です。\n■持ち物：よごれてもいい服、タオル",
+        "explanationKo": "핵심: 「参加費：1人 500円（材料費）※いっしょに参加する大人は無料」\n아이 둘 × 500 = 1,000엔이고, 함께 참가하는 엄마는 무료입니다. 1,500엔은 엄마 몫도 더한 것입니다.",
+        "explanationJa": "ポイント：「参加費：1人 500円（材料費）※いっしょに参加する大人は無料」\n子ども二人で500×2＝1,000円で、いっしょに参加するお母さんは無料です。1,500円はお母さんの分も足したものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "500円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "1,000円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "1,500円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "2,000円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-35",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "この教室について、案内の内容と合っているものはどれですか。",
+        "passage": "あさひ市美術館　夏休み こども工作教室\n\n■日時：8月3日（土）・4日（日）\n　午前の部 10:00〜12:00／午後の部 14:00〜16:00\n■内容：紙ねんどで、自分だけの小さな動物を作ります。\n■対象：小学生（1・2年生は、大人がいっしょに参加してください）\n■定員：各回20人\n■参加費：1人 500円（材料費）※いっしょに参加する大人は無料\n■申し込み：7月20日までに、電話で美術館へ。定員をこえた場合は、抽選です。\n■持ち物：よごれてもいい服、タオル",
+        "explanationKo": "핵심: 「定員をこえた場合は、抽選です」\n1·2학년은 어른과 함께, 대상은 초등학생, 신청은 전화입니다.",
+        "explanationJa": "ポイント：「定員をこえた場合は、抽選です」\n1・2年生は大人といっしょ、対象は小学生、申し込みは電話です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "小学2年生は、一人で参加できる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "中学生も、参加することができる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "申し込みは、美術館のホームページでする"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "申しこむ人が多いときは、抽選で決まる"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-36",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "40歳の田中さんは、2,500円の買い物をして、夜に配達してもらいます。配達料を入れて、全部でいくらはらいますか。",
+        "passage": "ネットスーパー「まるやす」配達のご案内\n\n■配達料\n・お買い物 3,000円以上……無料\n・お買い物 3,000円未満……300円\n※65歳以上の方は、お買い物の金額にかかわらず、配達料が無料になります（初回に年齢の分かるものを見せてください）。\n\n■配達の時間\n午前（10時〜12時）、午後（14時〜17時）、夜（18時〜20時）から選べます。\n※その日の配達は、午前9時までのご注文に限ります。\n\n■注意\nアイスクリームなどの冷凍食品は、夜の配達では選べません。",
+        "explanationKo": "핵심: 「お買い物 3,000円未満……300円」\n2,500 + 300 = 2,800엔. 65세 이상이 아니므로 무료가 되지 않습니다.",
+        "explanationJa": "ポイント：「お買い物 3,000円未満……300円」\n2,500＋300＝2,800円です。65歳以上ではないので、無料にはなりません。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "2,500円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "2,800円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "3,000円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "3,300円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-37",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "午前10時に、冷凍食品をふくむ注文をしました。いつ届けてもらえますか。",
+        "passage": "ネットスーパー「まるやす」配達のご案内\n\n■配達料\n・お買い物 3,000円以上……無料\n・お買い物 3,000円未満……300円\n※65歳以上の方は、お買い物の金額にかかわらず、配達料が無料になります（初回に年齢の分かるものを見せてください）。\n\n■配達の時間\n午前（10時〜12時）、午後（14時〜17時）、夜（18時〜20時）から選べます。\n※その日の配達は、午前9時までのご注文に限ります。\n\n■注意\nアイスクリームなどの冷凍食品は、夜の配達では選べません。",
+        "explanationKo": "핵심: 「その日の配達は、午前9時までのご注文に限ります」「冷凍食品は、夜の配達では選べません」\n9시가 지나서 당일은 안 되고, 냉동식품이 있어 밤은 고를 수 없습니다.",
+        "explanationJa": "ポイント：「その日の配達は、午前9時までのご注文に限ります」「冷凍食品は、夜の配達では選べません」\n9時を過ぎたのでその日はだめで、冷凍食品があるので夜は選べません。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "その日の午後"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "その日の夜"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "次の日の午前か午後"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "次の日の夜"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-38",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "大人2人と中学生1人が、科学館に入って、プラネタリウムも見ます。全部でいくらかかりますか。中学生の入館料は無料です。",
+        "passage": "こども科学館　プラネタリウム\n\n■上映時間（1回 40分）\n平日：11:00／14:00\n土・日・祝日：11:00／13:00／15:00\n※毎月第3水曜日は休館日です。\n\n■観覧料\n・大人……400円\n・高校生・大学生……200円\n・中学生以下……無料\n※科学館の入館料（大人300円）とは別にかかります。\n\n■チケット\n当日、科学館の受付で、上映の30分前から売ります。上映が始まってからは入れません。",
+        "explanationKo": "핵심: 「科学館の入館料（大人300円）とは別にかかります」\n어른 2명 × (400 + 300) = 1,400엔, 중학생은 둘 다 무료. 800엔은 입관료를 뺀 것, 1,100엔은 입관료를 1명분만 넣은 것, 2,100엔은 중학생도 어른 요금으로 계산한 것입니다.",
+        "explanationJa": "ポイント：「科学館の入館料（大人300円）とは別にかかります」\n大人二人で(400＋300)×2＝1,400円、中学生はどちらも無料です。800円は入館料がないもの、1,100円は入館料を一人分だけ足したもの、2,100円は中学生も大人の料金で計算したものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "800円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "1,100円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "1,400円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "2,100円"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-39",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "ある土曜日の午後0時40分に、受付に着きました。その日のうちに見られるのは、何時からの上映ですか。",
+        "passage": "こども科学館　プラネタリウム\n\n■上映時間（1回 40分）\n平日：11:00／14:00\n土・日・祝日：11:00／13:00／15:00\n※毎月第3水曜日は休館日です。\n\n■観覧料\n・大人……400円\n・高校生・大学生……200円\n・中学生以下……無料\n※科学館の入館料（大人300円）とは別にかかります。\n\n■チケット\n当日、科学館の受付で、上映の30分前から売ります。上映が始まってからは入れません。",
+        "explanationKo": "핵심: 「土・日・祝日：11:00／13:00／15:00」「上映が始まってからは入れません」\n11시는 이미 시작했고, 13시 표는 30분 전인 12:30부터 팔고 있습니다. 14시는 평일 시간입니다.",
+        "explanationJa": "ポイント：「土・日・祝日：11:00／13:00／15:00」「上映が始まってからは入れません」\n11時はもう始まっていて、13時のチケットは30分前の12:30から売っています。14時は平日の時間です。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "13:00と15:00"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "11:00と13:00"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "14:00だけ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "15:00だけ"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-40",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "大人1人と小学生1人が、土曜日の午後6時に行きます。二人ともフェイスタオルだけ借ります。全部でいくらですか。",
+        "passage": "日帰り温泉「やまびこの湯」\n\n■営業時間：10:00〜22:00（受付は21:00まで）\n■定休日：毎週木曜日\n\n■入館料\n・大人（中学生以上）……800円\n・小学生……400円\n・小学生未満……無料\n※17時以降は、大人600円、小学生300円になります。\n\n■タオル\nフェイスタオルの貸し出し 100円（バスタオルとセットで 200円）\n\n■ご注意\nお食事処のご利用は、20:30までです。",
+        "explanationKo": "핵심: 「17時以降は、大人600円、小学生300円になります」\n600 + 300 + 타월 100 × 2 = 1,100엔. 900엔은 타월을 뺀 것, 1,300엔은 배스타월 세트(200엔)로 빌린 것, 1,400엔은 17시 전 요금으로 계산한 것입니다.",
+        "explanationJa": "ポイント：「17時以降は、大人600円、小学生300円になります」\n600＋300＋タオル100×2＝1,100円です。900円はタオルがないもの、1,300円はバスタオルとのセット（200円）で借りたもの、1,400円は17時前の料金で計算したものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "900円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "1,100円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "1,300円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "1,400円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-41",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "EASY",
+        "questionText": "この温泉について、案内の内容と合っているものはどれですか。",
+        "passage": "日帰り温泉「やまびこの湯」\n\n■営業時間：10:00〜22:00（受付は21:00まで）\n■定休日：毎週木曜日\n\n■入館料\n・大人（中学生以上）……800円\n・小学生……400円\n・小学生未満……無料\n※17時以降は、大人600円、小学生300円になります。\n\n■タオル\nフェイスタオルの貸し出し 100円（バスタオルとセットで 200円）\n\n■ご注意\nお食事処のご利用は、20:30までです。",
+        "explanationKo": "핵심: 「受付は21:00まで」\n목요일은 쉬는 날, 식사는 20:30까지, 초등학생 미만은 무료입니다.",
+        "explanationJa": "ポイント：「受付は21:00まで」\n木曜日は定休日、食事は20:30まで、小学生未満は無料です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "夜9時半に行くと、中に入れない"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "木曜日の夜だけ、営業している"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "食事は、夜10時までできる"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "5歳の子どもは、400円かかる"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-42",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "家族と顔を見ながら話す方法を知りたい人は、何回目に参加すればいいですか。",
+        "passage": "みどり公民館　はじめてのスマートフォン教室\n\nスマートフォンを持っているけれど、使い方がよく分からない方のための教室です。\n\n■日時：毎週火曜日 10:00〜11:30（全4回）\n　1回目：電話とメール　2回目：写真をとる・送る\n　3回目：地図を使う　4回目：ビデオ通話\n■対象：60歳以上の市民\n■定員：15人（先着順）\n■参加費：無料\n■持ち物：自分のスマートフォン（充電しておいてください）\n※スマートフォンを持っていない方は、公民館で貸し出します（5台まで）。申し込みのときにお知らせください。",
+        "explanationKo": "핵심: 「4回目：ビデオ通話」\n얼굴을 보며 이야기하는 것은 영상 통화입니다. 1회째는 전화와 메일입니다.",
+        "explanationJa": "ポイント：「4回目：ビデオ通話」\n顔を見ながら話すのはビデオ通話です。1回目は電話とメールです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "1回目"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "2回目"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "3回目"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "4回目"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-43",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "スマートフォンを持っていない人が参加したい場合、どうすればいいですか。",
+        "passage": "みどり公民館　はじめてのスマートフォン教室\n\nスマートフォンを持っているけれど、使い方がよく分からない方のための教室です。\n\n■日時：毎週火曜日 10:00〜11:30（全4回）\n　1回目：電話とメール　2回目：写真をとる・送る\n　3回目：地図を使う　4回目：ビデオ通話\n■対象：60歳以上の市民\n■定員：15人（先着順）\n■参加費：無料\n■持ち物：自分のスマートフォン（充電しておいてください）\n※スマートフォンを持っていない方は、公民館で貸し出します（5台まで）。申し込みのときにお知らせください。",
+        "explanationKo": "핵심: 「スマートフォンを持っていない方は、公民館で貸し出します（5台まで）。申し込みのときにお知らせください」\n공민관에서 판다는 말은 없고, 참가비는 무료입니다.",
+        "explanationJa": "ポイント：「スマートフォンを持っていない方は、公民館で貸し出します（5台まで）。申し込みのときにお知らせください」\n公民館で売るという話はなく、参加費は無料です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "教室の日に、公民館で買う"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "申し込みのときに、借りたいと伝える"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "家族のスマートフォンを借りて持っていく"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "参加費をはらって、借りる"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-44",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "大人3人と中学生1人で、できるだけ安く観覧席を買いたいです。いくらになりますか。",
+        "passage": "第30回 かわべ花火大会　有料観覧席のご案内\n\n■日時：7月27日（土）19:30〜20:30\n（雨の場合は28日（日）。28日も雨の場合は中止）\n\n■観覧席の種類（料金は1席または1区画）\n・いす席……2,000円\n・ござ席（4人まで座れる区画）……6,000円\n※小学生以下のお子様は、ひざの上に座る場合、席はいりません。\n\n■販売\n7月1日から、インターネットで販売します。\n■払い戻し\n中止になった場合のみ、料金を返します。",
+        "explanationKo": "핵심: 「ござ席（4人まで座れる区画）……6,000円」\n4명이 의자석을 사면 2,000 × 4 = 8,000엔이므로, 4명까지 앉는 돗자리석 6,000엔이 가장 쌉니다. 12,000엔은 돗자리석 2구역, 2,000엔은 의자석 1석뿐입니다. 중학생은 무릎에 앉는 대상이 아닙니다.",
+        "explanationJa": "ポイント：「ござ席（4人まで座れる区画）……6,000円」\n4人がいす席だと2,000×4＝8,000円なので、4人まで座れるござ席6,000円がいちばん安いです。12,000円はござ席二つ、2,000円はいす席一つだけです。中学生はひざの上に座る対象ではありません。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "2,000円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "6,000円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "8,000円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "12,000円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-b13-reading-45",
+      "content": {
+        "level": "N3",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "料金が返してもらえるのは、どんな場合ですか。",
+        "passage": "第30回 かわべ花火大会　有料観覧席のご案内\n\n■日時：7月27日（土）19:30〜20:30\n（雨の場合は28日（日）。28日も雨の場合は中止）\n\n■観覧席の種類（料金は1席または1区画）\n・いす席……2,000円\n・ござ席（4人まで座れる区画）……6,000円\n※小学生以下のお子様は、ひざの上に座る場合、席はいりません。\n\n■販売\n7月1日から、インターネットで販売します。\n■払い戻し\n中止になった場合のみ、料金を返します。",
+        "explanationKo": "핵심: 「中止になった場合のみ、料金を返します」\n27일이 비면 28일로 미뤄질 뿐이고, 28일도 비가 와야 중지입니다. 개인 사정은 환불되지 않습니다.",
+        "explanationJa": "ポイント：「中止になった場合のみ、料金を返します」\n27日が雨なら28日に延びるだけで、28日も雨のときに中止です。自分の都合では返してもらえません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "27日も28日も雨で、花火大会が中止になった場合"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "27日が雨で、28日に行けなくなった場合"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "買ったあとで、用事ができて行けなくなった場合"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "27日に雨が降って、席がぬれていた場合"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    }
+  ]
+}
