@@ -1,0 +1,1489 @@
+{
+  "items": [
+    {
+      "clientItemId": "n4-b13-reading-01",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "お兄さんは 何を しなければ なりませんか。",
+        "passage": "お兄ちゃんへ\nわたしは あしたから 三日間、学校の 旅行で いません。その あいだ、金魚に えさを あげて ください。えさは 朝に 一回だけ、少しで いいです。たくさん あげると 水が きたなく なるので、気を つけて ください。えさは テレビの 横の 白い はこに 入って います。\nゆき",
+        "explanationKo": "핵심: 「えさは 朝に 一回だけ、少しで いいです」\n먹이는 아침에 한 번만 조금 줍니다. 물을 갈거나 상자를 사 오라는 말은 없습니다.",
+        "explanationJa": "ポイント：「えさは 朝に 一回だけ、少しで いいです」\nえさは 朝に 一回だけ、少し あげます。水を かえる、はこを 買う という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "毎日 三回、金魚に えさを あげる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "毎朝 一回、金魚に 少し えさを あげる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "金魚の 水を 毎日 かえる"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "白い はこを 買って くる"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-02",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "ミナさんの アパートは どこですか。",
+        "passage": "サラさんへ\n先週、新しい アパートに 引っ越しました。今度の 日曜日、遊びに 来ませんか。駅の 北口を 出て、まっすぐ 五分ぐらい 歩くと、大きい 病院が あります。病院の 前の 道を 右に まがって、二つ目の 白い たてものです。部屋は 三階の 三〇二です。駅に 着いたら、電話して ください。\nミナ",
+        "explanationKo": "핵심: 「病院の 前の 道を 右に まがって」\n역에서 5분 걸으면 병원이 있고, 그 앞길을 오른쪽으로 돌아 둘째 하얀 건물입니다. 왼쪽이나 병원 옆이 아닙니다.",
+        "explanationJa": "ポイント：「病院の 前の 道を 右に まがって」\n駅から 五分 歩くと 病院が あり、その 前の 道を 右に まがります。左や 病院の となりでは ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "病院の 前の 道を 右に まがって、二つ目の たてもの"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "駅の 北口を 出て すぐの たてもの"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "病院の となりの 白い たてもの"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "病院の 前の 道を 左に まがって、二つ目の たてもの"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-03",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "サラさんは 駅に 着いたら、何を しますか。",
+        "passage": "サラさんへ\n先週、新しい アパートに 引っ越しました。今度の 日曜日、遊びに 来ませんか。駅の 北口を 出て、まっすぐ 五分ぐらい 歩くと、大きい 病院が あります。病院の 前の 道を 右に まがって、二つ目の 白い たてものです。部屋は 三階の 三〇二です。駅に 着いたら、電話して ください。\nミナ",
+        "explanationKo": "핵심: 「駅に 着いたら、電話して ください」\n역에 도착하면 전화합니다. 병원에서 길을 묻거나 북쪽 출구에서 기다리라는 말은 없습니다.",
+        "explanationJa": "ポイント：「駅に 着いたら、電話して ください」\n駅に 着いたら 電話します。病院で 道を 聞く、北口で 待つ という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "病院で 道を 聞く"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "三階まで 一人で 行く"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ミナさんに 電話を する"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "北口で ミナさんを 待つ"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-04",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人が 富士山の 写真を とれなかったのは どうしてですか。",
+        "passage": "きのう、新幹線の 窓から 初めて 富士山を 見ました。写真では 何回も 見た ことが ありましたが、本当の 富士山は 思って いたより ずっと 大きくて、とても きれいでした。でも、すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした。来年の 夏は、友だちと 富士山に のぼって みたいです。",
+        "explanationKo": "핵심: 「すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした」\n카메라가 없었다거나 구름, 촬영 금지 이야기는 없습니다.",
+        "explanationJa": "ポイント：「すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした」\nカメラが なかった、雲で 見えなかった、禁止だった という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "カメラを 持って いなかったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "雲で 富士山が 見えなかったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "電車が すぐに トンネルに 入ったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "写真を とるのが 禁止だったから"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-05",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "この 人は 来年 何を したいですか。",
+        "passage": "きのう、新幹線の 窓から 初めて 富士山を 見ました。写真では 何回も 見た ことが ありましたが、本当の 富士山は 思って いたより ずっと 大きくて、とても きれいでした。でも、すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした。来年の 夏は、友だちと 富士山に のぼって みたいです。",
+        "explanationKo": "핵심: 「来年の 夏は、友だちと 富士山に のぼって みたいです」\n신칸센으로 다시 보고 싶다거나 사진을 사고 싶다는 말은 없습니다.",
+        "explanationJa": "ポイント：「来年の 夏は、友だちと 富士山に のぼって みたいです」\nもう 一度 新幹線で 見たい、写真を 買いたい という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "友だちと 富士山に のぼりたい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "もう 一度 新幹線で 富士山を 見たい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "富士山の 写真を 買いたい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "家族と 富士山の 近くに 住みたい"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-06",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "遠足に 持って いっては いけない ものは 何ですか。",
+        "passage": "二年一組の みなさんへ\n来週の 金曜日は 遠足です。朝 八時半に 学校の 前に 集まって ください。おべんとうと 飲み物、それから 雨の ときの ために かさを 持って きて ください。おかしは 三百円までです。ゲームや スマートフォンは 持って こないで ください。\nたんにん　森",
+        "explanationKo": "핵심: 「ゲームや スマートフォンは 持って こないで ください」\n우산·음료·300엔까지의 과자는 가져가도 됩니다.",
+        "explanationJa": "ポイント：「ゲームや スマートフォンは 持って こないで ください」\nかさ、飲み物、三百円までの おかしは 持って いっても いいです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "かさ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "三百円の おかし"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "飲み物"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "スマートフォン"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-07",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "先月、花屋の おばあさんは 何を して くれましたか。",
+        "passage": "家の 近くに 小さい 花屋が あります。店の おばあさんは、花の 名前や 水の やり方を いつも ていねいに 教えて くれます。先月、母の 誕生日に 花を 買いに 行った とき、おばあさんは わたしの 話を 聞いて、母の 好きな 色の 花を えらんで くれました。母は とても よろこんで、その 花を 今も 大切に そだてて います。",
+        "explanationKo": "핵심: 「母の 好きな 色の 花を えらんで くれました」\n꽃을 지금도 키우는 것은 어머니이고, 사진·배달·할인 이야기는 없습니다.",
+        "explanationJa": "ポイント：「母の 好きな 色の 花を えらんで くれました」\n花を そだてて いるのは お母さんで、写真、とどける、安く する という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "お母さんに 花を とどけて くれた"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "お母さんの 好きな 色の 花を えらんで くれた"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "花の 写真を とって くれた"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "花を 安く して くれた"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-08",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "この 人の アルバイトは どんな 仕事ですか。",
+        "passage": "わたしは 週に 三回、駅の 近くの ホテルで 部屋の そうじの アルバイトを して います。仕事は 朝 十時から 午後 二時までです。一日に 十二の 部屋を そうじするので、最初は とても つかれました。でも、だんだん はやく できるように なりました。日本語で お客さんに あいさつする ことも、いい 練習に なって います。",
+        "explanationKo": "핵심: 「駅の 近くの ホテルで 部屋の そうじの アルバイトを して います」\n역 근처의 호텔이지 역 청소가 아닙니다. 접수나 식당 이야기는 없습니다.",
+        "explanationJa": "ポイント：「駅の 近くの ホテルで 部屋の そうじの アルバイトを して います」\n駅の 近くの ホテルで、駅の そうじでは ありません。受付や レストランの 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ホテルの 部屋を そうじする 仕事"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ホテルの 受付の 仕事"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "駅を そうじする 仕事"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ホテルの レストランの 仕事"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-09",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "今の この 人に ついて、正しい ものは どれですか。",
+        "passage": "わたしは 週に 三回、駅の 近くの ホテルで 部屋の そうじの アルバイトを して います。仕事は 朝 十時から 午後 二時までです。一日に 十二の 部屋を そうじするので、最初は とても つかれました。でも、だんだん はやく できるように なりました。日本語で お客さんに あいさつする ことも、いい 練習に なって います。",
+        "explanationKo": "핵심: 「でも、だんだん はやく できるように なりました」\n매우 피곤했던 것은 처음 이야기이고, 방은 12개, 손님에게는 일본어로 인사합니다.",
+        "explanationJa": "ポイント：「でも、だんだん はやく できるように なりました」\nとても つかれたのは 最初の 話で、部屋は 十二、お客さんには 日本語で あいさつします。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "今でも 毎日 とても つかれて いる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "一日に 十の 部屋を そうじして いる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "お客さんと 話すのは 英語だけだ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "前より はやく そうじが できるように なった"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-10",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人は 次の つりの ために 何を しますか。",
+        "passage": "日曜日に、父と 川へ 魚を つりに 行きました。朝 五時に 家を 出て、六時から つりを 始めました。父は 三びき つりましたが、わたしは 一ぴきも つれませんでした。くやしかったですが、川の そばで 父と 食べた おにぎりは とても おいしかったです。今度は 父に 負けないように、つりの 本を 読んで おく つもりです。",
+        "explanationKo": "핵심: 「つりの 本を 読んで おく つもりです」\n더 일찍 나가거나 도구를 산다는 말은 없습니다.",
+        "explanationJa": "ポイント：「つりの 本を 読んで おく つもりです」\nもっと 早く 出る、道具を 買う という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "朝 五時より 早く 家を 出る"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "父と いっしょに 練習する"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "新しい つりの 道具を 買う"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "つりの 本を 読んで おく"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-11",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "田中さんは 何を しなければ なりませんか。",
+        "passage": "田中さん\nあしたの 会議の 資料ですが、十五人 来る ことに なったので、コピーを 十五部 おねがいします。カラーではなく、白黒で いいです。会議は 午後 二時からなので、一時半までに 会議室の 机の 上に おいて おいて ください。わたしは 午前中 外に 出て いて、一時ごろ もどります。\n山下",
+        "explanationKo": "핵심: 「白黒で いいです」「一時半までに 会議室の 机の 上に おいて おいて ください」\n컬러가 아니고, 2시는 회의 시작 시간입니다. 1시는 야마시타 씨가 돌아오는 시간입니다.",
+        "explanationJa": "ポイント：「白黒で いいです」「一時半までに 会議室の 机の 上に おいて おいて ください」\nカラーでは なく、二時は 会議が 始まる 時間です。一時は 山下さんが もどる 時間です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "白黒で 十五部 コピーして、一時半までに 会議室に おく"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "カラーで 十五部 コピーして、山下さんに わたす"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "白黒で 十五部 コピーして、二時に 会議室に 持って いく"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "一時に 山下さんが もどってから コピーする"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-12",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 町に 雪が つもったのは どのぐらい ぶりですか。",
+        "passage": "けさ 起きると、外が まっ白でした。わたしの 町で 雪が つもったのは 五年ぶりだそうです。弟と いっしょに 公園へ 行って、大きな 雪だるまを 作りました。近所の 子どもたちも 来て、みんなで 楽しく 遊びました。でも、午後に なると 雨が ふって きて、雪だるまは 夕方には 小さく なって しまいました。",
+        "explanationKo": "핵심: 「わたしの 町で 雪が つもったのは 五年ぶりだそうです」\n5년 만이고 처음이 아닙니다.",
+        "explanationJa": "ポイント：「わたしの 町で 雪が つもったのは 五年ぶりだそうです」\n五年ぶりで、初めてでは ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "一年ぶり"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "五年ぶり"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "初めて"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "十年ぶり"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-13",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "雪だるまが 小さく なったのは どうしてですか。",
+        "passage": "けさ 起きると、外が まっ白でした。わたしの 町で 雪が つもったのは 五年ぶりだそうです。弟と いっしょに 公園へ 行って、大きな 雪だるまを 作りました。近所の 子どもたちも 来て、みんなで 楽しく 遊びました。でも、午後に なると 雨が ふって きて、雪だるまは 夕方には 小さく なって しまいました。",
+        "explanationKo": "핵심: 「午後に なると 雨が ふって きて、雪だるまは 夕方には 小さく なって しまいました」\n아이들이 부쉈다거나 동생이 눈을 가져갔다는 말은 없습니다.",
+        "explanationJa": "ポイント：「午後に なると 雨が ふって きて、雪だるまは 夕方には 小さく なって しまいました」\n子どもたちが こわした、弟が 持って 帰った という 話は ありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "子どもたちが こわして しまったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "弟が 雪を 持って 帰ったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "夕方に また 雪が ふったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "午後から 雨が ふったから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-14",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人が サッカーボールを あげなかったのは どうしてですか。",
+        "passage": "来週は 弟の 十さいの 誕生日です。弟は サッカーが 大好きなので、最初は サッカーボールを あげようと 思いました。でも、母に 聞くと、ボールは 祖父が もう 買って あると 言いました。それで、わたしは サッカーの 本を あげる ことに しました。好きな 選手の 写真が たくさん 入って いる 本です。",
+        "explanationKo": "핵심: 「ボールは 祖父が もう 買って あると 言いました」\n동생은 축구를 좋아하고, 값이나 어머니가 책을 권했다는 말은 없습니다.",
+        "explanationJa": "ポイント：「ボールは 祖父が もう 買って あると 言いました」\n弟は サッカーが 好きで、値段や 母が 本を すすめた という 話は ありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "弟は サッカーが きらいだから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ボールが 高すぎたから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "祖父が もう ボールを 買って いたから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "母が 本の ほうが いいと 言ったから"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-15",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "きのう、この 人は どうやって 家に 帰りましたか。",
+        "passage": "きのう、大学の 帰りに 自転車の かぎを なくして しまいました。かばんの 中も ポケットの 中も さがしましたが、ありませんでした。しかたが ないので、自転車を 大学に おいて、バスで 帰りました。けさ、大学の 事務室に 行くと、かぎが とどいて いました。図書館の 前に 落ちて いたそうです。",
+        "explanationKo": "핵심: 「自転車を 大学に おいて、バスで 帰りました」\n자전거는 대학에 두고 버스로 돌아갔습니다.",
+        "explanationJa": "ポイント：「自転車を 大学に おいて、バスで 帰りました」\n自転車は 大学に おいて、バスで 帰りました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "バスで 帰った"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "自転車で 帰った"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "歩いて 帰った"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "友だちの 車で 帰った"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-16",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "かぎは どこで 見つかりましたか。",
+        "passage": "きのう、大学の 帰りに 自転車の かぎを なくして しまいました。かばんの 中も ポケットの 中も さがしましたが、ありませんでした。しかたが ないので、自転車を 大学に おいて、バスで 帰りました。けさ、大学の 事務室に 行くと、かぎが とどいて いました。図書館の 前に 落ちて いたそうです。",
+        "explanationKo": "핵심: 「図書館の 前に 落ちて いたそうです」\n가방과 주머니에는 없었습니다. 사무실은 열쇠가 전달된 곳입니다.",
+        "explanationJa": "ポイント：「図書館の 前に 落ちて いたそうです」\nかばんや ポケットには ありませんでした。事務室は かぎが とどいて いた 場所です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "図書館の 前"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "かばんの 中"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "自転車の 近く"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "バスの 中"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-17",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人が 日本の 歌を 覚える ことに したのは 何の ためですか。",
+        "passage": "日本語の 発音を よく したくて、日本の 歌を 覚える ことに しました。好きな 歌を 一曲 えらんで、毎日 電車の 中で 聞いて います。家では、歌詞を 見ながら 歌います。一か月 たって、歌詞を 見なくても 歌えるように なりました。先週、友だちと カラオケに 行った とき、「発音が きれいだね」と 言われて、うれしかったです。",
+        "explanationKo": "핵심: 「日本語の 発音を よく したくて、日本の 歌を 覚える ことに しました」\n노래방은 나중에 간 것이고, 대회나 친구 만들기 이야기는 없습니다.",
+        "explanationJa": "ポイント：「日本語の 発音を よく したくて、日本の 歌を 覚える ことに しました」\nカラオケは あとで 行った 話で、大会や 友だちを 作る 話は ありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "カラオケの 大会に 出る ため"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "日本語の 発音を よく する ため"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "日本人の 友だちを 作る ため"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "電車の 中で ひまだった ため"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-18",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "一か月 たって、この 人は どう なりましたか。",
+        "passage": "日本語の 発音を よく したくて、日本の 歌を 覚える ことに しました。好きな 歌を 一曲 えらんで、毎日 電車の 中で 聞いて います。家では、歌詞を 見ながら 歌います。一か月 たって、歌詞を 見なくても 歌えるように なりました。先週、友だちと カラオケに 行った とき、「発音が きれいだね」と 言われて、うれしかったです。",
+        "explanationKo": "핵심: 「一か月 たって、歌詞を 見なくても 歌えるように なりました」\n집에서는 가사를 보며 부르고, 전철에서는 듣기만 합니다. 열 곡을 외웠다는 말은 없습니다.",
+        "explanationJa": "ポイント：「一か月 たって、歌詞を 見なくても 歌えるように なりました」\n家では 歌詞を 見ながら 歌い、電車では 聞くだけです。十曲 覚えた という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "大きい 声で 歌えるように なった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "新しい 歌を 十曲 覚えた"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "歌詞を 見ないで 歌えるように なった"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "電車の 中で 歌うように なった"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-19",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "三月 二十五日に パンを 買う ことが できますか。",
+        "passage": "お客さまへ\nいつも ありがとう ございます。\nこの 店は 三月 二十日で 終わり、四月 一日から 駅の 南口の 新しい 店で 始めます。三月 二十一日から 三十一日までは、引っ越しの ため、お休みです。ポイントカードは 新しい 店でも 使えます。\nこれからも よろしく おねがいします。\nパンの 店 こむぎ",
+        "explanationKo": "핵심: 「三月 二十一日から 三十一日までは、引っ越しの ため、お休みです」\n지금 가게는 20일까지, 새 가게는 4월 1일부터입니다. 포인트 카드는 새 가게에서도 쓸 수 있습니다.",
+        "explanationJa": "ポイント：「三月 二十一日から 三十一日までは、引っ越しの ため、お休みです」\n今の 店は 二十日まで、新しい 店は 四月 一日からです。ポイントカードは 新しい 店でも 使えます。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "できる。今の 店で 買える"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "できない。どちらの 店も 休みだから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "できる。新しい 店で 買える"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "できない。ポイントカードが 使えないから"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-20",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "どうして けんかを しましたか。",
+        "passage": "きのう、妹と けんかを しました。妹が わたしの ノートに 絵を かいて しまったからです。わたしは 大きな 声で おこって しまいました。夜、妹が 小さい 声で「ごめんね」と 言って、わたしの 好きな チョコレートを くれました。わたしも「大きな 声で 言って、ごめん」と 言いました。けさは 二人で いっしょに 学校へ 行きました。",
+        "explanationKo": "핵심: 「妹が わたしの ノートに 絵を かいて しまったからです」\n초콜릿은 동생이 사과하며 준 것이고, 오늘 아침에는 함께 학교에 갔습니다.",
+        "explanationJa": "ポイント：「妹が わたしの ノートに 絵を かいて しまったからです」\nチョコレートは 妹が あやまって くれた もので、けさは いっしょに 学校へ 行きました。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "妹が チョコレートを 食べて しまったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "この 人が 妹の ノートに 絵を かいたから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "妹が 学校に いっしょに 行かなかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "妹が この 人の ノートに 絵を かいたから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-21",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人は 妹に 何と 言いましたか。",
+        "passage": "きのう、妹と けんかを しました。妹が わたしの ノートに 絵を かいて しまったからです。わたしは 大きな 声で おこって しまいました。夜、妹が 小さい 声で「ごめんね」と 言って、わたしの 好きな チョコレートを くれました。わたしも「大きな 声で 言って、ごめん」と 言いました。けさは 二人で いっしょに 学校へ 行きました。",
+        "explanationKo": "핵심: 「大きな 声で 言って、ごめん」\n큰 소리로 말한 것을 사과했습니다.",
+        "explanationJa": "ポイント：「大きな 声で 言って、ごめん」\n大きな 声で 言った ことを あやまりました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "チョコレートの お礼だけ 言った"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "もう ノートを 使わないでと 言った"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "大きな 声で おこった ことを あやまった"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "何も 言わなかった"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-22",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人は 今、朝 どう して いますか。",
+        "passage": "前は、朝 ごはんを 食べないで 会社へ 行って いました。朝は ねむくて、何も 食べたく なかったからです。でも、昼ごはんの 前に おなかが すいて、仕事に 集中できませんでした。そこで、バナナと ヨーグルトだけ 食べる ことに しました。五分で 食べられるので、たいへんでは ありません。今は 午前中も 元気に 仕事が できます。",
+        "explanationKo": "핵심: 「バナナと ヨーグルトだけ 食べる ことに しました」\n아무것도 안 먹은 것은 예전이고, 일찍 일어나 요리한다는 말은 없습니다.",
+        "explanationJa": "ポイント：「バナナと ヨーグルトだけ 食べる ことに しました」\n何も 食べなかったのは 前の 話で、早く 起きて 作る という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "何も 食べないで 会社へ 行く"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "バナナと ヨーグルトを 食べて いる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "会社に 着いてから 昼ごはんを 食べる"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "早く 起きて、ごはんを 作って いる"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-23",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "レジで こまって いた とき、どう なりましたか。",
+        "passage": "きのう、スーパーで レジに ならんで いる とき、さいふを 家に わすれた ことに 気が つきました。こまって いると、うしろに いた 友だちの お母さんが「わたしが はらって おくよ」と 言って くれました。夜、すぐに お金を 返しに 行くと、「気に しないで」と 言って、おかしまで くれました。",
+        "explanationKo": "핵심: 「わたしが はらって おくよ」\n점원이 빌려줬다거나 쇼핑을 그만뒀다는 말은 없습니다.",
+        "explanationJa": "ポイント：「わたしが はらって おくよ」\n店の 人が かした、買い物を やめた という 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "店の 人が お金を かして くれた"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "買い物を やめて 家に 帰った"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "友だちが さいふを 持って きて くれた"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "友だちの お母さんが はらって くれた"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-24",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人は その 夜 何を しましたか。",
+        "passage": "きのう、スーパーで レジに ならんで いる とき、さいふを 家に わすれた ことに 気が つきました。こまって いると、うしろに いた 友だちの お母さんが「わたしが はらって おくよ」と 言って くれました。夜、すぐに お金を 返しに 行くと、「気に しないで」と 言って、おかしまで くれました。",
+        "explanationKo": "핵심: 「夜、すぐに お金を 返しに 行くと」\n과자는 친구 어머니가 준 것이고, 전화로 인사했다는 말은 없습니다.",
+        "explanationJa": "ポイント：「夜、すぐに お金を 返しに 行くと」\nおかしは 友だちの お母さんが くれた もので、電話の 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "友だちの お母さんに お金を 返しに 行った"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "スーパーに さいふを 取りに 行った"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "友だちの お母さんに おかしを あげた"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "友だちに 電話で お礼を 言った"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-25",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人は あした 何時ごろ 家を 出ますか。",
+        "passage": "あした、国から 友だちが 遊びに 来ます。飛行機は 午後 三時に 空港に 着く 予定なので、わたしが 空港まで むかえに 行きます。空港までは 電車で 一時間 かかるので、一時半ごろ 家を 出る つもりです。友だちは 日本が 初めてなので、一週間 いっしょに 東京や 京都を 案内する 予定です。",
+        "explanationKo": "핵심: 「一時半ごろ 家を 出る つもりです」\n3시는 비행기가 도착하는 시간입니다.",
+        "explanationJa": "ポイント：「一時半ごろ 家を 出る つもりです」\n三時は 飛行機が 着く 時間です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "三時ごろ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "二時ごろ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "一時ごろ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "一時半ごろ"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-26",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "手ぶくろが 一つ できるまで、どのぐらい かかりましたか。",
+        "passage": "冬に なって、祖母に 手ぶくろの あみ方を 教えて もらいました。最初は むずかしくて、何回も やりなおしました。二週間 かかって、やっと 一つ できました。少し 形が 変ですが、自分で 作った ものなので、とても 気に 入って います。次は、いつも 教えて くれる 祖母の ために、もう 一つ あんで プレゼントしようと 思って います。",
+        "explanationKo": "핵심: 「二週間 かかって、やっと 一つ できました」\n2주 걸렸습니다.",
+        "explanationJa": "ポイント：「二週間 かかって、やっと 一つ できました」\n二週間 かかりました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "二日"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "一週間"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "一か月"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "二週間"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-27",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人は 次の 手ぶくろを だれの ために 作りますか。",
+        "passage": "冬に なって、祖母に 手ぶくろの あみ方を 教えて もらいました。最初は むずかしくて、何回も やりなおしました。二週間 かかって、やっと 一つ できました。少し 形が 変ですが、自分で 作った ものなので、とても 気に 入って います。次は、いつも 教えて くれる 祖母の ために、もう 一つ あんで プレゼントしようと 思って います。",
+        "explanationKo": "핵심: 「いつも 教えて くれる 祖母の ために、もう 一つ あんで プレゼントしよう」\n처음 만든 장갑은 자기 것이고, 다음은 할머니께 선물합니다.",
+        "explanationJa": "ポイント：「いつも 教えて くれる 祖母の ために、もう 一つ あんで プレゼントしよう」\n最初の 手ぶくろは 自分の もので、次は 祖母に プレゼントします。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "祖母"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "自分"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "母"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "友だち"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-28",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "昼の 十二時に、みそラーメンと ごはんを 注文します。全部で いくらですか。",
+        "passage": "ラーメン「たいよう」　メニュー\n・しょうゆラーメン　七百円\n・みそラーメン　八百円\n・ぎょうざ（六こ）　三百円\n・ごはん　百円\n※午前 十一時から 午後 二時までは、ラーメンを 注文すると ごはんが 無料です。\n※ぎょうざは 午後 五時からです。",
+        "explanationKo": "핵심: 「午前 十一時から 午後 二時までは、ラーメンを 注文すると ごはんが 無料です」\n된장 라멘 800엔이고 밥은 무료입니다. 900엔은 밥값을 더한 것입니다.",
+        "explanationJa": "ポイント：「午前 十一時から 午後 二時までは、ラーメンを 注文すると ごはんが 無料です」\nみそラーメン 八百円で、ごはんは 無料です。九百円は ごはんの お金を 足した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "七百円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "八百円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "九百円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "千百円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-29",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "午後 三時に この 店で 注文できない ものは どれですか。",
+        "passage": "ラーメン「たいよう」　メニュー\n・しょうゆラーメン　七百円\n・みそラーメン　八百円\n・ぎょうざ（六こ）　三百円\n・ごはん　百円\n※午前 十一時から 午後 二時までは、ラーメンを 注文すると ごはんが 無料です。\n※ぎょうざは 午後 五時からです。",
+        "explanationKo": "핵심: 「ぎょうざは 午後 五時からです」\n오후 3시에는 교자를 주문할 수 없습니다.",
+        "explanationJa": "ポイント：「ぎょうざは 午後 五時からです」\n午後 三時には ぎょうざが 注文できません。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ぎょうざ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "しょうゆラーメン"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "みそラーメン"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ごはん"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-30",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "大学生 二人が、水曜日の 午後 二時から 二時間 歌います。学生証を 見せます。カラオケの 料金は 全部で いくらですか。飲み物の 料金は 入れません。",
+        "passage": "カラオケ「うたごえ」　料金（一人 一時間）\n・平日 昼（午前 十時～午後 六時）：三百円\n・平日 夜（午後 六時～十一時）：五百円\n・土曜日・日曜日：一日 六百円\n※学生は、学生証を 見せると、平日 昼の 料金が 半分に なります。\n※飲み物は、一人 一つ 注文して ください。",
+        "explanationKo": "핵심: 「学生は、学生証を 見せると、平日 昼の 料金が 半分に なります」\n150엔 × 2시간 × 2명 = 600엔. 1,200엔은 할인을 안 한 것, 2,000엔은 밤 요금으로 계산한 것입니다.",
+        "explanationJa": "ポイント：「学生は、学生証を 見せると、平日 昼の 料金が 半分に なります」\n百五十円 × 二時間 × 二人 ＝ 六百円です。千二百円は 半分に しなかった もの、二千円は 夜の 料金で 計算した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "三百円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "六百円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "千二百円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "二千円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-31",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "Ｍサイズの ピザ 一まいを 家に とどけて もらいます。全部で いくらですか。",
+        "passage": "ピザの 店「マルコ」　とどけます！\n・Ｍサイズ　千五百円\n・Ｌサイズ　二千二百円\n・とどける 料金：三百円（ピザ 二まい 以上は 無料）\n・とどける 時間：午前 十一時～午後 九時\n※電話か ホームページで 注文して ください。\n※店に 取りに 来ると、ピザ 一まいに つき 二百円 安く なります。",
+        "explanationKo": "핵심: 「とどける 料金：三百円（ピザ 二まい 以上は 無料）」\n한 장이라 배달비 300엔이 들어 1,500 + 300 = 1,800엔. 1,300엔은 가지러 갈 때 값입니다.",
+        "explanationJa": "ポイント：「とどける 料金：三百円（ピザ 二まい 以上は 無料）」\n一まいなので とどける 料金 三百円が かかり、千五百円 ＋ 三百円 ＝ 千八百円です。千三百円は 取りに 行く ときの 値段です。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "千三百円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "千五百円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "千八百円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "二千五百円"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-32",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "Ｌサイズの ピザ 二まいを、自分で 店に 取りに 行きます。全部で いくらですか。",
+        "passage": "ピザの 店「マルコ」　とどけます！\n・Ｍサイズ　千五百円\n・Ｌサイズ　二千二百円\n・とどける 料金：三百円（ピザ 二まい 以上は 無料）\n・とどける 時間：午前 十一時～午後 九時\n※電話か ホームページで 注文して ください。\n※店に 取りに 来ると、ピザ 一まいに つき 二百円 安く なります。",
+        "explanationKo": "핵심: 「店に 取りに 来ると、ピザ 一まいに つき 二百円 安く なります」\n(2,200 − 200) × 2 = 4,000엔. 4,200엔은 200엔을 한 번만 뺀 것입니다.",
+        "explanationJa": "ポイント：「店に 取りに 来ると、ピザ 一まいに つき 二百円 安く なります」\n（二千二百円 − 二百円）× 二 ＝ 四千円です。四千二百円は 二百円を 一回だけ 引いた ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "四千円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "四千二百円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "四千四百円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "四千七百円"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-33",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "この 植物園に ついて、正しい ものは どれですか。",
+        "passage": "みどり 植物園\n・時間：午前 九時～午後 五時（入るのは 四時半まで）\n・休み：毎週 月曜日\n・入園料：大人 五百円、中学生 以下 無料\n・毎月 第二日曜日は、だれでも 無料です。\n・園の 中で、ボールあそびや 自転車は できません。\n・おべんとうは、ひろばで 食べる ことが できます。",
+        "explanationKo": "핵심: 「入るのは 四時半まで」\n월요일은 휴원, 도시락은 광장에서 먹을 수 있고, 중학생 이하는 무료입니다.",
+        "explanationJa": "ポイント：「入るのは 四時半まで」\n月曜日は 休み、おべんとうは ひろばで 食べられ、中学生 以下は 無料です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "月曜日は、無料で 入る ことが できる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "おべんとうは 食べては いけない"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "中学生は、二百五十円 はらう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "午後 四時半を すぎると、入る ことが できない"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-34",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "大人 二人と 中学生 一人が、ある 月の 第二日曜日に 行きます。入園料は 全部で いくらですか。",
+        "passage": "みどり 植物園\n・時間：午前 九時～午後 五時（入るのは 四時半まで）\n・休み：毎週 月曜日\n・入園料：大人 五百円、中学生 以下 無料\n・毎月 第二日曜日は、だれでも 無料です。\n・園の 中で、ボールあそびや 自転車は できません。\n・おべんとうは、ひろばで 食べる ことが できます。",
+        "explanationKo": "핵심: 「毎月 第二日曜日は、だれでも 無料です」\n둘째 일요일은 누구나 무료입니다. 1,000엔은 평소 어른 2명 요금입니다.",
+        "explanationJa": "ポイント：「毎月 第二日曜日は、だれでも 無料です」\n第二日曜日は だれでも 無料です。千円は ふだんの 大人 二人の 料金です。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "五百円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "千円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "無料"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "千五百円"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-35",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "大人 一人が、一日に 市バスに 四回 乗ります。一日 乗車券を 買うと、一回ずつ はらうより いくら 安く なりますか。",
+        "passage": "市バス　一日 乗車券\n・一日に 何回でも 市バスに 乗る ことが できます。\n・ねだん：大人 六百円、子ども（小学生）三百円\n・一回 乗ると、大人 二百三十円、子ども 百二十円です。\n・バスの 中か、駅前の 案内所で 買えます。\n・電車には 使えません。",
+        "explanationKo": "핵심: 「一回 乗ると、大人 二百三十円」「大人 六百円」\n230 × 4 = 920엔, 920 − 600 = 320엔 쌉니다. 920엔은 4번 낸 금액입니다.",
+        "explanationJa": "ポイント：「一回 乗ると、大人 二百三十円」「大人 六百円」\n二百三十円 × 四 ＝ 九百二十円で、九百二十円 − 六百円 ＝ 三百二十円 安く なります。九百二十円は 四回 はらった 金額です。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "二百三十円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "三百二十円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "六百円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "九百二十円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-36",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "一日 乗車券に ついて、正しい ものは どれですか。",
+        "passage": "市バス　一日 乗車券\n・一日に 何回でも 市バスに 乗る ことが できます。\n・ねだん：大人 六百円、子ども（小学生）三百円\n・一回 乗ると、大人 二百三十円、子ども 百二十円です。\n・バスの 中か、駅前の 案内所で 買えます。\n・電車には 使えません。",
+        "explanationKo": "핵심: 「バスの 中か、駅前の 案内所で 買えます」\n전철에는 쓸 수 없고, 하루에 몇 번이든 탈 수 있습니다.",
+        "explanationJa": "ポイント：「バスの 中か、駅前の 案内所で 買えます」\n電車には 使えず、一日に 何回でも 乗れます。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "電車にも 乗る ことが できる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "一日に 三回まで 使える"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "駅前の 案内所でしか 買えない"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "バスの 中で 買う ことが できる"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-37",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "大人 二人と 五さいの 子ども 一人が、前の 日の 夜 八時に フロントで 申しこみました。朝ごはんの 料金は 全部で いくらですか。",
+        "passage": "ホテル さくら　朝ごはんの ご案内\n・時間：午前 六時半～九時半（入るのは 九時まで）\n・場所：一階 レストラン\n・料金：大人 千二百円、子ども（小学生）六百円、小学生より 小さい 子どもは 無料\n※前の 日の 夜 十時までに フロントで 申しこむと、大人は 千円に なります。",
+        "explanationKo": "핵심: 「前の 日の 夜 十時までに フロントで 申しこむと、大人は 千円に なります」\n어른 1,000엔 × 2 = 2,000엔이고, 5살은 초등학생보다 어려서 무료입니다. 2,600엔은 아이를 600엔으로 계산한 것입니다.",
+        "explanationJa": "ポイント：「前の 日の 夜 十時までに フロントで 申しこむと、大人は 千円に なります」\n大人 千円 × 二 ＝ 二千円で、五さいは 小学生より 小さいので 無料です。二千六百円は 子どもを 六百円で 計算した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "二千円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "二千四百円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "二千六百円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "三千円"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-38",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "子どもの くつを いちばん 安く 買いたいです。いつ 行けば いいですか。",
+        "passage": "くつの 店「あしあと」　夏の セール\n・七月 十日（土）～二十日（火）\n・すべての くつが 三十パーセント 安く なります。\n・十日と 十一日は、子どもの くつが 半分の ねだんです。\n・ポイントカードを 持って いる 人は、ポイントが 二ばいに なります。\n※セールの くつは、とりかえる ことが できません。",
+        "explanationKo": "핵심: 「十日と 十一日は、子どもの くつが 半分の ねだんです」\n10·11일은 반값(50%)이고, 다른 날은 30% 할인입니다.",
+        "explanationJa": "ポイント：「十日と 十一日は、子どもの くつが 半分の ねだんです」\n十日と 十一日は 半分で、ほかの 日は 三十パーセント 引きです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "七月 十二日から 二十日まで"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "七月 二十日"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "七月 十日か 十一日"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "セールの 前"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-39",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "セールで 買った くつの サイズが 合いませんでした。どう なりますか。",
+        "passage": "くつの 店「あしあと」　夏の セール\n・七月 十日（土）～二十日（火）\n・すべての くつが 三十パーセント 安く なります。\n・十日と 十一日は、子どもの くつが 半分の ねだんです。\n・ポイントカードを 持って いる 人は、ポイントが 二ばいに なります。\n※セールの くつは、とりかえる ことが できません。",
+        "explanationKo": "핵심: 「セールの くつは、とりかえる ことが できません」\n포인트 카드는 포인트가 2배가 될 뿐입니다.",
+        "explanationJa": "ポイント：「セールの くつは、とりかえる ことが できません」\nポイントカードは ポイントが 二ばいに なるだけです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "セールの あいだなら とりかえられる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ポイントカードが あれば とりかえられる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ほかの サイズに とりかえる ことは できない"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "お金を 返して もらえる"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-40",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "大人 一人が、土曜日の 午後に 三ゲーム します。くつは かります。全部で いくらですか。",
+        "passage": "さくら ボウリング\n・一ゲーム：大人 五百円、中学生 以下 三百円\n・くつを かりる 料金：一人 二百円\n・平日の 午前中は、一ゲーム 四百円（大人）です。\n・三ゲーム 以上 する 人は、くつの 料金が 無料に なります。\n※ボールは 無料で 使えます。",
+        "explanationKo": "핵심: 「三ゲーム 以上 する 人は、くつの 料金が 無料に なります」\n500 × 3 = 1,500엔, 신발은 무료. 1,200엔은 평일 오전 요금, 1,700엔은 신발값을 더한 것입니다.",
+        "explanationJa": "ポイント：「三ゲーム 以上 する 人は、くつの 料金が 無料に なります」\n五百円 × 三 ＝ 千五百円で、くつは 無料です。千二百円は 平日 午前の 料金、千七百円は くつの 料金を 足した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "千二百円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "千四百円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "千五百円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "千七百円"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-41",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "Ｌサイズで 百二十まい プリントします。いくらですか。",
+        "passage": "写真の プリント　（駅前 カメラ店）\n・Ｌサイズ：一まい 三十円\n・はがきサイズ：一まい 五十円\n・スマートフォンの 写真も プリントできます。\n・店で 待つ ときは、二十分で できます。\n・百まい 以上は、次の 日の 午後 三時に できます。\n※百まい 以上 たのむと、一まい 二十円（Ｌサイズ）に なります。",
+        "explanationKo": "핵심: 「百まい 以上 たのむと、一まい 二十円（Ｌサイズ）に なります」\n20 × 120 = 2,400엔. 3,600엔은 30엔으로 계산한 것입니다.",
+        "explanationJa": "ポイント：「百まい 以上 たのむと、一まい 二十円（Ｌサイズ）に なります」\n二十円 × 百二十 ＝ 二千四百円です。三千六百円は 三十円で 計算した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "二千円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "二千四百円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "三千六百円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "六千円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-42",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "百二十まいの プリントは いつ できますか。",
+        "passage": "写真の プリント　（駅前 カメラ店）\n・Ｌサイズ：一まい 三十円\n・はがきサイズ：一まい 五十円\n・スマートフォンの 写真も プリントできます。\n・店で 待つ ときは、二十分で できます。\n・百まい 以上は、次の 日の 午後 三時に できます。\n※百まい 以上 たのむと、一まい 二十円（Ｌサイズ）に なります。",
+        "explanationKo": "핵심: 「百まい 以上は、次の 日の 午後 三時に できます」\n20분은 100장 미만을 가게에서 기다릴 때입니다.",
+        "explanationJa": "ポイント：「百まい 以上は、次の 日の 午後 三時に できます」\n二十分は 百まいより 少ない ときです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "二十分 あと"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "その 日の 午後 三時"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "次の 日の 午後 三時"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "次の 日の 朝"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-43",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "日曜日に 小さい ケーキが ほしいです。ろうそくを 八本 つけます。予約は いつまでに して、いくら はらいますか。",
+        "passage": "ケーキの 予約　（ケーキの 店 いちご）\n・誕生日ケーキの 予約を うけつけて います。\n・大きさ：小（四人分）二千円、大（八人分）三千五百円\n・ケーキに 名前を 書く ことが できます（無料）。\n・予約は、ほしい 日の 三日前までに、店か 電話で して ください。\n※ろうそくは 五本まで 無料です。六本から 一本 二十円です。",
+        "explanationKo": "핵심: 「ほしい 日の 三日前までに」「ろうそくは 五本まで 無料です。六本から 一本 二十円です」\n일요일의 3일 전은 목요일. 초 8개 중 3개만 유료 20 × 3 = 60엔 → 2,060엔. 2,160엔은 8개 모두 계산한 것입니다.",
+        "explanationJa": "ポイント：「ほしい 日の 三日前までに」「ろうそくは 五本まで 無料です。六本から 一本 二十円です」\n日曜日の 三日前は 木曜日です。八本の うち 三本だけ 二十円で 六十円、二千六十円です。二千百六十円は 八本 全部 計算した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "木曜日までに 予約して、二千百六十円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "土曜日までに 予約して、二千六十円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "金曜日までに 予約して、二千円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "木曜日までに 予約して、二千六十円"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-44",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "一人で 一時間 いました。料金は いくらですか。",
+        "passage": "ねこカフェ「にゃんこ」\n・料金：三十分 五百円（飲み物 一つ つき）\n・三十分 すぎると、十分ごとに 百円です。\n・小学生より 小さい 子どもは 入れません。\n・ねこに 食べ物を あげないで ください。\n・ねこが ねて いる ときは、さわらないで ください。",
+        "explanationKo": "핵심: 「三十分 すぎると、十分ごとに 百円です」\n30분 500엔 + 남은 30분은 10분마다 100엔 × 3 = 800엔. 1,000엔은 30분 500엔 × 2로 계산한 것입니다.",
+        "explanationJa": "ポイント：「三十分 すぎると、十分ごとに 百円です」\n三十分 五百円 ＋ 百円 × 三 ＝ 八百円です。千円は 三十分 五百円を 二回で 計算した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "六百円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "八百円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "千円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "千百円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-b13-reading-45",
+      "content": {
+        "level": "N4",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "この レンタルに ついて、正しい ものは どれですか。",
+        "passage": "ゆかた レンタル　（なつまつりの 日だけ）\n・八月 三日（土）午後 一時～七時\n・ゆかた、おび、げたの セット：大人 三千円、子ども 二千円\n・着るのを 手つだいます（三十分ぐらい）。\n・返すのは、次の 日の 午後 五時まで。\n・雨で まつりが なくなった ときは、お金を 返します。",
+        "explanationKo": "핵심: 「返すのは、次の 日の 午後 五時まで」\n축제 날만이고, 비로 취소되면 돈을 돌려주며, 입는 것을 도와줍니다.",
+        "explanationJa": "ポイント：「返すのは、次の 日の 午後 五時まで」\nまつりの 日だけで、雨で なくなると お金を 返し、着るのも 手つだって くれます。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "借りた ゆかたは、次の 日の 午後 五時までに 返す"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ゆかたは 一週間 借りる ことが できる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "雨で まつりが なくなっても、お金は 返さない"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "着るのは 自分で しなければ ならない"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    }
+  ]
+}
