@@ -12,8 +12,11 @@ import { resolveUiLocale } from '@nihongo/browser/i18n/types'
 import { JaText } from '@common/components/JaText'
 import { jaTextProps } from '@common/libs/jaSpacing'
 import { SamePassageNote } from '@app/practice/components/SamePassageNote'
+import { QuestionListening } from '@app/practice/session/components/QuestionPassage'
+import { readsOptionsAloud } from '@nihongo/contracts/question/listening'
 import {
   ResultAnswerComparison,
+  ResultOptionBoxes,
   ResultManageButtons
 } from '@app/practice/result/ResultQuestionSections'
 
@@ -41,6 +44,7 @@ export const ResultQuestionDetail = ({
   onToggleBookmark
 }: ResultQuestionDetailProps): ReactElement => {
   const { i18n, t } = useTranslation('result')
+  const { t: practiceT } = useTranslation('practice')
   const locale = resolveUiLocale(i18n.resolvedLanguage)
   const formattedOrdinal = formatNumber(ordinal, locale)
   const status = getResultStatus(item)
@@ -102,14 +106,32 @@ export const ResultQuestionDetail = ({
           <JaText text={item.question.passage} />
         </div>
       ) : null}
+      {item.question.listeningAudio ? (
+        // #1368: the solve screen's audio head and play row.
+        <QuestionListening
+          key={item.question.id}
+          isDecorative={false}
+          listeningAudio={item.question.listeningAudio}
+          push={undefined}
+        />
+      ) : null}
       <h2
         id="selected-result-question-title"
         className="study-result-question-copy"
         {...jaTextProps(item.question.questionText)}
       >
-        <JaText text={item.question.questionText} />
+        {item.question.questionText ? (
+          <JaText text={item.question.questionText} />
+        ) : (
+          // #1368: a quick response question has no text of its own.
+          practiceT('session.question.listeningPrompt')
+        )}
       </h2>
-      <ResultAnswerComparison item={item} />
+      {readsOptionsAloud(item.question.questionType) ? (
+        <ResultOptionBoxes item={item} />
+      ) : (
+        <ResultAnswerComparison item={item} />
+      )}
       <section
         className="study-result-explanation"
         aria-labelledby="selected-result-explanation-title"

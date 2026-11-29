@@ -119,3 +119,45 @@ export const ResultAnswerComparison = ({
     </dl>
   )
 }
+
+/**
+ * #1368: a listening question whose options were only numbers shows them all
+ * after grading, in the wrong-note option boxes (mine, correct, the rest).
+ */
+export const ResultOptionBoxes = ({
+  item
+}: {
+  item: StudyResultItemView
+}): ReactElement => {
+  const { t } = useTranslation('result')
+  return (
+    <ol className="review-options">
+      {item.question.options.map((option) => {
+        const isCorrect = option.id === item.correctOptionId
+        const isMine = !isCorrect && option.id === item.selectedOptionId
+        return (
+          <li
+            key={option.id}
+            className={isCorrect ? 'is-correct' : isMine ? 'is-mine' : ''}
+          >
+            <span {...jaTextProps(option.text)}>
+              {option.label}. <JaText text={option.text} />
+            </span>
+            {isMine || isCorrect ? (
+              <strong className={isCorrect ? 'wrong-note-correct' : undefined}>
+                <span className="review-answer-mark" aria-hidden="true">
+                  {isCorrect ? '○ ' : '✕ '}
+                </span>
+                <span>
+                  {t(
+                    isCorrect ? 'items.correctAnswer' : 'items.selectedAnswer'
+                  )}
+                </span>
+              </strong>
+            ) : null}
+          </li>
+        )
+      })}
+    </ol>
+  )
+}

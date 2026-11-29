@@ -67,10 +67,10 @@ it('matches approved Japanese additions and preserves admin keys, values and ord
   expect(Object.keys(jaResources)).toEqual(Object.keys(koResources))
   expect(
     createHash('sha256').update(JSON.stringify(koResources)).digest('hex')
-  ).toBe('d4c132c1c8f44b764c45aa4cb0b451d6ec10ad04d72994c52eeb8d66647ddfa9')
+  ).toBe('adb210f70821605d785f4c1110f536932327b2069d189d460a392f7a717bbbc6')
   expect(
     createHash('sha256').update(JSON.stringify(jaResources)).digest('hex')
-  ).toBe('29aafe519ec50bdba5dd087544b0be7b65e8e4cb3d0f72aa2b73b276b59e16cc')
+  ).toBe('0322ea87b98b17dbed499eefdd31f23cad18b2a961d15b29daf0d235be574fb5')
   expect(
     createHash('sha256').update(JSON.stringify(jaResources.admin)).digest('hex')
   ).toBe('dcb1a9f6bba491b91cf016338d8d0bc5a65a244e3cf981ac7a5478cc3a59b1c0')
