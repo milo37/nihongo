@@ -36,8 +36,10 @@
   text-indent: 1em;
 }
 /* #1389: a spaced passage breaks only at its spaces on every screen.
-   The result screen's Japanese rule (result.css) would reach the lines. */
-.study-passage-text[data-ja-spaced] p {
+   The result screen's Japanese rule (result.css) would reach the lines
+   and the JaText pieces inside them (WebKit breaks there). */
+.study-passage-text[data-ja-spaced] p,
+.study-passage-text[data-ja-spaced] p * {
   word-break: inherit;
   overflow-wrap: inherit;
 }
