@@ -8,11 +8,13 @@ import {
   type PreviewQuestionVersionResponse
 } from '@nihongo/contracts/admin/content-operations'
 import {
+  questionSubjectSchema,
+  questionTypeSchema
+} from '@nihongo/contracts/common/enum'
+import {
   LEVELS,
   OPTION_LABELS,
-  QUESTION_DIFFICULTIES,
-  QUESTION_TYPES,
-  SUBJECTS
+  QUESTION_DIFFICULTIES
 } from '@nihongo/browser/common/types/domain'
 
 const OPTION_LABEL_SET: ReadonlySet<string> = new Set(OPTION_LABELS)
@@ -30,8 +32,11 @@ const formOptionSchema = z
 export const questionFormSchema = z
   .object({
     level: z.enum(LEVELS, { error: 'editor.form.validation.level' }),
-    subject: z.enum(SUBJECTS, { error: 'editor.form.validation.subject' }),
-    questionType: z.enum(QUESTION_TYPES, {
+    // Any contract value is kept; the selects offer only the shown ones.
+    subject: z.enum(questionSubjectSchema.options, {
+      error: 'editor.form.validation.subject'
+    }),
+    questionType: z.enum(questionTypeSchema.options, {
       error: 'editor.form.validation.questionType'
     }),
     passage: z.string(),
@@ -58,7 +63,10 @@ export const questionFormSchema = z
     tags: z
       .array(
         z
-          .object({ label: z.string(), subject: z.enum(SUBJECTS).nullable() })
+          .object({
+            label: z.string(),
+            subject: z.enum(questionSubjectSchema.options).nullable()
+          })
           .strict()
       )
       .min(1, 'editor.form.validation.tags')
