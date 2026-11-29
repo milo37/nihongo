@@ -8,6 +8,7 @@ import {
   createRoleDatabaseRuntime
 } from '../db/database.js'
 import { assertSafeTestDatabase } from '../db/databaseTargetGuard.js'
+import { Prisma } from '../generated/prisma/client.js'
 import { createPrismaStudyDraftRepository } from '../study/studyDraftRepository.js'
 import {
   createPrismaStudySessionRepository,
@@ -469,6 +470,89 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
           where: { id: repeatedQuestionId },
           data: original
         })
+      })
+    }
+  })
+
+  it('#1368 published listening questions and answers never reach the insights', async () => {
+    const before = await insightsService.getDashboardInsights({
+      sessionToken: ownerSessionToken,
+      userId: ownerUserId
+    })
+    const answered = await adminDatabase.client.studySessionQuestion.findMany({
+      where: { studySession: { userId: ownerUserId } },
+      select: { questionId: true }
+    })
+    const unanswered = await adminDatabase.client.question.findFirstOrThrow({
+      where: {
+        lifecycleStatus: 'ACTIVE',
+        id: { notIn: answered.map(({ questionId }) => questionId) },
+        currentPublishedVersion: {
+          is: { level: 'N5', subject: 'GRAMMAR', status: 'PUBLISHED' }
+        }
+      },
+      orderBy: { id: 'asc' },
+      select: { currentPublishedVersionId: true }
+    })
+    const repeated = await adminDatabase.client.question.findUniqueOrThrow({
+      where: { id: repeatedQuestionId },
+      select: { currentPublishedVersionId: true }
+    })
+    const versionIds = [
+      unanswered.currentPublishedVersionId!,
+      repeated.currentPublishedVersionId!
+    ]
+    const originals = await adminDatabase.client.questionVersion.findMany({
+      where: { id: { in: versionIds } },
+      select: { id: true, subject: true, questionType: true }
+    })
+    // Turn published versions into listening ones in place, as if the
+    // listening import had published them (triggers off, checks still on).
+    const toListening = async (ids: readonly string[]) =>
+      await adminDatabase.client.$transaction(async (transaction) => {
+        await transaction.$executeRawUnsafe(
+          'SET LOCAL session_replication_role = replica'
+        )
+        await transaction.questionVersion.updateMany({
+          where: { id: { in: [...ids] } },
+          data: {
+            subject: 'LISTENING',
+            questionType: 'QUICK_RESPONSE',
+            listeningScript: [{ speaker: 'N', text: '聴解のテストです。' }]
+          }
+        })
+      })
+
+    try {
+      await toListening([unanswered.currentPublishedVersionId!])
+      const catalog = await insightsService.getDashboardInsights({
+        sessionToken: ownerSessionToken,
+        userId: ownerUserId
+      })
+      expect(JSON.stringify(catalog)).not.toContain('LISTENING')
+      expect(catalog.stats).toEqual(before.stats)
+
+      await toListening([repeated.currentPublishedVersionId!])
+      const answeredListening = await insightsService.getDashboardInsights({
+        sessionToken: ownerSessionToken,
+        userId: ownerUserId
+      })
+      expect(JSON.stringify(answeredListening)).not.toContain('LISTENING')
+    } finally {
+      await adminDatabase.client.$transaction(async (transaction) => {
+        await transaction.$executeRawUnsafe(
+          'SET LOCAL session_replication_role = replica'
+        )
+        for (const original of originals) {
+          await transaction.questionVersion.update({
+            where: { id: original.id },
+            data: {
+              subject: original.subject,
+              questionType: original.questionType,
+              listeningScript: Prisma.DbNull
+            }
+          })
+        }
       })
     }
   })

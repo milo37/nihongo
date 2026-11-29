@@ -14,6 +14,14 @@ interface DashboardInsightsClockRecord {
   readonly targetLevel: JlptLevel | null
 }
 
+// #1368: the dashboard shows its three subjects until the listening design
+// (contracts get-dashboard-insights); listening rows never reach it.
+const DASHBOARD_SUBJECT = Prisma.sql`version."subject" IN (
+  'VOCABULARY'::"QuestionSubject",
+  'GRAMMAR'::"QuestionSubject",
+  'READING'::"QuestionSubject"
+)`
+
 type DashboardInsightsNonTagRowKind =
   | 'OVERALL'
   | 'LEVEL'
@@ -198,6 +206,7 @@ export const createDashboardInsightsNonTagQuery = (
       AND session."status" = 'SUBMITTED'::"StudySessionStatus"
       AND answer."answeredAt" >= ${fromInclusive}
       AND answer."answeredAt" <= ${observedAt}
+      AND ${DASHBOARD_SUBJECT}
   ),
   subject_question AS MATERIALIZED (
     SELECT
@@ -368,6 +377,7 @@ export const createDashboardInsightsTagQuery = (
       AND session."status" = 'SUBMITTED'::"StudySessionStatus"
       AND answer."answeredAt" >= ${fromInclusive}
       AND answer."answeredAt" <= ${observedAt}
+      AND ${DASHBOARD_SUBJECT}
   ),
   global_label AS MATERIALIZED (
     SELECT DISTINCT ON (tag_fact."tagId")
@@ -486,6 +496,7 @@ export const createDashboardInsightsReviewQuery = (
         ON version."questionId" = question."id"
         AND version."id" = question."currentPublishedVersionId"
       WHERE ${currentPredicate}
+        AND ${DASHBOARD_SUBJECT}
     ),
     -- JLP-812: "to review" is NEW and AGAIN, whatever the schedule says,
     -- like DAILY_REVIEW and the review list.
@@ -573,6 +584,7 @@ export const createDashboardInsightsReviewQuery = (
         AND version."status" = 'PUBLISHED'
         AND version."level" = ranked."level"
         AND version."subject" = ranked."subject"
+        AND ${DASHBOARD_SUBJECT}
       GROUP BY ranked."level", ranked."subject", item."questionId"
       HAVING COUNT(*) >= 3
         AND COUNT(*) FILTER (WHERE answer."isCorrect" = false) >= 1
@@ -690,6 +702,7 @@ export const createDashboardInsightsTargetQuery = (
       WHERE question."lifecycleStatus" = 'ACTIVE'
         AND version."status" = 'PUBLISHED'
         AND version."level" = ${targetLevel}::"JlptLevel"
+        AND ${DASHBOARD_SUBJECT}
     ),
     last_studied AS MATERIALIZED (
       SELECT
