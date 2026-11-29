@@ -4,6 +4,7 @@ import { Explanation } from '@common/components/Explanation'
 import type { WrongNoteDetailView } from '@app/wrong-note/adapters/wrongNoteView'
 import type { WrongNotePreviousAnswer } from '@app/wrong-note/adapters/wrongNotePreviousAnswer'
 import { JaText } from '@common/components/JaText'
+import { QuestionListening } from '@app/practice/session/components/QuestionPassage'
 import { jaTextProps } from '@common/libs/jaSpacing'
 
 type WrongNoteDetailContentProps = {
@@ -77,6 +78,7 @@ export const WrongNoteDetailContent = ({
 }: WrongNoteDetailContentProps): ReactElement => {
   const { t } = useTranslation('wrongNote')
   const { t: commonT } = useTranslation('common')
+  const { t: practiceT } = useTranslation('practice')
   return (
     <>
       <p className="review-item-meta">
@@ -93,13 +95,28 @@ export const WrongNoteDetailContent = ({
           <JaText text={data.question.passage} />
         </div>
       ) : null}
+      {data.question.listeningAudio ? (
+        // #1368: the result's audio row and dialogue.
+        <QuestionListening
+          key={data.question.id}
+          isDecorative={false}
+          listeningAudio={data.question.listeningAudio}
+          push={undefined}
+          script={data.question.listeningScript ?? null}
+        />
+      ) : null}
       <h1
         ref={headingRef}
         className="review-question wrong-note-question"
         {...jaTextProps(data.question.questionText)}
         tabIndex={-1}
       >
-        <JaText text={data.question.questionText} />
+        {data.question.questionText ? (
+          <JaText text={data.question.questionText} />
+        ) : (
+          // #1368: a quick response question has no text of its own.
+          practiceT('session.question.listeningPrompt')
+        )}
       </h1>
       {previousAnswer.status === 'unanswered' ? (
         <p className="review-notice" role="status">

@@ -3,7 +3,10 @@ import { useTranslation } from 'react-i18next'
 import type { ReactElement, RefObject } from 'react'
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { PassageAudioRef } from '@nihongo/contracts/question/passage-audio'
-import type { ListeningAudioRef } from '@nihongo/contracts/question/listening'
+import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
 import { paragraphRuby } from '@app/practice/session/passageFurigana'
 import { passageParagraphs } from '@app/practice/session/passageParagraphs'
 import { useFurigana } from '@app/practice/session/useFurigana'
@@ -146,6 +149,9 @@ export const QuestionPassage = ({
   )
 }
 
+// #1368: the speaker names are part of the Japanese script (exam style).
+const SPEAKER_NAMES = { M: '男', F: '女', N: 'ナレーション' } as const
+
 /**
  * #1368: a listening question's audio — the passage head named 「음성」 and
  * the same play row, without the speed chip or the furigana switch.
@@ -153,11 +159,14 @@ export const QuestionPassage = ({
 export const QuestionListening = ({
   isDecorative,
   listeningAudio,
-  push
+  push,
+  script = null
 }: {
   isDecorative: boolean
   listeningAudio: ListeningAudioRef
   push: QuestionPush | undefined
+  /** After grading: the dialogue, one block per speaker line. */
+  script?: ListeningScript | null
 }): ReactElement => {
   const { t } = useTranslation('practice')
   const { addToast } = useToast()
@@ -198,6 +207,15 @@ export const QuestionListening = ({
           id={audioRowId}
           onSeekEnd={() => undefined}
         />
+      ) : null}
+      {script ? (
+        <div className="study-passage-text study-listening-script" lang="ja">
+          {script.map((line, index) => (
+            <p key={index}>
+              {SPEAKER_NAMES[line.speaker]}：{line.text}
+            </p>
+          ))}
+        </div>
       ) : null}
     </article>
   )

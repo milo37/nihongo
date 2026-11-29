@@ -113,6 +113,7 @@ export const ResultQuestionDetail = ({
           isDecorative={false}
           listeningAudio={item.question.listeningAudio}
           push={undefined}
+          script={item.question.listeningScript ?? null}
         />
       ) : null}
       <h2

@@ -1,5 +1,8 @@
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
-import type { ListeningAudioRef } from '@nihongo/contracts/question/listening'
+import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
 import type {
   JlptLevel,
   PracticeQuestionOption,
@@ -20,6 +23,8 @@ interface StudyResultQuestionView {
   passageId?: string | null
   /** #1368: a listening question's dialogue audio. */
   listeningAudio?: ListeningAudioRef | null
+  /** #1368: the dialogue, after grading. */
+  listeningScript?: ListeningScript | null
   questionText: string
   options: PracticeQuestionOption[]
   difficulty: QuestionDifficulty
@@ -84,6 +89,7 @@ export const toCanonicalStudyResultView = (
         passage: item.question.passage,
         passageId: item.question.passageId ?? null,
         listeningAudio: item.question.listeningAudio ?? null,
+        listeningScript: item.question.listeningScript ?? null,
         questionText: item.question.questionText,
         options: item.question.options,
         difficulty: item.question.difficulty,

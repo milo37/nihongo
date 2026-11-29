@@ -295,6 +295,20 @@ export const mockListeningAudio = (
   questionId: string
 ): { key: string; durationMs: number } | null => AUDIO.get(questionId) ?? null
 
+const SCRIPT = new Map(SEEDS.map((seed) => [seed.id, seed.script]))
+
+/** The dialogue of a mock listening question, by question id. */
+export const mockListeningScript = (
+  questionId: string
+): ListeningScript | null => SCRIPT.get(questionId) ?? null
+
 /** The length of a mock listening file, by its key. */
 export const mockListeningDurationMs = (key: string): number | null =>
   DURATION_BY_KEY.get(key) ?? null
+
+/** As the API: a question without text previews its first script line. */
+export const mockPreviewText = (question: {
+  id: string
+  questionText: string
+}): string =>
+  question.questionText || (SCRIPT.get(question.id)?.[0]?.text ?? '')

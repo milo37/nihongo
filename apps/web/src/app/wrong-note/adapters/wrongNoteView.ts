@@ -1,5 +1,9 @@
 import type { GetWrongNoteResponse } from '@nihongo/contracts/wrong-note/get-wrong-note'
 import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
+import type {
   JlptLevel,
   PracticeQuestionOption,
   QuestionDifficulty,
@@ -26,6 +30,9 @@ export interface WrongNoteDetailView {
     subject: QuestionSubject
     questionType: QuestionType
     passage: string | null
+    /** #1368: a listening question's audio and dialogue. */
+    listeningAudio?: ListeningAudioRef | null
+    listeningScript?: ListeningScript | null
     questionText: string
     options: Array<PracticeQuestionOption & { isCorrect: boolean }>
     explanationKo: string
@@ -60,6 +67,8 @@ export const toCanonicalWrongNoteDetailView = (
     subject: response.question.subject,
     questionType: response.question.questionType,
     passage: response.question.passage,
+    listeningAudio: response.question.listeningAudio ?? null,
+    listeningScript: response.question.listeningScript ?? null,
     questionText: response.question.questionText,
     options: response.question.options.map((option) => ({
       ...option,
