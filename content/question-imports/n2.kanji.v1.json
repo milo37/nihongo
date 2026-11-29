@@ -702,7 +702,7 @@
         "difficulty": "HARD",
         "questionText": "この村では、昔からお年寄りを「敬って」きた。「敬って」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 敬って = うやまって(공경하여)\n「敬う」는 「うやまう」이고, 「て」 앞에서는 「うやまっ」이 됩니다. うまやって는 글자 순서를 바꾼 것, うやまて는 촉음(っ)을 빠뜨린 것, けいって는 「敬」를 음독 「けい」로 읽은 것입니다.",
+        "explanationKo": "핵심: 敬って = うやまって(공경하여)\n「敬う」는 「うやまう」이고, 「て」 앞에서는 「うやまっ」이 됩니다. うまやって는 글자 순서를 바꾼 것, ねぎらって는 「労って」(위로하여)의 읽기, けいって는 「敬」를 음독 「けい」로 읽은 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -716,7 +716,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "うやまて"
+            "text": "ねぎらって"
           },
           {
             "clientOptionKey": "option-4",
@@ -768,13 +768,13 @@
         "difficulty": "NORMAL",
         "questionText": "頂上までの道は思ったより「険しい」。「険しい」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 険しい = けわしい(험하다)\n「険しい」는 「けわしい」입니다. けわじい는 탁음을 잘못 붙인 것, きびしい는 「厳しい」(엄하다)의 읽기, けんしい는 「険」을 음독 「けん」으로 읽은 것입니다.",
+        "explanationKo": "핵심: 険しい = けわしい(험하다)\n「険しい」는 「けわしい」입니다. げわしい는 「け」에 탁음을 잘못 붙인 것, きびしい는 「厳しい」(엄하다)의 읽기, けんしい는 「険」을 음독 「けん」으로 읽은 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.adjective"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "けわじい"
+            "text": "げわしい"
           },
           {
             "clientOptionKey": "option-2",

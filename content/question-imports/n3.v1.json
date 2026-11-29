@@ -9,7 +9,7 @@
         "difficulty": "NORMAL",
         "questionText": "この町の人口は年々「減って」いる。「減って」の読み方として正しいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 減る = へる(줄다)\n「減る」는 「へる」로 읽고 수나 양이 줄어든다는 뜻입니다. ふえて는 반대말 「増えて」, あまって는 「余って」(남다), すべって는 「滑って」(미끄러지다)의 읽기입니다.",
+        "explanationKo": "핵심: 減る = へる(줄다)\n「減る」는 「へる」로 읽고 수나 양이 줄어든다는 뜻입니다. げんって는 「減」을 음독 「げん」으로 읽은 것, あまって는 「余って」(남다), すべって는 「滑って」(미끄러지다)의 읽기입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -19,7 +19,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ふえて"
+            "text": "げんって"
           },
           {
             "clientOptionKey": "option-3",
