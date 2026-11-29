@@ -42,7 +42,7 @@
         "difficulty": "NORMAL",
         "questionText": "退職してからの父は、休日も平日も「専ら」庭の手入れをして過ごしている。「専ら」の読み方として最もよいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 専ら = もっぱら(오로지, 주로)\n「専ら」는 훈독 「もっぱら」로 읽습니다. せんら는 専의 음독에 ら를 붙인 없는 읽기이고, もはや(이제는)와 あらかた(대부분)는 다른 부사입니다.",
+        "explanationKo": "핵심: 専ら = もっぱら(오로지, 주로)\n「専ら」는 훈독 「もっぱら」로 읽습니다. せんら는 専의 음독에 ら를 붙인 없는 읽기, もっばら는 반탁음 「ぱ」를 탁음 「ば」로 바꾼 것, もぱら는 촉음(っ)을 빠뜨린 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.adverb-phrase"],
         "options": [
@@ -56,11 +56,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "もはや"
+            "text": "もっばら"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "あらかた"
+            "text": "もぱら"
           }
         ],
         "correctOptionKey": "option-2"

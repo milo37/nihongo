@@ -36,7 +36,8 @@ const explanationFileSchema = z
         z
           .object({
             clientItemId: z.string().min(1),
-            explanationJa: z.string().min(1),
+            // null only where the run allows a question without one.
+            explanationJa: z.string().min(1).nullable(),
             explanationKo: z.string().min(1).optional()
           })
           .strict()
@@ -49,7 +50,7 @@ export interface ExplanationJaFile {
   readonly sha256: string
   readonly items: ReadonlyArray<{
     clientItemId: string
-    explanationJa: string
+    explanationJa: string | null
     explanationKo?: string | undefined
   }>
 }
@@ -363,6 +364,7 @@ export const publishExplanationJa = async ({
   explanations,
   files,
   previousFiles,
+  requireExplanationJa = true,
   runId = randomUUID()
 }: {
   readonly auditEnvironment: 'TEST' | 'DEVELOPMENT' | 'PRODUCTION'
@@ -372,6 +374,11 @@ export const publishExplanationJa = async ({
   readonly files: readonly QuestionSetFile[]
   /** The set as it was published, when its text changed since (#936). */
   readonly previousFiles?: readonly QuestionSetFile[] | undefined
+  /**
+   * false for a content fix (kanji reading kana): a question may stay
+   * without a Japanese explanation; its new version takes the set's text.
+   */
+  readonly requireExplanationJa?: boolean
   readonly runId?: string
 }): Promise<ExplanationJaReport> => {
   const itemsOf = (set: readonly QuestionSetFile[] | undefined) =>
@@ -414,7 +421,7 @@ export const publishExplanationJa = async ({
             })
       return imported.success &&
         parsed.success &&
-        parsed.data.explanationJa !== null
+        (parsed.data.explanationJa !== null || !requireExplanationJa)
         ? {
             fingerprint: contentFingerprint(content),
             request: parsed.data,

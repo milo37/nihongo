@@ -849,5 +849,96 @@ describe.sequential(
       ])
       expect(await contentRowCounts()).toEqual(counts)
     }, 120_000)
+
+    it('takes changed options of a question without a Japanese explanation only in the kana fix run', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) =>
+          at > 8 &&
+          item.content.questionType === 'KANJI_READING' &&
+          item.content.explanationJa === null
+      )
+      expect(index).toBeGreaterThan(8)
+      const original = setItem(index).content
+      const distractor = original.options.findIndex(
+        ({ clientOptionKey }) => clientOptionKey !== original.correctOptionKey
+      )
+      const newer = newerSet(index, (content) => ({
+        ...content,
+        options: content.options.map((option, at) =>
+          at === distractor ? { ...option, text: `${option.text}ん` } : option
+        ),
+        explanationKo: `${content.explanationKo} (보기 고침)`
+      }))
+      const { clientItemId } = setItem(index)
+      const items = [
+        {
+          clientItemId,
+          explanationJa: null,
+          explanationKo: `${original.explanationKo} (보기 고침)`
+        }
+      ]
+      const before = await questionOf(index)
+      const counts = await contentRowCounts()
+
+      // The Japanese explanation run still refuses a question without one.
+      expect((await explainWith(items, newer, files)).conflicts).toEqual([
+        { clientItemId, reason: 'EXPLANATION_JA_INVALID' }
+      ])
+      expect(await contentRowCounts()).toEqual(counts)
+
+      const report = await publishExplanationJa({
+        auditEnvironment: 'TEST',
+        client: database.client,
+        execute: true,
+        explanations: { sha256: '0'.repeat(64), items },
+        files: newer,
+        previousFiles: files,
+        requireExplanationJa: false
+      })
+      expect(report).toMatchObject({
+        created: 1,
+        published: 1,
+        pendingTextUpdates: 1,
+        conflicts: [],
+        failures: []
+      })
+      // One new version of this question and nothing else.
+      expect((await contentRowCounts()).versions).toBe(counts.versions + 1)
+      expect((await contentRowCounts()).questions).toBe(counts.questions)
+      const after = await questionOf(index)
+      expect(after.id).toBe(before.id)
+      expect(after.currentPublishedVersionId).not.toBe(
+        before.currentPublishedVersionId
+      )
+      const versionOf = (id: string) =>
+        database.client.questionVersion.findUniqueOrThrow({
+          where: { id },
+          select: {
+            questionText: true,
+            explanationJa: true,
+            explanationKo: true,
+            correctOption: { select: { label: true, text: true } },
+            options: {
+              orderBy: { ordinal: 'asc' },
+              select: { label: true, text: true }
+            }
+          }
+        })
+      const old = await versionOf(before.currentPublishedVersionId as string)
+      const published = await versionOf(
+        after.currentPublishedVersionId as string
+      )
+      // Same answer, same answer number, same question text.
+      expect(published.correctOption).toEqual(old.correctOption)
+      expect(published.questionText).toBe(old.questionText)
+      expect(published.explanationJa).toBeNull()
+      expect(published.explanationKo).toBe(items[0]!.explanationKo)
+      expect(published.options.map(({ text }) => text)).toEqual(
+        newer
+          .flatMap((file) => file.items)
+          [index]!.content.options.map(({ text }) => text)
+      )
+    }, 120_000)
   }
 )

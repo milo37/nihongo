@@ -13,6 +13,7 @@ import {
 import {
   EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES,
   EXPLANATION_JA_SET_FILE_NAMES,
+  KANJI_READING_KANA_FILE_NAMES,
   QuestionSetInputError,
   readQuestionSet
 } from './questionSetPublish.js'
@@ -21,6 +22,11 @@ const inputSchema = z.object({
   QUESTION_SET_DIR: z.string().min(1),
   QUESTION_SET_PREVIOUS_DIR: z.string().min(1).optional(),
   EXPLANATION_JA_FILE: z.string().min(1),
+  // Which files the run reads: the Japanese explanations (#976, default) or
+  // the kanji reading kana fix, whose questions may have no explanation.
+  EXPLANATION_JA_FILE_GROUP: z
+    .enum(['explanation-ja', 'kanji-reading-kana'])
+    .default('explanation-ja'),
   EXPLANATION_JA_CONFIRM: z.literal('PUBLISH_EXPLANATION_JA').optional()
 })
 
@@ -48,16 +54,19 @@ export const runExplanationJaPublishCommand = async (
   try {
     const input = inputSchema.parse(source)
     const execute = input.EXPLANATION_JA_CONFIRM !== undefined
+    const kanaFix = input.EXPLANATION_JA_FILE_GROUP === 'kanji-reading-kana'
     const files = await readQuestionSet(
       input.QUESTION_SET_DIR,
-      EXPLANATION_JA_SET_FILE_NAMES
+      kanaFix ? KANJI_READING_KANA_FILE_NAMES : EXPLANATION_JA_SET_FILE_NAMES
     )
     const previousFiles =
       input.QUESTION_SET_PREVIOUS_DIR === undefined
         ? undefined
         : await readQuestionSet(
             input.QUESTION_SET_PREVIOUS_DIR,
-            EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES
+            kanaFix
+              ? KANJI_READING_KANA_FILE_NAMES
+              : EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES
           )
     const explanations = await readExplanationJaFile(input.EXPLANATION_JA_FILE)
     // Validates the deployment and database target only; the operator
@@ -80,7 +89,8 @@ export const runExplanationJaPublishCommand = async (
       execute,
       explanations,
       files,
-      previousFiles
+      previousFiles,
+      requireExplanationJa: !kanaFix
     })
     const failed = report.conflicts.length > 0 || report.failures.length > 0
     write(failed ? process.stderr : process.stdout, {

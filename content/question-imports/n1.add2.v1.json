@@ -42,7 +42,7 @@
         "difficulty": "NORMAL",
         "questionText": "父は三十年間、地元の教育に「携わって」きた。「携わって」の読み方として最もよいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 携わる = たずさわる(종사하다, 관여하다)\nかかわって는 「関わって」의 읽기로 뜻은 비슷하지만 한자가 다릅니다. けいわって는 음독을 잘못 붙인 것, たずさって는 「わ」를 빠뜨린 것입니다.",
+        "explanationKo": "핵심: 携わる = たずさわる(종사하다, 관여하다)\nかかわって는 「関わって」의 읽기로 뜻은 비슷하지만 한자가 다릅니다. けいわって는 음독을 잘못 붙인 것, たすさわって는 「ず」의 탁음을 빠뜨린 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -56,7 +56,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "たずさって"
+            "text": "たすさわって"
           },
           {
             "clientOptionKey": "option-4",
