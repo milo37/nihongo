@@ -459,6 +459,97 @@ const insertIncompleteSystemQuestion = async (): Promise<void> => {
   await client.query('COMMIT')
 }
 
+/**
+ * #1368: one SYSTEM_SEED listening version inside the caller's transaction.
+ * Deferred content checks run at SET CONSTRAINTS ALL IMMEDIATE.
+ */
+const insertListeningVersion = async (input: {
+  readonly level: string
+  readonly questionType: string
+  readonly optionCount: number
+  readonly questionText: string
+  readonly script: unknown
+}): Promise<void> => {
+  const questionId = randomUUID()
+  const versionId = randomUUID()
+  const optionIds = Array.from({ length: input.optionCount }, () =>
+    randomUUID()
+  )
+  const tag = await client.query<{ id: string }>(
+    'SELECT "id" FROM "Tag" ORDER BY "id" LIMIT 1'
+  )
+  const tagId = tag.rows[0]?.id
+  if (!tagId || !optionIds[0]) {
+    throw new Error('Listening fixture is unavailable.')
+  }
+  await client.query(
+    `INSERT INTO "Question" (
+      "id", "createdByLabelSnapshot", "createdAt", "updatedAt"
+    ) VALUES ($1, 'SYSTEM_SEED', clock_timestamp(), clock_timestamp())`,
+    [questionId]
+  )
+  await client.query(
+    `INSERT INTO "QuestionVersion" (
+      "id", "questionId", "versionNumber", "level", "subject",
+      "questionType", "questionText", "listeningScript", "correctOptionId",
+      "explanationKo", "difficulty", "contentFingerprint",
+      "createdByLabelSnapshot", "createdAt", "updatedAt"
+    ) VALUES (
+      $1, $2, 1, $3::"JlptLevel", 'LISTENING', $4::"QuestionType", $5,
+      $6::jsonb, $7, '청해 규칙 검사', 'EASY', repeat('0', 64),
+      'SYSTEM_SEED', clock_timestamp(), clock_timestamp()
+    )`,
+    [
+      versionId,
+      questionId,
+      input.level,
+      input.questionType,
+      input.questionText,
+      JSON.stringify(input.script),
+      optionIds[0]
+    ]
+  )
+  for (const [index, optionId] of optionIds.entries()) {
+    await client.query(
+      `INSERT INTO "QuestionOption" (
+        "id", "questionVersionId", "label", "text", "ordinal"
+      ) VALUES ($1, $2, $3, $4, $5)`,
+      [
+        optionId,
+        versionId,
+        String(index + 1),
+        `${questionId} ${index + 1}`,
+        index + 1
+      ]
+    )
+  }
+  await client.query(
+    `INSERT INTO "QuestionVersionTag" ("id", "questionVersionId", "tagId")
+     VALUES ($1, $2, $3)`,
+    [randomUUID(), versionId, tagId]
+  )
+  await client.query('SET CONSTRAINTS ALL IMMEDIATE')
+}
+
+/** Runs the action in a transaction that is always rolled back. */
+const inRolledBackTransaction = async (
+  action: () => Promise<void>
+): Promise<unknown> => {
+  await client.query('BEGIN')
+  try {
+    await action()
+    return undefined
+  } catch (error: unknown) {
+    return error
+  } finally {
+    await client.query('ROLLBACK')
+  }
+}
+
+const SCRIPT = [
+  { speaker: 'F', text: 'すみません、この いすに すわっても いいですか。' }
+]
+
 beforeAll(async () => {
   await observeInitialization('ADMIN_CONNECT', () => client.connect())
   // #504 P7 PR5b: the SQL audit digest is a test fixture now.
@@ -1275,6 +1366,106 @@ describe('Persistence foundation', () => {
     ])
   })
 
+  it('청해 버전은 script·유형·선택지 수 규칙을 지키고 게스트 세션을 거절한다 (#1368)', async () => {
+    // A quick response question: three options and no question text.
+    await expect(
+      inRolledBackTransaction(() =>
+        insertListeningVersion({
+          level: 'N5',
+          questionType: 'QUICK_RESPONSE',
+          optionCount: 3,
+          questionText: '',
+          script: SCRIPT
+        })
+      )
+    ).resolves.toBeUndefined()
+    // N2 integrated comprehension with four options.
+    await expect(
+      inRolledBackTransaction(() =>
+        insertListeningVersion({
+          level: 'N2',
+          questionType: 'INTEGRATED_COMPREHENSION',
+          optionCount: 4,
+          questionText: '二人はどれを選びますか。',
+          script: [
+            ...SCRIPT,
+            { speaker: 'N', text: '二人はどれを選びますか。' }
+          ]
+        })
+      )
+    ).resolves.toBeUndefined()
+
+    const rejected = async (
+      input: Parameters<typeof insertListeningVersion>[0]
+    ): Promise<unknown> =>
+      inRolledBackTransaction(() => insertListeningVersion(input))
+    const base = {
+      level: 'N3',
+      questionType: 'POINT_COMPREHENSION',
+      optionCount: 4,
+      questionText: '男の人はどうしますか。',
+      script: SCRIPT
+    }
+    // Quick response with four options; another type with three.
+    await expect(
+      rejected({ ...base, questionType: 'QUICK_RESPONSE', optionCount: 4 })
+    ).resolves.toMatchObject({ code: '23514' })
+    await expect(rejected({ ...base, optionCount: 3 })).resolves.toMatchObject({
+      code: '23514'
+    })
+    // A type outside its levels; a blank question text outside quick response.
+    await expect(rejected({ ...base, level: 'N5' })).resolves.toMatchObject({
+      code: '23514',
+      constraint: 'QuestionVersion_content_type_check'
+    })
+    await expect(
+      rejected({ ...base, questionText: ' ' })
+    ).resolves.toMatchObject({
+      code: '23514',
+      constraint: 'QuestionVersion_nonblank_content_check'
+    })
+    // No script, an unknown speaker, an extra key, a blank line.
+    for (const script of [
+      null,
+      [],
+      [{ speaker: 'X', text: 'はい' }],
+      [{ speaker: 'M', text: 'はい', note: 'x' }],
+      [{ speaker: 'M', text: ' ' }]
+    ]) {
+      await expect(rejected({ ...base, script })).resolves.toMatchObject({
+        code: '23514'
+      })
+    }
+    // A reading version never carries a script.
+    await expect(
+      inRolledBackTransaction(async () => {
+        await client.query(
+          `UPDATE "QuestionVersion" SET "listeningScript" = $1::jsonb
+           WHERE "id" = (SELECT "id" FROM "QuestionVersion" ORDER BY "id" LIMIT 1)`,
+          [JSON.stringify(SCRIPT)]
+        )
+      })
+    ).resolves.toMatchObject({
+      code: '23514',
+      constraint: 'QuestionVersion_listening_script_check'
+    })
+    // A listening study session belongs to a member, never to a guest.
+    await expect(
+      inRolledBackTransaction(async () => {
+        await client.query(
+          `INSERT INTO "StudySession" (
+            "id", "guestPrincipalId", "level", "subject", "mode",
+            "requestedCount", "actualCount", "expiresAt", "updatedAt"
+          ) VALUES ($1, $2, 'N5', 'LISTENING', 'RANDOM', 5, 5,
+            clock_timestamp() + INTERVAL '1 hour', clock_timestamp())`,
+          [randomUUID(), randomUUID()]
+        )
+      })
+    ).resolves.toMatchObject({
+      code: '23514',
+      constraint: 'StudySession_listening_member_check'
+    })
+  })
   it('hard delete, published mutation, incomplete content commit을 raw SQL에서도 거부한다', async () => {
     const seed = buildAllQuestionSeeds()[0]
     if (!seed) throw new Error('Canonical seed fixture is unavailable.')
