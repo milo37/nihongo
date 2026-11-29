@@ -60,7 +60,7 @@ export const questionRecordSchema = z
     questionType: questionTypeSchema,
     passage: z.string().min(1).nullable(),
     questionText: z.string().min(1),
-    options: z.array(questionOptionRecordSchema).length(4),
+    options: z.array(questionOptionRecordSchema).min(3).max(4),
     explanationKo: z.string().min(1),
     explanationJa: z.string().min(1).nullable(),
     difficulty: questionDifficultySchema,
@@ -80,7 +80,7 @@ export const practiceQuestionSchema = z
     questionType: questionTypeSchema,
     passage: z.string().min(1).nullable(),
     questionText: z.string().min(1),
-    options: z.array(practiceQuestionOptionSchema).length(4),
+    options: z.array(practiceQuestionOptionSchema).min(3).max(4),
     difficulty: questionDifficultySchema,
     tags: z.array(z.string().min(1)).min(1)
   })
@@ -245,7 +245,8 @@ export const questionEditorInputSchema = z
           })
           .strict()
       )
-      .length(4),
+      .min(3)
+      .max(4),
     correctOptionId: z.string().min(1),
     explanationKo: z.string().trim().min(1),
     explanationJa: z.string().trim().min(1).nullable(),

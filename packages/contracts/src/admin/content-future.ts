@@ -1,3 +1,8 @@
+import {
+  allowsNoQuestionText,
+  listeningScriptSchema,
+  questionOptionCount
+} from '../question/listening.js'
 import { z } from 'zod'
 
 import { isoDateTimeSchema } from '../common/date.js'
@@ -64,14 +69,20 @@ export const adminQuestionContentStructureInputSchema = z
     subject: questionSubjectSchema,
     questionType: questionTypeSchema,
     difficulty: questionDifficultySchema,
-    questionText: createContentTextSchema({
-      maxScalars: 2000,
-      multiline: true
-    }),
+    // #1368: a quick response question has no question text (null or '').
+    questionText: z.union([
+      createContentTextSchema({ maxScalars: 2000, multiline: true }),
+      z.literal('').transform(() => ''),
+      z.null().transform(() => '')
+    ]),
     passage: createContentTextSchema({
       maxScalars: 10_000,
       multiline: true
-    }).nullable(),
+    })
+      .nullable()
+      .default(null),
+    // #1368: the listening dialogue; listening only.
+    script: listeningScriptSchema.nullable().default(null),
     explanationKo: createContentTextSchema({
       maxScalars: 5000,
       multiline: true
@@ -96,7 +107,9 @@ export const adminQuestionContentStructureInputSchema = z
           })
           .strict()
       )
-      .length(4),
+      // #1368: three for a quick response question, four for every other.
+      .min(3)
+      .max(4),
     correctOptionKey: exactKeySchema(32)
   })
   .strict()
@@ -156,10 +169,32 @@ export const adminQuestionContentInputSchema =
         'level/subject/questionType 조합이 유효하지 않습니다.'
       )
     }
+    if (content.options.length !== questionOptionCount(content.questionType)) {
+      addIssue(
+        context,
+        ['options'],
+        'option 수는 questionType에 맞아야 합니다(즉시응답 3, 그 밖 4).'
+      )
+    }
+    if (
+      content.questionText === '' &&
+      !allowsNoQuestionText(content.questionType)
+    ) {
+      addIssue(context, ['questionText'], 'questionText가 필요합니다.')
+    }
+    if ((content.subject === 'LISTENING') !== (content.script !== null)) {
+      addIssue(
+        context,
+        ['script'],
+        'script는 청해 문항에만, 청해 문항에는 반드시 있어야 합니다.'
+      )
+    }
     const passageIsValid =
       content.subject === 'READING'
         ? content.passage !== null
-        : content.questionType === 'TEXT_GRAMMAR' || content.passage === null
+        : content.subject === 'LISTENING'
+          ? content.passage === null
+          : content.questionType === 'TEXT_GRAMMAR' || content.passage === null
     if (!passageIsValid) {
       addIssue(
         context,

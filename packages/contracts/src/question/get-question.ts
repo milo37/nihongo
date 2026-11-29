@@ -1,3 +1,4 @@
+import { allowsNoQuestionText, questionOptionCount } from './listening.js'
 import { z } from 'zod'
 import {
   jlptLevelSchema,
@@ -95,13 +96,34 @@ export const publicPracticeQuestionSchema = z
     // #1183: read-aloud audio made for this passage and these readings; null
     // when there is none, so the listen button stays hidden.
     passageAudio: passageAudioRefSchema.nullable().optional(),
-    questionText: nonBlankTextSchema,
-    options: z.array(publicQuestionOptionSchema).length(4),
+    // #1368: a quick response question has no question text ('').
+    questionText: z.string().trim(),
+    // #1368: three options for a quick response question, four otherwise.
+    options: z.array(publicQuestionOptionSchema).min(3).max(4),
     difficulty: questionDifficultySchema,
     tags: z.array(publicQuestionTagSchema).min(1)
   })
   .strict()
   .superRefine((question, context) => {
+    if (
+      question.questionText.length === 0 &&
+      !allowsNoQuestionText(question.questionType)
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['questionText'],
+        message: 'questionText가 필요합니다.'
+      })
+    }
+    if (
+      question.options.length !== questionOptionCount(question.questionType)
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['options'],
+        message: '보기 수는 즉시응답 3개, 그 밖 4개여야 합니다.'
+      })
+    }
     if (
       question.subject === 'READING' &&
       (question.passage === null || question.passage.trim().length === 0)

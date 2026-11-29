@@ -1,8 +1,11 @@
+import type {
+  QuestionSubject,
+  QuestionType
+} from '@nihongo/contracts/common/enum'
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { PassageAudioRef } from '@nihongo/contracts/question/passage-audio'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import type { MigrationCompatibilityProfile } from '../db/readiness.js'
-import { servedQuestionType, servedSubject } from './servedContent.js'
 
 export interface QuestionTagRecord {
   id: string
@@ -20,20 +23,8 @@ export interface PublishedQuestionSummaryRecord {
   id: string
   questionVersionId: string
   level: 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
-  subject: 'VOCABULARY' | 'GRAMMAR' | 'READING'
-  questionType:
-    | 'KANJI_READING'
-    | 'ORTHOGRAPHY'
-    | 'CONTEXT_VOCABULARY'
-    | 'PARAPHRASE'
-    | 'WORD_USAGE'
-    | 'GRAMMAR_SELECT'
-    | 'SENTENCE_ORDER'
-    | 'TEXT_GRAMMAR'
-    | 'SHORT_READING'
-    | 'MEDIUM_READING'
-    | 'LONG_READING'
-    | 'INFO_RETRIEVAL'
+  subject: QuestionSubject
+  questionType: QuestionType
   difficulty: 'EASY' | 'NORMAL' | 'HARD'
   questionText: string
   tags: readonly QuestionTagRecord[]
@@ -178,8 +169,8 @@ export const createPrismaQuestionRepository = (
         id: question.id,
         questionVersionId: version.id,
         level: version.level,
-        subject: servedSubject(version.subject),
-        questionType: servedQuestionType(version.questionType),
+        subject: version.subject,
+        questionType: version.questionType,
         passage: version.readingPassage?.text ?? null,
         questionText: version.questionText,
         difficulty: version.difficulty,
@@ -254,8 +245,8 @@ export const createPrismaQuestionRepository = (
             id: question.id,
             questionVersionId: version.id,
             level: version.level,
-            subject: servedSubject(version.subject),
-            questionType: servedQuestionType(version.questionType),
+            subject: version.subject,
+            questionType: version.questionType,
             difficulty: version.difficulty,
             questionText: version.questionText,
             tags: toTags(version.tags)
