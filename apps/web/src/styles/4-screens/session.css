@@ -617,8 +617,10 @@ label:has(input:checked) .study-option-text {
     outline-offset: 4px;
     outline-color: rgb(var(--color-brand));
   }
+  /* #1389: sticky only beside the question; the result and review
+     screens show the passage in the one column. */
   @media (width >= 64rem) {
-    .study-passage {
+    .study-question-grid > .study-passage {
       position: sticky;
       top: 1.5rem;
       max-height: calc(100vh - 140px);

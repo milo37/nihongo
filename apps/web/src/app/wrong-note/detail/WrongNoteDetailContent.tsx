@@ -1,9 +1,11 @@
+import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { ReactElement, ReactNode, RefObject } from 'react'
 import { Explanation } from '@common/components/Explanation'
 import type { WrongNoteDetailView } from '@app/wrong-note/adapters/wrongNoteView'
 import type { WrongNotePreviousAnswer } from '@app/wrong-note/adapters/wrongNotePreviousAnswer'
 import { JaText } from '@common/components/JaText'
+import { QuestionPassage } from '@app/practice/session/components/QuestionPassage'
 import { jaTextProps } from '@common/libs/jaSpacing'
 
 type WrongNoteDetailContentProps = {
@@ -77,6 +79,7 @@ export const WrongNoteDetailContent = ({
 }: WrongNoteDetailContentProps): ReactElement => {
   const { t } = useTranslation('wrongNote')
   const { t: commonT } = useTranslation('common')
+  const passageRef = useRef<HTMLElement>(null)
   return (
     <>
       <p className="review-item-meta">
@@ -89,9 +92,18 @@ export const WrongNoteDetailContent = ({
         </span>
       </p>
       {data.question.passage ? (
-        <div className="review-passage" {...jaTextProps(data.question.passage)}>
-          <JaText text={data.question.passage} />
-        </div>
+        // #1389: the solve screen's passage, ふりがな switch included.
+        <QuestionPassage
+          key={data.question.id}
+          className="review-passage"
+          furigana={data.question.passageFurigana}
+          isDecorative={false}
+          isSamePassage={false}
+          passage={data.question.passage}
+          passageAudio={null}
+          passageRef={passageRef}
+          push={undefined}
+        />
       ) : null}
       <h1
         ref={headingRef}

@@ -1,3 +1,4 @@
+import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { ReactElement } from 'react'
 import type { StudyResultItemView } from '@app/practice/adapters/studyResultView'
@@ -12,6 +13,7 @@ import { resolveUiLocale } from '@nihongo/browser/i18n/types'
 import { JaText } from '@common/components/JaText'
 import { jaTextProps } from '@common/libs/jaSpacing'
 import { SamePassageNote } from '@app/practice/components/SamePassageNote'
+import { QuestionPassage } from '@app/practice/session/components/QuestionPassage'
 import {
   ResultAnswerComparison,
   ResultManageButtons
@@ -44,6 +46,7 @@ export const ResultQuestionDetail = ({
   const locale = resolveUiLocale(i18n.resolvedLanguage)
   const formattedOrdinal = formatNumber(ordinal, locale)
   const status = getResultStatus(item)
+  const passageRef = useRef<HTMLElement>(null)
   // One language per screen: a Japanese screen shows only tags with a
   // Japanese name, and none from the Korean-only legacy result (no summaries).
   const tagLabels = item.question.tagSummaries
@@ -95,12 +98,18 @@ export const ResultQuestionDetail = ({
         />
       ) : null}
       {item.question.passage ? (
-        <div
+        // #1389: the solve screen's passage, ふりがな switch included.
+        <QuestionPassage
+          key={item.question.id}
           className="study-result-passage"
-          {...jaTextProps(item.question.passage)}
-        >
-          <JaText text={item.question.passage} />
-        </div>
+          furigana={item.question.passageFurigana}
+          isDecorative={false}
+          isSamePassage={false}
+          passage={item.question.passage}
+          passageAudio={null}
+          passageRef={passageRef}
+          push={undefined}
+        />
       ) : null}
       <h2
         id="selected-result-question-title"

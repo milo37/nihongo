@@ -15,6 +15,7 @@ import { useAuth } from '@nihongo/browser/provider/ProtectedRouteProvider'
 import { resolveUiLocale } from '@nihongo/browser/i18n/types'
 import { formatNumber } from '@nihongo/browser/libs/localeFormatters'
 import { JaText } from '@common/components/JaText'
+import { QuestionPassage } from '@app/practice/session/components/QuestionPassage'
 import { jaTextProps } from '@common/libs/jaSpacing'
 import {
   AnswerComparison,
@@ -41,6 +42,7 @@ export const ReviewCompletion = ({
   const returnTo =
     context?.questionId === item.question.id ? context.returnTo : '/wrong-notes'
   const heading = useRef<HTMLHeadingElement>(null)
+  const passageRef = useRef<HTMLElement>(null)
   useEffect(() => {
     heading.current?.focus()
   }, [])
@@ -77,9 +79,18 @@ export const ReviewCompletion = ({
         )}
       </div>
       {item.question.passage ? (
-        <div className="review-passage" {...jaTextProps(item.question.passage)}>
-          <JaText text={item.question.passage} />
-        </div>
+        // #1389: the solve screen's passage, ふりがな switch included.
+        <QuestionPassage
+          key={item.question.id}
+          className="review-passage"
+          furigana={item.question.passageFurigana}
+          isDecorative={false}
+          isSamePassage={false}
+          passage={item.question.passage}
+          passageAudio={null}
+          passageRef={passageRef}
+          push={undefined}
+        />
       ) : null}
       <h2
         className="review-question"

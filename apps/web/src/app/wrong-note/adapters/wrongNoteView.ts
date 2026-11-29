@@ -1,3 +1,4 @@
+import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { GetWrongNoteResponse } from '@nihongo/contracts/wrong-note/get-wrong-note'
 import type {
   JlptLevel,
@@ -26,6 +27,8 @@ export interface WrongNoteDetailView {
     subject: QuestionSubject
     questionType: QuestionType
     passage: string | null
+    /** #1389: the reviewed readings, as on the solve screen; null if none. */
+    passageFurigana?: readonly FuriganaSegment[] | null
     questionText: string
     options: Array<PracticeQuestionOption & { isCorrect: boolean }>
     explanationKo: string
@@ -60,6 +63,7 @@ export const toCanonicalWrongNoteDetailView = (
     subject: response.question.subject,
     questionType: response.question.questionType,
     passage: response.question.passage,
+    passageFurigana: response.question.passageFurigana ?? null,
     questionText: response.question.questionText,
     options: response.question.options.map((option) => ({
       ...option,

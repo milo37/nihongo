@@ -1,3 +1,4 @@
+import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
 import type {
   JlptLevel,
@@ -17,6 +18,8 @@ interface StudyResultQuestionView {
   passage: string | null
   /** #986: questions on the same passage share it; absent from older APIs. */
   passageId?: string | null
+  /** #1389: the reviewed readings, as on the solve screen; null if none. */
+  passageFurigana?: readonly FuriganaSegment[] | null
   questionText: string
   options: PracticeQuestionOption[]
   difficulty: QuestionDifficulty
@@ -80,6 +83,7 @@ export const toCanonicalStudyResultView = (
         questionType: item.question.questionType,
         passage: item.question.passage,
         passageId: item.question.passageId ?? null,
+        passageFurigana: item.question.passageFurigana ?? null,
         questionText: item.question.questionText,
         options: item.question.options,
         difficulty: item.question.difficulty,

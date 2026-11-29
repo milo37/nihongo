@@ -1729,8 +1729,6 @@
 }
 .review-passage {
   margin: 24px 0;
-  line-height: 1.85;
-  white-space: pre-line;
 }
 .review-options {
   display: grid;
@@ -1917,8 +1915,6 @@
 }
 .study-result-passage {
   margin-top: 24px;
-  line-height: 1.8;
-  white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
 .study-result-answer-comparison {
