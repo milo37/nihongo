@@ -4,10 +4,10 @@ import { useForm, useWatch } from 'react-hook-form'
 import { Link, useBlocker } from 'react-router'
 import type { FieldErrors } from 'react-hook-form'
 import type { ReactElement } from 'react'
-import type { CreateAdminQuestionRequest } from '@api/admin-question/createAdminQuestion/schema'
 import {
   createAdminQuestionRequestSchema,
   updateQuestionVersionRequestSchema,
+  type CreateAdminQuestionRequest,
   type PreviewQuestionVersionResponse,
   type UpdateQuestionVersionRequest
 } from '@nihongo/contracts/admin/content-operations'

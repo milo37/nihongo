@@ -1,6 +1,7 @@
 import type {
   JlptLevel,
   QuestionSubject,
+  ShownSubject,
   StudyMode
 } from '@nihongo/browser/common/types/domain'
 import {
@@ -11,14 +12,14 @@ import {
 
 // Practice setup choices and the URL parsers that fall back to their defaults.
 export const levels: JlptLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1']
-export const subjects: QuestionSubject[] = ['VOCABULARY', 'GRAMMAR', 'READING']
+export const subjects: ShownSubject[] = ['VOCABULARY', 'GRAMMAR', 'READING']
 // Random or the wrong answers due for review (subtract table 3). Bookmarks
 // start from the bookmark screen. For guests DAILY_REVIEW is locked.
 export const modes: readonly StudyMode[] = ['RANDOM', 'DAILY_REVIEW']
 
 /** Level when the URL names none and there is no target or last level. */
 export const FALLBACK_LEVEL: JlptLevel = 'N5'
-export const FALLBACK_SUBJECT: QuestionSubject = 'VOCABULARY'
+export const FALLBACK_SUBJECT: ShownSubject = 'VOCABULARY'
 // #1244: the set sizes per subject live in contracts, shared with the server.
 export { getDefaultMemberCount, getMemberCountChoices }
 
@@ -44,10 +45,10 @@ export const getInitialLevel = (
 
 export const getInitialSubject = (
   value: string | null,
-  defaultSubject: QuestionSubject = FALLBACK_SUBJECT
-): QuestionSubject => {
-  return subjects.includes(value as QuestionSubject)
-    ? (value as QuestionSubject)
+  defaultSubject: ShownSubject = FALLBACK_SUBJECT
+): ShownSubject => {
+  return subjects.includes(value as ShownSubject)
+    ? (value as ShownSubject)
     : defaultSubject
 }
 
