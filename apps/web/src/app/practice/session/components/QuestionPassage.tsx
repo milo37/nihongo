@@ -179,7 +179,9 @@ export const QuestionListening = ({
         description: t('session.question.audio.failedDescription'),
         variant: 'warning'
       }),
-    'listening'
+    'listening',
+    // v5: graded, the row and the script are open from the start, paused.
+    script !== null
   )
   const audioRowId = useId()
   return (

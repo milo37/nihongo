@@ -60,7 +60,9 @@ export const usePassageAudio = (
   passageAudio: Pick<PassageAudioRef, 'key' | 'durationMs'> | null,
   onFailure?: () => void,
   /** #1368: a listening dialogue has its own address and no word timings. */
-  kind: 'passage' | 'listening' = 'passage'
+  kind: 'passage' | 'listening' = 'passage',
+  /** #1368 v5: after grading the row shows from the start, paused. */
+  isOpenAtStart = false
 ): PassageAudio => {
   const audioKey = passageAudio?.key ?? null
   const audioRef = useRef<HTMLAudioElement | null>(null)
@@ -73,7 +75,7 @@ export const usePassageAudio = (
   const marksAbortRef = useRef<AbortController | null>(null)
   // A play waiting for a jump back to finish; calling it drops the wait.
   const pendingPlayRef = useRef<(() => void) | null>(null)
-  const [isOpen, setOpen] = useState(false)
+  const [isOpen, setOpen] = useState(isOpenAtStart)
   const [isPlaying, setPlaying] = useState(false)
   const [isWaiting, setWaiting] = useState(false)
   const [rate, setRate] = useState<AudioRate>(1)
@@ -119,7 +121,7 @@ export const usePassageAudio = (
       drop()
       clearTimeout(waitTimerRef.current)
       failuresRef.current = 0
-      setOpen(false)
+      setOpen(isOpenAtStart)
       setPlaying(false)
       setWaiting(false)
       setTimeMs(0)
@@ -127,7 +129,7 @@ export const usePassageAudio = (
       setMediaDurationMs(0)
       setMarks(null)
     },
-    [audioKey]
+    [audioKey, isOpenAtStart]
   )
 
   useEffect(() => {
@@ -252,7 +254,9 @@ export const usePassageAudio = (
       setOpen(false)
     },
     togglePlay: () => {
-      const audio = audioRef.current
+      // A row open from the start loads on its first press.
+      const audio =
+        audioRef.current ?? (audioKey && isOpen ? load(audioKey) : null)
       if (!audio) return
       if (audio.paused) play(audio)
       else {
