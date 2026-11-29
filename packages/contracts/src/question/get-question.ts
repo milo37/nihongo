@@ -1,4 +1,8 @@
-import { allowsNoQuestionText, questionOptionCount } from './listening.js'
+import {
+  allowsNoQuestionText,
+  listeningAudioRefSchema,
+  questionOptionCount
+} from './listening.js'
 import { z } from 'zod'
 import {
   jlptLevelSchema,
@@ -96,6 +100,10 @@ export const publicPracticeQuestionSchema = z
     // #1183: read-aloud audio made for this passage and these readings; null
     // when there is none, so the listen button stays hidden.
     passageAudio: passageAudioRefSchema.nullable().optional(),
+    // #1368: a listening question's dialogue audio, served to members at
+    // LISTENING_AUDIO_PATH_PREFIX + key + '.mp3'; null when not made yet.
+    // The script itself comes only with the result, after the answer.
+    listeningAudio: listeningAudioRefSchema.nullable().optional(),
     // #1368: a quick response question has no question text ('').
     questionText: z.string().trim(),
     // #1368: three options for a quick response question, four otherwise.

@@ -16,6 +16,10 @@ export const createStudySessionOperationId = 'study.createStudySession' as const
 /** #1244: a new random reading set holds at most this many questions. */
 export const READING_SESSION_QUESTION_LIMIT = getMemberCountLimit('READING')
 
+/** #1368: a new random listening set holds at most this many questions. */
+export const LISTENING_SESSION_QUESTION_LIMIT =
+  getMemberCountLimit('LISTENING')
+
 export const createStudySessionBodySchema = z
   .object({
     level: jlptLevelSchema,
@@ -57,6 +61,17 @@ export const createStudySessionV2BodySchema = createStudySessionBodySchema
         code: 'custom',
         path: ['count'],
         message: `독해는 ${READING_SESSION_QUESTION_LIMIT}문제까지 고를 수 있습니다.`
+      })
+    }
+    if (
+      body.mode === 'RANDOM' &&
+      body.subject === 'LISTENING' &&
+      body.count > LISTENING_SESSION_QUESTION_LIMIT
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['count'],
+        message: `청해는 ${LISTENING_SESSION_QUESTION_LIMIT}문제까지 고를 수 있습니다.`
       })
     }
   })

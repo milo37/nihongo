@@ -28,6 +28,9 @@ import {
 import { createHealthRoutes } from '../routes/health.js'
 import { createClientErrorRoutes } from '../routes/clientErrors.js'
 import { createWebPushRoutes } from '../routes/webPush.js'
+import { createListeningAudioRoutes } from '../routes/listeningAudio.js'
+import type { ListeningAudioLookup } from '../content/listeningAudio.js'
+import type { ListeningAudioStore } from '../content/listeningAudioStore.js'
 import type { PushSubscriptionStore } from '../notification/pushSubscriptionStore.js'
 import { createDailyQuestionRoutes } from '../routes/dailyQuestion.js'
 import { AuthGatewayError, type AuthGateway } from '../auth/authGateway.js'
@@ -163,6 +166,11 @@ interface CreateApiAppDependencies {
   }
   /** #1046: the daily web push subscriptions; mounted with questionReadSecurity. */
   webPushStore?: PushSubscriptionStore
+  /** #1368: the private listening mp3s; member-only, mounted with questionReadSecurity. */
+  listeningAudio?: {
+    readonly lookup: ListeningAudioLookup
+    readonly store: ListeningAudioStore
+  }
   auth?: {
     environment: ApiEnvironment
     gateway: AuthGateway
@@ -456,6 +464,7 @@ export const createApiApp = ({
   dailyQuestionReader,
   questionReadSecurity,
   webPushStore,
+  listeningAudio,
   questionReports,
   userReports,
   releaseId = '0000000000000000000000000000000000000000',
@@ -806,6 +815,18 @@ export const createApiApp = ({
             publicKey: auth.environment.WEB_PUSH_PUBLIC_KEY ?? null,
             rateLimiter: questionReadSecurity.rateLimiter,
             store: webPushStore
+          })
+        )
+      }
+      if (listeningAudio) {
+        app.route(
+          '/api/v1/listening-audio',
+          createListeningAudioRoutes({
+            environment: auth.environment,
+            lookup: listeningAudio.lookup,
+            principalService: auth.principalService,
+            rateLimiter: questionReadSecurity.rateLimiter,
+            store: listeningAudio.store
           })
         )
       }

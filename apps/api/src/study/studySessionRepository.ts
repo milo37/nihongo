@@ -27,6 +27,8 @@ import type {
   QuestionTagRecord
 } from '../question/questionRepository.js'
 import { passageAudioFor } from '../question/passageAudioLookup.js'
+import { releaseListeningAudio } from '../content/listeningAudio.js'
+import { listeningScriptSchema } from '@nihongo/contracts/question/listening'
 import { toPassageFurigana } from '../question/passageFurigana.js'
 import { createCurrentReviewCandidatePredicate } from '../review/currentReviewCandidateQuery.js'
 import {
@@ -296,6 +298,7 @@ export const loadStudySessionRecord = async (
             subject: true,
             questionType: true,
             passageId: true,
+            listeningScript: true,
             readingPassage: {
               select: {
                 text: true,
@@ -366,6 +369,17 @@ export const loadStudySessionRecord = async (
           passageId: version.passageId,
           passageFurigana,
           passageAudio: passageAudioFor(passage, passageFurigana),
+          ...(version.subject === 'LISTENING'
+            ? {
+                listeningAudio: releaseListeningAudio().refFor({
+                  questionType: version.questionType,
+                  script: listeningScriptSchema.parse(version.listeningScript),
+                  optionTexts: (optionsByVersionId.get(version.id) ?? []).map(
+                    ({ text }) => text
+                  )
+                })
+              }
+            : {}),
           questionText: version.questionText,
           difficulty: version.difficulty,
           options: toOptions(optionsByVersionId.get(version.id) ?? []),
