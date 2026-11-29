@@ -6,6 +6,7 @@ import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { PassageAudioRef } from '@nihongo/contracts/question/passage-audio'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import type { MigrationCompatibilityProfile } from '../db/readiness.js'
+import { toPassageFurigana } from './passageFurigana.js'
 
 export interface QuestionTagRecord {
   id: string
@@ -134,7 +135,14 @@ export const createPrismaQuestionRepository = (
               level: true,
               subject: true,
               questionType: true,
-              readingPassage: { select: { text: true } },
+              readingPassage: {
+                select: {
+                  text: true,
+                  furigana: {
+                    select: { origin: true, textMd5: true, segments: true }
+                  }
+                }
+              },
               questionText: true,
               difficulty: true,
               options: {
@@ -172,6 +180,11 @@ export const createPrismaQuestionRepository = (
         subject: version.subject,
         questionType: version.questionType,
         passage: version.readingPassage?.text ?? null,
+        // #1389: the reviewed readings, the same as in a study session.
+        passageFurigana: toPassageFurigana(
+          version.readingPassage?.text ?? null,
+          version.readingPassage?.furigana
+        ),
         questionText: version.questionText,
         difficulty: version.difficulty,
         options: version.options,
