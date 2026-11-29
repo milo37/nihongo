@@ -22,7 +22,7 @@ install -d -m 755 "$dir"
 for file in n5.v1.json n4.v1.json n3.v1.json n2.v1.json n1.v1.json \
   n5.add.v1.json n4.add.v1.json n3.add.v1.json n2.add.v1.json n1.add.v1.json \
   n5.add2.v1.json n4.add2.v1.json n3.add2.v1.json n2.add2.v1.json n1.add2.v1.json \
-  n5.kanji.v1.json n4.kanji.v1.json n3.kanji.v1.json n2.kanji.v1.json n1.kanji.v1.json n1.b1.v1.json n2.b2.v1.json n3.b3.v1.json n2.b4.v1.json n3.b5.v1.json n4.b6.v1.json n5.b7.v1.json n1.b8.v1.json n4.b9.v1.json n5.b10.v1.json n5.b11.v1.json n4.b11.v1.json n3.b11.v1.json n2.b11.v1.json n1.b11.v1.json n1.b13.v1.json n2.b13.v1.json n3.b13.v1.json n4.b13.v1.json n5.b13.v1.json n1.listening.v1.json n2.listening.v1.json n3.listening.v1.json n4.listening.v1.json n5.listening.v1.json; do
+  n5.kanji.v1.json n4.kanji.v1.json n3.kanji.v1.json n2.kanji.v1.json n1.kanji.v1.json n1.b1.v1.json n2.b2.v1.json n3.b3.v1.json n2.b4.v1.json n3.b5.v1.json n4.b6.v1.json n5.b7.v1.json n1.b8.v1.json n4.b9.v1.json n5.b10.v1.json n5.b11.v1.json n4.b11.v1.json n3.b11.v1.json n2.b11.v1.json n1.b11.v1.json n1.b13.v1.json n2.b13.v1.json n3.b13.v1.json n4.b13.v1.json n5.b13.v1.json n1.r3.v1.json n2.r3.v1.json n3.r3.v1.json n4.r3.v1.json n5.r3.v1.json n1.listening.v1.json n2.listening.v1.json n3.listening.v1.json n4.listening.v1.json n5.listening.v1.json; do
   curl -fsS "https://raw.githubusercontent.com/milo37/nihongo/$release/content/question-imports/$file" \
     -o "$dir/$file"
   chmod 644 "$dir/$file"

@@ -1,7 +1,7 @@
 # Question import v1 (STAGING and PRODUCTION)
 
-How to put the reviewed question set (2126 questions, 23 tags) on a new
-environment after its first deploy: load the tag list, import the forty-five files,
+How to put the reviewed question set (2351 questions, 23 tags) on a new
+environment after its first deploy: load the tag list, import the fifty files,
 then request review, approve and publish in bulk from the admin question list.
 The same path ran end to end on an empty local database (see "Local
 rehearsal").
@@ -15,10 +15,10 @@ runbook. The API starts without tags; the import refuses unknown tags.
 
 ## Inputs (in the repository)
 
-| What             | File                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Tag list (23)    | `content/taxonomy/tags.v2.json`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Questions (2126) | `content/question-imports/n5.v1.json`, `n4.v1.json`, `n3.v1.json`, `n2.v1.json`, `n1.v1.json` (50 each, #785), `n5.add.v1.json` … `n1.add.v1.json` (50 each, JLP-816), `n5.add2.v1.json` … `n1.add2.v1.json` (50 each, #1081) and `n5.kanji.v1.json` … `n1.kanji.v1.json` (27/28/28/27/28 kanji reading, #1043) and `n1.b1.v1.json` (45 N1 reading on 30 passages, #1239) and `n2.b2.v1.json` (45 N2 reading on 30 passages, #1239), `n3.b3.v1.json` (45 N3 reading on 30 passages, #1239) `n2.b4.v1.json` (60 N2 grammar, #1239) `n3.b5.v1.json` (60 N3 grammar, #1239) `n4.b6.v1.json` (45 N4 reading on 30 passages, #1239) `n5.b7.v1.json` (45 N5 reading on 30 passages, #1239) `n1.b8.v1.json` (60 N1 grammar, #1239) `n4.b9.v1.json` (60 N4 grammar, 9 on passages, #1239) `n5.b10.v1.json` (60 N5 grammar, #1239) and `n5.b11.v1.json` … `n1.b11.v1.json` (62 vocabulary each, #1239) and `n1.b13.v1.json` (45 N1 reading on 30 passages, #1364) and `n2.b13.v1.json` (45 N2 reading on 30 passages, #1364) and `n3.b13.v1.json` (45 N3 reading on 30 passages, #1364) and `n4.b13.v1.json` (45 N4 reading on 30 passages, #1364) and `n5.b13.v1.json` (45 N5 reading on 30 passages, #1364) and `n1.listening.v1.json` … `n5.listening.v1.json` (50/50/38/20/20 listening, #1368); 100 per file at most |
+| What             | File                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Tag list (23)    | `content/taxonomy/tags.v2.json`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Questions (2351) | `content/question-imports/n5.v1.json`, `n4.v1.json`, `n3.v1.json`, `n2.v1.json`, `n1.v1.json` (50 each, #785), `n5.add.v1.json` … `n1.add.v1.json` (50 each, JLP-816), `n5.add2.v1.json` … `n1.add2.v1.json` (50 each, #1081) and `n5.kanji.v1.json` … `n1.kanji.v1.json` (27/28/28/27/28 kanji reading, #1043) and `n1.b1.v1.json` (45 N1 reading on 30 passages, #1239) and `n2.b2.v1.json` (45 N2 reading on 30 passages, #1239), `n3.b3.v1.json` (45 N3 reading on 30 passages, #1239) `n2.b4.v1.json` (60 N2 grammar, #1239) `n3.b5.v1.json` (60 N3 grammar, #1239) `n4.b6.v1.json` (45 N4 reading on 30 passages, #1239) `n5.b7.v1.json` (45 N5 reading on 30 passages, #1239) `n1.b8.v1.json` (60 N1 grammar, #1239) `n4.b9.v1.json` (60 N4 grammar, 9 on passages, #1239) `n5.b10.v1.json` (60 N5 grammar, #1239) and `n5.b11.v1.json` … `n1.b11.v1.json` (62 vocabulary each, #1239) and `n1.b13.v1.json` (45 N1 reading on 30 passages, #1364) and `n2.b13.v1.json` (45 N2 reading on 30 passages, #1364) and `n3.b13.v1.json` (45 N3 reading on 30 passages, #1364) and `n4.b13.v1.json` (45 N4 reading on 30 passages, #1364) and `n5.b13.v1.json` (45 N5 reading on 30 passages, #1364) and `n1.r3.v1.json` … `n5.r3.v1.json` (45 reading on 30 passages each, round three) and `n1.listening.v1.json` … `n5.listening.v1.json` (50/50/38/20/20 listening, #1368); 100 per file at most | ,   |
 
 Use the files of the release that is deployed (`/opt/harumaru/current-release`).
 
@@ -49,7 +49,7 @@ docker compose --profile operator run --rm --no-deps -T \
   as in `first-admin.v1.md`, and read the line with
   `aws ssm get-command-invocation`.
 
-## 2. Import the forty-five files (admin, browser)
+## 2. Import the fifty files (admin, browser)
 
 As the first admin, open `/admin/questions/import`. For each file, in the
 order of the table above:
@@ -86,23 +86,24 @@ batches share one limit: **30 calls per 15 minutes**, per admin and per IP
 
 | Work                                    | Calls   |
 | --------------------------------------- | ------- |
-| Import apply (45 files)                 | 45      |
-| Review request (2126 drafts, 20 a call) | 107     |
-| Approve (22 pages)                      | 22      |
-| Publish (22 pages)                      | 22      |
-| **Total**                               | **196** |
+| Import apply (50 files)                 | 50      |
+| Review request (2351 drafts, 20 a call) | 118     |
+| Approve (24 pages)                      | 24      |
+| Publish (24 pages)                      | 24      |
+| **Total**                               | **216** |
 
-That is seven 15-minute windows, about 90 minutes or more:
+That is eight 15-minute windows, about 105 minutes or more:
 
 1. Import apply files 1–30 (30).
-2. Wait 15 minutes. Import apply files 31–45 (15) + review request pages 1–3
-   (5 each, 15).
-3. Wait 15 minutes. Review request pages 4–9 (5 each, 30).
-4. Wait 15 minutes. Review request pages 10–15 (5 each, 30).
-5. Wait 15 minutes. Review request pages 16–21 (5 each, 30).
-6. Wait 15 minutes. Review request page 22 (2) + approve pages 1–22 (22) +
-   publish pages 1–6 (6).
-7. Wait 15 minutes. Publish pages 7–22 (16).
+2. Wait 15 minutes. Import apply files 31–50 (20) + review request pages 1–2
+   (5 each, 10).
+3. Wait 15 minutes. Review request pages 3–8 (5 each, 30).
+4. Wait 15 minutes. Review request pages 9–14 (5 each, 30).
+5. Wait 15 minutes. Review request pages 15–20 (5 each, 30).
+6. Wait 15 minutes. Review request pages 21–23 (5 each, 15) + page 24 (3) +
+   approve pages 1–12 (12).
+7. Wait 15 minutes. Approve pages 13–24 (12) + publish pages 1–18 (18).
+8. Wait 15 minutes. Publish pages 19–24 (6).
 
 At the limit the dialog shows **요청이 너무 많습니다** (HTTP 429), and the
 review request marks the batches it did not send as not sent. Wait 15
@@ -112,11 +113,11 @@ with Google again (fresh sign-in).
 
 ## Check
 
-- `/admin/questions` with the filter **공개본 있음** shows 2126.
+- `/admin/questions` with the filter **공개본 있음** shows 2351.
 - A learner account starts an N5 vocabulary session and gets questions.
 - On the host (optional):
   `docker compose exec -T postgres psql -U postgres -d nihongo -c 'SELECT count(*) FROM "Question" WHERE "currentPublishedVersionId" IS NOT NULL'`
-  returns 2126, and `SELECT count(*) FROM "Tag"` returns 23.
+  returns 2351, and `SELECT count(*) FROM "Tag"` returns 23.
 
 ## If something fails
 
