@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto'
+import { createHash, randomUUID } from 'node:crypto'
 import { submitStudySessionV2ResponseSchema } from '@nihongo/contracts/study/submit-study-session'
 import { Client } from 'pg'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
@@ -11,6 +11,8 @@ import {
 } from '../db/databaseOptions.js'
 import { assertSafeTestDatabase } from '../db/databaseTargetGuard.js'
 import { Prisma } from '../generated/prisma/client.js'
+import { createPrismaQuestionRepository } from '../question/questionRepository.js'
+import { createPrismaWrongNoteRepository } from '../wrong-note/wrongNoteRepository.js'
 import { createPrismaWrongNoteTargetedReviewRepository } from '../wrong-note/wrongNoteTargetedReviewRepository.js'
 import { createWrongNoteTargetedReviewService } from '../wrong-note/wrongNoteTargetedReviewService.js'
 import {
@@ -556,6 +558,87 @@ describe('Study submission PostgreSQL transaction', () => {
       ...first.response,
       stampEarned: undefined
     })
+  })
+
+  it('#1389 결과·오답노트·문제 상세가 풀이 때와 같은 검수 지문 후리가나를 보낸다', async () => {
+    const userId = await createUser()
+    const owner = { kind: 'USER' as const, userId }
+    const startedAt = new Date()
+    const created = await sessionRepository.createRandom({
+      level: 'N5',
+      subject: 'READING',
+      owner,
+      requestedCount: 1,
+      startedAt,
+      expiresAt: new Date(startedAt.getTime() + DAY_MS)
+    })
+    const sessionQuestion = created.session.questions[0]
+    const passage = sessionQuestion?.question.passage
+    const passageId = sessionQuestion?.question.passageId
+    if (!sessionQuestion || !passage || !passageId) {
+      throw new Error(
+        'A published N5 reading fixture with a passage is required.'
+      )
+    }
+    const existing = await fixtureDatabase.client.furigana.findUnique({
+      where: { passageId },
+      select: { id: true }
+    })
+    const characters = Array.from(passage)
+    const start = characters.findIndex((char) => !/\s/u.test(char))
+    const segments = [{ start, length: 1, reading: 'て' }]
+    if (!existing) {
+      await fixtureDatabase.client.furigana.create({
+        data: {
+          target: 'PASSAGE',
+          passageId,
+          textMd5: createHash('md5').update(passage, 'utf8').digest('hex'),
+          segments,
+          origin: 'REVIEWED',
+          reviewedAt: new Date(),
+          reviewedBy: 'test'
+        }
+      })
+    }
+    try {
+      const session = await sessionRepository.findOwnedById(
+        created.session.id,
+        owner,
+        startedAt
+      )
+      const solving = session?.questions[0]?.question.passageFurigana
+      expect(solving).not.toBeNull()
+      expect(solving).toBeDefined()
+
+      const material = await loadAnswerMaterial(created.session.id)
+      const service = createStudySubmissionService(
+        submissionRepository,
+        () => new Date(startedAt.getTime() + 1_000)
+      )
+      const body = await prepareBody(
+        created.session.id,
+        owner,
+        createBody(material, () => null),
+        startedAt
+      )
+      await service.submit(created.session.id, randomUUID(), body, owner)
+      const result = await service.getResult(created.session.id, owner)
+      expect(result.items[0]?.question.passageFurigana).toEqual(solving)
+
+      const wrongNote = await createPrismaWrongNoteRepository(
+        database.client
+      ).findOwnedDetail(userId, sessionQuestion.question.id)
+      expect(wrongNote?.question.passageFurigana).toEqual(solving)
+
+      const detail = await createPrismaQuestionRepository(
+        database.client
+      ).findPublishedById(sessionQuestion.question.id)
+      expect(detail?.passageFurigana).toEqual(solving)
+    } finally {
+      if (!existing) {
+        await fixtureDatabase.client.furigana.delete({ where: { passageId } })
+      }
+    }
   })
 
   it('#1094 하루 목표에 닿는 세트에서만 도장 1개를 적립하고 재시도는 같은 답을 돌려준다', async () => {
