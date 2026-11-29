@@ -27,6 +27,12 @@ import type {
   QuestionTagRecord
 } from '../question/questionRepository.js'
 import { passageAudioFor } from '../question/passageAudioLookup.js'
+import { releaseListeningAudio } from '../content/listeningAudio.js'
+import type { QuestionType } from '@nihongo/contracts/common/enum'
+import {
+  listeningScriptSchema,
+  readsOptionsAloud
+} from '@nihongo/contracts/question/listening'
 import { toPassageFurigana } from '../question/passageFurigana.js'
 import { createCurrentReviewCandidatePredicate } from '../review/currentReviewCandidateQuery.js'
 import {
@@ -199,6 +205,18 @@ const toOptions = (
 ): readonly QuestionOptionRecord[] =>
   options.map(({ id, label, text }) => ({ id, label, text }))
 
+/**
+ * #1368: options the audio reads aloud (quick response, summary) are only
+ * numbers while the set is solved; their text comes with the graded result.
+ */
+export const toSessionOptions = (
+  questionType: QuestionType,
+  options: readonly { id: string; label: string; text: string }[]
+): readonly QuestionOptionRecord[] =>
+  readsOptionsAloud(questionType)
+    ? options.map(({ id, label }) => ({ id, label, text: label }))
+    : toOptions(options)
+
 const groupByQuestionVersionId = <
   RecordValue extends { questionVersionId: string }
 >(
@@ -296,6 +314,7 @@ export const loadStudySessionRecord = async (
             subject: true,
             questionType: true,
             passageId: true,
+            listeningScript: true,
             readingPassage: {
               select: {
                 text: true,
@@ -366,9 +385,23 @@ export const loadStudySessionRecord = async (
           passageId: version.passageId,
           passageFurigana,
           passageAudio: passageAudioFor(passage, passageFurigana),
+          ...(version.subject === 'LISTENING'
+            ? {
+                listeningAudio: releaseListeningAudio().refFor({
+                  questionType: version.questionType,
+                  script: listeningScriptSchema.parse(version.listeningScript),
+                  optionTexts: (optionsByVersionId.get(version.id) ?? []).map(
+                    ({ text }) => text
+                  )
+                })
+              }
+            : {}),
           questionText: version.questionText,
           difficulty: version.difficulty,
-          options: toOptions(optionsByVersionId.get(version.id) ?? []),
+          options: toSessionOptions(
+            version.questionType,
+            optionsByVersionId.get(version.id) ?? []
+          ),
           tags: toTags(tagsByVersionId.get(version.id) ?? [])
         }
       }

@@ -1,3 +1,4 @@
+import type { ListeningAudioRef } from '@nihongo/contracts/question/listening'
 import type {
   QuestionSubject,
   QuestionType
@@ -37,6 +38,8 @@ export interface PublishedQuestionDetailRecord extends PublishedQuestionSummaryR
   passageId?: string | null
   passageFurigana?: readonly FuriganaSegment[] | null
   passageAudio?: PassageAudioRef | null
+  /** #1368: listening only; the script is not sent before the answer. */
+  listeningAudio?: ListeningAudioRef | null
   options: readonly QuestionOptionRecord[]
 }
 

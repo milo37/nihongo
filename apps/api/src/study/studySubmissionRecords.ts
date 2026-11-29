@@ -1,3 +1,31 @@
+import {
+  listeningScriptSchema,
+  type ListeningAudioRef,
+  type ListeningScript
+} from '@nihongo/contracts/question/listening'
+import type { QuestionType } from '@nihongo/contracts/common/enum'
+import { releaseListeningAudio } from '../content/listeningAudio.js'
+
+/** #1368: after the answer a listening question brings its script and audio. */
+const listeningReview = (
+  questionType: QuestionType,
+  script: unknown,
+  options: ReadonlyArray<{ readonly text: string }>
+): {
+  listeningScript?: ListeningScript
+  listeningAudio?: ListeningAudioRef | null
+} => {
+  if (script === null) return {}
+  const listeningScript = listeningScriptSchema.parse(script)
+  return {
+    listeningScript,
+    listeningAudio: releaseListeningAudio().refFor({
+      questionType,
+      script: listeningScript,
+      optionTexts: options.map(({ text }) => text)
+    })
+  }
+}
 import { randomUUID } from 'node:crypto'
 import { applyWrongNoteReview } from '@nihongo/domain/review/apply-wrong-note-review'
 
@@ -90,6 +118,7 @@ export const loadStudyResultRecord = async (
                 }
               }
             },
+            listeningScript: true,
             questionText: true,
             difficulty: true,
             correctOptionId: true,
@@ -216,7 +245,12 @@ export const loadStudyResultRecord = async (
       tags: tagsByVersionId.get(questionVersion.id) ?? [],
       correctOptionId: questionVersion.correctOptionId,
       explanationKo: questionVersion.explanationKo,
-      explanationJa: questionVersion.explanationJa
+      explanationJa: questionVersion.explanationJa,
+      ...listeningReview(
+        questionVersion.questionType,
+        questionVersion.listeningScript,
+        optionsByVersionId.get(questionVersion.id) ?? []
+      )
     }
 
     return {

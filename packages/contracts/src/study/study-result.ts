@@ -1,3 +1,4 @@
+import { listeningScriptSchema } from '../question/listening.js'
 import { z } from 'zod'
 import { isoDateTimeSchema } from '../common/date.js'
 import {
@@ -15,7 +16,9 @@ export const reviewedQuestionSchema = publicPracticeQuestionSchema
   .safeExtend({
     correctOptionId: opaqueIdSchema,
     explanationKo: nonBlankTextSchema,
-    explanationJa: nonBlankTextSchema.nullable()
+    explanationJa: nonBlankTextSchema.nullable(),
+    // #1368: a listening question's dialogue, shown after the answer.
+    listeningScript: listeningScriptSchema.nullable().optional()
   })
   .superRefine((question, context) => {
     if (
