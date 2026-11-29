@@ -2,14 +2,15 @@ import { createHash } from 'node:crypto'
 import { normalizeTagKey } from '@nihongo/domain/content/validators/v1/unicode'
 import { z } from 'zod'
 
-export type TagSubject = 'VOCABULARY' | 'GRAMMAR' | 'READING'
+export type TagSubject = 'VOCABULARY' | 'GRAMMAR' | 'READING' | 'LISTENING'
 export type TagStatus = 'ACTIVE' | 'RETIRED'
 
 // The key prefix names the subject so a key alone shows where it belongs.
 const SUBJECT_BY_PREFIX: Readonly<Record<string, TagSubject>> = {
   vocab: 'VOCABULARY',
   grammar: 'GRAMMAR',
-  reading: 'READING'
+  reading: 'READING',
+  listening: 'LISTENING'
 }
 
 // Same pattern as the "Tag_key_format_check" constraint.
@@ -21,7 +22,7 @@ const tagEntrySchema = z.strictObject({
     .string()
     .max(40)
     .refine((value) => normalizeTagKey(value) !== ''),
-  subject: z.enum(['VOCABULARY', 'GRAMMAR', 'READING']),
+  subject: z.enum(['VOCABULARY', 'GRAMMAR', 'READING', 'LISTENING']),
   status: z.enum(['ACTIVE', 'RETIRED']),
   // #976: the Japanese name; absent means the Korean label is shown.
   labelJa: z

@@ -23,7 +23,6 @@ import {
   createTargetedReviewWrongNoteLockQuery
 } from '../wrong-note/wrongNoteTargetedReviewRepository.js'
 import { eraseTestUser } from '../../test/fixtures/db/accountErasure.js'
-import { servedQuestionType } from '../question/servedContent.js'
 
 interface ExplainRow {
   'QUERY PLAN': unknown
@@ -721,7 +720,7 @@ const createPlanFixture = async (): Promise<ReviewCenterPlanFixture> => {
     historyCursorOccurredAt: historyCursor.occurredAt,
     questionCount,
     questionId: wrongNote.questionId,
-    questionType: servedQuestionType(currentVersion.questionType),
+    questionType: currentVersion.questionType,
     questionVersionCount,
     sessionId,
     tag,

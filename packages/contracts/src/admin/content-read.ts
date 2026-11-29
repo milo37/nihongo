@@ -202,6 +202,22 @@ export const isApplicableQuestionContentType = (
   const grammarTypes = ['GRAMMAR_SELECT', 'SENTENCE_ORDER', 'TEXT_GRAMMAR']
   if (subject === 'VOCABULARY') return vocabularyTypes.includes(questionType)
   if (subject === 'GRAMMAR') return grammarTypes.includes(questionType)
+  // #1368: quick response at every level, point and summary at N3-N1, task
+  // and integrated at N2-N1.
+  if (subject === 'LISTENING') {
+    if (questionType === 'QUICK_RESPONSE') return true
+    if (
+      ['POINT_COMPREHENSION', 'SUMMARY_COMPREHENSION'].includes(questionType)
+    ) {
+      return ['N3', 'N2', 'N1'].includes(level)
+    }
+    if (
+      ['TASK_COMPREHENSION', 'INTEGRATED_COMPREHENSION'].includes(questionType)
+    ) {
+      return ['N2', 'N1'].includes(level)
+    }
+    return false
+  }
   if (['N5', 'N4'].includes(level)) {
     return ['SHORT_READING', 'INFO_RETRIEVAL'].includes(questionType)
   }

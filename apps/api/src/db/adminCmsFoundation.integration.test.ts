@@ -102,10 +102,15 @@ const createExpectedFingerprint = (seed: QuestionAggregateSeed): string => {
   if (!correctOption || !first || !second || !third || !fourth) {
     throw new Error(`Seed correct option is unavailable: ${seed.legacyId}`)
   }
+  // #1368: the 65 seeds are vocabulary, grammar and reading only.
+  if (seed.subject === 'LISTENING') {
+    throw new Error(`Seed has no listening question: ${seed.legacyId}`)
+  }
   const semantic = {
     level: seed.level,
     subject: seed.subject,
-    questionType: seed.questionType,
+    questionType:
+      seed.questionType as PersistedQuestionSemanticV1['questionType'],
     difficulty: seed.difficulty,
     passage: seed.passage,
     questionText: seed.questionText,

@@ -24,7 +24,6 @@ import {
   type AtomicSession
 } from './studySubmissionModel.js'
 import { toWrongNoteState } from './studySubmissionLocks.js'
-import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 export const loadStudyResultRecord = async (
   client: Prisma.TransactionClient | PrismaClient,
@@ -194,8 +193,8 @@ export const loadStudyResultRecord = async (
       id: item.questionId,
       questionVersionId: questionVersion.id,
       level: questionVersion.level,
-      subject: servedSubject(questionVersion.subject),
-      questionType: servedQuestionType(questionVersion.questionType),
+      subject: questionVersion.subject,
+      questionType: questionVersion.questionType,
       passage: questionVersion.readingPassage?.text ?? null,
       questionText: questionVersion.questionText,
       difficulty: questionVersion.difficulty,
@@ -221,7 +220,7 @@ export const loadStudyResultRecord = async (
   return {
     id: session.id,
     level: session.level,
-    subject: servedSubject(session.subject),
+    subject: session.subject,
     mode: session.mode,
     submittedAt: session.submittedAt,
     ...result,

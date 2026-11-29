@@ -119,6 +119,10 @@
       "types": "./dist/question/get-daily-question.d.ts",
       "import": "./dist/question/get-daily-question.js"
     },
+    "./question/listening": {
+      "types": "./dist/question/listening.d.ts",
+      "import": "./dist/question/listening.js"
+    },
     "./question/passage-audio": {
       "types": "./dist/question/passage-audio.d.ts",
       "import": "./dist/question/passage-audio.js"

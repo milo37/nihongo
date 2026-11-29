@@ -34,7 +34,6 @@ import {
   ownerWhere,
   type ReservationRow
 } from './studyRepositorySupport.js'
-import { servedSubject } from '../question/servedContent.js'
 
 const DRAFT_IDEMPOTENCY_RETENTION_MS = 48 * 60 * 60 * 1_000
 
@@ -684,7 +683,7 @@ export const createPrismaStudyDraftRepository = (
                 return {
                   id: session.id,
                   level: session.level,
-                  subject: servedSubject(session.subject),
+                  subject: session.subject,
                   mode: session.mode,
                   status: 'IN_PROGRESS',
                   actualCount: session.actualCount,

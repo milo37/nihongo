@@ -528,6 +528,8 @@ export const copyPublishedContent = (
     difficulty: published.difficulty,
     questionText: published.questionText,
     passage,
+    // #1196 copies give a reading version a new passage; never listening.
+    script: null,
     explanationKo: published.explanationKo,
     explanationJa: published.explanationJa,
     tagNames: tags.map((tag) => tag.normalizedName),
