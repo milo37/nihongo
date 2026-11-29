@@ -232,6 +232,56 @@ describe('wrong-note contracts', () => {
     }
   })
 
+  it('#1368 listening detail carries its audio and dialogue like the result', () => {
+    const listening = {
+      ...reviewedQuestion,
+      subject: 'LISTENING',
+      questionType: 'QUICK_RESPONSE',
+      questionText: '',
+      options: reviewedQuestion.options.slice(0, 3),
+      tags: [{ id: id(21), label: 'N5 청해' }],
+      listeningAudio: { key: 'a'.repeat(64), durationMs: 5200 },
+      listeningScript: [
+        { speaker: 'M', text: 'すみません、駅はどこですか。' },
+        { speaker: 'N', text: '女の人は何と言いますか。' }
+      ]
+    }
+    const detail = {
+      wrongNote: {
+        ...summary,
+        subject: 'LISTENING',
+        questionType: 'QUICK_RESPONSE',
+        // A quick response has no text: the line is its first dialogue line.
+        questionPreview: 'すみません、駅はどこですか。',
+        tags: ['N5 청해'],
+        reviewAvailability: 'AVAILABLE'
+      },
+      question: listening,
+      memo: null,
+      lastWrongQuestionVersionId: listening.questionVersionId,
+      currentReviewQuestionVersionId: listening.questionVersionId
+    }
+    expect(getWrongNoteResponseSchema.parse(detail).question).toMatchObject({
+      listeningAudio: listening.listeningAudio,
+      listeningScript: listening.listeningScript
+    })
+    expect(
+      getWrongNoteResponseSchema.parse({
+        ...detail,
+        question: { ...listening, listeningAudio: null }
+      }).question.listeningAudio
+    ).toBeNull()
+    for (const question of [
+      { ...listening, listeningScript: [] },
+      { ...listening, listeningScript: [{ speaker: 'X', text: 'はい' }] },
+      { ...listening, listeningAudio: { key: 'short', durationMs: 1 } }
+    ]) {
+      expect(
+        getWrongNoteResponseSchema.safeParse({ ...detail, question }).success
+      ).toBe(false)
+    }
+  })
+
   it('operation별 error code를 닫힌 집합으로 유지한다', () => {
     const failure = {
       message: '요청을 처리할 수 없습니다.',
