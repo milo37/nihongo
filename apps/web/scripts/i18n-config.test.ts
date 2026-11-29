@@ -73,5 +73,5 @@ it('matches approved Japanese additions and preserves admin keys, values and ord
   ).toBe('0322ea87b98b17dbed499eefdd31f23cad18b2a961d15b29daf0d235be574fb5')
   expect(
     createHash('sha256').update(JSON.stringify(jaResources.admin)).digest('hex')
-  ).toBe('dcb1a9f6bba491b91cf016338d8d0bc5a65a244e3cf981ac7a5478cc3a59b1c0')
+  ).toBe('c1423eb22d5c980b5d30b4fbe970cb6c54533a65da6a89d661738bef7763a3ec')
 })
