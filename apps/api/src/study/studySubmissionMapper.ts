@@ -1,3 +1,4 @@
+import type { ListeningScript } from '@nihongo/contracts/question/listening'
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
 import { toPublicPracticeQuestion } from '../question/questionMapper.js'
 import type { PublishedQuestionDetailRecord } from '../question/questionRepository.js'
@@ -6,6 +7,8 @@ export interface ReviewedQuestionRecord extends PublishedQuestionDetailRecord {
   correctOptionId: string
   explanationJa: string | null
   explanationKo: string
+  /** #1368: listening only. */
+  listeningScript?: ListeningScript
 }
 
 interface StudyResultQuestionRecord {
@@ -52,7 +55,14 @@ export const toStudyResult = (record: StudyResultRecord): StudyResult => ({
       ...toPublicPracticeQuestion(question),
       correctOptionId: question.correctOptionId,
       explanationKo: question.explanationKo,
-      explanationJa: question.explanationJa
+      explanationJa: question.explanationJa,
+      ...(question.listeningScript === undefined
+        ? {}
+        : {
+            listeningScript: question.listeningScript.map((line) => ({
+              ...line
+            }))
+          })
     },
     selectedOptionId: answer.selectedOptionId,
     isCorrect: answer.isCorrect,

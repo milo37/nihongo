@@ -3,6 +3,7 @@ import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import { ApplicationError } from '../errors/applicationError.js'
 import { guestDayKey, nextGuestDayStart } from '../study/guestDay.js'
 import { toPublicPracticeQuestion } from './questionMapper.js'
+import { toPassageFurigana } from './passageFurigana.js'
 import {
   QuestionRepositoryUnavailableError,
   type PublishedQuestionDetailRecord
@@ -97,7 +98,14 @@ export const createPrismaDailyQuestionRepository = (
               level: true,
               subject: true,
               questionType: true,
-              readingPassage: { select: { text: true } },
+              readingPassage: {
+                select: {
+                  text: true,
+                  furigana: {
+                    select: { origin: true, textMd5: true, segments: true }
+                  }
+                }
+              },
               questionText: true,
               difficulty: true,
               correctOptionId: true,
@@ -128,6 +136,11 @@ export const createPrismaDailyQuestionRepository = (
         subject: version.subject,
         questionType: version.questionType,
         passage: version.readingPassage?.text ?? null,
+        // #1389: the reviewed readings, the same as in a study session.
+        passageFurigana: toPassageFurigana(
+          version.readingPassage?.text ?? null,
+          version.readingPassage?.furigana
+        ),
         questionText: version.questionText,
         difficulty: version.difficulty,
         options: version.options,

@@ -1,5 +1,7 @@
 import type { WrongNoteSummary } from '@nihongo/contracts/wrong-note/list-wrong-notes'
+import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
+import { toPassageFurigana } from '../question/passageFurigana.js'
 
 interface HistoricalQuestionTagRecord {
   readonly id: string
@@ -30,6 +32,7 @@ export interface HistoricalReviewedQuestionRecord extends HistoricalQuestionSumm
   readonly explanationKo: string
   readonly options: readonly HistoricalQuestionOptionRecord[]
   readonly passage: string | null
+  readonly passageFurigana: readonly FuriganaSegment[] | null
 }
 
 export interface WrongNoteReadRecord {
@@ -126,7 +129,12 @@ const detailVersionSelect = {
   level: true,
   subject: true,
   questionType: true,
-  readingPassage: { select: { text: true } },
+  readingPassage: {
+    select: {
+      text: true,
+      furigana: { select: { origin: true, textMd5: true, segments: true } }
+    }
+  },
   questionText: true,
   correctOptionId: true,
   explanationKo: true,
@@ -194,6 +202,10 @@ const toDetailRecord = (
     subject: version.subject,
     questionType: version.questionType,
     passage: version.readingPassage?.text ?? null,
+    passageFurigana: toPassageFurigana(
+      version.readingPassage?.text ?? null,
+      version.readingPassage?.furigana
+    ),
     questionText: version.questionText,
     correctOptionId: version.correctOptionId,
     explanationKo: version.explanationKo,

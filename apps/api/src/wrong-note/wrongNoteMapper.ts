@@ -120,6 +120,7 @@ const toReviewedQuestion = (question: HistoricalReviewedQuestionRecord) => {
       subject: question.subject,
       questionType: question.questionType,
       passage: question.passage,
+      passageFurigana: question.passageFurigana,
       questionText: question.questionText,
       difficulty: question.difficulty,
       options: question.options,
