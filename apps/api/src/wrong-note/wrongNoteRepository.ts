@@ -1,5 +1,6 @@
 import type { WrongNoteSummary } from '@nihongo/contracts/wrong-note/list-wrong-notes'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
+import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 interface HistoricalQuestionTagRecord {
   readonly id: string
@@ -191,8 +192,8 @@ const toDetailRecord = (
     id: row.questionId,
     questionVersionId: version.id,
     level: version.level,
-    subject: version.subject,
-    questionType: version.questionType,
+    subject: servedSubject(version.subject),
+    questionType: servedQuestionType(version.questionType),
     passage: version.readingPassage?.text ?? null,
     questionText: version.questionText,
     correctOptionId: version.correctOptionId,
