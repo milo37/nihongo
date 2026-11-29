@@ -108,11 +108,15 @@ data "aws_iam_policy_document" "audio_generator" {
   }
 
   # GetObject lets the job HEAD a key and skip it; no ListBucket, so a missing
-  # key answers 403 rather than 404.
+  # key answers 403 rather than 404. audio/listening/* is the members-only
+  # listening audio (#1368, #1384); CloudFront never reads that prefix.
   statement {
-    sid       = "WritePassageAudio"
-    actions   = ["s3:PutObject", "s3:GetObject"]
-    resources = ["${aws_s3_bucket.audio.arn}/audio/passages/*"]
+    sid     = "WritePassageAudio"
+    actions = ["s3:PutObject", "s3:GetObject"]
+    resources = [
+      "${aws_s3_bucket.audio.arn}/audio/passages/*",
+      "${aws_s3_bucket.audio.arn}/audio/listening/*",
+    ]
   }
 }
 
