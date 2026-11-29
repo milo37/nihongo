@@ -63,7 +63,7 @@ export const EXPLANATION_JA_SET_FILE_NAMES = [
   'n1.b8.v1.json'
 ] as const
 
-/** The fixed 1948 question set, in import order (JLP-816, JLP-828, #1081, #1043, #1239, #1364). */
+/** The fixed 2173 question set, in import order (JLP-816, JLP-828, #1081, #1043, #1239, #1364, R3). */
 export const QUESTION_SET_FILE_NAMES = [
   ...EXPLANATION_JA_SET_FILE_NAMES,
   'n4.b9.v1.json',
@@ -77,7 +77,12 @@ export const QUESTION_SET_FILE_NAMES = [
   'n2.b13.v1.json',
   'n3.b13.v1.json',
   'n4.b13.v1.json',
-  'n5.b13.v1.json'
+  'n5.b13.v1.json',
+  'n1.r3.v1.json',
+  'n2.r3.v1.json',
+  'n3.r3.v1.json',
+  'n4.r3.v1.json',
+  'n5.r3.v1.json'
 ] as const
 
 export interface QuestionSetFile {
