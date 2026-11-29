@@ -17,6 +17,8 @@ interface ReviewListRow {
   readonly subject: ReviewListItem['subject']
   readonly questionType: ReviewListItem['questionType']
   readonly questionText: string
+  /** #1368: listening only; the list line of a question without text. */
+  readonly listeningScript: unknown
   readonly wrongCount: number
   readonly lastWrongAt: Date
   readonly lastReviewedAt: Date | null
@@ -135,6 +137,7 @@ export const createPrismaWrongNoteReviewListRepository = (
                     version."subject"::text AS "subject",
                     version."questionType"::text AS "questionType",
                     version."questionText",
+                    version."listeningScript",
                     note."wrongCount",
                     note."lastWrongAt",
                     note."lastReviewedAt"
@@ -191,7 +194,10 @@ export const createWrongNoteReviewListService = (
         level: row.level,
         subject: row.subject,
         questionType: row.questionType,
-        questionPreview: createWrongNoteQuestionPreview(row.questionText),
+        questionPreview: createWrongNoteQuestionPreview(
+          row.questionText,
+          row.listeningScript
+        ),
         reviewState: query.state,
         wrongCount: row.wrongCount,
         lastWrongAt: row.lastWrongAt.toISOString(),
