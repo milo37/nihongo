@@ -23,7 +23,7 @@ const inputSchema = z.object({
   QUESTION_SET_PREVIOUS_DIR: z.string().min(1).optional(),
   EXPLANATION_JA_FILE: z.string().min(1),
   // Which files the run reads: the Japanese explanations (#976, default) or
-  // the kanji reading kana fix, whose questions may have no explanation.
+  // the 14 files of the kanji reading kana fix (#1403).
   EXPLANATION_JA_FILE_GROUP: z
     .enum(['explanation-ja', 'kanji-reading-kana'])
     .default('explanation-ja'),
@@ -89,8 +89,7 @@ export const runExplanationJaPublishCommand = async (
       execute,
       explanations,
       files,
-      previousFiles,
-      requireExplanationJa: !kanaFix
+      previousFiles
     })
     const failed = report.conflicts.length > 0 || report.failures.length > 0
     write(failed ? process.stderr : process.stdout, {

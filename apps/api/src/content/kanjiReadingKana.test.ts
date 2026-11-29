@@ -12,6 +12,12 @@ import {
 const importDirectory = fileURLToPath(
   new URL('../../../../content/question-imports', import.meta.url)
 )
+const explanationsJaFile = fileURLToPath(
+  new URL(
+    '../../../../content/translations/explanations-ja.v1.json',
+    import.meta.url
+  )
+)
 const fixFile = fileURLToPath(
   new URL(
     '../../../../content/translations/kanji-reading-kana.v1.json',
@@ -140,11 +146,22 @@ describe('kanji reading options keep the shown kana (okurigana fix)', () => {
         )?.text
       ).toBe(correctText)
     }
-    // The run's file carries exactly the set's explanations.
+    // The run's file carries the set's explanations; a Japanese explanation
+    // the set does not hold is the one explanations-ja.v1.json publishes.
+    const published = await readExplanationJaFile(explanationsJaFile)
+    const publishedJa = new Map(
+      published.items.map((item) => [item.clientItemId, item.explanationJa])
+    )
     for (const item of fix.items) {
       const content = byId.get(item.clientItemId)
-      expect(item.explanationJa).toBe(content?.explanationJa ?? null)
       expect(item.explanationKo).toBe(content?.explanationKo)
+      expect(item.explanationJa).toBe(
+        content?.explanationJa ?? publishedJa.get(item.clientItemId)
+      )
+      // Each Japanese explanation lives in exactly one of the two files.
+      expect(content?.explanationJa === null).toBe(
+        publishedJa.has(item.clientItemId)
+      )
     }
     expect(JSON.parse(await readFile(fixFile, 'utf8')).items).toHaveLength(33)
   })
