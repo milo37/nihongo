@@ -1915,7 +1915,6 @@
 }
 .study-result-passage {
   margin-top: 24px;
-  overflow-wrap: anywhere;
 }
 .study-result-answer-comparison {
   display: grid;
