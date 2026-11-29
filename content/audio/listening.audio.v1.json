@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "engine": "polly-neural",
+  "voices": { "M": "Takumi", "F": "Kazuha", "N": "Tomoko" },
+  "items": []
+}

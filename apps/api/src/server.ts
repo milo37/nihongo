@@ -1,3 +1,5 @@
+import { releaseListeningAudio } from './content/listeningAudio.js'
+import { s3ListeningAudioStore } from './content/listeningAudioStore.js'
 import 'dotenv/config'
 import type { Server } from 'node:http'
 import { fileURLToPath } from 'node:url'
@@ -327,6 +329,14 @@ const app = createApiApp({
     rateLimiter: applicationRateLimiter
   },
   webPushStore: createPrismaPushSubscriptionStore(database.client),
+  ...(environment.LISTENING_AUDIO_BUCKET
+    ? {
+        listeningAudio: {
+          lookup: releaseListeningAudio(),
+          store: s3ListeningAudioStore(environment.LISTENING_AUDIO_BUCKET)
+        }
+      }
+    : {}),
   study: {
     draftService: studyDraftService,
     guestAllowanceReader: createPrismaGuestAllowanceReader({
