@@ -21,6 +21,11 @@ import {
 import { contentFingerprint } from '../admin/adminQuestionWorkflowImport.js'
 import { parseTagList, planTagLoad, type TagRow } from './tagList.js'
 import {
+  createListeningAudioLookup,
+  listeningAudioKey
+} from './listeningAudio.js'
+import { loadListeningVersionIdsWithAudio } from '../study/listeningAudioCandidates.js'
+import {
   publishExplanationJa,
   readExplanationJaFile,
   type ExplanationJaFile
@@ -304,6 +309,72 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       failures: []
     })
     expect(await contentRowCounts()).toEqual(before)
+  }, 120_000)
+
+  it('finds the audio of the published listening questions by their stored content (#1368)', async () => {
+    const versions = await database.client.questionVersion.findMany({
+      where: { subject: 'LISTENING', level: 'N5', status: 'PUBLISHED' },
+      orderBy: { id: 'asc' },
+      select: {
+        id: true,
+        questionType: true,
+        listeningScript: true,
+        options: { orderBy: { ordinal: 'asc' }, select: { text: true } }
+      }
+    })
+    expect(versions).toHaveLength(20)
+    const voices = { M: 'Takumi', F: 'Kazuha', N: 'Tomoko' }
+    // Keys from the import file content (as the generator makes them), for
+    // every other question: the stored rows must give the same keys.
+    const file = JSON.parse(
+      await readFile(
+        fileURLToPath(
+          new URL(
+            '../../../../content/question-imports/n5.listening.v1.json',
+            import.meta.url
+          )
+        ),
+        'utf8'
+      )
+    ) as {
+      items: {
+        content: {
+          questionType: 'QUICK_RESPONSE'
+          script: { speaker: 'M' | 'F' | 'N'; text: string }[]
+          options: { text: string }[]
+        }
+      }[]
+    }
+    const planned = file.items
+      .filter((_, index) => index % 2 === 0)
+      .map(({ content }) => ({
+        key: listeningAudioKey({
+          questionType: content.questionType,
+          script: content.script,
+          optionTexts: content.options.map(({ text }) => text),
+          engine: 'polly-neural',
+          voices
+        })
+      }))
+    const lookup = createListeningAudioLookup({
+      schemaVersion: 1,
+      engine: 'polly-neural',
+      voices,
+      items: planned.map(({ key }) => ({ key, durationMs: 1000 }))
+    })
+    const kept = await loadListeningVersionIdsWithAudio(
+      database.client,
+      versions.map(({ id }) => id),
+      lookup
+    )
+    expect(kept.size).toBe(planned.length)
+    expect(
+      await loadListeningVersionIdsWithAudio(
+        database.client,
+        versions.map(({ id }) => id),
+        createListeningAudioLookup(null)
+      )
+    ).toEqual(new Set())
   }, 120_000)
 })
 
