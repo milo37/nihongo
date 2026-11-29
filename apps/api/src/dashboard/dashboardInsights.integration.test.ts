@@ -2,6 +2,10 @@ import { randomUUID } from 'node:crypto'
 import { getDashboardInsightsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-insights'
 import { getDashboardStatsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-stats'
 import { getWrongNoteResponseSchema } from '@nihongo/contracts/wrong-note/get-wrong-note'
+import {
+  listReviewListQuerySchema,
+  listReviewListResponseSchema
+} from '@nihongo/contracts/wrong-note/list-review-list'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import { issueOwnedSession } from '../auth/ownedSessionAuthority.js'
 import { parseApiEnvironment } from '../config/env.js'
@@ -24,6 +28,10 @@ import { createDashboardService } from './dashboardService.js'
 import { createDashboardInsightsService } from './dashboardInsightsService.js'
 import { createPrismaWrongNoteRepository } from '../wrong-note/wrongNoteRepository.js'
 import { createWrongNoteService } from '../wrong-note/wrongNoteService.js'
+import {
+  createPrismaWrongNoteReviewListRepository,
+  createWrongNoteReviewListService
+} from '../wrong-note/wrongNoteReviewList.js'
 import {
   createPrismaStudyGoalRepository,
   createStudyGoalService
@@ -64,6 +72,9 @@ const insightsService = createDashboardInsightsService(
 )
 const wrongNoteService = createWrongNoteService(
   createPrismaWrongNoteRepository(database.client)
+)
+const reviewListService = createWrongNoteReviewListService(
+  createPrismaWrongNoteReviewListRepository(database.client)
 )
 const statsService = createDashboardService(
   createPrismaDashboardRepository(database.client)
@@ -606,6 +617,23 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
       expect(detail.question.subject).toBe('LISTENING')
       // No question text: the list line is the first dialogue line.
       expect(detail.wrongNote.questionPreview).toBe('聴解のテストです。')
+      // The review list line of the same note, in whichever state it is.
+      const reviewItems = []
+      for (const state of ['TO_REVIEW', 'REVIEWED'] as const) {
+        const page = listReviewListResponseSchema.parse(
+          await reviewListService.listReviewList(
+            ownerUserId,
+            listReviewListQuerySchema.parse({ state, pageSize: 100 })
+          )
+        )
+        reviewItems.push(...page.items)
+      }
+      expect(
+        reviewItems.find(({ questionId }) => questionId === repeatedQuestionId)
+      ).toMatchObject({
+        subject: 'LISTENING',
+        questionPreview: '聴解のテストです。'
+      })
       expect(detail.question.listeningScript).toEqual([
         { speaker: 'N', text: '聴解のテストです。' }
       ])
