@@ -1,4 +1,9 @@
-import { listeningAudioKeySchema } from '@nihongo/contracts/question/listening'
+import {
+  listeningAudioBodyResponseSchema,
+  listeningAudioKeySchema,
+  listeningAudioParamsSchema,
+  listeningAudioRequestHeadersSchema
+} from '@nihongo/contracts/question/listening'
 import { Hono, type Context } from 'hono'
 import type { PrincipalService } from '../auth/principalService.js'
 import type { ApiEnvironment } from '../config/env.js'
@@ -65,7 +70,9 @@ export const createListeningAudioRoutes = ({
           retryable: false
         })
       }
-      const file = context.req.param('file') ?? ''
+      const { file } = listeningAudioParamsSchema.parse({
+        file: context.req.param('file') ?? ''
+      })
       const key = file.endsWith('.mp3') ? file.slice(0, -'.mp3'.length) : ''
       if (!listeningAudioKeySchema.safeParse(key).success || !lookup.has(key)) {
         throw new ApplicationError({
@@ -74,7 +81,9 @@ export const createListeningAudioRoutes = ({
           retryable: false
         })
       }
-      const range = context.req.header('range')
+      const { range } = listeningAudioRequestHeadersSchema.parse({
+        range: context.req.header('range')
+      })
       const object = await store(
         key,
         range !== undefined && RANGE_PATTERN.test(range) ? range : undefined
@@ -86,26 +95,33 @@ export const createListeningAudioRoutes = ({
           retryable: false
         })
       }
-      const headers = new Headers({
+      const headers: Record<string, string> = {
         'Content-Type': 'audio/mpeg',
         'Accept-Ranges': 'bytes',
         // Members only: never kept by a shared cache.
         'Cache-Control': 'private, max-age=3600',
         Vary: 'Cookie'
-      })
+      }
       if (object === 'RANGE_NOT_SATISFIABLE') {
-        return new Response(null, { status: 416, headers })
+        return context.body(
+          listeningAudioBodyResponseSchema.parse(null) as null,
+          416,
+          headers
+        )
       }
       if (object.contentLength !== undefined) {
-        headers.set('Content-Length', String(object.contentLength))
+        headers['Content-Length'] = String(object.contentLength)
       }
       if (object.contentRange !== undefined) {
-        headers.set('Content-Range', object.contentRange)
+        headers['Content-Range'] = object.contentRange
       }
-      return new Response(object.body, {
-        status: object.contentRange === undefined ? 200 : 206,
+      return context.body(
+        listeningAudioBodyResponseSchema.parse(
+          object.body
+        ) as ReadableStream<Uint8Array>,
+        object.contentRange === undefined ? 200 : 206,
         headers
-      })
+      )
     }
   )
 

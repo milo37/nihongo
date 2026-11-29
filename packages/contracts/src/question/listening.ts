@@ -53,3 +53,33 @@ export type ListeningAudioRef = z.output<typeof listeningAudioRefSchema>
 /** Question types whose options the audio reads aloud (number buttons). */
 export const readsOptionsAloud = (questionType: QuestionType): boolean =>
   questionType === 'QUICK_RESPONSE' || questionType === 'SUMMARY_COMPREHENSION'
+
+/**
+ * GET LISTENING_AUDIO_PATH_PREFIX + ':file'. The file is any string here; the
+ * route answers 404 unless it is a listed key + '.mp3'. Only one byte range
+ * is passed to the store; anything else plays from the start.
+ */
+export const listeningAudioParamsSchema = z
+  .object({ file: z.string() })
+  .strict()
+
+export const listeningAudioRequestHeadersSchema = z
+  .object({ range: z.string().optional() })
+  .strict()
+
+/** A web byte stream; contracts carry no DOM types, so it is structural. */
+export type ListeningAudioByteStream = {
+  readonly getReader: (...args: never[]) => unknown
+}
+
+/** The mp3 bytes (200 or 206), or no body (416). */
+export const listeningAudioBodyResponseSchema = z.union([
+  z.custom<ListeningAudioByteStream>(
+    (value) =>
+      typeof value === 'object' &&
+      value !== null &&
+      typeof (value as { getReader?: unknown }).getReader === 'function',
+    { message: 'audio body must be a byte stream' }
+  ),
+  z.null()
+])
