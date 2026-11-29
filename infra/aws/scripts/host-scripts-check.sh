@@ -12,6 +12,8 @@
 #   and gives the command the api.env URL through the environment only.
 # - explanation-ja-publish.sh (#976) does the same with the ten files plus the
 #   Japanese explanation file.
+# - kanji-reading-kana-publish.sh (#1403) runs the same command with the okurigana
+#   group: fourteen files at the release SHA and at bf7c0445, and the group file.
 # - daily-push.sh (#1046) passes the URLs and the VAPID keys through the
 #   environment only, the migration URL without its password, and confirms only
 #   with send=true.
@@ -275,3 +277,37 @@ ej confirm
 grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if ej other 2>/dev/null; then echo "explanation-ja-publish accepted an unknown mode" >&2; exit 1; fi
 echo "ok explanation-ja-publish: set and explanation files at the release SHA, previous set before #936, URL by environment, confirm only on confirm"
+
+# 8. kanji-reading-kana-publish.sh (#1403): the group file and the fourteen files at the
+# deployed SHA, the same fourteen at bf7c0445 as the previous set, the group input,
+# the app URL by environment (never argv), confirm only in confirm mode.
+mkdir -p "$work/kk/opt" "$work/kk/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/kk/run|g" \
+  -e "s|/opt/harumaru|$work/kk/opt|g" files/kanji-reading-kana-publish.sh > "$work/kk/run.sh"
+printf '%s\n' "$sha" > "$work/kk/opt/current-release"
+printf 'DATABASE_URL=%s\n' "$app_url" > "$work/kk/run/api.env"
+: > "$work/qs/urls"
+kk() { PATH="$work/qs/path:$PATH" EXPLANATION_JA_MODE="$1" bash "$work/kk/run.sh"; }
+kk_files='n3.v1.json n1.add.v1.json n1.add2.v1.json n3.add2.v1.json n5.kanji.v1.json n4.kanji.v1.json n3.kanji.v1.json n2.kanji.v1.json n1.kanji.v1.json n5.b11.v1.json n4.b11.v1.json n3.b11.v1.json n2.b11.v1.json n1.b11.v1.json'
+kk dry-run
+expected_urls="$(printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/translations/kanji-reading-kana.v1.json\n' "$sha"
+for f in $kk_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"
+  printf 'https://raw.githubusercontent.com/milo37/nihongo/bf7c0445a19879b2a7a861dbbf44607d5d0a72a0/content/question-imports/%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
+  || { echo "kana fix files not the group file and the fourteen files at the release SHA and bf7c0445" >&2; exit 1; }
+kk_dir="$work/kk/opt/content/kanji-reading-kana-$sha"
+[[ "$(ls "$kk_dir/set" | sort)" == "$(printf '%s\n' $kk_files | sort)" ]] \
+  && [[ "$(ls "$kk_dir/previous" | sort)" == "$(printf '%s\n' $kk_files | sort)" ]] \
+  || { echo "kana fix set or previous dir is not exactly the fourteen files" >&2; exit 1; }
+[[ "$(ls "$kk_dir")" == "$(printf 'kanji-reading-kana.v1.json\nprevious\nset')" ]] \
+  || { echo "kana fix dir has more than the set, the previous set and the group file" >&2; exit 1; }
+[[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
+grep -q -- "-v $kk_dir:/run/kanji-reading-kana:ro" "$work/qs/argv" || { echo "kana fix dir not mounted read-only" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE_GROUP=kanji-reading-kana' "$work/qs/argv" || { echo "kana fix group not passed" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE=/run/kanji-reading-kana/kanji-reading-kana.v1.json' "$work/qs/argv" || { echo "kana fix file not passed" >&2; exit 1; }
+grep -q 'api/dist/content/explanationJaPublishCommand.js' "$work/qs/argv" || { echo "not the explanation command" >&2; exit 1; }
+! grep -qE 'p\$\(id\)w|EXPLANATION_JA_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
+kk confirm
+grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
+if kk other 2>/dev/null; then echo "kanji-reading-kana-publish accepted an unknown mode" >&2; exit 1; fi
+echo "ok kanji-reading-kana-publish: group file and fourteen files at the release SHA, previous set at bf7c0445, group input, URL by environment, confirm only on confirm"
