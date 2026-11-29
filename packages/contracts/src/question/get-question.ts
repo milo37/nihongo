@@ -107,6 +107,8 @@ export const publicPracticeQuestionSchema = z
     // #1368: a quick response question has no question text ('').
     questionText: z.string().trim(),
     // #1368: three options for a quick response question, four otherwise.
+    // In a study session, an option the audio reads aloud (quick response,
+    // summary) has its label as text until the result.
     options: z.array(publicQuestionOptionSchema).min(3).max(4),
     difficulty: questionDifficultySchema,
     tags: z.array(publicQuestionTagSchema).min(1)
