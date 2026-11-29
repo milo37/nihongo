@@ -16,7 +16,7 @@ const readImportFile = (name: string): unknown =>
   JSON.parse(readFileSync(join(questionImportDirectory, name), 'utf8'))
 
 describe('question import files (#633)', () => {
-  it('are the forty level files (JLP-816, #1081, #1043, #1239, #1364)', () => {
+  it('are the forty-five level files (JLP-816, #1081, #1043, #1239, #1364, #1368)', () => {
     expect(readdirSync(questionImportDirectory).sort()).toEqual(
       [...importFileNames].sort()
     )
@@ -39,14 +39,14 @@ describe('question import files (#633)', () => {
         count += 1
       }
     }
-    expect(count).toBe(1948)
+    expect(count).toBe(2126)
   })
 
   it('use one or two active tags.v2.json keys of the item subject (#646)', () => {
     const { tags } = parseTagList(
       readFileSync(join(questionImportDirectory, '../taxonomy/tags.v2.json'))
     )
-    expect(tags).toHaveLength(18)
+    expect(tags).toHaveLength(23)
     const subjectByKey = new Map(
       tags
         .filter(({ status }) => status === 'ACTIVE')

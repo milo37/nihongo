@@ -133,9 +133,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     expect(report.imported).toBe(0)
     expect(await contentRowCounts()).toEqual(before)
 
-    // The 18 tags of tags.v2.json are the set's prerequisite.
+    // The 23 tags of tags.v2.json are the set's prerequisite.
     const list = parseTagList(await readFile(tagListFile))
-    expect(list.tags).toHaveLength(18)
+    expect(list.tags).toHaveLength(23)
     // Like the tag list load: claim the seed's unkeyed tags of the same name.
     const plan = planTagLoad(
       list,
@@ -168,7 +168,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       await database.client.tag.count({
         where: { key: { not: null }, labelJa: { not: null } }
       })
-    ).toBe(18)
+    ).toBe(23)
   })
 
   it('plans without writing on a dry run', async () => {
@@ -176,9 +176,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(false)
     expect(report).toMatchObject({
       execute: false,
-      items: 1948,
+      items: 2126,
       pending: {
-        IMPORT: 1948,
+        IMPORT: 2126,
         REVIEW_REQUEST: 0,
         APPROVAL: 0,
         PUBLICATION: 0
@@ -190,7 +190,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       issues: [],
       failures: []
     })
-    expect(report.files).toHaveLength(40)
+    expect(report.files).toHaveLength(45)
     expect(await contentRowCounts()).toEqual(before)
   })
 
@@ -248,7 +248,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       }))
     })
     expect((await run(false)).pending).toEqual({
-      IMPORT: 1898,
+      IMPORT: 2076,
       REVIEW_REQUEST: 30,
       APPROVAL: 10,
       PUBLICATION: 10
@@ -258,10 +258,10 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(true, runId)
     expect(report).toMatchObject({
       execute: true,
-      imported: 1898,
-      reviewRequested: 1928,
-      approved: 1938,
-      published: 1948,
+      imported: 2076,
+      reviewRequested: 2106,
+      approved: 2116,
+      published: 2126,
       skippedPublished: 0,
       failures: []
     })
@@ -278,9 +278,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         ])
       )
     ).toMatchObject({
-      'IMPORT_APPLY:true': 39,
-      'APPROVAL:true': 1938,
-      'PUBLICATION:true': 1948
+      'IMPORT_APPLY:true': 44,
+      'APPROVAL:true': 2116,
+      'PUBLICATION:true': 2126
     })
     const published = await database.client.questionVersion.count({
       where: {
@@ -288,7 +288,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         createdByUserId: adminId
       }
     })
-    expect(published).toBe(1948)
+    expect(published).toBe(2126)
   }, 300_000)
 
   it('skips the published set on a rerun', async () => {
@@ -299,7 +299,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       reviewRequested: 0,
       approved: 0,
       published: 0,
-      skippedPublished: 1948,
+      skippedPublished: 2126,
       conflicts: [],
       failures: []
     })
