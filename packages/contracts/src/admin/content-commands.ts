@@ -109,6 +109,10 @@ const adminQuestionUpdateContentStructureInputSchema = z
     explanationKo: adminQuestionContentStructureInputSchema.shape.explanationKo,
     explanationJa: adminQuestionContentStructureInputSchema.shape.explanationJa,
     tagNames: adminQuestionContentStructureInputSchema.shape.tagNames,
+    // #1368: the create schema adds script: null to a non-listening question,
+    // so an edit built from it may carry that null. A listening script is not
+    // edited here (no value but null is accepted).
+    script: z.null().optional(),
     options: z
       .array(
         z
