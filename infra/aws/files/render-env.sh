@@ -9,7 +9,7 @@ umask 077
 
 aws ssm get-parameters-by-path --region "$AWS_REGION" --path "$PARAM_PATH" \
   --recursive --with-decryption --output json \
-  | python3 -c '
+  | AWS_REGION="$AWS_REGION" python3 -c '
 import json, sys
 params = {p["Name"].rsplit("/", 1)[1]: p["Value"] for p in json.load(sys.stdin)["Parameters"]}
 for key, value in params.items():
@@ -34,7 +34,8 @@ groups = {
     # Wrapper login passwords for provision-db.sh only.
     "provision.env": ["PROD_MIGRATION_LOGIN_PASSWORD", "PROD_APP_LOGIN_PASSWORD", "PROD_GUEST_CLEANUP_LOGIN_PASSWORD"],
     # WEB_PUSH_PUBLIC_KEY is optional (#1046): without it push stays off.
-    "api.env": ["DATABASE_URL", "BETTER_AUTH_SECRET", "GUEST_COOKIE_SECRET", "GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "WEB_PUSH_PUBLIC_KEY"],
+    # LISTENING_AUDIO_BUCKET is optional (#1368): without it listening audio stays off.
+    "api.env": ["DATABASE_URL", "BETTER_AUTH_SECRET", "GUEST_COOKIE_SECRET", "GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "WEB_PUSH_PUBLIC_KEY", "LISTENING_AUDIO_BUCKET"],
     "proxy.env": ["ORIGIN_VERIFY_SECRET"],
     # Account erasure only (#57); never part of the API runtime environment.
     "erase.env": ["PRODUCTION_DATABASE_URL"],
@@ -47,6 +48,10 @@ def without_password(value):
         return value
     userinfo, _, host = url.netloc.rpartition("@")
     return urlunsplit(url._replace(netloc=userinfo.partition(":")[0] + "@" + host))
+# #1368: the S3 client in the API needs a region; the host one is the bucket one.
+if "LISTENING_AUDIO_BUCKET" in params:
+    params["AWS_REGION"] = os.environ["AWS_REGION"]
+    groups["api.env"].append("AWS_REGION")
 identity_only = {("migrate.env", "DATABASE_URL"), ("migrate.env", "PRODUCTION_DATABASE_URL")}
 for file, keys in groups.items():
     with open(f"/run/harumaru/{file}", "w") as out:
