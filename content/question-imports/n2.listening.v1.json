@@ -1,0 +1,2620 @@
+{
+  "items": [
+    {
+      "clientItemId": "n2-listening-r1-quick-response-01",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "あれ、このコピー機、また紙が詰まってるみたいだよ。"
+          }
+        ],
+        "explanationKo": "핵심: 「また紙が詰まってるみたいだよ」\n복사기에 종이가 걸렸다는 말이라 총무에 연락하겠다는 대답이 맞습니다. 「詰まる」는 종이를 채워 넣는다는 뜻이 아니고, 고쳐진 것이 아닙니다.",
+        "explanationJa": "ポイント：「また紙が詰まってるみたいだよ」\nコピー機が故障しているので、連絡すると答えます。紙を入れたという意味ではなく、直ったわけでもありません。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、紙を詰めておきました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じゃあ、総務に連絡しておきますね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "よかった、直ったんですね。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-02",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "今日の会議、私の代わりに出てもらえないかな。"
+          }
+        ],
+        "explanationKo": "핵심: 「私の代わりに出てもらえないかな」\n대신 회의에 나가 달라는 부탁이라 받아들이고 시간을 묻는 대답입니다. 안 나가도 되느냐는 반대이고, 「出てもらって助かりました」는 부탁한 쪽이 나중에 할 말입니다.",
+        "explanationJa": "ポイント：「私の代わりに出てもらえないかな」\n代わりに会議に出てほしいと頼まれたので、引き受けて時間を聞きます。ほかは頼んだ側の言葉や逆の意味です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、私が出なくてもいいんですね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いいですよ。何時からですか。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "代わりに出てもらって、助かりました。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-03",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "この仕事、明日までなんて、いくらなんでも無理があるよ。"
+          }
+        ],
+        "explanationKo": "핵심: 「いくらなんでも無理があるよ」\n아무리 그래도 내일까지는 무리라는 불평이라, 부장과 상의하자는 대답이 맞습니다. 여유가 있다는 것은 반대이고, 「いくら」는 얼마든지 돕는다는 뜻이 아닙니다.",
+        "explanationJa": "ポイント：「いくらなんでも無理があるよ」\n明日までは無理だと言っているので、部長に相談しようと答えます。余裕があるは逆です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、明日までなら余裕がありますね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "そうですよね。部長に相談してみましょうか。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いくらでもお手伝いしてもらえるんですね。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-04",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "EASY",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "じゃあ、今日はこれで。お先に失礼します。"
+          }
+        ],
+        "explanationKo": "핵심: 「お先に失礼します」\n먼저 퇴근할 때의 인사라 「お疲れさまでした」로 답합니다. 실례라는 뜻이 아니고, 「いただきます」는 먹을 때의 말입니다.",
+        "explanationJa": "ポイント：「お先に失礼します」\n先に帰るときのあいさつなので、「お疲れさまでした」と答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "いえ、失礼じゃありませんよ。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "どうぞ、お先にいただきます。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "お疲れさまでした。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-05",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "せっかく作ってくれたのに悪いんだけど、もうお腹いっぱいで。"
+          }
+        ],
+        "explanationKo": "핵심: 「もうお腹いっぱいで」\n만들어 준 음식을 더 못 먹겠다는 미안한 말이라, 괜찮다며 내일 먹겠다는 대답이 맞습니다. 더 만드는 것은 반대이고, 다 먹은 것이 아닙니다.",
+        "explanationJa": "ポイント：「もうお腹いっぱいで」\nもう食べられないと謝っているので、明日食べるからいいと答えます。もっと作るのは逆です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "いいよ、残ったら明日食べるから。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "よかった、たくさん作ったかいがあったよ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "じゃあ、もう少し作ろうか。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-06",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "山下さん、昨日の飲み会、来なかったね。"
+          }
+        ],
+        "explanationKo": "핵심: 「来なかったね」\n어제 회식에 안 왔다는 말에 이유를 말하는 대답입니다. 즐거웠다는 말은 갔을 때의 말이고, 다음엔 오라는 것은 말한 사람이 할 말입니다.",
+        "explanationJa": "ポイント：「来なかったね」\n来なかった理由を答えます。楽しかったは行った人の言葉で、次は来てという答えは話す人が逆です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うん、すごく楽しかったね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じゃあ、次は来てくれるよね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "うん、急に熱が出ちゃって。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-07",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "この書類、来週でいいって言われたけど、早いに越したことはないよね。"
+          }
+        ],
+        "explanationKo": "핵심: 「早いに越したことはないよね」\n빠를수록 좋다는 말이라 오늘 끝내자는 대답이 맞습니다. 다음 주까지 기다리는 것은 반대이고, 너무 빠르면 곤란하다는 말은 없었습니다.",
+        "explanationJa": "ポイント：「早いに越したことはないよね」\n早いほうがいいという意味なので、今日終わらせようと答えます。待つのは逆です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "そうですね。今日中に終わらせちゃいましょう。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じゃあ、来週まで待ちましょう。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "早すぎると困るって言われたんですね。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-08",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "このプリンター、使い方がややこしくて、私にはお手上げだわ。"
+          }
+        ],
+        "explanationKo": "핵심: 「私にはお手上げだわ」\n「お手上げ」는 어떻게 할 수 없다는 뜻이라 대신 해 보겠다는 대답이 맞습니다. 쉽게 썼다는 것은 반대이고, 실제로 손을 드는 이야기가 아닙니다.",
+        "explanationJa": "ポイント：「私にはお手上げだわ」\n「お手上げ」はどうしようもないという意味なので、代わりにやると答えます。本当に手を上げる話ではありません。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "よかった、簡単に使えたんだね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じゃあ、僕がやってみようか。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "手を上げて、質問してみたら？"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-09",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "君が手伝ってくれなかったら、今ごろどうなっていたことか。"
+          }
+        ],
+        "explanationKo": "핵심: 「君が手伝ってくれなかったら、今ごろどうなっていたことか」\n도와줘서 살았다는 감사의 말이라 도움이 되어 다행이라는 대답이 맞습니다. 실제로 도왔으니 사과는 맞지 않고, 결과를 묻는 말이 아닙니다.",
+        "explanationJa": "ポイント：「君が手伝ってくれなかったら、今ごろどうなっていたことか」\n手伝ってくれたお礼なので、役に立ててよかったと答えます。結果を聞いているのではありません。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "手伝えなくて、すみませんでした。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "どうなったか、あとで教えてください。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いえいえ、お役に立ててよかったです。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-10",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "この店、予約しないと入れないんだって。"
+          }
+        ],
+        "explanationKo": "핵심: 「予約しないと入れないんだって」\n예약이 필요하다는 말이라 지금 전화해 보자는 대답이 맞습니다. 예약 없이 들어간다는 것은 반대입니다.",
+        "explanationJa": "ポイント：「予約しないと入れないんだって」\n予約が必要なので、電話しようと答えます。予約なしで入れるは逆です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "予約しなくても入れるなら、気が楽だね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じゃあ、今から電話してみようか。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "もう入れたから、大丈夫だよ。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-11",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "あの映画、見るには見たんだけどね……。"
+          }
+        ],
+        "explanationKo": "핵심: 「見るには見たんだけどね……」\n「보기는 봤는데」라는 말 뒤에 불만이 숨어 있어, 별로였느냐고 묻는 대답이 맞습니다. 이미 봤으니 아직 안 봤다는 것도, 같이 보러 가자는 것도 맞지 않습니다.",
+        "explanationJa": "ポイント：「見るには見たんだけどね……」\n「見たことは見たが」と不満がありそうなので、おもしろくなかったのか聞きます。もう見ています。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "まだ見ていないんだ。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じゃあ、今度一緒に見に行こうよ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あんまりおもしろくなかったの？"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-12",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "明日の朝、八時に駅の改札で待ち合わせね。"
+          }
+        ],
+        "explanationKo": "핵심: 「八時に駅の改札で待ち合わせね」\n8시에 개찰구에서 만나자는 약속이라 늦지 않게 가겠다는 대답이 맞습니다. 8시에 역을 나선다는 것은 약속과 다릅니다.",
+        "explanationJa": "ポイント：「八時に駅の改札で待ち合わせね」\n待ち合わせの約束なので、遅れないで行くと答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うん、八時に駅を出るね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "わかった。遅れないように行くね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "改札がどこにあるか、待ってるね。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-13",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "部長、来月の出張の件ですが、私でよろしければ、ぜひ行かせていただきたいのですが。"
+          }
+        ],
+        "explanationKo": "핵심: 「ぜひ行かせていただきたいのですが」\n출장을 가겠다고 자원하는 말이라, 부탁하겠다는 대답이 맞습니다. 「行かせていただく」는 부장이 할 말이 아니고, 가고 싶지 않다는 말은 반대입니다.",
+        "explanationJa": "ポイント：「ぜひ行かせていただきたいのですが」\n自分から行きたいと言っているので、お願いしようと答えます。行きたくないは逆です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "そうか、じゃあ君にお願いしようかな。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いや、私が行かせていただくよ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "そうか、行きたくないなら仕方ないね。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-14",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "このケーキ、甘さ控えめでおいしいね。"
+          }
+        ],
+        "explanationKo": "핵심: 「甘さ控えめでおいしいね」\n단맛이 적당히 덜해 맛있다는 말이라 단것을 싫어하는 사람도 먹을 수 있겠다는 대답입니다. 너무 달다는 것은 반대이고, 설탕을 더 넣을 이유도 없습니다.",
+        "explanationJa": "ポイント：「甘さ控えめでおいしいね」\n甘さが少なくておいしいので、甘いものが苦手な人も食べられると答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うん、すごく甘くて食べきれないね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じゃあ、もっと砂糖を入れようか。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "うん、甘いものが苦手な人でも食べられそう。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-15",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "もう少し早く言ってくれればよかったのに。"
+          }
+        ],
+        "explanationKo": "핵심: 「もう少し早く言ってくれればよかったのに」\n더 일찍 말해 주지 그랬느냐는 아쉬움이라 사과하는 대답이 맞습니다. 일찍 말해서 다행이라는 것은 반대이고, 더 늦게 말하겠다는 것은 엉뚱합니다.",
+        "explanationJa": "ポイント：「もう少し早く言ってくれればよかったのに」\n言うのが遅かったと責めているので、謝ります。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "すみません、なかなか言い出せなくて。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "はい、早く言ってよかったです。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "じゃあ、もっと遅く言いますね。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-16",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "このパソコン、もう五年も使ってるから、そろそろ買い替えどきかな。"
+          }
+        ],
+        "explanationKo": "핵심: 「そろそろ買い替えどきかな」\n5년 썼으니 바꿀 때가 됐다는 말에 동의하는 대답입니다. 산 지 얼마 안 됐다는 것도, 5년 더 쓴다는 것도 맞지 않습니다.",
+        "explanationJa": "ポイント：「そろそろ買い替えどきかな」\n五年使ったので買い替えようと言っているので、同意します。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "えっ、まだ買ったばかりなのに？"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うん、最近ずいぶん動きが遅いもんね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "じゃあ、あと五年は使えるね。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-17",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "田中さんの話、聞けば聞くほど、わからなくなるんだよな。"
+          }
+        ],
+        "explanationKo": "핵심: 「聞けば聞くほど、わからなくなる」\n들을수록 모르겠다는 말이라 설명이 장황하다고 동의하는 대답이 맞습니다. 바로 알 수 있다는 것은 반대입니다.",
+        "explanationJa": "ポイント：「聞けば聞くほど、わからなくなる」\n説明がわかりにくいと言っているので、まわりくどいと同意します。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うん、聞けばすぐわかるよね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じゃあ、もっと聞かないほうがいいね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "確かに、説明がちょっとまわりくどいよね。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-18",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "EASY",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "佐藤さん、お子さんが生まれたそうですね。おめでとうございます。"
+          }
+        ],
+        "explanationKo": "핵심: 「おめでとうございます」\n출산 축하에 감사로 답하는 대답이 맞습니다. 「お大事に」는 아픈 사람에게 하는 말이고, 이미 태어났다고 했습니다.",
+        "explanationJa": "ポイント：「おめでとうございます」\nお祝いを言われたので、お礼を言います。「お大事に」は病気の人に言う言葉です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ありがとうございます。おかげさまで。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いえ、まだ生まれていないんです。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "どういたしまして。お大事に。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-19",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "ごめん、ちょっと手が離せなくて。電話、代わりに出てくれる？"
+          }
+        ],
+        "explanationKo": "핵심: 「電話、代わりに出てくれる？」\n손을 뗄 수 없으니 대신 전화를 받아 달라는 부탁이라 바로 받겠다는 대답입니다. 다른 대답은 부탁에 대한 답이 되지 않습니다.",
+        "explanationJa": "ポイント：「電話、代わりに出てくれる？」\n代わりに電話に出てほしいと頼まれたので、すぐ出ると答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、すぐ出ます。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "手を離したら、電話してね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "はい、電話を代わってもらいました。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-quick-response-20",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "このレストラン、高いわりには、たいしたことなかったね。"
+          }
+        ],
+        "explanationKo": "핵심: 「高いわりには、たいしたことなかったね」\n비싼 것에 비해 별로였다는 말이라 값만큼 맛이 없었다고 동의합니다. 싸고 맛있었다는 것은 반대이고, 또 오자는 것도 맞지 않습니다.",
+        "explanationJa": "ポイント：「高いわりには、たいしたことなかったね」\n高いのに味はそれほどでもなかったと言っているので、同意します。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うん、値段ほどの味じゃなかったね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うん、安いのにおいしかったね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "じゃあ、また来ようか。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-01",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "女の学生はどうしてアルバイトを変えましたか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "大学で男の学生と女の学生が話しています。女の学生はどうしてアルバイトを変えましたか。"
+          },
+          {
+            "speaker": "M",
+            "text": "あれ、駅前のカフェのバイト、辞めたんだって？"
+          },
+          {
+            "speaker": "F",
+            "text": "うん。先月から大学の近くの本屋で働いてるの。"
+          },
+          {
+            "speaker": "M",
+            "text": "カフェ、遠かったから？"
+          },
+          {
+            "speaker": "F",
+            "text": "ううん、家からは近かったのよ。店長もいい人だったし、時給も今より高かったくらい。"
+          },
+          {
+            "speaker": "M",
+            "text": "じゃあ、どうして？"
+          },
+          {
+            "speaker": "F",
+            "text": "四月から、ゼミが毎週火曜と木曜の夕方に入っちゃって。カフェはその時間がいちばん忙しいから、どうしても休めなかったの。本屋なら、授業のない午前中に入れてもらえるから。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の学生はどうしてアルバイトを変えましたか。"
+          }
+        ],
+        "explanationKo": "핵심: 「ゼミが毎週火曜と木曜の夕方に入っちゃって」\n세미나 시간이 카페가 가장 바쁜 시간과 겹쳐서 바꿨습니다. 집에서 가까웠고, 점장도 좋았고, 시급은 오히려 높았습니다.",
+        "explanationJa": "ポイント：「ゼミが毎週火曜と木曜の夕方に入っちゃって」\nゼミの時間とカフェの忙しい時間が重なったからです。家から近く、店長もよく、時給は今より高かったです。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "授業の時間と合わなくなったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "店が家から遠かったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "店長と合わなかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "時給が安かったから"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-02",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "男の人は新しい携帯電話の何が一番気に入っていますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "男の人と女の人が、男の人の新しい携帯電話について話しています。男の人は新しい携帯電話の何が一番気に入っていますか。"
+          },
+          {
+            "speaker": "F",
+            "text": "新しいの買ったんだ。カメラ、すごくいいんでしょう？"
+          },
+          {
+            "speaker": "M",
+            "text": "らしいね。でも、僕はあんまり写真撮らないから、正直よくわからないんだ。"
+          },
+          {
+            "speaker": "F",
+            "text": "画面も大きくなったよね。"
+          },
+          {
+            "speaker": "M",
+            "text": "うん。でも、大きすぎてポケットに入れにくいのが困ってるくらい。"
+          },
+          {
+            "speaker": "F",
+            "text": "じゃあ、何がよかったの？"
+          },
+          {
+            "speaker": "M",
+            "text": "電池だよ。前のは夕方にはもう切れそうになってたけど、これは朝充電したら、次の日の昼まで平気なんだ。出張が多いから、これが一番ありがたい。値段は前より高かったけど、それだけの価値はあるね。"
+          },
+          {
+            "speaker": "N",
+            "text": "男の人は新しい携帯電話の何が一番気に入っていますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「出張が多いから、これが一番ありがたい」\n배터리가 다음 날 낮까지 가는 점이 가장 좋다고 합니다. 사진은 잘 안 찍고, 화면은 너무 커서 불편하며, 값은 전보다 비쌌습니다.",
+        "explanationJa": "ポイント：「出張が多いから、これが一番ありがたい」\n電池が長く持つことです。写真はあまり撮らず、画面は大きすぎて困っていて、値段は前より高かったです。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "電池が長く持つこと"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "カメラの性能がいいこと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "画面が大きいこと"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "値段が安いこと"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-03",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "女の留学生はどうしてホームステイ先を変えたいのですか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "日本語学校で、女の留学生と男の先生が話しています。女の留学生はどうしてホームステイ先を変えたいのですか。"
+          },
+          {
+            "speaker": "F",
+            "text": "先生、ホームステイの家のことで、ご相談があるんですが。"
+          },
+          {
+            "speaker": "M",
+            "text": "うん、どうしたの？家の人と何かあった？"
+          },
+          {
+            "speaker": "F",
+            "text": "いいえ、皆さん、とても親切です。学校まで少し遠いんですけど、それは慣れました。"
+          },
+          {
+            "speaker": "M",
+            "text": "食事が合わないとか？"
+          },
+          {
+            "speaker": "F",
+            "text": "いえ、料理もおいしいです。ただ、お父さんもお母さんも、私の国の言葉を勉強していて、家ではいつも私の国の言葉で話しかけてくれるんです。うれしいんですけど、これでは日本語を使う時間がほとんどなくて。"
+          },
+          {
+            "speaker": "M",
+            "text": "なるほど。それは確かに、もったいないね。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の留学生はどうしてホームステイ先を変えたいのですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「これでは日本語を使う時間がほとんどなくて」\n집에서 늘 모국어로 말을 걸어 줘서 일본어를 쓸 기회가 없기 때문입니다. 가족은 친절하고, 먼 것은 익숙해졌고, 음식도 맛있습니다.",
+        "explanationJa": "ポイント：「これでは日本語を使う時間がほとんどなくて」\n家でいつも自分の国の言葉で話すので、日本語を使えないからです。家族は親切で、遠いのは慣れ、料理もおいしいです。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "家の人が親切ではないから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "学校まで遠いから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "食事が口に合わないから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "家で日本語を話す機会がないから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-04",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "解説者は、この選手の何が一番すごかったと言っていますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "テレビで、男のアナウンサーと女の解説者が、引退した選手について話しています。解説者は、この選手の何が一番すごかったと言っていますか。"
+          },
+          {
+            "speaker": "M",
+            "text": "今シーズンで引退を発表した木村選手ですが、どんな選手でしたか。"
+          },
+          {
+            "speaker": "F",
+            "text": "記録の面で言えば、優勝回数は意外と多くないんです。身長も、選手としては低いほうでした。"
+          },
+          {
+            "speaker": "M",
+            "text": "それでも、長く第一線にいましたね。"
+          },
+          {
+            "speaker": "F",
+            "text": "ええ。私が一番すごいと思うのは、三十歳で大きな怪我をしたあとです。普通なら引退してもおかしくない怪我でした。それを二年かけて治して、前よりも速く走れるようになって戻ってきた。あそこまで自分を立て直せる選手は、ほかに知りません。"
+          },
+          {
+            "speaker": "N",
+            "text": "解説者は、この選手の何が一番すごかったと言っていますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「あそこまで自分を立て直せる選手は、ほかに知りません」\n30세에 큰 부상을 입고 2년 만에 더 빨라져 돌아온 점이 가장 대단하다고 합니다. 우승 횟수는 의외로 적고, 키는 작은 편이었습니다.",
+        "explanationJa": "ポイント：「あそこまで自分を立て直せる選手は、ほかに知りません」\n大きな怪我から立ち直ったことです。優勝回数は多くなく、身長は低いほうでした。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "優勝回数が多かったこと"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "背が高かったこと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "若いころから速かったこと"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "大怪我から立ち直って戻ってきたこと"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-05",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "女の人はどうして週末のキャンプに行けないのですか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "会社で男の人と女の人が話しています。女の人はどうして週末のキャンプに行けないのですか。"
+          },
+          {
+            "speaker": "M",
+            "text": "今度の週末のキャンプ、行けないんだって？前回、雨でひどい目にあったから？"
+          },
+          {
+            "speaker": "F",
+            "text": "まさか。あれはあれで楽しかったわよ。"
+          },
+          {
+            "speaker": "M",
+            "text": "じゃあ、虫が苦手とか？"
+          },
+          {
+            "speaker": "F",
+            "text": "それも平気。実は、土曜の朝に会社の健康診断が入っちゃったの。平日は予約がいっぱいで、その日しか空いてなくて。"
+          },
+          {
+            "speaker": "M",
+            "text": "ああ、そういうことか。日曜からでも来れば？"
+          },
+          {
+            "speaker": "F",
+            "text": "検査のあと、たぶん疲れてると思うから、今回はやめておく。次は絶対行くね。"
+          },
+          {
+            "speaker": "M",
+            "text": "わかった。じゃあ、写真たくさん撮ってくるよ。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の人はどうして週末のキャンプに行けないのですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「土曜の朝に会社の健康診断が入っちゃったの」\n토요일 아침 건강검진 때문에 못 갑니다. 지난번 비는 그것대로 즐거웠고, 벌레도 괜찮다고 했습니다.",
+        "explanationJa": "ポイント：「土曜の朝に会社の健康診断が入っちゃったの」\n健康診断があるからです。前回の雨は楽しかったし、虫も平気です。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "前回雨で嫌な思いをしたから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "健康診断の予約があるから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "虫が苦手だから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "仕事が忙しいから"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-06",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "先生は新聞のどこを読むように勧めていますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "大学で、男の先生が女の学生と話しています。先生は新聞のどこを読むように勧めていますか。"
+          },
+          {
+            "speaker": "F",
+            "text": "先生、日本語の勉強のために新聞を読み始めたんですが、難しくて。"
+          },
+          {
+            "speaker": "M",
+            "text": "最初は大変だよね。一面の記事から読んでる？"
+          },
+          {
+            "speaker": "F",
+            "text": "はい。でも、政治や経済の言葉がわからなくて、一つの記事に一時間もかかるんです。"
+          },
+          {
+            "speaker": "M",
+            "text": "それじゃあ続かないよね。社説も、慣れないうちは硬すぎるし。僕のおすすめは、読者が書いた投書の欄。"
+          },
+          {
+            "speaker": "F",
+            "text": "投書、ですか。"
+          },
+          {
+            "speaker": "M",
+            "text": "普通の人が、身近な出来事について書いてるから、言葉がやさしいし、短い。それに、日本人が今何を考えてるか、よくわかるんだよ。テレビ欄は簡単だけど、勉強にはあまりならないね。"
+          },
+          {
+            "speaker": "N",
+            "text": "先生は新聞のどこを読むように勧めていますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「僕のおすすめは、読者が書いた投書の欄」\n독자 투고란을 권합니다. 1면 기사는 너무 오래 걸리고, 사설은 딱딱하며, TV 편성표는 공부가 별로 안 된다고 했습니다.",
+        "explanationJa": "ポイント：「僕のおすすめは、読者が書いた投書の欄」\n投書の欄を勧めています。一面は時間がかかり、社説は硬く、テレビ欄は勉強にならないと言っています。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "一面の記事"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "読者の投書の欄"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "社説"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "テレビ番組の欄"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-07",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "女の人はどうして自転車で会社に行くのをやめましたか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "女の人と男の人が話しています。女の人はどうして自転車で会社に行くのをやめましたか。"
+          },
+          {
+            "speaker": "M",
+            "text": "最近、自転車で来てないね。前はいい運動になるって言ってたのに。"
+          },
+          {
+            "speaker": "F",
+            "text": "うん、運動にはなるし、電車より早く着くこともあったんだけどね。"
+          },
+          {
+            "speaker": "M",
+            "text": "じゃあ、道が危ないとか？"
+          },
+          {
+            "speaker": "F",
+            "text": "道は自転車専用のところが多くて、走りやすいのよ。ただ、夏になって、着くと汗びっしょりで。会社にシャワーも着替える場所もないでしょう。そのまま一日仕事するのは、さすがにつらくて。"
+          },
+          {
+            "speaker": "M",
+            "text": "ああ、それは無理ないね。"
+          },
+          {
+            "speaker": "F",
+            "text": "涼しくなったら、また乗るつもり。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の人はどうして自転車で会社に行くのをやめましたか。"
+          }
+        ],
+        "explanationKo": "핵심: 「会社にシャワーも着替える場所もないでしょう」\n여름에 땀범벅이 되는데 회사에 샤워실도 갈아입을 곳도 없어서 그만뒀습니다. 운동이 되고, 전철보다 빠를 때도 있었고, 길도 달리기 쉽다고 했습니다.",
+        "explanationJa": "ポイント：「会社にシャワーも着替える場所もないでしょう」\n汗をかいても会社でどうにもできないからです。運動になり、電車より早いこともあり、道も走りやすいです。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "会社で汗をどうすることもできないから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "電車のほうが早いから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "道が危ないから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "運動にならないから"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-08",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "店長は、値段を上げずに済んだのはどうしてだと言っていますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "弁当屋で、女の店長と男の人が話しています。店長は、値段を上げずに済んだのはどうしてだと言っていますか。"
+          },
+          {
+            "speaker": "M",
+            "text": "材料がどんどん値上がりしてるのに、ここのお弁当、値段が変わらないですね。"
+          },
+          {
+            "speaker": "F",
+            "text": "ええ、近くの工場の方が毎日買ってくださるので、なんとか上げたくなくて。"
+          },
+          {
+            "speaker": "M",
+            "text": "量を少し減らしたとか？"
+          },
+          {
+            "speaker": "F",
+            "text": "それだけはしたくなかったんです。おかずの種類も、前と同じです。"
+          },
+          {
+            "speaker": "M",
+            "text": "じゃあ、どこで？"
+          },
+          {
+            "speaker": "F",
+            "text": "入れ物を変えたんです。前は一つずつ使い捨ての容器でしたが、今は洗って何度も使える箱にして、次に来たときに返してもらう形にしました。最初は面倒だと言われましたけど、それで浮いたお金で、なんとかやれています。"
+          },
+          {
+            "speaker": "N",
+            "text": "店長は、値段を上げずに済んだのはどうしてだと言っていますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「入れ物を変えたんです」\n일회용 용기 대신 씻어서 다시 쓰는 상자로 바꿔 아낀 돈으로 버티고 있습니다. 양은 줄이지 않았고, 반찬 종류도 같습니다. 공장 사람들은 손님입니다.",
+        "explanationJa": "ポイント：「入れ物を変えたんです」\n何度も使える箱に変えて浮いたお金でやっています。量も種類も変えておらず、工場の人は客です。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "量を減らしたから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "おかずの種類を減らしたから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "入れ物を何度も使えるものに変えたから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "工場から安く材料を買ったから"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-09",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "先生は、女の学生の発表の何が一番よくなかったと言っていますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "大学で、女の学生と男の先生が、発表について話しています。先生は、女の学生の発表の何が一番よくなかったと言っていますか。"
+          },
+          {
+            "speaker": "F",
+            "text": "先生、今日の発表、いかがでしたか。"
+          },
+          {
+            "speaker": "M",
+            "text": "うん、内容はよく調べてあったね。資料も見やすかった。"
+          },
+          {
+            "speaker": "F",
+            "text": "ありがとうございます。声が小さかったでしょうか。"
+          },
+          {
+            "speaker": "M",
+            "text": "いや、後ろの席までよく聞こえてたよ。"
+          },
+          {
+            "speaker": "F",
+            "text": "じゃあ……。"
+          },
+          {
+            "speaker": "M",
+            "text": "時間だね。十分の発表なのに、十八分かかった。おかげで、次の人の時間が短くなってしまった。どんなにいい内容でも、決められた時間を守れないと、発表としては評価できないんだよ。"
+          },
+          {
+            "speaker": "N",
+            "text": "先生は、女の学生の発表の何が一番よくなかったと言っていますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「決められた時間を守れないと、発表としては評価できないんだよ」\n10분 발표를 18분 해서 시간을 지키지 않은 것이 문제입니다. 내용과 자료는 좋았고, 목소리도 잘 들렸습니다.",
+        "explanationJa": "ポイント：「決められた時間を守れないと、発表としては評価できないんだよ」\n時間を守らなかったことです。内容も資料もよく、声もよく聞こえていました。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "声が小さかったこと"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "決められた時間を守らなかったこと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "資料が見にくかったこと"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "調べ方が足りなかったこと"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-point-10",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "POINT_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "男の人はどうして祭りの手伝いを引き受けたのですか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "男の人と女の人が、町の祭りについて話しています。男の人はどうして祭りの手伝いを引き受けたのですか。"
+          },
+          {
+            "speaker": "F",
+            "text": "今年の夏祭り、準備を手伝うことにしたんだって？大変でしょう。"
+          },
+          {
+            "speaker": "M",
+            "text": "まあね。毎週土曜に集まりがあるし。"
+          },
+          {
+            "speaker": "F",
+            "text": "子どものころ、お祭りが好きだったとか？"
+          },
+          {
+            "speaker": "M",
+            "text": "いや、僕はこの町の出身じゃないから、ここの祭りは去年初めて見たんだ。"
+          },
+          {
+            "speaker": "F",
+            "text": "じゃあ、頼まれて断れなかったの？"
+          },
+          {
+            "speaker": "M",
+            "text": "頼まれたのは確かだけど、断ることもできたよ。去年引っ越してきて、近所に知っている人がいなかったからね。準備に出れば、町の人と話すきっかけになるかなと思って。実際、もう何人か友だちができたよ。"
+          },
+          {
+            "speaker": "N",
+            "text": "男の人はどうして祭りの手伝いを引き受けたのですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「町の人と話すきっかけになるかなと思って」\n이사 와서 아는 사람이 없어, 동네 사람과 이야기할 계기로 삼으려고 맡았습니다. 이 동네 출신이 아니고, 부탁은 받았지만 거절할 수도 있었습니다.",
+        "explanationJa": "ポイント：「町の人と話すきっかけになるかなと思って」\n町の人と知り合うためです。この町の出身ではなく、頼まれたが断ることもできたと言っています。",
+        "tagNames": ["listening.point"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "子どものころ祭りが好きだったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "頼まれて断れなかったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "町の人と知り合いになりたかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "土曜日が暇だったから"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-summary-01",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "SUMMARY_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "女の人は何について話していますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "ラジオで女の人が話しています。"
+          },
+          {
+            "speaker": "F",
+            "text": "梅雨に入って、部屋の中に洗濯物を干している方も多いと思います。そこで気になるのが、あのいやなにおいですよね。実はこれ、乾くまでに時間がかかりすぎるのが原因なんです。ですから、大事なのは、とにかく早く乾かすこと。洗濯物と洗濯物の間をこぶし一つ分あけて、空気の通り道を作る。それから、扇風機の風を下から当てる。この二つだけで、乾く時間はずいぶん短くなります。エアコンの除湿を使えばもっと早いんですが、まずはお金のかからない方法から試してみてください。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の人は何について話していますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「大事なのは、とにかく早く乾かすこと」\n방 안에 넌 빨래를 빨리 말리는 방법(간격 띄우기·선풍기)을 이야기합니다. 냄새는 이야기의 시작이고, 냄새를 줄이려면 빨리 말려야 한다는 흐름입니다. 비 오는 날 빨래하지 말라는 말도, 세제 이야기도 없습니다. 에어컨은 더 빠른 방법으로 잠깐 나올 뿐입니다.",
+        "explanationJa": "ポイント：「大事なのは、とにかく早く乾かすこと」\n部屋に干した洗濯物を早く乾かす方法（間をあける・扇風機）の話です。においは話のきっかけで、においを防ぐには早く乾かすことが大事だという流れです。雨の日に洗濯するなとは言っておらず、洗剤の話もありません。エアコンは少し触れているだけです。",
+        "tagNames": ["listening.summary"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "雨の日に洗濯をしないほうがいい理由"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "洗濯物のにおいを消す洗剤の選び方"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "エアコンで電気代を節約する方法"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "部屋に干した洗濯物を早く乾かす方法"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-summary-02",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "SUMMARY_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "男の人は何について話していますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "ラジオで、男の人が話しています。"
+          },
+          {
+            "speaker": "M",
+            "text": "何か新しいことを習い始めても、三か月もたたないうちにやめてしまう、という方は多いと思います。私もそうでした。最初は張り切って毎日練習するんですが、そのうち疲れて、一日休むと、もう二日、三日と続かなくなる。そこで、やり方を変えてみたんです。毎日五分だけ、と決める。五分なら、どんなに忙しい日でもできます。不思議なもので、始めてしまうと、五分では終わらないことも多いんですね。大事なのは、たくさんやることより、やめないことなんだと思います。"
+          },
+          {
+            "speaker": "N",
+            "text": "男の人は何について話していますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「大事なのは、たくさんやることより、やめないことなんだと思います」\n매일 5분만 하기로 정해 그만두지 않고 계속하는 요령을 이야기합니다. 많이 연습하는 것보다 그만두지 않는 것이 중요하다고 했고, 고르는 방법 이야기는 없습니다.",
+        "explanationJa": "ポイント：「大事なのは、たくさんやることより、やめないことなんだと思います」\n毎日五分だけと決めて続ける工夫の話です。たくさん練習するより、やめないことが大事だと言っています。",
+        "tagNames": ["listening.summary"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "習い事の選び方"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "習い事を長く続ける工夫"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "毎日たくさん練習する大切さ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "忙しい日の休み方"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-summary-03",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "SUMMARY_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "医者が一番伝えたいことは何ですか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "テレビで、医者が話しています。"
+          },
+          {
+            "speaker": "F",
+            "text": "運動しなければと思いながら、なかなか時間が取れない方におすすめしたいのが、階段です。駅や会社で、エスカレーターではなく階段を使う。それだけで、一日に何十段も上ることになります。わざわざ運動の時間を作らなくても、毎日の生活の中で体を動かすことはできるんです。ただし、膝の悪い方は、上りだけにして、下りはエスカレーターを使ってください。下りのほうが膝に負担がかかりますから。"
+          },
+          {
+            "speaker": "N",
+            "text": "医者が一番伝えたいことは何ですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「毎日の生活の中で体を動かすことはできるんです」\n따로 운동 시간을 내지 않아도 계단을 쓰는 등 생활 속에서 몸을 움직일 수 있다는 것을 전합니다. 무릎이 나쁜 사람은 내려갈 때만 에스컬레이터를 쓰라고 했습니다.",
+        "explanationJa": "ポイント：「毎日の生活の中で体を動かすことはできるんです」\n生活の中で体を動かせるということです。膝の悪い人は下りだけエスカレーターを使うように言っています。",
+        "tagNames": ["listening.summary"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "運動の時間を毎日作るべきだ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "エスカレーターは体に悪い"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "生活の中で体を動かすことができる"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "膝の悪い人は階段を使ってはいけない"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-summary-04",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "SUMMARY_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "店長は、雨の日の割引についてどう考えていますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "ラジオで、店の店長が話しています。"
+          },
+          {
+            "speaker": "M",
+            "text": "うちの店では、去年から、雨の日だけ全品一割引きにしています。雨の日はどうしてもお客さんが減りますから、少しでも来てもらおうと思って始めました。正直、利益は減るだろうと覚悟していたんです。ところが、雨の日に来たお客さんが、晴れた日にもまた来てくれるようになった。割引をきっかけに、店を知ってもらえたんですね。今では、雨の日の売り上げより、そのあとの効果のほうが大きいと感じています。"
+          },
+          {
+            "speaker": "N",
+            "text": "店長は、雨の日の割引についてどう考えていますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「割引をきっかけに、店を知ってもらえたんですね」\n비 오는 날 할인이 가게를 알리는 계기가 되어 맑은 날 손님도 늘었다고 생각합니다. 이익이 줄 거라는 건 처음의 각오였고, 그 뒤 효과가 더 크다고 했습니다.",
+        "explanationJa": "ポイント：「割引をきっかけに、店を知ってもらえたんですね」\n割引が店を知ってもらうきっかけになったと考えています。利益が減るというのは最初の覚悟です。",
+        "tagNames": ["listening.summary"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "新しい客を増やすきっかけになった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "利益が減って失敗だった"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "雨の日の売り上げが一番大事だ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "晴れた日にも割引をしたほうがいい"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-summary-05",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "SUMMARY_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "校長先生は何について話していますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "学校の説明会で、校長先生が話しています。"
+          },
+          {
+            "speaker": "F",
+            "text": "本校では今年から、宿題の量を半分に減らしました。保護者の皆様の中には、学力が下がるのではと心配された方もいらっしゃると思います。ですが、半年たった今、テストの成績はほとんど変わっていません。その一方で、生徒が自分で本を読んだり、興味のあることを調べたりする時間が増えました。量をこなすことより、自分から学ぼうとする気持ちを育てたい。それが、宿題を減らした理由です。"
+          },
+          {
+            "speaker": "N",
+            "text": "校長先生は何について話していますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「それが、宿題を減らした理由です」\n숙제를 절반으로 줄인 이유와 반년 뒤의 결과를 이야기합니다. 성적은 거의 그대로이고, 책 읽기는 늘어난 결과의 하나입니다.",
+        "explanationJa": "ポイント：「それが、宿題を減らした理由です」\n宿題を減らした理由と結果の話です。成績はほとんど変わらず、本を読む時間は結果の一つです。",
+        "tagNames": ["listening.summary"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "テストの成績を上げる方法"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "生徒に本を読ませる方法"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "保護者からの苦情への答え"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "宿題を減らした理由と結果"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-summary-06",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "SUMMARY_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "社長が一番よかったと思っていることは何ですか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "講演会で、会社の社長が話しています。"
+          },
+          {
+            "speaker": "M",
+            "text": "うちの会社では、会議はすべて立ったままやっています。始めた理由は単純で、座っていると、どうしても話が長くなるからです。立っていると、早く終わらせようという気持ちが自然と働くんですね。実際、一回の会議の時間は、平均で半分ほどになりました。ただ、私が一番よかったと思っているのは、時間のことではありません。立っていると、若い社員も気軽に前に出て話すようになったんです。会議が、上の人の話を聞く場から、皆で考える場に変わりました。"
+          },
+          {
+            "speaker": "N",
+            "text": "社長が一番よかったと思っていることは何ですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「立っていると、若い社員も気軽に前に出て話すようになったんです」\n가장 좋았던 것은 젊은 사원도 편하게 나와 말하게 된 점입니다. 시간이 절반이 된 것은 「時間のことではありません」이라며 제일 좋은 점이 아니라고 했습니다.",
+        "explanationJa": "ポイント：「立っていると、若い社員も気軽に前に出て話すようになったんです」\n若い社員も話すようになったことです。時間が短くなったのは、一番ではないと言っています。",
+        "tagNames": ["listening.summary"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "若い社員も意見を言うようになったこと"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "会議の時間が短くなったこと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "会議の回数が減ったこと"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "上の人の話がよく聞けるようになったこと"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-summary-07",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "SUMMARY_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "料理研究家は何について話していますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "料理番組で、女の料理研究家が話しています。"
+          },
+          {
+            "speaker": "F",
+            "text": "冷蔵庫の中、ぎっしり詰まっていませんか。実は、物を入れすぎると、冷たい空気が回らなくなって、食べ物が傷みやすくなるんです。それに、奥に何があるかわからなくなって、同じものをまた買ってしまう。私は、冷蔵庫は七割くらいまでと決めています。週に一度、中を全部見て、早く使うべきものを前に出す。そうすると、捨てる食べ物がぐっと減りますし、電気代の節約にもなります。"
+          },
+          {
+            "speaker": "N",
+            "text": "料理研究家は何について話していますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「冷蔵庫は七割くらいまでと決めています」\n냉장고에 물건을 너무 많이 넣지 말고 70% 정도로 하자는 이야기입니다. 전기료 절약은 그 결과의 하나이고, 냉장고 고르기나 요리 이야기는 없습니다.",
+        "explanationJa": "ポイント：「冷蔵庫は七割くらいまでと決めています」\n冷蔵庫に物を入れすぎないことの話です。電気代は結果の一つです。",
+        "tagNames": ["listening.summary"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "冷蔵庫の電気代の安くし方"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "冷蔵庫に物を入れすぎないこと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "新しい冷蔵庫の選び方"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "食べ物を長持ちさせる料理"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-summary-08",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "SUMMARY_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "男の人は何について話していますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "講演会で、男の人が話しています。"
+          },
+          {
+            "speaker": "M",
+            "text": "部下をほめるとき、「よくやったね」とだけ言っていませんか。もちろん、言わないよりはずっといい。でも、それだけだと、何がよかったのか相手には伝わりません。例えば、「あの資料、グラフが一枚で全体がわかるようになっていて、会議がすごく早く進んだよ」と言う。そうすれば、相手は次も同じように工夫しようと思えます。ほめるというのは、相手を気持ちよくさせるだけでなく、次につながる情報を渡すことなんです。"
+          },
+          {
+            "speaker": "N",
+            "text": "男の人は何について話していますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「次につながる情報を渡すことなんです」\n무엇이 좋았는지 구체적으로 칭찬해야 다음으로 이어진다는 이야기입니다. 그래프와 회의는 예일 뿐입니다.",
+        "explanationJa": "ポイント：「次につながる情報を渡すことなんです」\n具体的にほめることの大切さの話です。グラフや会議は例です。",
+        "tagNames": ["listening.summary"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "部下をほめすぎることの問題"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "資料にグラフを使う方法"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "具体的にほめることの大切さ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "会議を早く進める方法"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-task-01",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "TASK_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "女の人はこのあとまず何をしなければなりませんか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "会社で男の人と女の人が話しています。女の人はこのあとまず何をしなければなりませんか。"
+          },
+          {
+            "speaker": "M",
+            "text": "山口さん、来週の取引先との会議の件なんだけど。"
+          },
+          {
+            "speaker": "F",
+            "text": "はい。会議室はもう予約してあります。"
+          },
+          {
+            "speaker": "M",
+            "text": "ありがとう。それで資料なんだけど、先方が十部ほしいって。"
+          },
+          {
+            "speaker": "F",
+            "text": "十部ですね。じゃあ、今からコピーしておきます。"
+          },
+          {
+            "speaker": "M",
+            "text": "あ、ちょっと待って。部長がまだ数字を確認してないんだ。コピーはそのあとでいいよ。"
+          },
+          {
+            "speaker": "F",
+            "text": "わかりました。じゃあ、部長に確認をお願いしてきますね。"
+          },
+          {
+            "speaker": "M",
+            "text": "あ、その前に。きのう先方から新しい売り上げの数字がメールで来てたよね。あれ、まだ資料に入ってないでしょう。"
+          },
+          {
+            "speaker": "F",
+            "text": "あ、はい、まだです。"
+          },
+          {
+            "speaker": "M",
+            "text": "部長に見せるのはそれを直してからにして。部長、今日は午後から外出だから、お昼までにね。"
+          },
+          {
+            "speaker": "F",
+            "text": "わかりました。急ぎます。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の人はこのあとまず何をしなければなりませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「部長に見せるのはそれを直してからにして」\n먼저 메일로 온 새 매출 숫자를 자료에 넣고, 그다음 부장 확인, 복사는 그 뒤입니다. 회의실은 이미 예약했습니다.",
+        "explanationJa": "ポイント：「部長に見せるのはそれを直してからにして」\nまずメールで来た新しい数字を資料に入れ、それから部長の確認、コピーはそのあとです。会議室はもう予約してあります。",
+        "tagNames": ["listening.task"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "資料に新しい数字を入れる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "部長に資料の確認をたのむ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "資料を十部コピーする"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "会議室を予約する"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-task-02",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "TASK_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "女の学生はこのあとまず何をしなければなりませんか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "大学で女の学生と男の先生が話しています。女の学生はこのあとまず何をしなければなりませんか。"
+          },
+          {
+            "speaker": "F",
+            "text": "先生、レポートを書き終えたので、見ていただけますか。"
+          },
+          {
+            "speaker": "M",
+            "text": "うん、ざっと読んだよ。内容はいいね。ただ、参考にした本が二冊だけっていうのは、ちょっと少ないかな。"
+          },
+          {
+            "speaker": "F",
+            "text": "そうですか。図書館でもう少し探してみます。"
+          },
+          {
+            "speaker": "M",
+            "text": "そうして。それから、字数が少しオーバーしてるけど、それは最後に削ればいいから。"
+          },
+          {
+            "speaker": "F",
+            "text": "はい。表紙は、学籍番号と名前でいいですか。"
+          },
+          {
+            "speaker": "M",
+            "text": "うん。それは出す前に書けばいいよ。まずは本を足すことから始めて。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の学生はこのあとまず何をしなければなりませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「まずは本を足すことから始めて」\n참고 문헌이 두 권뿐이라 먼저 도서관에서 책을 더 찾습니다. 글자 수는 마지막에 줄이고, 표지는 내기 전에 쓰면 됩니다.",
+        "explanationJa": "ポイント：「まずは本を足すことから始めて」\nまず図書館で本を探します。字数は最後に削り、表紙は出す前に書けばいいです。",
+        "tagNames": ["listening.task"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "字数を減らす"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "図書館で参考にする本を探す"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "表紙に名前を書く"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "先生にレポートを出す"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-task-03",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "TASK_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "女の人はこのあとまず何をしなければなりませんか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "会社で男の人と女の人が、新しい社員の歓迎会について話しています。女の人はこのあとまず何をしなければなりませんか。"
+          },
+          {
+            "speaker": "M",
+            "text": "歓迎会の店、決まった？"
+          },
+          {
+            "speaker": "F",
+            "text": "駅前の和食の店にしようと思ってます。個室があるので。"
+          },
+          {
+            "speaker": "M",
+            "text": "いいね。予約は？"
+          },
+          {
+            "speaker": "F",
+            "text": "これからです。ただ、何人来るか、まだはっきりしなくて。"
+          },
+          {
+            "speaker": "M",
+            "text": "ああ、営業部の人たちがまだ返事してないんだっけ。"
+          },
+          {
+            "speaker": "F",
+            "text": "はい。個室は人数によって部屋が変わるそうなので、先に人数を決めないと。"
+          },
+          {
+            "speaker": "M",
+            "text": "じゃあ、営業部には僕から今日中に返事をするように言っておくよ。君は、ほかの部の参加者をもう一度確かめて、表にまとめておいて。"
+          },
+          {
+            "speaker": "F",
+            "text": "わかりました。それで人数がわかったら、予約します。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の人はこのあとまず何をしなければなりませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「君は、ほかの部の参加者をもう一度確かめて、表にまとめておいて」\n영업부에는 남자가 연락하고, 여자는 먼저 다른 부서 참가자를 다시 확인합니다. 예약은 인원이 정해진 뒤입니다.",
+        "explanationJa": "ポイント：「君は、ほかの部の参加者をもう一度確かめて、表にまとめておいて」\n営業部には男の人が言うので、女の人はまずほかの部の参加者を確かめます。予約は人数がわかってからです。",
+        "tagNames": ["listening.task"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ほかの部の参加者を確かめる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "店を予約する"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "営業部に返事を頼む"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "店を変える"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-task-04",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "TASK_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "男の人はこのあとまず何をしなければなりませんか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "病院の受付で、女の人と男の人が話しています。男の人はこのあとまず何をしなければなりませんか。"
+          },
+          {
+            "speaker": "M",
+            "text": "すみません、初めてなんですが。"
+          },
+          {
+            "speaker": "F",
+            "text": "はい。保険証をお持ちですか。"
+          },
+          {
+            "speaker": "M",
+            "text": "はい、これです。"
+          },
+          {
+            "speaker": "F",
+            "text": "ありがとうございます。では、こちらの用紙に、今日の症状をご記入ください。"
+          },
+          {
+            "speaker": "M",
+            "text": "わかりました。あの、熱があるんですが、測ったほうがいいですか。"
+          },
+          {
+            "speaker": "F",
+            "text": "熱は、用紙を出していただいたあとで、看護師がお呼びして測ります。体温計は待合室にもありますが、使わなくて大丈夫ですよ。"
+          },
+          {
+            "speaker": "M",
+            "text": "そうですか。"
+          },
+          {
+            "speaker": "F",
+            "text": "お書きになったら、こちらにお持ちください。"
+          },
+          {
+            "speaker": "N",
+            "text": "男の人はこのあとまず何をしなければなりませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「こちらの用紙に、今日の症状をご記入ください」\n보험증은 이미 냈으니 먼저 용지에 증상을 씁니다. 열은 용지를 낸 뒤 간호사가 잽니다.",
+        "explanationJa": "ポイント：「こちらの用紙に、今日の症状をご記入ください」\n保険証はもう出したので、まず用紙に書きます。熱は用紙を出した後に看護師が測ります。",
+        "tagNames": ["listening.task"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "保険証を出す"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "熱を測る"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "看護師を呼ぶ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "用紙に症状を書く"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-task-05",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "TASK_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "男の人はこのあとまず何をしなければなりませんか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "家で夫婦が、旅行の準備について話しています。男の人はこのあとまず何をしなければなりませんか。"
+          },
+          {
+            "speaker": "F",
+            "text": "来月の旅行、飛行機のチケット、もう取った？"
+          },
+          {
+            "speaker": "M",
+            "text": "今夜取ろうと思ってたんだ。"
+          },
+          {
+            "speaker": "F",
+            "text": "その前に、パスポート、大丈夫？確か、そろそろ期限が切れるって言ってなかった？"
+          },
+          {
+            "speaker": "M",
+            "text": "あ、そうだった。来年の春までだったと思うけど。"
+          },
+          {
+            "speaker": "F",
+            "text": "国によっては、残りが六か月以上ないと入れないのよ。名前もパスポートと同じじゃないとチケットが取れないし。"
+          },
+          {
+            "speaker": "M",
+            "text": "そうか。じゃあ、チケットの前に、まず期限を確かめるよ。もし足りなかったら、すぐ申請しないと。"
+          },
+          {
+            "speaker": "F",
+            "text": "うん。ホテルは私が探しておくね。"
+          },
+          {
+            "speaker": "N",
+            "text": "男の人はこのあとまず何をしなければなりませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「チケットの前に、まず期限を確かめるよ」\n티켓보다 먼저 여권 기한을 확인합니다. 신청은 기한이 부족할 때이고, 호텔은 여자가 찾습니다.",
+        "explanationJa": "ポイント：「チケットの前に、まず期限を確かめるよ」\nまずパスポートの期限を確かめます。申請は足りなかった場合で、ホテルは女の人が探します。",
+        "tagNames": ["listening.task"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "飛行機のチケットを取る"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "パスポートを申請する"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "パスポートの期限を確かめる"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ホテルを探す"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-task-06",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "TASK_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "男の社員はこのあとまず何をしなければなりませんか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "会社で、女の課長と男の社員が話しています。男の社員はこのあとまず何をしなければなりませんか。"
+          },
+          {
+            "speaker": "F",
+            "text": "三時に取引先の方がいらっしゃるの、知ってるよね。"
+          },
+          {
+            "speaker": "M",
+            "text": "はい。第二会議室を取ってあります。"
+          },
+          {
+            "speaker": "F",
+            "text": "それが、第二会議室、午前中の会議で使った資料が散らかったままなのよ。"
+          },
+          {
+            "speaker": "M",
+            "text": "あ、すぐ片付けます。お茶の用意もしておきますね。"
+          },
+          {
+            "speaker": "F",
+            "text": "お茶は二時半に私が頼んでおくからいいわ。それより、先方に見せる見本、まだ倉庫でしょう？"
+          },
+          {
+            "speaker": "M",
+            "text": "はい。それも取ってきます。"
+          },
+          {
+            "speaker": "F",
+            "text": "見本は重いから、あとで木村さんと一緒に行って。木村さん、今、電話中だから。まずは部屋をお願い。"
+          },
+          {
+            "speaker": "N",
+            "text": "男の社員はこのあとまず何をしなければなりませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「まずは部屋をお願い」\n먼저 회의실을 정리합니다. 차는 과장이 2시 반에 부탁하고, 견본은 나중에 기무라 씨와 함께 가져옵니다.",
+        "explanationJa": "ポイント：「まずは部屋をお願い」\nまず会議室を片付けます。お茶は課長が頼み、見本はあとで木村さんと取りに行きます。",
+        "tagNames": ["listening.task"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "お茶を用意する"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "会議室を片付ける"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "倉庫に見本を取りに行く"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "木村さんに電話する"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-task-07",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "TASK_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "女の学生はこのあとまず何をしなければなりませんか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "図書館で、男の人と女の学生が話しています。女の学生はこのあとまず何をしなければなりませんか。"
+          },
+          {
+            "speaker": "F",
+            "text": "すみません、この本、借りる期間を延ばしたいんですが。"
+          },
+          {
+            "speaker": "M",
+            "text": "はい、確認しますね。……あ、こちらの本、次に予約している方がいらっしゃるので、延長はできないんです。"
+          },
+          {
+            "speaker": "F",
+            "text": "そうですか。まだ半分しか読んでいないんですが。"
+          },
+          {
+            "speaker": "M",
+            "text": "一度返していただいて、また予約していただくことはできます。"
+          },
+          {
+            "speaker": "F",
+            "text": "じゃあ、そうします。予約はどうすればいいですか。"
+          },
+          {
+            "speaker": "M",
+            "text": "返却のあと、あちらの機械でできます。返却はこちらのカウンターでお願いします。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の学生はこのあとまず何をしなければなりませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「返却はこちらのカウンターでお願いします」\n예약자가 있어 연장이 안 되니 먼저 카운터에서 책을 반납합니다. 예약은 반납 뒤 기계로 합니다.",
+        "explanationJa": "ポイント：「返却はこちらのカウンターでお願いします」\n延長できないので、まずカウンターで返します。予約は返却のあと機械でします。",
+        "tagNames": ["listening.task"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "機械で本を予約する"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "借りる期間を延ばす"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "本を最後まで読む"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "カウンターで本を返す"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-task-08",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "TASK_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "女の人はこのあとまず何をしなければなりませんか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "電話で、女の人と料理教室の男の人が話しています。女の人はこのあとまず何をしなければなりませんか。"
+          },
+          {
+            "speaker": "F",
+            "text": "もしもし、来月のパン作りの教室に申し込みたいんですが。"
+          },
+          {
+            "speaker": "M",
+            "text": "ありがとうございます。申し込みはホームページからお願いしているんですが、来月の土曜のクラスは、もういっぱいなんです。"
+          },
+          {
+            "speaker": "F",
+            "text": "そうですか。平日はどうですか。"
+          },
+          {
+            "speaker": "M",
+            "text": "水曜の夜のクラスなら、まだ二名分空きがございます。"
+          },
+          {
+            "speaker": "F",
+            "text": "水曜なら行けます。じゃあ、ホームページから申し込めばいいですね。"
+          },
+          {
+            "speaker": "M",
+            "text": "はい。ただ、初めての方は、先に会員登録をしていただかないと、申し込みの画面に進めないんです。登録はすぐ終わりますので。"
+          },
+          {
+            "speaker": "F",
+            "text": "わかりました。材料費は、当日払えばいいですか。"
+          },
+          {
+            "speaker": "M",
+            "text": "はい、当日で結構です。"
+          },
+          {
+            "speaker": "N",
+            "text": "女の人はこのあとまず何をしなければなりませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「先に会員登録をしていただかないと、申し込みの画面に進めないんです」\n처음 이용하는 사람은 먼저 회원 등록을 해야 신청 화면으로 갈 수 있습니다. 재료비는 당일에 내고, 토요일 반은 이미 찼습니다.",
+        "explanationJa": "ポイント：「先に会員登録をしていただかないと、申し込みの画面に進めないんです」\nまず会員登録をします。材料費は当日で、土曜のクラスはもういっぱいです。",
+        "tagNames": ["listening.task"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "水曜のクラスに申し込む"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "土曜のクラスの空きを待つ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ホームページで会員登録をする"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "材料費を払う"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-integrated-01",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "INTEGRATED_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "二人はどのプランにしますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "携帯電話の店で、夫婦が店員の説明を聞いています。"
+          },
+          {
+            "speaker": "N",
+            "text": "こちらの四つのプランからお選びいただけます。Aプランは、データが月に三ギガまでで、千五百円です。Bプランは十ギガまでで、二千八百円。Cプランはデータが使い放題で、四千五百円です。Dプランはご家族でデータを分け合うプランで、お二人で合計二十ギガまで、二人分で五千円になります。"
+          },
+          {
+            "speaker": "M",
+            "text": "僕は、家ではずっとWi-Fiだから、外で使うのは地図くらいなんだよね。三ギガでも余るくらいだよ。"
+          },
+          {
+            "speaker": "F",
+            "text": "私は通勤の電車で動画を見るから、十ギガくらいは使うかな。"
+          },
+          {
+            "speaker": "M",
+            "text": "じゃあ、僕がAで、君がBなら、合わせて四千三百円か。"
+          },
+          {
+            "speaker": "F",
+            "text": "Dにすると五千円だから、別々のほうが安いわね。"
+          },
+          {
+            "speaker": "M",
+            "text": "でも、Dは二人で二十ギガでしょう。君が十ギガ使っても、まだ十ギガ残る。"
+          },
+          {
+            "speaker": "F",
+            "text": "そんなに余ってもしょうがないわよ。七百円も高くなるんだし。"
+          },
+          {
+            "speaker": "M",
+            "text": "そうだね。Cも、使い放題はいらないしね。じゃあ、それぞれ別のプランにしよう。"
+          },
+          {
+            "speaker": "N",
+            "text": "二人はどのプランにしますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「じゃあ、それぞれ別のプランにしよう」\n남자는 3기가로 충분해 A, 여자는 10기가 정도라 B. 합쳐 4,300엔으로, 5,000엔인 D보다 싸고, 무제한 C는 필요 없습니다.",
+        "explanationJa": "ポイント：「じゃあ、それぞれ別のプランにしよう」\n男の人は三ギガで足りるのでA、女の人は十ギガくらいなのでBです。合わせて四千三百円で、五千円のDより安く、使い放題のCはいりません。",
+        "tagNames": ["listening.integrated"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "二人ともD"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "男の人はA、女の人はB"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "男の人はA、女の人はC"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "二人ともB"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-integrated-02",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "INTEGRATED_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "二人は部長へのプレゼントに何を選びましたか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "会社で男の人と女の人が、退職する部長へのプレゼントについて話しています。"
+          },
+          {
+            "speaker": "F",
+            "text": "部長へのプレゼント、何がいいかな。予算は一万円まで集まってるけど。"
+          },
+          {
+            "speaker": "M",
+            "text": "カタログを見てたんだけど、候補は四つかな。まず、名前を入れたボールペン。八千円。"
+          },
+          {
+            "speaker": "F",
+            "text": "記念にはなるけど、部長、退職したらペンなんてあまり使わないんじゃない？"
+          },
+          {
+            "speaker": "M",
+            "text": "確かに。次は、ゴルフのボールのセット。部長、ゴルフが好きだから。"
+          },
+          {
+            "speaker": "F",
+            "text": "でも、この前、腰を痛めてゴルフはもうやめるって言ってたわよ。"
+          },
+          {
+            "speaker": "M",
+            "text": "そうだった。三つ目は、旅行券。一万円分。"
+          },
+          {
+            "speaker": "F",
+            "text": "奥さんと旅行するのが夢だって言ってたから、喜ぶと思う。でも、一万円じゃ、二人分の旅行にはちょっと足りないわよね。"
+          },
+          {
+            "speaker": "M",
+            "text": "うーん。最後は、花と、みんなの寄せ書き。花は五千円くらい。"
+          },
+          {
+            "speaker": "F",
+            "text": "寄せ書きはいいわね。お金がかからないし。"
+          },
+          {
+            "speaker": "M",
+            "text": "じゃあ、花はやめて、予算を全部旅行券にするのは？"
+          },
+          {
+            "speaker": "F",
+            "text": "それなら、一万円の旅行券に、寄せ書きをつけたらどう？足りない分は、部長が自分で足すでしょう。気持ちが伝わるのが大事なんだから。"
+          },
+          {
+            "speaker": "M",
+            "text": "そうだね、そうしよう。"
+          },
+          {
+            "speaker": "N",
+            "text": "二人は部長へのプレゼントに何を選びましたか。"
+          }
+        ],
+        "explanationKo": "핵심: 「一万円の旅行券に、寄せ書きをつけたらどう？」「そうだね、そうしよう」\n볼펜은 퇴직 후 잘 안 쓰고, 골프는 허리 때문에 그만둔다고 했습니다. 부부 여행이 꿈이라 1만 엔 여행권에 돈이 들지 않는 롤링페이퍼를 붙이기로 합니다. 꽃은 빼기로 했습니다.",
+        "explanationJa": "ポイント：「一万円の旅行券に、寄せ書きをつけたらどう？」「そうだね、そうしよう」\nペンは使わない、ゴルフはやめると言っていました。旅行券に寄せ書きをつけることにし、花はやめました。",
+        "tagNames": ["listening.integrated"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ボールペンと寄せ書き"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "花と寄せ書き"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ゴルフのボールと旅行券"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "旅行券と寄せ書き"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-integrated-03",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "INTEGRATED_COMPREHENSION",
+        "difficulty": "NORMAL",
+        "questionText": "二人は子どもをどの教室に通わせることにしましたか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "夫婦が、子どもの習い事について、子ども教室の案内を聞きながら話しています。"
+          },
+          {
+            "speaker": "N",
+            "text": "当センターの子ども教室は四つです。水泳教室は火曜と木曜の夕方五時から、月六千円。英語教室は土曜の午前中で、月八千円。絵画教室は水曜の夕方四時からで、月四千円。最後にサッカー教室は、日曜の朝九時から、月五千円です。"
+          },
+          {
+            "speaker": "F",
+            "text": "健太、体を動かすのが好きだから、水泳かサッカーがいいと思うんだけど。"
+          },
+          {
+            "speaker": "M",
+            "text": "でも、火曜と木曜は、僕も君も帰りが遅いだろう。送り迎えができないよ。"
+          },
+          {
+            "speaker": "F",
+            "text": "そうね。サッカーなら日曜だから、あなたが連れて行けるでしょう？"
+          },
+          {
+            "speaker": "M",
+            "text": "うん。ただ、日曜の朝は、僕、月に一回は仕事が入るんだよね。"
+          },
+          {
+            "speaker": "F",
+            "text": "その日は、私が連れて行くわ。"
+          },
+          {
+            "speaker": "M",
+            "text": "それなら大丈夫か。英語も、そろそろ始めたほうがいいって、君、言ってなかった？"
+          },
+          {
+            "speaker": "F",
+            "text": "それは来年からでいいと思う。今は、本人がやりたいことを一つやらせてあげたいの。"
+          },
+          {
+            "speaker": "M",
+            "text": "わかった。じゃあ、それで申し込もう。"
+          },
+          {
+            "speaker": "N",
+            "text": "二人は子どもをどの教室に通わせることにしましたか。"
+          }
+        ],
+        "explanationKo": "핵심: 「サッカーなら日曜だから、あなたが連れて行けるでしょう？」「じゃあ、それで申し込もう」\n수영은 화·목요일이라 데려다줄 수 없고, 영어는 내년부터, 그림은 화제에 오르지 않았습니다. 일요일 축구는 남편이, 일이 있는 날은 아내가 데려가기로 합니다.",
+        "explanationJa": "ポイント：「サッカーなら日曜だから、あなたが連れて行けるでしょう？」「じゃあ、それで申し込もう」\n水泳は送り迎えができず、英語は来年からです。日曜のサッカーにします。",
+        "tagNames": ["listening.integrated"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "サッカー教室"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "水泳教室"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "英語教室"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "絵画教室"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-listening-r1-integrated-04",
+      "content": {
+        "level": "N2",
+        "subject": "LISTENING",
+        "questionType": "INTEGRATED_COMPREHENSION",
+        "difficulty": "HARD",
+        "questionText": "男の学生と女の学生は、それぞれどのアルバイトを選びますか。",
+        "script": [
+          {
+            "speaker": "N",
+            "text": "大学で、男の学生と女の学生が、アルバイトの募集を見ながら話しています。"
+          },
+          {
+            "speaker": "M",
+            "text": "ここに四つ出てるね。一つ目は駅前の居酒屋。夜六時から十一時で、時給千三百円。"
+          },
+          {
+            "speaker": "F",
+            "text": "時給はいいけど、終わるのが遅いわね。私、朝一番の授業が多いから無理だわ。"
+          },
+          {
+            "speaker": "M",
+            "text": "次は、図書館の受付。平日の昼、時給千百円。"
+          },
+          {
+            "speaker": "F",
+            "text": "授業の合間にできるのはいいわね。でも、私、授業が毎日昼にあるのよ。"
+          },
+          {
+            "speaker": "M",
+            "text": "三つ目は、子ども向けの塾の講師。夕方四時から八時、時給千五百円。ただし、教えるのは数学。"
+          },
+          {
+            "speaker": "F",
+            "text": "数学か……私は苦手。あなた、理学部じゃない。"
+          },
+          {
+            "speaker": "M",
+            "text": "うん、数学なら得意だよ。でも、夕方は部活があるんだよね。週に三日だけど。"
+          },
+          {
+            "speaker": "F",
+            "text": "四つ目は？"
+          },
+          {
+            "speaker": "M",
+            "text": "土日の引っ越しの手伝い。一日八時間、時給千二百円。"
+          },
+          {
+            "speaker": "F",
+            "text": "私、それにする。土日なら授業もないし、体力には自信があるもの。"
+          },
+          {
+            "speaker": "M",
+            "text": "僕は、部活がない日だけ入れるなら、塾がいいな。"
+          },
+          {
+            "speaker": "F",
+            "text": "ここに、週二日からでもいいって書いてあるわよ。"
+          },
+          {
+            "speaker": "M",
+            "text": "本当だ。じゃあ、決まりだね。"
+          },
+          {
+            "speaker": "N",
+            "text": "男の学生と女の学生は、それぞれどのアルバイトを選びますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「私、それにする」「僕は、部活がない日だけ入れるなら、塾がいいな」\n여학생은 아침 수업 때문에 이자카야, 매일 점심 수업 때문에 도서관, 수학이 약해 학원이 안 되고, 주말 이사 도우미를 고릅니다. 남학생은 수학이 특기이고, 주 2일부터 가능하다고 해서 학원입니다.",
+        "explanationJa": "ポイント：「私、それにする」「僕は、部活がない日だけ入れるなら、塾がいいな」\n女の学生は土日の引っ越しの手伝い、男の学生は数学が得意で週二日からでいいので塾です。",
+        "tagNames": ["listening.integrated"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "男の学生は居酒屋、女の学生は図書館"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "男の学生は引っ越し、女の学生は塾"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "男の学生は塾、女の学生は引っ越し"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "男の学生は図書館、女の学生は引っ越し"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    }
+  ]
+}

@@ -28,6 +28,7 @@ import type {
 } from '../question/questionRepository.js'
 import { passageAudioFor } from '../question/passageAudioLookup.js'
 import { releaseListeningAudio } from '../content/listeningAudio.js'
+import { loadListeningVersionIdsWithAudio } from './listeningAudioCandidates.js'
 import type { QuestionType } from '@nihongo/contracts/common/enum'
 import {
   listeningScriptSchema,
@@ -706,15 +707,29 @@ const loadWeaknessCandidates = async (
   `)
 }
 
-const selectStudyQuestions = async (
+/** Exported for the #1368 unit test of the listening audio filter. */
+export const selectStudyQuestions = async (
   transaction: Prisma.TransactionClient,
   input: CreateStudySessionInput,
   owner: ExistingSelectionOwner,
   random: () => number
 ): Promise<SelectedQuestion[]> => {
+  // #1368: listening questions without audio in this release never come.
+  const audible = async <Row extends { questionVersionId: string }>(
+    rows: Row[]
+  ): Promise<Row[]> => {
+    if (input.subject !== 'LISTENING' || rows.length === 0) return rows
+    const kept = await loadListeningVersionIdsWithAudio(
+      transaction,
+      rows.map(({ questionVersionId }) => questionVersionId),
+      releaseListeningAudio()
+    )
+    return rows.filter(({ questionVersionId }) => kept.has(questionVersionId))
+  }
+
   if (input.mode === 'RANDOM') {
     return selectRandomStudyCandidates(
-      await loadEligibleCatalog(transaction, input, owner),
+      await audible(await loadEligibleCatalog(transaction, input, owner)),
       input.requestedCount,
       random
     ).map(({ questionId, questionVersionId }) => ({
@@ -728,7 +743,7 @@ const selectStudyQuestions = async (
       return []
     }
     return selectWeaknessStudyCandidates(
-      await loadWeaknessCandidates(transaction, input, owner),
+      await audible(await loadWeaknessCandidates(transaction, input, owner)),
       input.requestedCount
     ).map(({ questionId, questionVersionId }) => ({
       questionId,
@@ -741,7 +756,9 @@ const selectStudyQuestions = async (
       return []
     }
     return selectWrongNoteStudyCandidates(
-      await loadWrongNoteCandidates(transaction, input, owner.id),
+      await audible(
+        await loadWrongNoteCandidates(transaction, input, owner.id)
+      ),
       input.requestedCount
     ).map(({ questionId, questionVersionId }) => ({
       questionId,
@@ -754,7 +771,9 @@ const selectStudyQuestions = async (
       return []
     }
     return selectToReviewStudyCandidates(
-      await loadDailyReviewCandidates(transaction, input, owner.id),
+      await audible(
+        await loadDailyReviewCandidates(transaction, input, owner.id)
+      ),
       input.requestedCount
     ).map(({ questionId, questionVersionId }) => ({
       questionId,
@@ -767,7 +786,7 @@ const selectStudyQuestions = async (
       return []
     }
     return selectBookmarkStudyCandidates(
-      await loadBookmarkCandidates(transaction, input, owner.id),
+      await audible(await loadBookmarkCandidates(transaction, input, owner.id)),
       input.requestedCount
     ).map(({ questionId, questionVersionId }) => ({
       questionId,
