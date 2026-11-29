@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { ReactElement } from 'react'
 import { useForm, useFieldArray, useWatch } from 'react-hook-form'
 import type { FieldPath, UseFormRegister } from 'react-hook-form'
+import type { z } from 'zod'
 import { zodResolver } from '@hookform/resolvers/zod'
 import {
   updateQuestionVersionRequestSchema,
@@ -22,10 +23,10 @@ import { isSharedPassage } from '@app/admin-question/components/SharedPassageGro
 import { QuestionOptionsFieldset } from '@app/admin-question/components/QuestionOptionsFieldset'
 import type { getTagServerErrorKey } from '@app/admin-question/components/questionTagServerError'
 import { QUESTION_TYPES, SUBJECTS } from '@nihongo/browser/common/types/domain'
-type EditorRegister = UseFormRegister<UpdateQuestionVersionRequest>
-type FieldError = (
-  name: keyof UpdateQuestionVersionRequest
-) => string | undefined
+// The form holds what the schema accepts; a submit hands on what it returns.
+type EditorValues = z.input<typeof updateQuestionVersionRequestSchema>
+type EditorRegister = UseFormRegister<EditorValues>
+type FieldError = (name: keyof EditorValues) => string | undefined
 type FieldsetProps = {
   register: EditorRegister
   invalid: FieldError
@@ -190,7 +191,7 @@ export const QuestionVersionEditor = ({
     setFocus,
     setError,
     formState: { isDirty, errors }
-  } = useForm<UpdateQuestionVersionRequest>({
+  } = useForm<EditorValues, unknown, UpdateQuestionVersionRequest>({
     defaultValues: editorInput(preview, rowVersion),
     resolver: zodResolver(updateQuestionVersionRequestSchema)
   })
@@ -230,7 +231,7 @@ export const QuestionVersionEditor = ({
       )
       if (!path) continue
       const optionIndex = Number(path.split('.')[1])
-      const target: FieldPath<UpdateQuestionVersionRequest> =
+      const target: FieldPath<EditorValues> =
         field === 'options'
           ? `options.${Number.isInteger(optionIndex) && optionIndex >= 0 && optionIndex < options.length ? optionIndex : 0}.text`
           : field

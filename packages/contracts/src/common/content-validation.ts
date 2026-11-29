@@ -181,6 +181,11 @@ interface QuestionDuplicateIdentityMaterial {
   readonly passage: string | null
   readonly questionText: string
   readonly questionType: string
+  /** #1368: a listening version's dialogue; absent or null otherwise. */
+  readonly script?: ReadonlyArray<{
+    readonly speaker: string
+    readonly text: string
+  }> | null
   readonly subject: string
 }
 
@@ -200,6 +205,16 @@ export const createQuestionDuplicateIdentityKey = (
         : normalizeQuestionDuplicateText(material.passage),
     questionText: normalizeQuestionDuplicateText(material.questionText),
     questionType: material.questionType,
+    // #1368: the same "speaker:text" lines the database fingerprint reads;
+    // every version without a script keeps its identity byte for byte.
+    ...(material.script
+      ? {
+          script: material.script.map(
+            (line) =>
+              `${line.speaker}:${normalizeQuestionDuplicateText(line.text)}`
+          )
+        }
+      : {}),
     subject: material.subject
   })
 

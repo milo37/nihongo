@@ -138,6 +138,8 @@ COPY --from=builder /workspace/content/rush/kanji-words.v1.json /app/content/rus
 COPY --from=builder /workspace/content/furigana/reading-passages.v1.json /app/content/furigana/reading-passages.v1.json
 # #1183: the passage read-aloud list the API reads to send each audio key.
 COPY --from=builder /workspace/content/audio/reading-passages.audio.v1.json /app/content/audio/reading-passages.audio.v1.json
+# #1368: the listening audio list; the API serves only these keys to members.
+COPY --from=builder /workspace/content/audio/listening.audio.v1.json /app/content/audio/listening.audio.v1.json
 
 USER node
 EXPOSE 3001

@@ -79,7 +79,9 @@ const createQuestionIndex = (
 
     const optionIds = new Set(question.optionIds)
     if (
-      question.optionIds.length !== 4 ||
+      // #1368: a quick response question has three options (the database
+      // pins the count per type), every other type four.
+      (question.optionIds.length !== 3 && question.optionIds.length !== 4) ||
       optionIds.size !== question.optionIds.length ||
       !optionIds.has(question.correctOptionId)
     ) {

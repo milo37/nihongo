@@ -2,7 +2,6 @@ import { z } from 'zod'
 import { calendarDateSchema, isoDateTimeSchema } from '../common/date.js'
 import {
   jlptLevelSchema,
-  questionSubjectSchema,
   studyModeSchema,
   wrongNoteStatusSchema
 } from '../common/enum.js'
@@ -12,6 +11,8 @@ import { wrongNoteQuestionPreviewSchema } from '../wrong-note/list-wrong-notes.j
 
 const DAY_MILLISECONDS = 24 * 60 * 60 * 1_000
 const SUBJECTS = ['VOCABULARY', 'GRAMMAR', 'READING'] as const
+// #1368: the dashboard keeps its three subjects until the listening design.
+const dashboardSubjectSchema = z.enum(SUBJECTS)
 const safeCountSchema = z
   .number()
   .int()
@@ -94,7 +95,7 @@ export const getDashboardStatsQuerySchema = z
 
 export const dashboardSubjectStatSchema = z
   .object({
-    subject: questionSubjectSchema,
+    subject: dashboardSubjectSchema,
     answeredCount: safeCountSchema,
     correctCount: safeCountSchema,
     correctRate: correctRateSchema
@@ -118,7 +119,7 @@ const dashboardRecentStudySessionSchema = z
   .object({
     id: opaqueIdSchema,
     level: jlptLevelSchema,
-    subject: questionSubjectSchema,
+    subject: dashboardSubjectSchema,
     mode: studyModeSchema,
     totalCount: safeCountSchema.min(1).max(20),
     correctCount: safeCountSchema.max(20),
@@ -154,7 +155,7 @@ const dashboardRepeatedWrongQuestionSchema = z
     questionId: opaqueIdSchema,
     questionPreview: wrongNoteQuestionPreviewSchema,
     level: jlptLevelSchema,
-    subject: questionSubjectSchema,
+    subject: dashboardSubjectSchema,
     wrongCount: safeCountSchema.min(1),
     status: wrongNoteStatusSchema
   })
@@ -167,7 +168,7 @@ export const getDashboardStatsResponseSchema = z
     correctRate: correctRateSchema,
     wrongNoteCount: safeCountSchema,
     solvedWrongNoteCount: safeCountSchema,
-    weakestSubject: questionSubjectSchema.nullable(),
+    weakestSubject: dashboardSubjectSchema.nullable(),
     subjectStats: z.array(dashboardSubjectStatSchema).length(3),
     recentStudySessions: z.array(dashboardRecentStudySessionSchema).max(5),
     dailyStudyCountLast7Days: z.array(dashboardDailyStudyCountSchema).length(7),

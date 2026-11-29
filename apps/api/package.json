@@ -27,6 +27,7 @@
     "content:load-rush-words:compiled": "node dist/content/rushWordLoadCommand.js",
     "content:generate-furigana": "tsx src/content/furiganaGenerateCommand.ts",
     "content:generate-passage-audio": "tsx src/content/passageAudioGenerateCommand.ts",
+    "content:generate-listening-audio": "tsx src/content/listeningAudioGenerateCommand.ts",
     "content:load-furigana": "pnpm run db:generate && tsx src/content/furiganaLoadCommand.ts",
     "content:load-furigana:compiled": "node dist/content/furiganaLoadCommand.js",
     "content:publish-question-set": "pnpm run db:generate && tsx src/content/questionSetPublishCommand.ts",
@@ -58,6 +59,7 @@
     "study:cleanup-expired-guests:compiled": "node dist/study/studyGuestCleanupRuntime.js"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "3.1177.0",
     "@better-auth/prisma-adapter": "1.7.14",
     "@hono/node-server": "2.1.6",
     "@nihongo/contracts": "workspace:*",
@@ -73,7 +75,6 @@
   },
   "devDependencies": {
     "@aws-sdk/client-polly": "3.1177.0",
-    "@aws-sdk/client-s3": "3.1177.0",
     "@types/node": "22.20.7",
     "@types/pg": "8.21.0",
     "@types/web-push": "3.6.4",

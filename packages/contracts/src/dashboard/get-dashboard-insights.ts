@@ -1,10 +1,6 @@
 import { z } from 'zod'
 import { isoDateTimeSchema } from '../common/date.js'
-import {
-  jlptLevelSchema,
-  questionSubjectSchema,
-  questionTypeSchema
-} from '../common/enum.js'
+import { jlptLevelSchema } from '../common/enum.js'
 import { createApiFailureSchema } from '../common/error.js'
 import { opaqueIdSchema } from '../common/id.js'
 import {
@@ -36,6 +32,10 @@ const QUESTION_TYPES = [
   'LONG_READING',
   'INFO_RETRIEVAL'
 ] as const
+// #1368: the dashboard keeps its three subjects and their types until the
+// listening design decides how listening shows here.
+const dashboardSubjectSchema = z.enum(SUBJECTS)
+const dashboardQuestionTypeSchema = z.enum(QUESTION_TYPES)
 const VOCABULARY_QUESTION_TYPES = QUESTION_TYPES.slice(0, 5)
 const GRAMMAR_QUESTION_TYPES = QUESTION_TYPES.slice(5, 8)
 const READING_QUESTION_TYPES_BY_LEVEL = {
@@ -152,11 +152,11 @@ const dashboardInsightLevelStatSchema = dashboardInsightMetricSchema
   .strict()
 
 const dashboardInsightSubjectStatSchema = dashboardInsightMetricSchema
-  .safeExtend({ subject: questionSubjectSchema })
+  .safeExtend({ subject: dashboardSubjectSchema })
   .strict()
 
 const dashboardInsightQuestionTypeStatSchema = dashboardInsightMetricSchema
-  .safeExtend({ questionType: questionTypeSchema })
+  .safeExtend({ questionType: dashboardQuestionTypeSchema })
   .strict()
 
 const dashboardInsightTagStatSchema = dashboardInsightMetricSchema
@@ -178,7 +178,7 @@ const dashboardInsightTagStatSchema = dashboardInsightMetricSchema
 const weaknessEvidenceShape = {
   key: z.string().min(1).max(180),
   level: jlptLevelSchema,
-  subject: questionSubjectSchema,
+  subject: dashboardSubjectSchema,
   attemptedCount: safeCountSchema.min(dashboardWeaknessMinAttempts),
   incorrectCount: positiveSafeCountSchema,
   repeatExtra: safeCountSchema,
@@ -206,7 +206,7 @@ const dashboardSubjectWeaknessSchema = z
 const dashboardQuestionTypeWeaknessSchema = z
   .object({
     dimension: z.literal('QUESTION_TYPE'),
-    questionType: questionTypeSchema,
+    questionType: dashboardQuestionTypeSchema,
     ...weaknessEvidenceShape
   })
   .strict()
@@ -322,7 +322,7 @@ const startSessionActionSchema = z
     kind: z.literal('START_SESSION'),
     mode: z.enum(['DAILY_REVIEW', 'WEAKNESS', 'RANDOM']),
     level: jlptLevelSchema,
-    subject: questionSubjectSchema,
+    subject: dashboardSubjectSchema,
     count: setupCountSchema
   })
   .strict()
@@ -357,7 +357,7 @@ const dueRecommendationSchema = z
         dueCount: positiveSafeCountSchema,
         earliestDueAt: isoDateTimeSchema,
         level: jlptLevelSchema,
-        subject: questionSubjectSchema
+        subject: dashboardSubjectSchema
       })
       .strict(),
     action: startSessionActionSchema.extend({
@@ -388,7 +388,7 @@ const repeatedWrongRecommendationSchema = z
       .object({
         code: z.literal('REPEATED_WRONG_COUNT'),
         level: jlptLevelSchema,
-        subject: questionSubjectSchema,
+        subject: dashboardSubjectSchema,
         questionId: opaqueIdSchema,
         questionPreview: wrongNoteQuestionPreviewSchema,
         wrongCount: safeCountSchema.min(2),
@@ -415,7 +415,7 @@ const recentTypeRecommendationSchema = z
     reason: z
       .object({
         code: z.literal('RECENT_LOW_ACCURACY_TYPE'),
-        questionType: questionTypeSchema,
+        questionType: dashboardQuestionTypeSchema,
         attemptedCount: safeCountSchema.min(dashboardWeaknessMinAttempts),
         incorrectCount: positiveSafeCountSchema,
         errorRateBasisPoints: basisPointsSchema.min(4_000),
@@ -509,7 +509,7 @@ const targetLevelRecommendationSchema = z
         nonRecentCount: safeCountSchema,
         lastStudiedAt: isoDateTimeSchema.nullable(),
         level: jlptLevelSchema,
-        subject: questionSubjectSchema
+        subject: dashboardSubjectSchema
       })
       .strict(),
     action: startSessionActionSchema.extend({ mode: z.literal('RANDOM') })

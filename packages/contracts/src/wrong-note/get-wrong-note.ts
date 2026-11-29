@@ -25,6 +25,8 @@ const historicalReviewedQuestionSchema = z
     subject: reviewedQuestionSchema.shape.subject,
     questionType: reviewedQuestionSchema.shape.questionType,
     passage: reviewedQuestionSchema.shape.passage,
+    // #1389: the reviewed readings of the passage, as while solving.
+    passageFurigana: reviewedQuestionSchema.shape.passageFurigana,
     questionText: reviewedQuestionSchema.shape.questionText,
     options: reviewedQuestionSchema.shape.options,
     difficulty: reviewedQuestionSchema.shape.difficulty,
