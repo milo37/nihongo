@@ -71,6 +71,14 @@ data "aws_iam_policy_document" "host" {
     resources = ["${aws_s3_bucket.backup.arn}/postgres/*"]
   }
 
+  # #1368: listening audio is members only, so the API streams it from the
+  # private audio bucket (never CloudFront). Read only, this prefix only.
+  statement {
+    sid       = "ListeningAudioRead"
+    actions   = ["s3:GetObject"]
+    resources = ["${aws_s3_bucket.audio.arn}/audio/listening/*"]
+  }
+
   statement {
     sid       = "ContainerLogs"
     actions   = ["logs:CreateLogStream", "logs:PutLogEvents", "logs:DescribeLogStreams"]
