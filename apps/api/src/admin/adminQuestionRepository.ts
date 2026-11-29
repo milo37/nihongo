@@ -1,5 +1,6 @@
 import { compareUnicodeScalars } from '@nihongo/contracts/admin/content-operations'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
+import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 export type AdminAccountActorRecord = {
   kind: 'ACCOUNT'
@@ -620,8 +621,8 @@ const mapVersionSummary = (
   retirementKind: version.retirementKind,
   rowVersion: version.rowVersion,
   level: version.level,
-  subject: version.subject,
-  questionType: version.questionType,
+  subject: servedSubject(version.subject),
+  questionType: servedQuestionType(version.questionType),
   questionText: version.questionText,
   difficulty: version.difficulty,
   createdByActorId: version.createdByActorId,

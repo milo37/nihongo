@@ -36,6 +36,7 @@ import {
   isDatabaseUnavailableError,
   isSerializableConflict as isPrismaSerializableConflict
 } from './studyRepositorySupport.js'
+import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 interface StudySessionRepositoryOptions {
   afterOwnedSessionLocked?: () => Promise<void>
@@ -338,6 +339,7 @@ export const loadStudySessionRecord = async (
 
   return {
     ...session,
+    subject: servedSubject(session.subject),
     practiceContractVersion,
     fallbackReason,
     questions: sessionQuestions.map((item) => {
@@ -359,8 +361,8 @@ export const loadStudySessionRecord = async (
           id: item.questionId,
           questionVersionId: version.id,
           level: version.level,
-          subject: version.subject,
-          questionType: version.questionType,
+          subject: servedSubject(version.subject),
+          questionType: servedQuestionType(version.questionType),
           passage,
           passageId: version.passageId,
           passageFurigana,

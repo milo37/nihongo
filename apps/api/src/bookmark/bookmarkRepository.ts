@@ -2,6 +2,7 @@ import type { ParsedListBookmarksQuery } from '@nihongo/contracts/bookmark/list-
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import type { PublishedQuestionSummaryRecord } from '../question/questionRepository.js'
 import type { MigrationCompatibilityProfile } from '../db/readiness.js'
+import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 export interface BookmarkReadRecord {
   readonly availability: 'AVAILABLE' | 'ARCHIVED'
@@ -147,8 +148,8 @@ const toQuestionRecord = (
   id: questionId,
   questionVersionId: version.id,
   level: version.level,
-  subject: version.subject,
-  questionType: version.questionType,
+  subject: servedSubject(version.subject),
+  questionType: servedQuestionType(version.questionType),
   difficulty: version.difficulty,
   questionText: version.questionText,
   tags: version.tags.map(({ tag, tagId }) => ({
