@@ -44,6 +44,30 @@ const expectGradingCode = (
 }
 
 describe('gradePinnedStudySubmission', () => {
+  it('grades a three-option quick response question (#1368)', () => {
+    const threeOptions = {
+      ...questions[0],
+      optionIds: questions[0].optionIds.slice(0, 3)
+    }
+    expect(
+      gradePinnedStudySubmission([threeOptions], [answer(1, 'option-1-1')])
+        .correctCount
+    ).toBe(1)
+    for (const optionIds of [
+      questions[0].optionIds.slice(0, 2),
+      [...questions[0].optionIds, 'option-1-5']
+    ]) {
+      expectGradingCode(
+        () =>
+          gradePinnedStudySubmission(
+            [{ ...questions[0], optionIds }],
+            [answer(1, null)]
+          ),
+        'MALFORMED_PINNED_QUESTION'
+      )
+    }
+  })
+
   it('고정 문제 순서로 정답·오답·미응답을 서버 채점한다', () => {
     const result = gradePinnedStudySubmission(questions, [
       answer(3, null, 30),

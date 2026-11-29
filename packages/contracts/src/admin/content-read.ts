@@ -460,7 +460,9 @@ const optionDiffValueSchema = z
 
 const optionDiffArraySchema = z
   .array(optionDiffValueSchema)
-  .length(4)
+  // #1368: a quick response question has three options.
+  .min(3)
+  .max(4)
   .superRefine((options, context) => {
     const texts = new Set<string>()
     options.forEach((option, index) => {

@@ -122,7 +122,9 @@ const adminQuestionUpdateContentStructureInputSchema = z
           })
           .strict()
       )
-      .length(4),
+      // #1368: three for a quick response question, four for every other.
+      .min(3)
+      .max(4),
     correctOptionId: opaqueIdSchema
   })
   .strict()
@@ -778,7 +780,7 @@ const adminQuestionExportContentSchema = z
     questionText: adminQuestionContentStructureInputSchema.shape.questionText,
     explanationKo: adminQuestionContentStructureInputSchema.shape.explanationKo,
     explanationJa: adminQuestionContentStructureInputSchema.shape.explanationJa,
-    options: z.array(adminQuestionExportOptionSchema).length(4),
+    options: z.array(adminQuestionExportOptionSchema).min(3).max(4),
     correctOptionId: opaqueIdSchema,
     tags: z.array(adminTagSummarySchema).min(1).max(12)
   })
