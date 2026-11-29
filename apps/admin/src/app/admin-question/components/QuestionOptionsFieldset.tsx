@@ -1,6 +1,10 @@
 import type { ReactElement } from 'react'
 import type { UseFormRegister } from 'react-hook-form'
-import type { UpdateQuestionVersionRequest } from '@nihongo/contracts/admin/content-operations'
+import type { z } from 'zod'
+import type {
+  UpdateQuestionVersionRequest,
+  updateQuestionVersionRequestSchema
+} from '@nihongo/contracts/admin/content-operations'
 import { Button } from '@nihongo/browser/common/components/Button'
 import { Input } from '@nihongo/browser/common/components/Input'
 import { useAdminPresentation } from '@app/admin/presentation/useAdminPresentation'
@@ -19,7 +23,7 @@ export const QuestionOptionsFieldset = ({
   onMove
 }: {
   options: EditorOption[]
-  register: UseFormRegister<UpdateQuestionVersionRequest>
+  register: UseFormRegister<z.input<typeof updateQuestionVersionRequestSchema>>
   optionsInvalid: boolean
   correctError: string | undefined
   disabled: boolean

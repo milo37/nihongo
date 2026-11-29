@@ -3,7 +3,7 @@ import type { ReactElement, ReactNode } from 'react'
 import { ChoiceRadioGroup } from '@common/components/ChoiceRadioGroup'
 import type {
   JlptLevel,
-  QuestionSubject,
+  ShownSubject,
   StudyMode
 } from '@nihongo/browser/common/types/domain'
 import { formatNumber } from '@nihongo/browser/libs/localeFormatters'
@@ -19,11 +19,11 @@ import { StartSummary } from '@app/practice/components/PracticeStartSummary'
 export type PracticeSetupFormProps = {
   /** Null until the default level is known. */
   level: JlptLevel | null
-  subject: QuestionSubject
+  subject: ShownSubject
   count: number
   mode: StudyMode
   levels: readonly JlptLevel[]
-  subjects: readonly QuestionSubject[]
+  subjects: readonly ShownSubject[]
   modes: readonly StudyMode[]
   isReady: boolean
   isGuest: boolean
@@ -36,7 +36,7 @@ export type PracticeSetupFormProps = {
   startLabel: string
   feedback: ReactNode
   onLevelChange: (level: JlptLevel) => void
-  onSubjectChange: (subject: QuestionSubject) => void
+  onSubjectChange: (subject: ShownSubject) => void
   onModeChange: (mode: StudyMode) => void
   onCountChange: (count: number) => void
   onStart: () => void

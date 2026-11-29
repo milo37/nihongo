@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import type { RefObject } from 'react'
-import type { QuestionSubject } from '@nihongo/browser/common/types/domain'
+import { isShownSubject } from '@nihongo/browser/common/types/domain'
+import type { ShownSubject } from '@nihongo/browser/common/types/domain'
 import { useLocation, useNavigate, useSearchParams } from 'react-router'
 import { useCreateStudySession } from '@app/practice/hooks/useCreateStudySession'
 import { useCancelStudySession } from '@app/practice/hooks/useCancelStudySession'
@@ -60,7 +61,7 @@ export const usePracticeSetupController = (
   // belongs to its subject: switching subject shows that subject's default
   // (#1244: reading 5, the others 10).
   const [memberCountPick, setMemberCountPick] = useState<{
-    subject: QuestionSubject
+    subject: ShownSubject
     count: number
   } | null>(null)
   // The target level wins, then the last level on this device (table 2).
@@ -171,7 +172,12 @@ export const usePracticeSetupController = (
       {
         onSuccess: ({ session }, input) => {
           assertCurrentCreateStudySessionAction(input)
-          saveLastPracticeChoice({ level: input.level, subject: input.subject })
+          if (isShownSubject(input.subject)) {
+            saveLastPracticeChoice({
+              level: input.level,
+              subject: input.subject
+            })
+          }
           beginPractice(session.id, session.startedAt)
           void navigate(`/practice/session/${session.id}`)
         }
