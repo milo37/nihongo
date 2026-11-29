@@ -11,13 +11,16 @@ export const MEMBER_COUNT_CHOICES: Readonly<
 > = {
   VOCABULARY: [5, 10, 20],
   GRAMMAR: [5, 10, 20],
-  READING: [5, 10]
+  READING: [5, 10],
+  // #1368: a listening set is five questions.
+  LISTENING: [5]
 }
 
 export const MEMBER_DEFAULT_COUNT: Readonly<Record<QuestionSubject, number>> = {
   VOCABULARY: 10,
   GRAMMAR: 10,
-  READING: 5
+  READING: 5,
+  LISTENING: 5
 }
 
 export const getMemberCountChoices = (

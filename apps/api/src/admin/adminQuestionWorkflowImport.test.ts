@@ -10,6 +10,7 @@ const item = (tagNames: string[]): AdminImportItem => ({
     questionType: 'KANJI_READING',
     difficulty: 'EASY',
     passage: null,
+    script: null,
     questionText: '水',
     explanationKo: '물',
     explanationJa: null,

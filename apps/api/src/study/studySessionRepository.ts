@@ -1,3 +1,4 @@
+import type { QuestionSubject } from '@nihongo/contracts/common/enum'
 import { randomInt, randomUUID } from 'node:crypto'
 import type { ReviewSelectionFilter } from '@nihongo/contracts/study/create-study-session'
 import { GUEST_DAILY_SESSION_LIMIT } from '@nihongo/contracts/study/guest-limits'
@@ -36,7 +37,6 @@ import {
   isDatabaseUnavailableError,
   isSerializableConflict as isPrismaSerializableConflict
 } from './studyRepositorySupport.js'
-import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 interface StudySessionRepositoryOptions {
   afterOwnedSessionLocked?: () => Promise<void>
@@ -74,7 +74,7 @@ export interface CreateStudySessionInput {
   requestedCount: number
   reviewFilter?: ReviewSelectionFilter
   startedAt: Date
-  subject: 'VOCABULARY' | 'GRAMMAR' | 'READING'
+  subject: QuestionSubject
 }
 
 type CreateRandomStudySessionInput = Omit<CreateStudySessionInput, 'mode'>
@@ -339,7 +339,6 @@ export const loadStudySessionRecord = async (
 
   return {
     ...session,
-    subject: servedSubject(session.subject),
     practiceContractVersion,
     fallbackReason,
     questions: sessionQuestions.map((item) => {
@@ -361,8 +360,8 @@ export const loadStudySessionRecord = async (
           id: item.questionId,
           questionVersionId: version.id,
           level: version.level,
-          subject: servedSubject(version.subject),
-          questionType: servedQuestionType(version.questionType),
+          subject: version.subject,
+          questionType: version.questionType,
           passage,
           passageId: version.passageId,
           passageFurigana,

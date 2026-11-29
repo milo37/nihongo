@@ -109,6 +109,10 @@ const adminQuestionUpdateContentStructureInputSchema = z
     explanationKo: adminQuestionContentStructureInputSchema.shape.explanationKo,
     explanationJa: adminQuestionContentStructureInputSchema.shape.explanationJa,
     tagNames: adminQuestionContentStructureInputSchema.shape.tagNames,
+    // #1368: the create schema adds script: null to a non-listening question,
+    // so an edit built from it may carry that null. A listening script is not
+    // edited here (no value but null is accepted).
+    script: z.null().optional(),
     options: z
       .array(
         z
@@ -122,7 +126,9 @@ const adminQuestionUpdateContentStructureInputSchema = z
           })
           .strict()
       )
-      .length(4),
+      // #1368: three for a quick response question, four for every other.
+      .min(3)
+      .max(4),
     correctOptionId: opaqueIdSchema
   })
   .strict()
@@ -778,7 +784,7 @@ const adminQuestionExportContentSchema = z
     questionText: adminQuestionContentStructureInputSchema.shape.questionText,
     explanationKo: adminQuestionContentStructureInputSchema.shape.explanationKo,
     explanationJa: adminQuestionContentStructureInputSchema.shape.explanationJa,
-    options: z.array(adminQuestionExportOptionSchema).length(4),
+    options: z.array(adminQuestionExportOptionSchema).min(3).max(4),
     correctOptionId: opaqueIdSchema,
     tags: z.array(adminTagSummarySchema).min(1).max(12)
   })

@@ -5,7 +5,8 @@ export const jlptLevelSchema = z.enum(['N5', 'N4', 'N3', 'N2', 'N1'])
 export const questionSubjectSchema = z.enum([
   'VOCABULARY',
   'GRAMMAR',
-  'READING'
+  'READING',
+  'LISTENING'
 ])
 
 export const questionTypeSchema = z.enum([
@@ -20,7 +21,12 @@ export const questionTypeSchema = z.enum([
   'SHORT_READING',
   'MEDIUM_READING',
   'LONG_READING',
-  'INFO_RETRIEVAL'
+  'INFO_RETRIEVAL',
+  'QUICK_RESPONSE',
+  'POINT_COMPREHENSION',
+  'SUMMARY_COMPREHENSION',
+  'TASK_COMPREHENSION',
+  'INTEGRATED_COMPREHENSION'
 ])
 
 export const questionDifficultySchema = z.enum(['EASY', 'NORMAL', 'HARD'])

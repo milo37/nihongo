@@ -528,6 +528,8 @@ export const copyPublishedContent = (
     difficulty: published.difficulty,
     questionText: published.questionText,
     passage,
+    // #1196 copies give a reading version a new passage; never listening.
+    script: null,
     explanationKo: published.explanationKo,
     explanationJa: published.explanationJa,
     tagNames: tags.map((tag) => tag.normalizedName),
@@ -609,15 +611,16 @@ export const createVersionContent = async (
   await transaction.$executeRawUnsafe(
     `INSERT INTO "QuestionVersion" (
        "id", "questionId", "versionNumber", "level", "subject",
-       "questionType", "passageId", "questionText", "correctOptionId",
-       "explanationKo", "explanationJa", "difficulty", "contentFingerprint",
-       "createdByUserId", "createdByActorId", "createdByRoleSnapshot",
-       "createdByLabelSnapshot", "createdAt", "updatedAt"
+       "questionType", "passageId", "listeningScript", "questionText",
+       "correctOptionId", "explanationKo", "explanationJa", "difficulty",
+       "contentFingerprint", "createdByUserId", "createdByActorId",
+       "createdByRoleSnapshot", "createdByLabelSnapshot", "createdAt",
+       "updatedAt"
      ) VALUES (
        $1, $2, $3, $4::"JlptLevel", $5::"QuestionSubject",
        $6::"QuestionType",
        resolve_reading_passage($2::uuid, $4::"JlptLevel",
-         $5::"QuestionSubject", $7::text), $8, $9, $10, $11,
+         $5::"QuestionSubject", $7::text), $15::jsonb, $8, $9, $10, $11,
        $12::"QuestionDifficulty", repeat('0', 64), $13, $13, 'ADMIN',
        'ACTIVE_ADMIN', $14, $14
      )`,
@@ -634,7 +637,9 @@ export const createVersionContent = async (
     input.content.explanationJa,
     input.content.difficulty,
     input.actorId,
-    input.occurredAt
+    input.occurredAt,
+    // #1368: the listening dialogue, null for every other subject.
+    input.content.script === null ? null : JSON.stringify(input.content.script)
   )
   for (const [index, option] of input.content.options.entries()) {
     await transaction.$executeRawUnsafe(
@@ -747,13 +752,14 @@ export const validateUpdate = (
   const existingIds = new Set(options.map((option) => option.id))
   const requestedIds = new Set(request.options.map((option) => option.id))
   if (
-    existingIds.size !== 4 ||
-    requestedIds.size !== 4 ||
+    // #1368: three for a quick response question, four for every other.
+    (existingIds.size !== 3 && existingIds.size !== 4) ||
+    requestedIds.size !== existingIds.size ||
     [...existingIds].some((id) => !requestedIds.has(id))
   ) {
     throw repositoryFailure(
       'VALIDATION_ERROR',
-      '기존 보기 ID 네 개를 모두 유지해야 합니다.',
+      '기존 보기 ID를 모두 유지해야 합니다.',
       { options: ['option ID 집합은 기존 문제 버전과 정확히 같아야 합니다.'] }
     )
   }

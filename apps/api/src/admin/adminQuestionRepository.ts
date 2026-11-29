@@ -1,6 +1,9 @@
+import type {
+  QuestionSubject,
+  QuestionType
+} from '@nihongo/contracts/common/enum'
 import { compareUnicodeScalars } from '@nihongo/contracts/admin/content-operations'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
-import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 export type AdminAccountActorRecord = {
   kind: 'ACCOUNT'
@@ -17,8 +20,6 @@ type AdminSystemActorRecord = {
 }
 
 type AdminSafeActorRecord = AdminAccountActorRecord | AdminSystemActorRecord
-
-type QuestionSubject = 'VOCABULARY' | 'GRAMMAR' | 'READING'
 
 export interface AdminTagRecord {
   id: string
@@ -55,20 +56,8 @@ export interface AdminVersionSummaryRecord {
     | null
   rowVersion: number
   level: 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
-  subject: 'VOCABULARY' | 'GRAMMAR' | 'READING'
-  questionType:
-    | 'KANJI_READING'
-    | 'ORTHOGRAPHY'
-    | 'CONTEXT_VOCABULARY'
-    | 'PARAPHRASE'
-    | 'WORD_USAGE'
-    | 'GRAMMAR_SELECT'
-    | 'SENTENCE_ORDER'
-    | 'TEXT_GRAMMAR'
-    | 'SHORT_READING'
-    | 'MEDIUM_READING'
-    | 'LONG_READING'
-    | 'INFO_RETRIEVAL'
+  subject: QuestionSubject
+  questionType: QuestionType
   questionText: string
   difficulty: 'EASY' | 'NORMAL' | 'HARD'
   createdByActorId: string | null
@@ -621,8 +610,8 @@ const mapVersionSummary = (
   retirementKind: version.retirementKind,
   rowVersion: version.rowVersion,
   level: version.level,
-  subject: servedSubject(version.subject),
-  questionType: servedQuestionType(version.questionType),
+  subject: version.subject,
+  questionType: version.questionType,
   questionText: version.questionText,
   difficulty: version.difficulty,
   createdByActorId: version.createdByActorId,

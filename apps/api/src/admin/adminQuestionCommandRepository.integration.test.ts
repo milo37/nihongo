@@ -1,3 +1,4 @@
+import { contentFingerprint } from './adminQuestionWorkflowImport.js'
 import { createHash, randomUUID } from 'node:crypto'
 import { installAuditDigestSql } from '../../test/fixtures/db/auditDigestSql.js'
 import {
@@ -3334,6 +3335,192 @@ describe('ADMIN command TEST database integration', () => {
       reviews: []
     })
   }, 120_000)
+
+  it('validates and applies listening imports with script and three options (#1368)', async () => {
+    if (!workflowCommandService) {
+      throw new Error('workflow command service is unavailable.')
+    }
+    const suffix = randomUUID().slice(0, 8)
+    const listeningTag = `listening.jlp1368-${suffix}`
+    await adminClient.query(
+      `INSERT INTO "Tag" ("id", "label", "normalizedName", "key", "subject",
+         "status", "updatedAt")
+       VALUES ($1, $2, $2, $3, 'LISTENING', 'ACTIVE', clock_timestamp())`,
+      [randomUUID(), `청해 ${suffix}`, listeningTag]
+    )
+    const script = [
+      {
+        speaker: 'F',
+        text: `すみません、この いすに すわっても いいですか。${suffix}`
+      }
+    ]
+    const quick = {
+      clientItemId: `jlp1368-quick-${suffix}`,
+      content: {
+        level: 'N5',
+        subject: 'LISTENING',
+        questionType: 'QUICK_RESPONSE',
+        difficulty: 'EASY',
+        questionText: null,
+        script,
+        explanationKo: `핵심: 「すわっても いいですか」 ${suffix}`,
+        explanationJa: null,
+        tagNames: [listeningTag],
+        options: [
+          { clientOptionKey: 'option-1', text: `はい、どうぞ。${suffix}` },
+          {
+            clientOptionKey: 'option-2',
+            text: `いいえ、すわりません。${suffix}`
+          },
+          {
+            clientOptionKey: 'option-3',
+            text: `はい、すわって います。${suffix}`
+          }
+        ],
+        correctOptionKey: 'option-1'
+      }
+    }
+    const point = {
+      clientItemId: `jlp1368-point-${suffix}`,
+      content: {
+        ...quick.content,
+        level: 'N3',
+        questionType: 'POINT_COMPREHENSION',
+        questionText: `男の人はどうして引っ越すことにしましたか。${suffix}`,
+        explanationKo: `핵심: 「眠れないんだ」 ${suffix}`,
+        options: [
+          ...quick.content.options,
+          {
+            clientOptionKey: 'option-4',
+            text: `公園の近くに住みたいから${suffix}`
+          }
+        ]
+      }
+    }
+    // Rules the repository holds beyond the item shape.
+    const invalid = validateQuestionImportRequestSchema.parse({
+      items: [
+        {
+          ...quick,
+          clientItemId: `jlp1368-bad0-${suffix}`,
+          content: { ...quick.content, script: null }
+        },
+        {
+          ...point,
+          clientItemId: `jlp1368-bad1-${suffix}`,
+          content: { ...point.content, options: quick.content.options }
+        },
+        {
+          ...point,
+          clientItemId: `jlp1368-bad2-${suffix}`,
+          content: { ...point.content, questionText: null }
+        },
+        {
+          ...point,
+          clientItemId: `jlp1368-bad3-${suffix}`,
+          content: { ...point.content, level: 'N5' }
+        }
+      ]
+    })
+    expect(
+      (await workflowCommandService.validateImport(invalid)).errors.map(
+        ({ itemIndex, fieldPath, code }) => ({ itemIndex, fieldPath, code })
+      )
+    ).toEqual([
+      {
+        itemIndex: 0,
+        fieldPath: '/items/0/content/script',
+        code: 'INVALID_CONTENT'
+      },
+      {
+        itemIndex: 1,
+        fieldPath: '/items/1/content/options',
+        code: 'INVALID_CONTENT'
+      },
+      {
+        itemIndex: 2,
+        fieldPath: '/items/2/content/questionText',
+        code: 'INVALID_CONTENT'
+      },
+      {
+        itemIndex: 3,
+        fieldPath: '/items/3/content/questionType',
+        code: 'INVALID_CONTENT'
+      }
+    ])
+
+    const validationRequest = validateQuestionImportRequestSchema.parse({
+      items: [quick, point]
+    })
+    const validation = await assertAdminImportValidationForRequest(
+      sha256Port,
+      validationRequest,
+      await workflowCommandService.validateImport(validationRequest)
+    )
+    expect(validation).toMatchObject({
+      valid: true,
+      itemCount: 2,
+      errors: []
+    })
+    const applied = await workflowCommandService.applyImport(
+      authority(authorId, authorToken),
+      applyQuestionImportRequestSchema.parse({
+        importId: randomUUID(),
+        items: validationRequest.items,
+        validationDigest: validation.validationDigest
+      })
+    )
+    expect(applied.response.createdCount).toBe(2)
+
+    const stored = await adminClient.query<{
+      questionType: string
+      questionText: string
+      listeningScript: unknown
+      contentFingerprint: string
+      optionCount: number
+    }>(
+      `SELECT version."questionType", version."questionText",
+           version."listeningScript", version."contentFingerprint",
+           (SELECT count(*)::int FROM "QuestionOption" AS option
+             WHERE option."questionVersionId" = version."id") AS "optionCount"
+         FROM "QuestionVersion" AS version
+         WHERE version."explanationKo" LIKE $1
+         ORDER BY version."questionType"`,
+      [`%${suffix}`]
+    )
+    expect(stored.rows.map(({ contentFingerprint: _, ...row }) => row)).toEqual(
+      [
+        {
+          questionType: 'QUICK_RESPONSE',
+          questionText: '',
+          listeningScript: script,
+          optionCount: 3
+        },
+        {
+          questionType: 'POINT_COMPREHENSION',
+          questionText: point.content.questionText,
+          listeningScript: script,
+          optionCount: 4
+        }
+      ]
+    )
+    // The import's fingerprint is the database's, script included.
+    expect(
+      stored.rows.map(({ contentFingerprint }) => contentFingerprint)
+    ).toEqual(
+      validationRequest.items
+        .map(({ content }) => content)
+
+        .map(contentFingerprint)
+    )
+    // The same dialogue and options again is a duplicate.
+    const again = validateQuestionImportRequestSchema.parse({
+      items: [{ ...quick, clientItemId: `jlp1368-again-${suffix}` }]
+    })
+    expect(
+      (await workflowCommandService.validateImport(again)).errors
+    ).toMatchObject([{ code: 'DUPLICATE_QUESTION_CONTENT' }])
+  })
 
   it('validates and atomically applies imports, then exports exact canonical audited bytes', async () => {
     if (!workflowCommandService) {
