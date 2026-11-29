@@ -35,6 +35,14 @@
 .study-passage-text p[data-indent] {
   text-indent: 1em;
 }
+/* #1389: a spaced passage breaks only at its spaces on every screen.
+   The result screen's Japanese rule (result.css) would reach the lines
+   and the JaText pieces inside them (WebKit breaks there). */
+.study-passage-text[data-ja-spaced] p,
+.study-passage-text[data-ja-spaced] p * {
+  word-break: inherit;
+  overflow-wrap: inherit;
+}
 /* #1182: ふりがな at the head row's end. The 44px tap height overhangs
    the row above and below; -6px keeps the row at its 34px (-5px made 35). */
 .study-furigana-toggle {
