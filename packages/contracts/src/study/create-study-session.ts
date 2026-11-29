@@ -17,8 +17,7 @@ export const createStudySessionOperationId = 'study.createStudySession' as const
 export const READING_SESSION_QUESTION_LIMIT = getMemberCountLimit('READING')
 
 /** #1368: a new random listening set holds at most this many questions. */
-export const LISTENING_SESSION_QUESTION_LIMIT =
-  getMemberCountLimit('LISTENING')
+export const LISTENING_SESSION_QUESTION_LIMIT = getMemberCountLimit('LISTENING')
 
 export const createStudySessionBodySchema = z
   .object({
