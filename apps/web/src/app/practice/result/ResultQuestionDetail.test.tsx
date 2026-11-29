@@ -143,3 +143,39 @@ it('keeps the switch off when the passage has no readings (#1389)', async () => 
   renderDetail(passageItem)
   expect((await screen.findByText('ふりがな')).closest('button')).toBeDisabled()
 })
+
+it('puts one 「문제」 switch over the question, answer and explanation readings when there is no passage (furi3)', async () => {
+  const user = userEvent.setup()
+  renderDetail({
+    ...item,
+    question: {
+      ...item.question,
+      furigana: {
+        question: [{ start: 0, length: 1, reading: 'ほん' }],
+        options: { a: [{ start: 0, length: 2, reading: 'せんたく' }] },
+        explanationKo: [{ start: 0, length: 2, reading: 'かい' }]
+      }
+    }
+  })
+  expect(await screen.findByText('문제')).toBeInTheDocument()
+  const toggle = screen.getByText('ふりがな').closest('button')
+  if (!toggle) throw new Error('no ふりがな switch')
+  expect(document.querySelector('rt')).toBeNull()
+  await user.click(toggle)
+  const readings = [...document.querySelectorAll('rt')].map(
+    (rt) => rt.textContent
+  )
+  // The question, both answers (the same option) and the explanation.
+  expect(readings).toEqual(['ほん', 'せんたく', 'せんたく', 'かい'])
+  expect(document.querySelector('.study-result-question-copy')).toHaveAttribute(
+    'data-furigana'
+  )
+  act(() => setFurigana(false))
+  resetFuriganaForTest()
+})
+
+it('shows no 「문제」 switch while the question has no readings (furi3)', async () => {
+  renderDetail(item)
+  expect(await screen.findByRole('heading', { level: 2 })).toBeInTheDocument()
+  expect(screen.queryByText('ふりがな')).toBeNull()
+})

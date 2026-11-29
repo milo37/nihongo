@@ -6,6 +6,9 @@ import type { WrongNoteDetailView } from '@app/wrong-note/adapters/wrongNoteView
 import type { WrongNotePreviousAnswer } from '@app/wrong-note/adapters/wrongNotePreviousAnswer'
 import { JaText } from '@common/components/JaText'
 import { QuestionPassage } from '@app/practice/session/components/QuestionPassage'
+import { useGradedFurigana } from '@app/practice/session/useFurigana'
+import { PassageHead } from '@app/practice/session/components/QuestionPassageSections'
+import type { JaRuby } from '@common/components/JaText'
 import { jaTextProps } from '@common/libs/jaSpacing'
 
 type WrongNoteDetailContentProps = {
@@ -17,18 +20,22 @@ type WrongNoteDetailContentProps = {
 
 /** The choices: the correct one, and the learner's earlier wrong pick. */
 const ReviewOptions = ({
+  isFuriganaOn,
   options,
-  previousAnswer
+  previousAnswer,
+  rubyOf
 }: {
+  isFuriganaOn: boolean
   options: WrongNoteDetailView['question']['options']
   previousAnswer: WrongNotePreviousAnswer
+  rubyOf: (optionId: string, text: string) => readonly JaRuby[] | undefined
 }): ReactElement => {
   // Left uncompiled: the compiled parent already caches this section, and
   // compiling it too adds about 200 bytes gzip (#1124 bundle).
   'use no memo'
   const { t } = useTranslation('wrongNote')
   return (
-    <ol className="review-options">
+    <ol className="review-options" data-furigana={isFuriganaOn || undefined}>
       {options.map((option) => {
         const isMine =
           previousAnswer.status === 'selected' &&
@@ -42,7 +49,11 @@ const ReviewOptions = ({
             }
           >
             <span {...jaTextProps(option.text)}>
-              {option.label}. <JaText text={option.text} />
+              {option.label}.{' '}
+              <JaText
+                ruby={rubyOf(option.id, option.text)}
+                text={option.text}
+              />
             </span>
             {isMine ? (
               <strong>
@@ -80,6 +91,8 @@ export const WrongNoteDetailContent = ({
   const { t } = useTranslation('wrongNote')
   const { t: commonT } = useTranslation('common')
   const passageRef = useRef<HTMLElement>(null)
+  const furigana = useGradedFurigana(data.question.furigana)
+  const readings = data.question.furigana
   return (
     <>
       <p className="review-item-meta">
@@ -97,6 +110,7 @@ export const WrongNoteDetailContent = ({
           key={data.question.id}
           className="review-passage"
           furigana={data.question.passageFurigana}
+          hasOtherFurigana={furigana.hasOther}
           isDecorative={false}
           isSamePassage={false}
           passage={data.question.passage}
@@ -104,14 +118,29 @@ export const WrongNoteDetailContent = ({
           passageRef={passageRef}
           push={undefined}
         />
+      ) : furigana.hasOther ? (
+        // furi3: no passage, so the same head row named 「문제」 holds the
+        // switch for the question, options and explanation.
+        <div className="study-passage review-passage">
+          <PassageHead
+            hasAudio={false}
+            hasFurigana
+            isFuriganaOn={furigana.isFuriganaOn}
+            label="question"
+          />
+        </div>
       ) : null}
       <h1
         ref={headingRef}
         className="review-question wrong-note-question"
+        data-furigana={furigana.isOn || undefined}
         {...jaTextProps(data.question.questionText)}
         tabIndex={-1}
       >
-        <JaText text={data.question.questionText} />
+        <JaText
+          ruby={furigana.ruby(data.question.questionText, readings?.question)}
+          text={data.question.questionText}
+        />
       </h1>
       {previousAnswer.status === 'unanswered' ? (
         <p className="review-notice" role="status">
@@ -124,8 +153,12 @@ export const WrongNoteDetailContent = ({
         </p>
       ) : null}
       <ReviewOptions
+        isFuriganaOn={furigana.isOn}
         options={data.question.options}
         previousAnswer={previousAnswer}
+        rubyOf={(optionId, text) =>
+          furigana.ruby(text, readings?.options?.[optionId])
+        }
       />
       <section
         className="review-explanation"
@@ -136,6 +169,14 @@ export const WrongNoteDetailContent = ({
           key={data.question.id}
           explanationJa={data.question.explanationJa}
           explanationKo={data.question.explanationKo}
+          rubyJa={furigana.ruby(
+            data.question.explanationJa ?? '',
+            readings?.explanationJa
+          )}
+          rubyKo={furigana.ruby(
+            data.question.explanationKo,
+            readings?.explanationKo
+          )}
         />
       </section>
       {data.wrongNote.reviewAvailability === 'ARCHIVED' ? (

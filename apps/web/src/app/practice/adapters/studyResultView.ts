@@ -1,5 +1,6 @@
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
+import type { GradedFurigana } from '@app/practice/session/passageFurigana'
 import type {
   JlptLevel,
   PracticeQuestionOption,
@@ -20,6 +21,8 @@ interface StudyResultQuestionView {
   passageId?: string | null
   /** #1389: the reviewed readings, as on the solve screen; null if none. */
   passageFurigana?: readonly FuriganaSegment[] | null
+  /** furi3: question, option and explanation readings (not sent yet). */
+  furigana?: GradedFurigana
   questionText: string
   options: PracticeQuestionOption[]
   difficulty: QuestionDifficulty
