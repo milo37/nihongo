@@ -1,8 +1,9 @@
 import { describe, expect, it, vi } from 'vitest'
 import { ApplicationError } from '../errors/applicationError.js'
-import type {
-  CreateStudyOwner,
-  StudySessionRepository
+import {
+  type CreateStudyOwner,
+  type StudySessionRepository,
+  toSessionOptions
 } from './studySessionRepository.js'
 import { createStudySessionService } from './studySessionService.js'
 
@@ -59,5 +60,37 @@ describe('listening sessions are for members (#1368)', () => {
     )
     expect(error.code).toBe('VALIDATION_ERROR')
     expect(create).not.toHaveBeenCalled()
+  })
+})
+
+describe('listening session options (#1368)', () => {
+  const options = [
+    { id: 'a', label: '1', text: 'はい、どうぞ。' },
+    { id: 'b', label: '2', text: 'いいえ、すわりません。' },
+    { id: 'c', label: '3', text: 'はい、すわって います。' }
+  ]
+
+  it('sends spoken options as numbers only while solving', () => {
+    for (const questionType of [
+      'QUICK_RESPONSE',
+      'SUMMARY_COMPREHENSION'
+    ] as const) {
+      expect(toSessionOptions(questionType, options)).toEqual([
+        { id: 'a', label: '1', text: '1' },
+        { id: 'b', label: '2', text: '2' },
+        { id: 'c', label: '3', text: '3' }
+      ])
+    }
+  })
+
+  it('keeps the text of options shown on screen', () => {
+    for (const questionType of [
+      'POINT_COMPREHENSION',
+      'TASK_COMPREHENSION',
+      'INTEGRATED_COMPREHENSION',
+      'SHORT_READING'
+    ] as const) {
+      expect(toSessionOptions(questionType, options)).toEqual(options)
+    }
   })
 })

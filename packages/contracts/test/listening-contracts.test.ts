@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { adminQuestionContentInputSchema } from '../src/admin/content-future.js'
+import { updateQuestionVersionRequestSchema } from '../src/admin/content-commands.js'
 import { publicPracticeQuestionSchema } from '../src/question/get-question.js'
 import {
   allowsNoQuestionText,
@@ -128,6 +129,39 @@ describe('listening contracts (#1368)', () => {
         ...question,
         subject: 'VOCABULARY',
         questionType: 'KANJI_READING'
+      }).success
+    ).toBe(false)
+  })
+
+  it('lets an edit carry the null script the create schema adds', () => {
+    const edit = {
+      level: 'N3',
+      subject: 'READING',
+      questionType: 'SHORT_READING',
+      difficulty: 'NORMAL',
+      questionText: '筆者の考えはどれですか。',
+      passage: '雨の日は家で本を読む。',
+      explanationKo: '핵심: 「本を読む」\n본문 그대로입니다.',
+      explanationJa: 'ポイント：「本を読む」\n本文のとおりです。',
+      tagNames: ['reading.opinion'],
+      options: ['あ', 'い', 'う', 'え'].map((text, index) => ({
+        id: `00000000-0000-4000-8000-00000000000${index + 1}`,
+        ordinal: index + 1,
+        text
+      })),
+      correctOptionId: '00000000-0000-4000-8000-000000000001',
+      expectedRowVersion: 1
+    }
+    const parsed = updateQuestionVersionRequestSchema.safeParse(edit)
+    expect(parsed.success ? [] : parsed.error.issues).toEqual([])
+    expect(
+      updateQuestionVersionRequestSchema.safeParse({ ...edit, script: null })
+        .success
+    ).toBe(true)
+    expect(
+      updateQuestionVersionRequestSchema.safeParse({
+        ...edit,
+        script: [{ speaker: 'M', text: 'はい' }]
       }).success
     ).toBe(false)
   })

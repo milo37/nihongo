@@ -1,8 +1,24 @@
+import type {
+  QuestionSubject as ContractQuestionSubject,
+  QuestionType as ContractQuestionType
+} from '@nihongo/contracts/common/enum'
+
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
 export type JlptLevel = (typeof LEVELS)[number]
 
-export const SUBJECTS = ['VOCABULARY', 'GRAMMAR', 'READING'] as const
-export type QuestionSubject = (typeof SUBJECTS)[number]
+// Every subject the API can send comes from the contract; the screens list
+// only the subjects they show, so a new subject stays hidden until it has one.
+export type QuestionSubject = ContractQuestionSubject
+export const SUBJECTS = [
+  'VOCABULARY',
+  'GRAMMAR',
+  'READING'
+] as const satisfies readonly QuestionSubject[]
+export type ShownSubject = (typeof SUBJECTS)[number]
+export const isShownSubject = (
+  subject: QuestionSubject
+): subject is ShownSubject =>
+  (SUBJECTS as readonly QuestionSubject[]).includes(subject)
 
 export const QUESTION_TYPES = [
   'KANJI_READING',
@@ -17,8 +33,9 @@ export const QUESTION_TYPES = [
   'MEDIUM_READING',
   'LONG_READING',
   'INFO_RETRIEVAL'
-] as const
-export type QuestionType = (typeof QUESTION_TYPES)[number]
+] as const satisfies readonly QuestionType[]
+export type QuestionType = ContractQuestionType
+export type ShownQuestionType = (typeof QUESTION_TYPES)[number]
 
 export const QUESTION_DIFFICULTIES = ['EASY', 'NORMAL', 'HARD'] as const
 export type QuestionDifficulty = (typeof QUESTION_DIFFICULTIES)[number]
