@@ -7,6 +7,7 @@ import {
   QuestionRepositoryUnavailableError,
   type PublishedQuestionDetailRecord
 } from './questionRepository.js'
+import { servedQuestionType, servedSubject } from './servedContent.js'
 
 type Level = GetDailyQuestionResponse['level']
 
@@ -125,8 +126,8 @@ export const createPrismaDailyQuestionRepository = (
         id: question.id,
         questionVersionId: version.id,
         level: version.level,
-        subject: version.subject,
-        questionType: version.questionType,
+        subject: servedSubject(version.subject),
+        questionType: servedQuestionType(version.questionType),
         passage: version.readingPassage?.text ?? null,
         questionText: version.questionText,
         difficulty: version.difficulty,
