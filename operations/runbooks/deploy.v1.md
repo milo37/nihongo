@@ -146,3 +146,15 @@ bash scripts/explanation-ja-publish.sh confirm   # 새 버전 → 검수 요청 
 - 출력은 `status …`와 JSON 한 줄뿐입니다. dry run 기대: `"event":"explanation_ja_dry_run"`, 빈 `conflicts`·`failures`. confirm 기대: `"event":"explanation_ja_published"`, 빈 `conflicts`·`failures`, 처음이면 `published`와 `items`가 같음.
 - 다시 돌려도 안전합니다: 이미 공개된 문제는 `skippedPublished`로 셉니다. 처음 500(2026-11 공개) 뒤 #1243 388개를 더한 파일(888)이면 dry run 기대는 `skippedPublished` 500, `pending.CREATE` 388입니다. 888이 공개된 뒤 B12 해설 정정 53(B1~B8 51 + n5 2, 일본어·한국어 해설을 함께 바꿈)을 더한 파일(939)이면 `skippedPublished` 886, `pending.CREATE` 53입니다. 해설은 문제 찾기용 지문(fingerprint)에 들어가지 않으므로 문제 세트 공개(부록 B)는 이 53개를 '이미 공개'로 건너뜁니다. 이 53개 해설의 기준 값은 문제 파일이 아니라 `explanations-ja.v1.json`입니다.
 - `explanation_ja_publish_failed`면 `code`(또는 `conflicts`·`failures`)를 보고 고친 뒤 dry run부터 다시 합니다.
+
+### C-1. 한자 읽기 보기 가나 정정 33문항 (#1403)
+
+같은 명령을 `EXPLANATION_JA_FILE_GROUP=kanji-reading-kana`로 돌려, 보기가 문제 단어의 가나를 바꾸던 한자 읽기 33문항에 새 버전(보기·해설만 새 글, 정답 번호·정답 글·문제 문장 그대로)을 만듭니다. 전제: 6790eebb(#1402) 이후 release 배포. 그 전 release면 묶음 파일(`content/translations/kanji-reading-kana.v1.json`)이 없어 내려받기에서 멈춥니다.
+
+```sh
+bash scripts/explanation-ja-publish.sh dry-run kanji-reading-kana   # 쓰기 없음
+bash scripts/explanation-ja-publish.sh confirm kanji-reading-kana   # 33개 새 버전 → 검수 요청 → 승인 → 공개
+```
+
+- 서버에서 배포된 SHA의 14개 파일(n3 v1, n1 add·add2, n3 add2, n5~n1 kanji, n5~n1 b11)과 묶음 파일, 그리고 #1402 직전 dev(bf7c0445)의 같은 14개(지금 공개된 보기 글로 문제 찾기용)를 받습니다. SSM comment `kanji-reading-kana-publish <mode>`. terraform 변경 없음.
+- 기대: dry run에서 33문항이 새 버전 대상. 33이 아니면 confirm하지 말고 JSON 한 줄을 BE에 보냅니다. confirm 뒤 다시 돌리면 0건입니다.
