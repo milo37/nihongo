@@ -3,11 +3,12 @@ import {
   LEVELS,
   SUBJECTS,
   type JlptLevel,
-  type QuestionSubject
+  type QuestionSubject,
+  type ShownSubject
 } from '@nihongo/browser/common/types/domain'
 import { originalQuestions } from '@mocks/data/questions'
 
-const expectedCountBySubject: Record<QuestionSubject, number> = {
+const expectedCountBySubject: Record<ShownSubject, number> = {
   VOCABULARY: 5,
   GRAMMAR: 5,
   READING: 3
