@@ -92,13 +92,14 @@
   font-size: 13px;
   line-height: 20px;
 }
-.study-passage-text ruby {
+/* furi3: graded question, answers, options and explanation read the same. */
+:is(.study-passage-text, [data-furigana], .explanation-text) ruby {
   ruby-position: over;
   /* A reading longer than its kanji widens the word; keep the kanji
      together and centre the reading over them (診療 not 診 療). */
   ruby-align: center;
 }
-.study-passage-text rt {
+:is(.study-passage-text, [data-furigana], .explanation-text) rt {
   color: rgb(var(--color-furigana));
   font-size: 0.5em;
   font-weight: 400;
