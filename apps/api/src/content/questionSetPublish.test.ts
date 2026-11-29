@@ -46,7 +46,7 @@ afterEach(async () => {
 })
 
 describe('question set files (JLP-828)', () => {
-  it('names the same 40 files as the question import source', () => {
+  it('names the same 45 files as the question import source', () => {
     expect(QUESTION_SET_FILE_NAMES).toEqual(questionImportFileNames)
   })
 
@@ -62,11 +62,11 @@ describe('question set files (JLP-828)', () => {
     ])
   })
 
-  it('reads the 1948 questions with a SHA-256 per file', async () => {
+  it('reads the 2173 questions with a SHA-256 per file', async () => {
     const files = await readQuestionSet(await copySet())
     expect(files.map(({ name }) => name)).toEqual(QUESTION_SET_FILE_NAMES)
     expect(files.reduce((total, file) => total + file.items.length, 0)).toBe(
-      1948
+      2173
     )
     for (const file of files) expect(file.sha256).toMatch(/^[0-9a-f]{64}$/u)
   })
@@ -90,7 +90,7 @@ describe('question set files (JLP-828)', () => {
     expect(previous.reduce((total, file) => total + file.items.length, 0)).toBe(
       500
     )
-    await expect(readQuestionSet(await copySet())).resolves.toHaveLength(40)
+    await expect(readQuestionSet(await copySet())).resolves.toHaveLength(45)
     await expect(
       readQuestionSet(await copySet(), EXPLANATION_JA_SET_FILE_NAMES)
     ).rejects.toMatchObject({ code: 'QUESTION_SET_FILES_INVALID' })
