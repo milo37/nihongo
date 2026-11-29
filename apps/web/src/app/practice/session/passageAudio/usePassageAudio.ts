@@ -6,6 +6,7 @@ import type {
 } from '@nihongo/contracts/question/passage-audio'
 import {
   fetchPassageAudioMarks,
+  listeningAudioUrl,
   passageAudioUrl
 } from '@app/practice/session/passageAudio/passageAudioSource'
 import {
@@ -56,8 +57,10 @@ export type PassageAudio = {
  * once and makes [듣기] wait; the next press after the wait loads it afresh.
  */
 export const usePassageAudio = (
-  passageAudio: PassageAudioRef | null,
-  onFailure?: () => void
+  passageAudio: Pick<PassageAudioRef, 'key' | 'durationMs'> | null,
+  onFailure?: () => void,
+  /** #1368: a listening dialogue has its own address and no word timings. */
+  kind: 'passage' | 'listening' = 'passage'
 ): PassageAudio => {
   const audioKey = passageAudio?.key ?? null
   const audioRef = useRef<HTMLAudioElement | null>(null)
@@ -145,7 +148,9 @@ export const usePassageAudio = (
     marks?.durationMs || mediaDurationMs || passageAudio?.durationMs || 0
 
   const load = (key: string): HTMLAudioElement => {
-    const audio = new Audio(passageAudioUrl(key))
+    const audio = new Audio(
+      kind === 'listening' ? listeningAudioUrl(key) : passageAudioUrl(key)
+    )
     audio.preload = 'auto'
     audio.playbackRate = rate
     audio.addEventListener('play', () => setPlaying(true))
@@ -164,6 +169,8 @@ export const usePassageAudio = (
     })
     // Not found, cut off while loading or while playing: all end here.
     audio.addEventListener('error', () => fail(audio))
+    audioRef.current = audio
+    if (kind === 'listening') return audio
     const controller = new AbortController()
     marksAbortRef.current = controller
     // Without timings it still plays; only the reading word is missing.
@@ -173,7 +180,6 @@ export const usePassageAudio = (
       },
       () => undefined
     )
-    audioRef.current = audio
     return audio
   }
 

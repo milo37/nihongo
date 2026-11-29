@@ -3094,7 +3094,12 @@ export class MockDatabase {
   private listAuthoritativeTaxonomySources(): MockCanonicalAdminQuestionSource[] {
     return clone(
       mockSeedData.questions
-        .filter((question) => question.status === 'PUBLISHED')
+        // #1368: the admin CMS copy has no listening script, so listening
+        // stays out of it; sessions read the seed directly.
+        .filter(
+          (question) =>
+            question.status === 'PUBLISHED' && question.subject !== 'LISTENING'
+        )
         .map((question) => ({ question }))
     )
   }

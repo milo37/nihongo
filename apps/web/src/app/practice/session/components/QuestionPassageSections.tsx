@@ -15,6 +15,7 @@ export const PassageHead = ({
   hasAudio,
   hasFurigana,
   isFuriganaOn,
+  label = 'passage',
   onOpenForAudio
 }: {
   audio: ReturnType<typeof usePassageAudio>
@@ -22,6 +23,8 @@ export const PassageHead = ({
   hasAudio: boolean
   hasFurigana: boolean
   isFuriganaOn: boolean
+  /** #1368: a listening question's head names the audio, with no switch. */
+  label?: 'passage' | 'listening'
   /** #986: opens a folded passage before the bar shows. */
   onOpenForAudio: () => void
 }): ReactElement => {
@@ -29,7 +32,11 @@ export const PassageHead = ({
   return (
     <p className="study-passage-head">
       <SheetTail side="left" />
-      {t('session.question.passageLabel')}
+      {t(
+        label === 'listening'
+          ? 'session.question.listeningLabel'
+          : 'session.question.passageLabel'
+      )}
       {hasAudio ? (
         <button
           aria-controls={audio.isOpen ? audioRowId : undefined}
@@ -61,18 +68,20 @@ export const PassageHead = ({
           </span>
         </button>
       ) : null}
-      <button
-        aria-label={t('session.question.furiganaLabel')}
-        aria-pressed={hasFurigana && isFuriganaOn}
-        className="study-furigana-toggle"
-        disabled={!hasFurigana}
-        type="button"
-        onClick={() => setFurigana(!isFuriganaOn)}
-      >
-        <span aria-hidden="true" className="study-furigana-box" />
-        {/* Only the word is Japanese; the name is read in the UI language. */}
-        <span lang="ja">ふりがな</span>
-      </button>
+      {label === 'listening' ? null : (
+        <button
+          aria-label={t('session.question.furiganaLabel')}
+          aria-pressed={hasFurigana && isFuriganaOn}
+          className="study-furigana-toggle"
+          disabled={!hasFurigana}
+          type="button"
+          onClick={() => setFurigana(!isFuriganaOn)}
+        >
+          <span aria-hidden="true" className="study-furigana-box" />
+          {/* Only the word is Japanese; the name is read in the UI language. */}
+          <span lang="ja">ふりがな</span>
+        </button>
+      )}
     </p>
   )
 }

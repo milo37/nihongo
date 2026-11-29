@@ -38,7 +38,8 @@ export const koCoreResources = {
       subjects: {
         VOCABULARY: '문자·어휘',
         GRAMMAR: '문법',
-        READING: '독해'
+        READING: '독해',
+        LISTENING: '청해'
       },
       studyModes: {
         RANDOM: '랜덤',
@@ -725,6 +726,8 @@ export const koCoreResources = {
       },
       question: {
         passageLabel: '지문',
+        listeningLabel: '음성',
+        listeningPrompt: '잘 듣고 알맞은 대답을 고르세요.',
         furiganaLabel: '후리가나 보기',
         furiganaNone: '이 지문은 아직 후리가나가 없어요.',
         samePassage: '앞 문제와 같은 지문',

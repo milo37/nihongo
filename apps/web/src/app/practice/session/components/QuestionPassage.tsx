@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import type { ReactElement, RefObject } from 'react'
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { PassageAudioRef } from '@nihongo/contracts/question/passage-audio'
+import type { ListeningAudioRef } from '@nihongo/contracts/question/listening'
 import { paragraphRuby } from '@app/practice/session/passageFurigana'
 import { passageParagraphs } from '@app/practice/session/passageParagraphs'
 import { useFurigana } from '@app/practice/session/useFurigana'
@@ -139,6 +140,63 @@ export const QuestionPassage = ({
             // The button goes away; keep focus on the passage, not the page.
             passageRef.current?.focus({ preventScroll: true })
           }}
+        />
+      ) : null}
+    </article>
+  )
+}
+
+/**
+ * #1368: a listening question's audio — the passage head named 「음성」 and
+ * the same play row, without the speed chip or the furigana switch.
+ */
+export const QuestionListening = ({
+  isDecorative,
+  listeningAudio,
+  push
+}: {
+  isDecorative: boolean
+  listeningAudio: ListeningAudioRef
+  push: QuestionPush | undefined
+}): ReactElement => {
+  const { t } = useTranslation('practice')
+  const { addToast } = useToast()
+  const audio = usePassageAudio(
+    isDecorative ? null : listeningAudio,
+    () =>
+      addToast({
+        key: 'passage-audio-failed',
+        title: t('session.question.audio.failedTitle'),
+        description: t('session.question.audio.failedDescription'),
+        variant: 'warning'
+      }),
+    'listening'
+  )
+  const audioRowId = useId()
+  return (
+    <article
+      aria-label={
+        isDecorative ? undefined : t('session.question.listeningLabel')
+      }
+      role={isDecorative ? 'presentation' : undefined}
+      className="study-push study-passage study-listening"
+      data-push={push}
+    >
+      <PassageHead
+        audio={audio}
+        audioRowId={audioRowId}
+        hasAudio={!isDecorative}
+        hasFurigana={false}
+        isFuriganaOn={false}
+        label="listening"
+        onOpenForAudio={() => undefined}
+      />
+      {!isDecorative && audio.isOpen ? (
+        <PassageAudioBar
+          audio={audio}
+          hasRate={false}
+          id={audioRowId}
+          onSeekEnd={() => undefined}
         />
       ) : null}
     </article>
