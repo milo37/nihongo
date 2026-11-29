@@ -208,6 +208,13 @@
   word-break: normal;
   line-break: strict;
 }
+/* #1389: text written with spaces (passage, question, answers) breaks
+   only at its spaces, as on the solve screen (JLP-864). The rule above
+   would reach its lines and JaText pieces, and WebKit breaks there. */
+.study-result [data-ja-spaced] * {
+  word-break: inherit;
+  overflow-wrap: inherit;
+}
 
 /* JLP-878: the bookmark's pressed look is .ui-button-toggle-icon (styles). */
 
