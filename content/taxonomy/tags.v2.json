@@ -126,6 +126,41 @@
       "subject": "READING",
       "status": "ACTIVE",
       "labelJa": "条件の照合"
+    },
+    {
+      "key": "listening.quick-response",
+      "label": "즉시응답",
+      "subject": "LISTENING",
+      "status": "ACTIVE",
+      "labelJa": "即時応答"
+    },
+    {
+      "key": "listening.point",
+      "label": "포인트이해",
+      "subject": "LISTENING",
+      "status": "ACTIVE",
+      "labelJa": "ポイント理解"
+    },
+    {
+      "key": "listening.summary",
+      "label": "개요이해",
+      "subject": "LISTENING",
+      "status": "ACTIVE",
+      "labelJa": "概要理解"
+    },
+    {
+      "key": "listening.task",
+      "label": "과제이해",
+      "subject": "LISTENING",
+      "status": "ACTIVE",
+      "labelJa": "課題理解"
+    },
+    {
+      "key": "listening.integrated",
+      "label": "통합이해",
+      "subject": "LISTENING",
+      "status": "ACTIVE",
+      "labelJa": "統合理解"
     }
   ]
 }

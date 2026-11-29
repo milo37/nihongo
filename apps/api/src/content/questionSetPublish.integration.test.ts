@@ -21,6 +21,11 @@ import {
 import { contentFingerprint } from '../admin/adminQuestionWorkflowImport.js'
 import { parseTagList, planTagLoad, type TagRow } from './tagList.js'
 import {
+  createListeningAudioLookup,
+  listeningAudioKey
+} from './listeningAudio.js'
+import { loadListeningVersionIdsWithAudio } from '../study/listeningAudioCandidates.js'
+import {
   publishExplanationJa,
   readExplanationJaFile,
   type ExplanationJaFile
@@ -133,9 +138,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     expect(report.imported).toBe(0)
     expect(await contentRowCounts()).toEqual(before)
 
-    // The 18 tags of tags.v2.json are the set's prerequisite.
+    // The 23 tags of tags.v2.json are the set's prerequisite.
     const list = parseTagList(await readFile(tagListFile))
-    expect(list.tags).toHaveLength(18)
+    expect(list.tags).toHaveLength(23)
     // Like the tag list load: claim the seed's unkeyed tags of the same name.
     const plan = planTagLoad(
       list,
@@ -168,7 +173,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       await database.client.tag.count({
         where: { key: { not: null }, labelJa: { not: null } }
       })
-    ).toBe(18)
+    ).toBe(23)
   })
 
   it('plans without writing on a dry run', async () => {
@@ -176,9 +181,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(false)
     expect(report).toMatchObject({
       execute: false,
-      items: 2173,
+      items: 2351,
       pending: {
-        IMPORT: 2173,
+        IMPORT: 2351,
         REVIEW_REQUEST: 0,
         APPROVAL: 0,
         PUBLICATION: 0
@@ -190,7 +195,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       issues: [],
       failures: []
     })
-    expect(report.files).toHaveLength(45)
+    expect(report.files).toHaveLength(50)
     expect(await contentRowCounts()).toEqual(before)
   })
 
@@ -248,7 +253,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       }))
     })
     expect((await run(false)).pending).toEqual({
-      IMPORT: 2123,
+      IMPORT: 2301,
       REVIEW_REQUEST: 30,
       APPROVAL: 10,
       PUBLICATION: 10
@@ -258,10 +263,10 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(true, runId)
     expect(report).toMatchObject({
       execute: true,
-      imported: 2123,
-      reviewRequested: 2153,
-      approved: 2163,
-      published: 2173,
+      imported: 2301,
+      reviewRequested: 2331,
+      approved: 2341,
+      published: 2351,
       skippedPublished: 0,
       failures: []
     })
@@ -278,9 +283,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         ])
       )
     ).toMatchObject({
-      'IMPORT_APPLY:true': 44,
-      'APPROVAL:true': 2163,
-      'PUBLICATION:true': 2173
+      'IMPORT_APPLY:true': 49,
+      'APPROVAL:true': 2341,
+      'PUBLICATION:true': 2351
     })
     const published = await database.client.questionVersion.count({
       where: {
@@ -288,7 +293,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         createdByUserId: adminId
       }
     })
-    expect(published).toBe(2173)
+    expect(published).toBe(2351)
   }, 300_000)
 
   it('skips the published set on a rerun', async () => {
@@ -299,11 +304,77 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       reviewRequested: 0,
       approved: 0,
       published: 0,
-      skippedPublished: 2173,
+      skippedPublished: 2351,
       conflicts: [],
       failures: []
     })
     expect(await contentRowCounts()).toEqual(before)
+  }, 120_000)
+
+  it('finds the audio of the published listening questions by their stored content (#1368)', async () => {
+    const versions = await database.client.questionVersion.findMany({
+      where: { subject: 'LISTENING', level: 'N5', status: 'PUBLISHED' },
+      orderBy: { id: 'asc' },
+      select: {
+        id: true,
+        questionType: true,
+        listeningScript: true,
+        options: { orderBy: { ordinal: 'asc' }, select: { text: true } }
+      }
+    })
+    expect(versions).toHaveLength(20)
+    const voices = { M: 'Takumi', F: 'Kazuha', N: 'Tomoko' }
+    // Keys from the import file content (as the generator makes them), for
+    // every other question: the stored rows must give the same keys.
+    const file = JSON.parse(
+      await readFile(
+        fileURLToPath(
+          new URL(
+            '../../../../content/question-imports/n5.listening.v1.json',
+            import.meta.url
+          )
+        ),
+        'utf8'
+      )
+    ) as {
+      items: {
+        content: {
+          questionType: 'QUICK_RESPONSE'
+          script: { speaker: 'M' | 'F' | 'N'; text: string }[]
+          options: { text: string }[]
+        }
+      }[]
+    }
+    const planned = file.items
+      .filter((_, index) => index % 2 === 0)
+      .map(({ content }) => ({
+        key: listeningAudioKey({
+          questionType: content.questionType,
+          script: content.script,
+          optionTexts: content.options.map(({ text }) => text),
+          engine: 'polly-neural',
+          voices
+        })
+      }))
+    const lookup = createListeningAudioLookup({
+      schemaVersion: 1,
+      engine: 'polly-neural',
+      voices,
+      items: planned.map(({ key }) => ({ key, durationMs: 1000 }))
+    })
+    const kept = await loadListeningVersionIdsWithAudio(
+      database.client,
+      versions.map(({ id }) => id),
+      lookup
+    )
+    expect(kept.size).toBe(planned.length)
+    expect(
+      await loadListeningVersionIdsWithAudio(
+        database.client,
+        versions.map(({ id }) => id),
+        createListeningAudioLookup(null)
+      )
+    ).toEqual(new Set())
   }, 120_000)
 })
 
