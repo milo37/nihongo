@@ -43,7 +43,7 @@
 빈 DB에 첫 배포가 끝난 뒤 한 번만 합니다. 평소 배포에는 필요 없습니다.
 
 1. 첫 관리자: [first-admin.v1.md](first-admin.v1.md)
-2. 태그 18: [question-import.v1.md](question-import.v1.md) 1단계
+2. 태그 23: [question-import.v1.md](question-import.v1.md) 1단계
 3. 문제 2351 가져오기·검수 요청·승인·공개: 팀이 부록 B 명령 두 번(dry run → confirm). 관리자 화면 클릭·재로그인 없음
 
 ## 4. PRODUCTION (승인 버튼, 켜기 전)
@@ -108,7 +108,7 @@ curl -s -o /dev/null -w '%{http_code}\n' "$(terraform output -raw site_url)/heal
 
 관리자 화면으로 하면 호출 216번(15분에 30번 제한, 15분 대기 7번)과 30분마다 재로그인이 필요해 약 105분 이상 걸립니다. 대신 서버 운영 명령 `api/dist/content/questionSetPublishCommand.js`(#837)를 SSM으로 돌립니다. 운영자 로그인은 필요 없습니다.
 
-전제: 그 명령이 들어간 release가 배포됨, 태그 18 적재([question-import.v1.md](question-import.v1.md) 1단계), ACTIVE 관리자가 정확히 1명([first-admin.v1.md](first-admin.v1.md)). 명령은 그 관리자 이름으로 감사 기록을 남깁니다.
+전제: 그 명령이 들어간 release가 배포됨, 태그 23 적재([question-import.v1.md](question-import.v1.md) 1단계), ACTIVE 관리자가 정확히 1명([first-admin.v1.md](first-admin.v1.md)). 명령은 그 관리자 이름으로 감사 기록을 남깁니다.
 
 누가·어디서(제한):
 

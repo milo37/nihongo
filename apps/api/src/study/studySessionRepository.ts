@@ -707,7 +707,8 @@ const loadWeaknessCandidates = async (
   `)
 }
 
-const selectStudyQuestions = async (
+/** Exported for the #1368 unit test of the listening audio filter. */
+export const selectStudyQuestions = async (
   transaction: Prisma.TransactionClient,
   input: CreateStudySessionInput,
   owner: ExistingSelectionOwner,
