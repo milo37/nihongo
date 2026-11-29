@@ -7,6 +7,7 @@ import {
   type PrismaClient,
   type StudyMode
 } from '../generated/prisma/client.js'
+import { dashboardSubjectIn } from './dashboardSubjects.js'
 
 export interface DashboardReadWindow {
   readonly activityFromInclusive: Date | null
@@ -129,6 +130,18 @@ const toNoteLevelSql = (input: DashboardReadWindow): Prisma.Sql =>
         )`
     : Prisma.sql``
 
+const SESSION_SUBJECT = Prisma.sql`
+              AND ${dashboardSubjectIn('session."subject"')}`
+
+// A wrong note counts by the subject of the version it was last missed on.
+const NOTE_SUBJECT = Prisma.sql`
+              AND EXISTS (
+                SELECT 1 FROM "QuestionVersion" AS subject_version
+                WHERE subject_version."questionId" = note."questionId"
+                  AND subject_version."id" = note."lastWrongQuestionVersionId"
+                  AND ${dashboardSubjectIn('subject_version."subject"')}
+              )`
+
 export const createPrismaDashboardRepository = (
   client: PrismaClient
 ): DashboardRepository => ({
@@ -155,6 +168,7 @@ export const createPrismaDashboardRepository = (
               AND session."submittedAt" IS NOT NULL
               ${activityRange}
               ${sessionLevel}
+              ${SESSION_SUBJECT}
             GROUP BY session."subject"
             ORDER BY CASE session."subject"
               WHEN 'VOCABULARY'::"QuestionSubject" THEN 1
@@ -183,6 +197,7 @@ export const createPrismaDashboardRepository = (
               AND session."submittedAt" IS NOT NULL
               ${activityRange}
               ${sessionLevel}
+              ${SESSION_SUBJECT}
             ORDER BY session."submittedAt" DESC, session."id" ASC
             LIMIT 5`)
 
@@ -203,6 +218,7 @@ export const createPrismaDashboardRepository = (
               AND session."submittedAt" IS NOT NULL
               ${activityRange}
               ${sessionLevel}
+              ${SESSION_SUBJECT}
               AND session."submittedAt" >= ${input.dailyFromInclusive}
               AND session."submittedAt" < ${input.dailyToExclusive}
             GROUP BY 1
@@ -222,7 +238,8 @@ export const createPrismaDashboardRepository = (
               )::bigint AS "solvedCount"
             FROM "WrongNote" AS note
             WHERE note."userId" = ${input.userId}::uuid
-              ${noteLevel}`)
+              ${noteLevel}
+              ${NOTE_SUBJECT}`)
           const noteCounts = noteCountRows[0]
           if (!noteCounts) {
             throw new DashboardRepositoryIntegrityError(
@@ -247,6 +264,7 @@ export const createPrismaDashboardRepository = (
               AND version."id" = note."lastWrongQuestionVersionId"
             WHERE note."userId" = ${input.userId}::uuid
               ${noteLevel}
+              ${NOTE_SUBJECT}
             ORDER BY
               note."wrongCount" DESC,
               note."lastWrongAt" DESC,

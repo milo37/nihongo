@@ -7,6 +7,7 @@ import type {
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import { createCurrentReviewCandidatePredicate } from '../review/currentReviewCandidateQuery.js'
 import { v1PrincipalSql } from '../auth/ownedSessionAuthority.js'
+import { dashboardSubjectIn } from './dashboardSubjects.js'
 
 interface DashboardInsightsClockRecord {
   readonly futureAnswerCount: bigint
@@ -14,13 +15,7 @@ interface DashboardInsightsClockRecord {
   readonly targetLevel: JlptLevel | null
 }
 
-// #1368: the dashboard shows its three subjects until the listening design
-// (contracts get-dashboard-insights); listening rows never reach it.
-const DASHBOARD_SUBJECT = Prisma.sql`version."subject" IN (
-  'VOCABULARY'::"QuestionSubject",
-  'GRAMMAR'::"QuestionSubject",
-  'READING'::"QuestionSubject"
-)`
+const DASHBOARD_SUBJECT = dashboardSubjectIn('version."subject"')
 
 type DashboardInsightsNonTagRowKind =
   | 'OVERALL'

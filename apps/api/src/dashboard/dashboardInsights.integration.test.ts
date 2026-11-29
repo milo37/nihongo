@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto'
 import { getDashboardInsightsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-insights'
+import { getDashboardStatsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-stats'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import { issueOwnedSession } from '../auth/ownedSessionAuthority.js'
 import { parseApiEnvironment } from '../config/env.js'
@@ -17,6 +18,8 @@ import {
 import { createPrismaStudySubmissionRepository } from '../study/studySubmissionRepository.js'
 import { createStudySubmissionService } from '../study/studySubmissionService.js'
 import { createPrismaDashboardInsightsRepository } from './dashboardInsightsRepository.js'
+import { createPrismaDashboardRepository } from './dashboardRepository.js'
+import { createDashboardService } from './dashboardService.js'
 import { createDashboardInsightsService } from './dashboardInsightsService.js'
 import {
   createPrismaStudyGoalRepository,
@@ -55,6 +58,9 @@ const submissionRepository = createPrismaStudySubmissionRepository(
 )
 const insightsService = createDashboardInsightsService(
   createPrismaDashboardInsightsRepository(database.client)
+)
+const statsService = createDashboardService(
+  createPrismaDashboardRepository(database.client)
 )
 
 interface SubmittedFixture {
@@ -474,7 +480,7 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
     }
   })
 
-  it('#1368 published listening questions and answers never reach the insights', async () => {
+  it('#1368 published listening questions, sets and wrong notes never reach the dashboard', async () => {
     const before = await insightsService.getDashboardInsights({
       sessionToken: ownerSessionToken,
       userId: ownerUserId
@@ -498,6 +504,14 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
       where: { id: repeatedQuestionId },
       select: { currentPublishedVersionId: true }
     })
+    const listeningSessions = await adminDatabase.client.studySession.findMany({
+      where: {
+        userId: ownerUserId,
+        questions: { some: { questionId: repeatedQuestionId } }
+      },
+      select: { id: true, subject: true }
+    })
+    expect(listeningSessions.length).toBeGreaterThan(0)
     const versionIds = [
       unanswered.currentPublishedVersionId!,
       repeated.currentPublishedVersionId!
@@ -506,14 +520,21 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
       where: { id: { in: versionIds } },
       select: { id: true, subject: true, questionType: true }
     })
-    // Turn published versions into listening ones in place, as if the
-    // listening import had published them (triggers off, checks still on).
-    const toListening = async (ids: readonly string[]) =>
+    // Turn rows into listening ones in place, as if the listening import had
+    // published them and the member had studied a listening set through the
+    // API (triggers off, checks still on; N5 listening is QUICK_RESPONSE).
+    const asReplica = async (
+      change: (transaction: Prisma.TransactionClient) => Promise<unknown>
+    ) =>
       await adminDatabase.client.$transaction(async (transaction) => {
         await transaction.$executeRawUnsafe(
           'SET LOCAL session_replication_role = replica'
         )
-        await transaction.questionVersion.updateMany({
+        await change(transaction)
+      })
+    const toListening = async (ids: readonly string[]) =>
+      await asReplica((transaction) =>
+        transaction.questionVersion.updateMany({
           where: { id: { in: [...ids] } },
           data: {
             subject: 'LISTENING',
@@ -521,28 +542,44 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
             listeningScript: [{ speaker: 'N', text: '聴解のテストです。' }]
           }
         })
-      })
+      )
+    const readDashboard = async () => {
+      const insights = getDashboardInsightsResponseSchema.parse(
+        await insightsService.getDashboardInsights({
+          sessionToken: ownerSessionToken,
+          userId: ownerUserId
+        })
+      )
+      const stats = getDashboardStatsResponseSchema.parse(
+        await statsService.getDashboardStats(ownerUserId, {})
+      )
+      expect(JSON.stringify(insights)).not.toContain('LISTENING')
+      expect(JSON.stringify(stats)).not.toContain('LISTENING')
+      // The subject totals and the daily counts are the same sessions.
+      expect(
+        stats.dailyStudyCountLast7Days.reduce(
+          (total, { count }) => total + count,
+          0
+        )
+      ).toBe(stats.totalAnsweredCount)
+      return { insights, stats }
+    }
 
     try {
       await toListening([unanswered.currentPublishedVersionId!])
-      const catalog = await insightsService.getDashboardInsights({
-        sessionToken: ownerSessionToken,
-        userId: ownerUserId
-      })
-      expect(JSON.stringify(catalog)).not.toContain('LISTENING')
-      expect(catalog.stats).toEqual(before.stats)
+      const published = await readDashboard()
+      expect(published.insights.stats).toEqual(before.stats)
 
       await toListening([repeated.currentPublishedVersionId!])
-      const answeredListening = await insightsService.getDashboardInsights({
-        sessionToken: ownerSessionToken,
-        userId: ownerUserId
-      })
-      expect(JSON.stringify(answeredListening)).not.toContain('LISTENING')
+      await asReplica((transaction) =>
+        transaction.studySession.updateMany({
+          where: { id: { in: listeningSessions.map(({ id }) => id) } },
+          data: { subject: 'LISTENING' }
+        })
+      )
+      await readDashboard()
     } finally {
-      await adminDatabase.client.$transaction(async (transaction) => {
-        await transaction.$executeRawUnsafe(
-          'SET LOCAL session_replication_role = replica'
-        )
+      await asReplica(async (transaction) => {
         for (const original of originals) {
           await transaction.questionVersion.update({
             where: { id: original.id },
@@ -551,6 +588,12 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
               questionType: original.questionType,
               listeningScript: Prisma.DbNull
             }
+          })
+        }
+        for (const session of listeningSessions) {
+          await transaction.studySession.update({
+            where: { id: session.id },
+            data: { subject: session.subject }
           })
         }
       })
