@@ -90,7 +90,7 @@ describe('question set files (JLP-828)', () => {
     expect(previous.reduce((total, file) => total + file.items.length, 0)).toBe(
       500
     )
-    await expect(readQuestionSet(await copySet())).resolves.toHaveLength(45)
+    await expect(readQuestionSet(await copySet())).resolves.toHaveLength(50)
     await expect(
       readQuestionSet(await copySet(), EXPLANATION_JA_SET_FILE_NAMES)
     ).rejects.toMatchObject({ code: 'QUESTION_SET_FILES_INVALID' })

@@ -195,7 +195,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       issues: [],
       failures: []
     })
-    expect(report.files).toHaveLength(45)
+    expect(report.files).toHaveLength(50)
     expect(await contentRowCounts()).toEqual(before)
   })
 
@@ -283,7 +283,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         ])
       )
     ).toMatchObject({
-      'IMPORT_APPLY:true': 44,
+      'IMPORT_APPLY:true': 49,
       'APPROVAL:true': 2341,
       'PUBLICATION:true': 2351
     })
