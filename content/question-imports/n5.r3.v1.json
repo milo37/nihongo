@@ -180,19 +180,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "日本の りょうりを つくる"
+            "text": "日本の りょうりを みんなで つくる"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "まいにち テストを する"
+            "text": "まいにち 日本語の テストを する"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "日本の うたを うたったり、あそびを したり する"
+            "text": "うたや あそびを みんなで する"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "日本の えいがを 見る"
+            "text": "日本の えいがを いっしょに 見る"
           }
         ],
         "correctOptionKey": "option-3"
@@ -213,19 +213,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "いえ"
+            "text": "大きい いえ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ケーキ"
+            "text": "すなの ケーキ"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "大きい 山と トンネル"
+            "text": "山と トンネル"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "くるま"
+            "text": "くるまと みち"
           }
         ],
         "correctOptionKey": "option-3"
@@ -339,17 +339,17 @@
         "difficulty": "NORMAL",
         "questionText": "ふくは どうして ぬれましたか。",
         "passage": "先週、かぞくで すいぞくかんへ いきました。大きい さかなや ペンギンを 見ました。いちばん おもしろかったのは イルカの ショーです。イルカは たかく とんで、水が わたしたちの ほうへ きました。ふくが すこし ぬれましたが、たのしかったです。",
-        "explanationKo": "핵심: 「イルカは たかく とんで、水が わたしたちの ほうへ きました」\n비 이야기는 없습니다.",
-        "explanationJa": "ポイント：「イルカは たかく とんで、水が わたしたちの ほうへ きました」\n雨の はなしは ありません。",
+        "explanationKo": "핵심: 「イルカは たかく とんで、水が わたしたちの ほうへ きました」\n비 이야기는 없고, 펭귄은 보기만 했습니다.",
+        "explanationJa": "ポイント：「イルカは たかく とんで、水が わたしたちの ほうへ きました」\n雨の はなしは ありません。ペンギンは 見ただけです。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "イルカが とんで、水が きたから"
+            "text": "イルカが とんで 水が きたから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "雨が ふったから"
+            "text": "雨が たくさん ふったから"
           },
           {
             "clientOptionKey": "option-3",
@@ -378,15 +378,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "はたけ"
+            "text": "おばあさんの はたけ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "こうえん"
+            "text": "うちの ちかくの うみ"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "うみ"
+            "text": "えきまえの こうえん"
           },
           {
             "clientOptionKey": "option-4",
@@ -405,8 +405,8 @@
         "difficulty": "NORMAL",
         "questionText": "おばあさんは まいあさ 何を しましたか。",
         "passage": "なつやすみに、いなかの おばあさんの うちへ いきました。うちの まえに 川が あって、まいにち おとうとと 川で あそびました。おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました。",
-        "explanationKo": "핵심: 「おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました」\n낚시·쇼핑·손주와 놀기는 나오지 않습니다.",
-        "explanationJa": "ポイント：「おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました」\nさかなつり、かいもの、まごと あそぶ はなしは ありません。",
+        "explanationKo": "핵심: 「おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました」\n낚시·쇼핑은 나오지 않고 채소를 팔았다는 말도 없습니다. 강에서 논 것은 이 사람과 남동생입니다.",
+        "explanationJa": "ポイント：「おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました」\nさかなつり、かいもの、やさいを うる はなしは ありません。川で あそんだのは この 人と おとうとです。",
         "tagNames": ["reading.detail"],
         "options": [
           {
@@ -415,7 +415,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "はたけの やさいで ごはんを つくった"
+            "text": "やさいで りょうりを した"
           },
           {
             "clientOptionKey": "option-3",
@@ -423,7 +423,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "まごと いっしょに あそんだ"
+            "text": "はたけの やさいを うった"
           }
         ],
         "correctOptionKey": "option-2"
@@ -702,25 +702,25 @@
         "difficulty": "NORMAL",
         "questionText": "さいしょは どうでしたか。",
         "passage": "ふゆやすみに、はじめて スキーを しました。さいしょは なんかいも ころんで、たのしく ありませんでした。でも、スキーの 先生が ゆっくり おしえて くれました。ごごには、ひとりで 下まで すべる ことが できました。とても うれしかったです。",
-        "explanationKo": "핵심: 「さいしょは なんかいも ころんで、たのしく ありませんでした」\n혼자 내려온 것은 오후입니다.",
-        "explanationJa": "ポイント：「さいしょは なんかいも ころんで、たのしく ありませんでした」\nひとりで すべったのは ごごです。",
+        "explanationKo": "핵심: 「さいしょは なんかいも ころんで、たのしく ありませんでした」\n혼자 내려온 것과 선생님이 천천히 가르쳐 준 것은 그 뒤의 일입니다.",
+        "explanationJa": "ポイント：「さいしょは なんかいも ころんで、たのしく ありませんでした」\nひとりで すべったのも、先生が ゆっくり おしえて くれたのも、その あとの ことです。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ひとりで 下まで すべった"
+            "text": "ひとりで 上手に 下まで すべった"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "とても うれしかった"
+            "text": "とても うれしくて たのしかった"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "なんかいも ころんで、たのしく なかった"
+            "text": "よく ころんで、つまらなかった"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "先生が いなかった"
+            "text": "先生が おしえて、すぐ すべれた"
           }
         ],
         "correctOptionKey": "option-3"
@@ -768,25 +768,25 @@
         "difficulty": "NORMAL",
         "questionText": "この 人は どんな れんしゅうを しましたか。",
         "passage": "日本に 来て、はじめて はしで ごはんを たべました。さいしょは むずかしくて、ごはんが よく おちました。それで、まいにち はしで まめを はこぶ れんしゅうを しました。いまは はしで なんでも たべられます。日本の ともだちも 「じょうずですね」と いいます。",
-        "explanationKo": "핵심: 「まいにち はしで まめを はこぶ れんしゅうを しました」\n요리·말하기·숟가락은 나오지 않습니다.",
-        "explanationJa": "ポイント：「まいにち はしで まめを はこぶ れんしゅうを しました」\nりょうり、はなす、スプーンの はなしは ありません。",
+        "explanationKo": "핵심: 「まいにち はしで まめを はこぶ れんしゅうを しました」\n요리·말하기는 나오지 않고, 일본 친구는 「じょうずですね」라고 말했을 뿐입니다.",
+        "explanationJa": "ポイント：「まいにち はしで まめを はこぶ れんしゅうを しました」\nりょうり、はなす はなしは なく、日本の ともだちは 「じょうずですね」と いっただけです。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ごはんを つくる れんしゅう"
+            "text": "日本の ごはんを つくる れんしゅう"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "日本語で はなす れんしゅう"
+            "text": "日本語で 先生と はなす れんしゅう"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "はしで まめを はこぶ れんしゅう"
+            "text": "まめを つかった はしの れんしゅう"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "スプーンで たべる れんしゅう"
+            "text": "ともだちと はしで たべる れんしゅう"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1141,7 +1141,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "おうちの 人と いっしょに 行く"
+            "text": "おうちの 人と 行く"
           },
           {
             "clientOptionKey": "option-3",
@@ -1149,7 +1149,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "おかねを 500円 はらう"
+            "text": "500円 はらう"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1197,25 +1197,25 @@
         "difficulty": "NORMAL",
         "questionText": "バザーに 行く とき、何を もって 行きますか。",
         "passage": "あおば 小学校　バザー\n・日：11月8日（日）　あさ 10時～ごご 2時\n・ばしょ：小学校の たいいくかん\n・ふく　1まい 100円\n・本　1さつ 50円\n・おもちゃ　1こ 200円\n※かいものの ふくろを もって きて ください。\n※くるまで 来ないで ください。",
-        "explanationKo": "핵심: 「かいものの ふくろを もって きて ください」\n차로는 오지 말라고 했습니다.",
-        "explanationJa": "ポイント：「かいものの ふくろを もって きて ください」\nくるまで 来ないで ください と あります。",
+        "explanationKo": "핵심: 「かいものの ふくろを もって きて ください」\n차로는 오지 말라고 했고, 체육관에서 신을 신발 이야기는 없습니다.",
+        "explanationJa": "ポイント：「かいものの ふくろを もって きて ください」\nくるまで 来ないで ください と あります。たいいくかんの くつの はなしは ありません。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "かいものの ふくろ"
+            "text": "かう ものを 入れる ふくろ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ふるい ふく"
+            "text": "いらない ふるい ふく"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "くるまの かぎ"
+            "text": "たいいくかんで はく くつ"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "おべんとう"
+            "text": "ひるごはんの おべんとう"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1263,8 +1263,8 @@
         "difficulty": "NORMAL",
         "questionText": "みせの 中で たべる ときは、どう しますか。",
         "passage": "ドーナツの みせ「まるまる」\n・ドーナツ　1こ 150円\n・6こ　800円\n・コーヒー　250円\n・こうちゃ　250円\n※みせの 中で たべる ときは、のみものを 1つ たのんで ください。\n※土よう日と 日よう日は、ドーナツが 1こ 120円です。",
-        "explanationKo": "핵심: 「みせの 中で たべる ときは、のみものを 1つ たのんで ください」\n6개·토요일·커피 두 잔은 조건이 아닙니다.",
-        "explanationJa": "ポイント：「みせの 中で たべる ときは、のみものを 1つ たのんで ください」\n6こ、土よう日、コーヒー 2つは きまりでは ありません。",
+        "explanationKo": "핵심: 「みせの 中で たべる ときは、のみものを 1つ たのんで ください」\n6개·토요일은 조건이 아니고, 가게 안에서 먹을 때는 도넛만 사지 말고 음료를 하나 시켜야 합니다.",
+        "explanationJa": "ポイント：「みせの 中で たべる ときは、のみものを 1つ たのんで ください」\n6こ、土よう日は じょうけんでは ありません。みせの 中で たべる ときは、ドーナツだけで なく のみものを 1つ たのみます。",
         "tagNames": ["reading.detail"],
         "options": [
           {
@@ -1273,7 +1273,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "のみものを 1つ たのむ"
+            "text": "のみものを かう"
           },
           {
             "clientOptionKey": "option-3",
@@ -1281,7 +1281,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "コーヒーを 2つ たのむ"
+            "text": "ドーナツだけ かう"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1335,11 +1335,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "みせへ いって すぐ かう"
+            "text": "その 日に みせで かう"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "バラを 5本 かう"
+            "text": "ピンクの バラを かう"
           },
           {
             "clientOptionKey": "option-3",
@@ -1347,7 +1347,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "1日 まえに でんわで たのむ"
+            "text": "まえの 日に でんわする"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1372,15 +1372,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "うちに ピアノが ないと 入れない"
+            "text": "うちに ピアノが ない 人は 入れない"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "火よう日に じゅぎょうが ある"
+            "text": "まいしゅう 火よう日に じゅぎょうが ある"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "はじめての 1かいは おかねが いらない"
+            "text": "さいしょの 1かいは おかねが いらない"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1471,11 +1471,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ひろばの 右がわで ボールあそびを する"
+            "text": "ひろばの 右で ボールで あそぶ"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ひもを つけないで いぬと さんぽする"
+            "text": "ひもを つけずに いぬと さんぽする"
           },
           {
             "clientOptionKey": "option-4",

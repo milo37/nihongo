@@ -56,6 +56,15 @@ export const KANJI_READING_KANA_FILE_NAMES = [
   'n1.b11.v1.json'
 ] as const
 
+/** The five reading round 3 files whose options were rewritten (#1405). */
+export const READING_R3_FILE_NAMES = [
+  'n1.r3.v1.json',
+  'n2.r3.v1.json',
+  'n3.r3.v1.json',
+  'n4.r3.v1.json',
+  'n5.r3.v1.json'
+] as const
+
 /**
  * The files the Japanese explanation file points into: the 888 questions
  * published without a Japanese explanation (#976, #1243: the 500 above plus
