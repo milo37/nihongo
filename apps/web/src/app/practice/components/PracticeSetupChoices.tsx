@@ -1,14 +1,18 @@
+import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import type { ReactElement } from 'react'
+import type { ReactElement, ReactNode } from 'react'
 import { ChoiceRadioGroup } from '@common/components/ChoiceRadioGroup'
+import { Badge } from '@nihongo/browser/common/components/Badge'
 import { Select } from '@nihongo/browser/common/components/Select'
 import type { PracticeSetupFormProps } from '@app/practice/components/PracticeSetupForm'
+import { ListeningMemberDialog } from '@app/practice/components/ListeningMemberDialog'
 
 /** One kanji per subject in a square (B4 §4); the name follows in text. */
 const subjectGlyphs = {
   VOCABULARY: '字',
   GRAMMAR: '文',
-  READING: '読'
+  READING: '読',
+  LISTENING: '聴'
 } as const
 
 /** Subject picker with an icon per subject. */
@@ -16,43 +20,86 @@ export const SubjectChoice = ({
   subject,
   subjects,
   disabled,
+  isGuest,
+  listeningLoginHref,
   onSubjectChange
-}: Pick<PracticeSetupFormProps, 'subject' | 'subjects' | 'onSubjectChange'> & {
+}: Pick<
+  PracticeSetupFormProps,
+  'subject' | 'subjects' | 'isGuest' | 'listeningLoginHref' | 'onSubjectChange'
+> & {
   disabled: boolean
 }): ReactElement => {
   const { t } = useTranslation('practice')
   const { t: commonT } = useTranslation('common')
   const { t: homeT } = useTranslation('home')
+  const [isGateOpen, setGateOpen] = useState(false)
+  const lockedRef = useRef<HTMLButtonElement>(null)
+  // #1368 v7: a guest sees listening locked; a tap opens the member note.
+  const isLocked = (value: (typeof subjects)[number]): boolean =>
+    isGuest && value === 'LISTENING'
+  const subjectLabel = (value: (typeof subjects)[number]): ReactNode => (
+    <>
+      <span className="subject-glyph" lang="ja" aria-hidden="true">
+        {subjectGlyphs[value]}
+      </span>
+      <span className="subject-text">
+        <span>
+          {value === 'VOCABULARY'
+            ? homeT('approved.vocabulary')
+            : commonT(`taxonomy.subjects.${value}`)}
+        </span>
+        <span className="subject-description">
+          {homeT(subjectDescriptionKeys[value])}
+        </span>
+      </span>
+    </>
+  )
   return (
-    <ChoiceRadioGroup
-      className="choice-subjects"
-      appearance="segmented"
-      name="practice-subject"
-      legend={t('setup.steps.subject')}
-      value={subject}
-      disabled={disabled}
-      options={subjects.map((value) => ({
-        value,
-        label: (
-          <>
-            <span className="subject-glyph" lang="ja" aria-hidden="true">
-              {subjectGlyphs[value]}
+    <>
+      <ChoiceRadioGroup
+        className="choice-subjects"
+        appearance="segmented"
+        name="practice-subject"
+        legend={t('setup.steps.subject')}
+        value={subject}
+        disabled={disabled}
+        options={subjects
+          .filter((value) => !isLocked(value))
+          .map((value) => ({ value, label: subjectLabel(value) }))}
+        trailing={subjects.filter(isLocked).map((value) => (
+          // Not a radio: arrow keys move between the choices only, and a
+          // tap still opens the note (aria-disabled, not disabled).
+          <button
+            key={value}
+            ref={lockedRef}
+            type="button"
+            className="choice-option is-locked"
+            aria-disabled="true"
+            aria-label={t('setup.listeningGate.cellLabel')}
+            disabled={disabled}
+            onClick={() => setGateOpen(true)}
+          >
+            <span className="choice-surface">
+              <span className="choice-label">{subjectLabel(value)}</span>
+              <Badge className="subject-lock-badge">
+                {t('setup.listeningGate.badge')}
+              </Badge>
             </span>
-            <span className="subject-text">
-              <span>
-                {value === 'VOCABULARY'
-                  ? homeT('approved.vocabulary')
-                  : commonT(`taxonomy.subjects.${value}`)}
-              </span>
-              <span className="subject-description">
-                {homeT(subjectDescriptionKeys[value])}
-              </span>
-            </span>
-          </>
-        )
-      }))}
-      onValueChange={onSubjectChange}
-    />
+          </button>
+        ))}
+        onValueChange={onSubjectChange}
+      />
+      <ListeningMemberDialog
+        open={isGateOpen}
+        loginHref={listeningLoginHref}
+        returnFocusRef={lockedRef}
+        onClose={() => setGateOpen(false)}
+        onSelectReading={() => {
+          setGateOpen(false)
+          onSubjectChange('READING')
+        }}
+      />
+    </>
   )
 }
 
@@ -60,7 +107,8 @@ export const SubjectChoice = ({
 const subjectDescriptionKeys = {
   VOCABULARY: 'subjects.vocabulary.description',
   GRAMMAR: 'subjects.grammar.description',
-  READING: 'subjects.reading.description'
+  READING: 'subjects.reading.description',
+  LISTENING: 'subjects.listening.description'
 } as const
 
 /**

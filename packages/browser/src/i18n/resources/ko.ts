@@ -366,6 +366,10 @@ export const koCoreResources = {
       reading: {
         label: '독해',
         description: '글·안내문 읽고 답하기'
+      },
+      listening: {
+        label: '청해',
+        description: '대화·설명 듣고 답하기'
       }
     }
   },
@@ -593,6 +597,16 @@ export const koCoreResources = {
             '복습할 문제를 오래전에 틀린 것부터 내요. 모자라면 있는 만큼만 나와요.',
           empty: '복습할 문제가 없어요. 다른 방식으로 풀어 보세요.'
         }
+      },
+      listeningGate: {
+        cellLabel: '청해, 회원 전용',
+        badge: '회원',
+        title: '회원이 되면 들을 수 있어요',
+        description:
+          '청해는 회원용이에요. 독해·문법은 지금처럼 가입 없이 풀어도 돼요.',
+        signUp: '가입하고 듣기',
+        login: '로그인',
+        toReading: '독해 풀러 가기'
       },
       dailyLimit: {
         title: '오늘 {{total}}번을 다 풀었어요',
