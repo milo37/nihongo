@@ -350,10 +350,10 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "66d3a07175b204e54c3807a5e6431bfa",
-      "ruby": "{日|にち}よう{日|び}の こうえんは こどもが おおくて にぎやかです。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "1009d3d77b76e4cfadc036b873259985",
+      "ruby": "{日|にち}よう{日|び}の こうえんは にぎやかです。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -1022,10 +1022,18 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "89ace771df97cb2d9b2ef444136138b4",
-      "ruby": "さむいので、コートを あびて {出|で}かけます。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "852a370c5584e22f27388b9193a19c38",
+      "ruby": "{日|にち}よう{日|び}は いつも へやで ほんを あびて います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "9770a9ff6604149a435720d0d02dd070",
+      "ruby": "きょうは さむいので、コートを あびて {出|で}かけます。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -3350,18 +3358,10 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "8af9003f042820768296f374e07981ce",
-      "ruby": "こうえんに {人|ひと}が おおぜい います。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
-    },
-    {
-      "subject": "VOCABULARY",
-      "target": "OPTION",
-      "textMd5": "0587f5fda34f9beb02d659880b476ec0",
-      "ruby": "さいふに おかねが おおぜい {入|はい}って います。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "94c338d1a01d72189555097cd94e9891",
+      "ruby": "あさから こうえんに {人|ひと}が おおぜい います。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -3422,10 +3422,10 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "8877618e4b2036d2ccc0a785d3a42b79",
-      "ruby": "あの {人|ひと}は せが かるいです。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "56b8dcff2932c7a9de0a95317409dc45",
+      "ruby": "あの おとこの {人|ひと}は せが とても かるいです。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -3442,6 +3442,14 @@
       "ruby": "「すむ」の つかいかたが いちばん よい {文|ぶん}は どれですか。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "ebf736040cae09719f669b9dfc2deaaf",
+      "ruby": "まいあさ {七|なな}じの でんしゃに すみます。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -3462,10 +3470,10 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "812d2ae317a66c839178b772d6abca75",
-      "ruby": "あの {人|ひと}は せが あまいです。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "da36f4efe32326805e302b41b952b78c",
+      "ruby": "となりの いえの {人|ひと}は せが あまいです。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -3502,10 +3510,10 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "9f042dcd01bed1d68e13467deb2d0f3c",
-      "ruby": "わたしは いっしょに {二十|にじゅっ}さいです。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "2390163ce50ca83663224382666d5954",
+      "ruby": "わたしは ことし いっしょに {二|に}{十|じゅう}さいです。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -8758,10 +8766,10 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "5ea204a845197a37e965a992c8dd7641",
-      "ruby": "いま ちょうど 12{時|じ}です。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "9f38ca895a8d7ec3fcca3b0cbdc5868c",
+      "ruby": "いまの じかんは ちょうど 12{時|じ}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "GRAMMAR",
@@ -9112,6 +9120,70 @@
       "target": "EXPLANATION_KO",
       "textMd5": "5e6a582e52a3722b8aea996bcb8a5d9c",
       "ruby": "핵심: 「りんごは 1つ 100{円|えん}」\n사과 하나는 100엔입니다. 200엔은 빵, 300엔은 사과 3개, 500엔은 거스름돈입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "66d3a07175b204e54c3807a5e6431bfa",
+      "ruby": "{日|にち}よう{日|び}の こうえんは こどもが おおくて にぎやかです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "89ace771df97cb2d9b2ef444136138b4",
+      "ruby": "さむいので、コートを あびて {出|で}かけます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "8af9003f042820768296f374e07981ce",
+      "ruby": "こうえんに {人|ひと}が おおぜい います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "0587f5fda34f9beb02d659880b476ec0",
+      "ruby": "さいふに おかねが おおぜい {入|はい}って います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "8877618e4b2036d2ccc0a785d3a42b79",
+      "ruby": "あの {人|ひと}は せが かるいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "812d2ae317a66c839178b772d6abca75",
+      "ruby": "あの {人|ひと}は せが あまいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "9f042dcd01bed1d68e13467deb2d0f3c",
+      "ruby": "わたしは いっしょに {二十|にじゅっ}さいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "5ea204a845197a37e965a992c8dd7641",
+      "ruby": "いま ちょうど 12{時|じ}です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },

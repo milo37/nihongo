@@ -576,11 +576,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "この ケーキは 不便で 食べられません。"
+            "text": "この 店の ケーキは 不便で 食べられません。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "弟は 不便な 声で 歌を 歌います。"
+            "text": "弟は おふろで 不便な 声で 歌を 歌います。"
           },
           {
             "clientOptionKey": "option-3",
@@ -609,19 +609,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "毎日 公園を 遠慮して 走って います。"
+            "text": "毎朝 学校へ 行く 前に 公園を 遠慮して 走って います。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この 花は 遠慮が よくて、いい においです。"
+            "text": "庭に さいた この 花は 遠慮が よくて、いい においです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "分からない ことが あったら、遠慮しないで 聞いて ください。"
+            "text": "分からない ときは、遠慮しないで 聞いて ください。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "雨が 遠慮して、川の 水が 増えました。"
+            "text": "きのうから 雨が 遠慮して、川の 水が 増えました。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -650,11 +650,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "どうぞ、だんだん 食べて ください。"
+            "text": "温かい うちに、どうぞ だんだん 食べて ください。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "きのう だんだん 駅で 先生に 会いました。"
+            "text": "きのう 帰りに だんだん 駅で 先生に 会いました。"
           }
         ],
         "correctOptionKey": "option-2"
