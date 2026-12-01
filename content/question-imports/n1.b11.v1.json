@@ -1665,11 +1665,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "彼は窓から外を目論んでいた。"
+            "text": "彼は一日中、窓から外をぼんやり目論んでいた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この料理は塩を目論みすぎた。"
+            "text": "母が作ったこの料理は、塩を目論みすぎた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1677,7 +1677,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "毎朝、公園を目論んでいる。"
+            "text": "父は毎朝、犬を連れて公園を目論んでいる。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1698,15 +1698,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅の一環に、新しいビルが建った。"
+            "text": "去年、駅の一環に新しい商業ビルが建った。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼は一環して計画に反対している。"
+            "text": "彼は最初から一環して計画に反対している。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この本は一環で読み終わった。"
+            "text": "面白かったので、この本は一環で読み終わった。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1731,11 +1731,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "頑なな雨が一日中降り続いた。"
+            "text": "昨日は、頑なな雨が一日中降り続いた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼女は頑なに笑って手を振った。"
+            "text": "駅で彼女は頑なに笑って手を振った。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1764,7 +1764,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "三日かけて山の頂上まで踏襲した。"
+            "text": "三日かけて、ようやく山の頂上まで踏襲した。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1776,7 +1776,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "雨の日は家で踏襲している。"
+            "text": "雨の日は、一日中家で静かに踏襲している。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1797,7 +1797,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "さしずめ走ったので、息が切れた。"
+            "text": "駅まで坂道をさしずめ走ったので、息が切れた。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1805,11 +1805,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "彼はさしずめ遅刻したことがない。"
+            "text": "まじめな彼は、さしずめ遅刻したことがない。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この店はさしずめ値段が高すぎる。"
+            "text": "駅前にあるこの店は、さしずめ値段が高すぎる。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1830,11 +1830,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "彼は毎朝、見合わせて家を出る。"
+            "text": "彼は毎朝、七時過ぎに見合わせて家を出る。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "弟は見合わせるほど背が伸びた。"
+            "text": "弟はこの一年で、見合わせるほど背が伸びた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1842,7 +1842,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "雨が見合わせて降ってきた。"
+            "text": "夕方になって、雨が見合わせて降ってきた。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1863,11 +1863,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "気兼ねがよくて、すぐ眠れた。"
+            "text": "昨夜は気兼ねがよくて、すぐ眠れた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "旅行の気兼ねを立てた。"
+            "text": "家族で夏の旅行の気兼ねを立てた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1900,15 +1900,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼は抜本的に背が高い。"
+            "text": "バスケット部の彼は、抜本的に背が高い。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "抜本的な雨で川があふれた。"
+            "text": "昨夜からの抜本的な雨で、近くの川があふれた。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この料理は抜本的においしい。"
+            "text": "駅前の店のこの料理は、抜本的においしい。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1929,11 +1929,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "倒れそうな棚を手で差し支えた。"
+            "text": "地震で倒れそうな棚を、両手で差し支えた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼はいつも差し支えて大きな声で話す。"
+            "text": "彼は朝からいつも差し支えて大きな声で話す。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1941,7 +1941,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "庭に花を差し支えた。"
+            "text": "春になったので、庭に花の苗を差し支えた。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1962,15 +1962,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "彼はうってつけ遅刻してくる。"
+            "text": "彼は朝の会議に、うってつけ遅刻してくる。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "うってつけ雨が降ってきた。"
+            "text": "公園に着いたら、うってつけ雨が降ってきた。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この料理はうってつけ辛い。"
+            "text": "母の作るこの料理は、うってつけ辛い。"
           },
           {
             "clientOptionKey": "option-4",
@@ -2007,7 +2007,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "彼は拍車して走り出した。"
+            "text": "合図を聞くと、彼は拍車して走り出した。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -2032,15 +2032,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼は名残が強くて、すぐ怒る。"
+            "text": "うちの兄は昔から名残が強くて、すぐに怒る。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "名残を立てて、旅行に出かけた。"
+            "text": "しっかり名残を立ててから、旅行に出かけた。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この料理は名残がうすい。"
+            "text": "母が作るこの料理は、いつも名残がうすい。"
           }
         ],
         "correctOptionKey": "option-1"

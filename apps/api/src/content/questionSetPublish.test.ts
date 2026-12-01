@@ -12,7 +12,9 @@ import {
   EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES,
   EXPLANATION_JA_SET_FILE_NAMES,
   KANJI_READING_KANA_FILE_NAMES,
+  OPTION_BIAS_P1_FILE_NAMES,
   QUESTION_SET_FILE_NAMES,
+  READING_R3_FILE_NAMES,
   readQuestionSet
 } from './questionSetPublish.js'
 
@@ -47,7 +49,7 @@ afterEach(async () => {
 })
 
 describe('question set files (JLP-828)', () => {
-  it('names the same 50 files as the question import source', () => {
+  it('names the same 55 files as the question import source', () => {
     expect(QUESTION_SET_FILE_NAMES).toEqual(questionImportFileNames)
   })
 
@@ -64,13 +66,19 @@ describe('question set files (JLP-828)', () => {
     expect(hostScriptFileLists('kanji-reading-kana-publish.sh')).toEqual([
       [...KANJI_READING_KANA_FILE_NAMES]
     ])
+    expect(hostScriptFileLists('reading-r3-bias-publish.sh')).toEqual([
+      [...READING_R3_FILE_NAMES]
+    ])
+    expect(hostScriptFileLists('option-bias-p1-publish.sh')).toEqual([
+      [...OPTION_BIAS_P1_FILE_NAMES]
+    ])
   })
 
-  it('reads the 2351 questions with a SHA-256 per file', async () => {
+  it('reads the 2490 questions with a SHA-256 per file', async () => {
     const files = await readQuestionSet(await copySet())
     expect(files.map(({ name }) => name)).toEqual(QUESTION_SET_FILE_NAMES)
     expect(files.reduce((total, file) => total + file.items.length, 0)).toBe(
-      2351
+      2490
     )
     for (const file of files) expect(file.sha256).toMatch(/^[0-9a-f]{64}$/u)
   })
@@ -94,7 +102,7 @@ describe('question set files (JLP-828)', () => {
     expect(previous.reduce((total, file) => total + file.items.length, 0)).toBe(
       500
     )
-    await expect(readQuestionSet(await copySet())).resolves.toHaveLength(50)
+    await expect(readQuestionSet(await copySet())).resolves.toHaveLength(55)
     await expect(
       readQuestionSet(await copySet(), EXPLANATION_JA_SET_FILE_NAMES)
     ).rejects.toMatchObject({ code: 'QUESTION_SET_FILES_INVALID' })

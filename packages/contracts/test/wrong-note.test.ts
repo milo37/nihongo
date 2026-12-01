@@ -187,6 +187,22 @@ describe('wrong-note contracts', () => {
       getWrongNoteParamsSchema.parse({ questionId: id(1).toUpperCase() })
     ).toEqual({ questionId: id(1) })
     expect(getWrongNoteResponseSchema.parse(detail)).toEqual(detail)
+    // #1413: the readings of the question text, options and explanations.
+    const reading = [{ start: 1, length: 1, reading: 'かわ' }]
+    const withReadings = {
+      ...detail,
+      question: {
+        ...reviewedQuestion,
+        questionTextFurigana: reading,
+        options: reviewedQuestion.options.map((option) => ({
+          ...option,
+          textFurigana: null
+        })),
+        explanationJaFurigana: null,
+        explanationKoFurigana: [{ start: 0, length: 1, reading: 'かわ' }]
+      }
+    }
+    expect(getWrongNoteResponseSchema.parse(withReadings)).toEqual(withReadings)
     expect(
       getWrongNoteResponseSchema.parse({
         ...detail,

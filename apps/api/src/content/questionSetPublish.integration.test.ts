@@ -181,9 +181,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(false)
     expect(report).toMatchObject({
       execute: false,
-      items: 2351,
+      items: 2490,
       pending: {
-        IMPORT: 2351,
+        IMPORT: 2490,
         REVIEW_REQUEST: 0,
         APPROVAL: 0,
         PUBLICATION: 0
@@ -195,7 +195,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       issues: [],
       failures: []
     })
-    expect(report.files).toHaveLength(50)
+    expect(report.files).toHaveLength(55)
     expect(await contentRowCounts()).toEqual(before)
   })
 
@@ -253,7 +253,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       }))
     })
     expect((await run(false)).pending).toEqual({
-      IMPORT: 2301,
+      IMPORT: 2440,
       REVIEW_REQUEST: 30,
       APPROVAL: 10,
       PUBLICATION: 10
@@ -263,10 +263,10 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(true, runId)
     expect(report).toMatchObject({
       execute: true,
-      imported: 2301,
-      reviewRequested: 2331,
-      approved: 2341,
-      published: 2351,
+      imported: 2440,
+      reviewRequested: 2470,
+      approved: 2480,
+      published: 2490,
       skippedPublished: 0,
       failures: []
     })
@@ -283,9 +283,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         ])
       )
     ).toMatchObject({
-      'IMPORT_APPLY:true': 49,
-      'APPROVAL:true': 2341,
-      'PUBLICATION:true': 2351
+      'IMPORT_APPLY:true': 54,
+      'APPROVAL:true': 2480,
+      'PUBLICATION:true': 2490
     })
     const published = await database.client.questionVersion.count({
       where: {
@@ -293,7 +293,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         createdByUserId: adminId
       }
     })
-    expect(published).toBe(2351)
+    expect(published).toBe(2490)
   }, 300_000)
 
   it('skips the published set on a rerun', async () => {
@@ -304,7 +304,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       reviewRequested: 0,
       approved: 0,
       published: 0,
-      skippedPublished: 2351,
+      skippedPublished: 2490,
       conflicts: [],
       failures: []
     })
@@ -756,6 +756,128 @@ describe.sequential(
         conflicts: []
       })
       expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
+    it('publishes rewritten options and keeps a missing Japanese explanation (#1405)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) =>
+          at > 8 &&
+          item.content.explanationJa == null &&
+          item.content.passage == null
+      )
+      expect(index).toBeGreaterThan(8)
+      const item = all[index]!
+      const distractor = item.content.options.find(
+        (option) => option.clientOptionKey !== item.content.correctOptionKey
+      )!
+      const newer = newerSet(index, (content) => ({
+        ...content,
+        options: content.options.map((option) =>
+          option.clientOptionKey === distractor.clientOptionKey
+            ? { ...option, text: `${option.text}（改）` }
+            : option
+        )
+      }))
+      const items = [
+        {
+          clientItemId: item.clientItemId,
+          explanationJa: null,
+          explanationKo: item.content.explanationKo
+        }
+      ]
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 1,
+        published: 1,
+        conflicts: [],
+        failures: []
+      })
+      const version = await database.client.questionVersion.findUniqueOrThrow({
+        where: {
+          id: (await questionOf(index)).currentPublishedVersionId as string
+        },
+        select: {
+          explanationJa: true,
+          options: { select: { text: true } }
+        }
+      })
+      expect(version.explanationJa).toBeNull()
+      expect(version.options.map(({ text }) => text)).toContain(
+        `${distractor.text}（改）`
+      )
+      const counts = await contentRowCounts()
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 0,
+        skippedPublished: 1,
+        conflicts: []
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
+    it('refuses a null explanation where the set has a Japanese one (#1417)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) => at > 8 && item.content.explanationJa != null
+      )
+      expect(index).toBeGreaterThan(8)
+      const item = all[index]!
+      const counts = await contentRowCounts()
+      expect(
+        await explainWith(
+          [
+            {
+              clientItemId: item.clientItemId,
+              explanationJa: null,
+              explanationKo: item.content.explanationKo
+            }
+          ],
+          files
+        )
+      ).toMatchObject({
+        created: 0,
+        conflicts: [
+          {
+            clientItemId: item.clientItemId,
+            reason: 'PUBLISHED_EXPLANATION_JA_KEPT'
+          }
+        ]
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
+    it('keeps a Japanese explanation published from the explanation file, though the set has none (#1417)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const [, index] = all.flatMap((item, at) =>
+        at > 8 &&
+        item.content.explanationJa == null &&
+        item.content.passage == null
+          ? [at]
+          : []
+      )
+      expect(index).toBeGreaterThan(8)
+      const target = all[index!]!
+      const item = (explanationJa: string | null) => ({
+        clientItemId: target.clientItemId,
+        explanationJa,
+        explanationKo: target.content.explanationKo
+      })
+      expect(
+        await explainWith([item('ポイント：公開された解説です。')], files)
+      ).toMatchObject({ published: 1, conflicts: [], failures: [] })
+      const counts = await contentRowCounts()
+      expect(await explainWith([item(null)], files)).toMatchObject({
+        created: 0,
+        conflicts: [
+          {
+            clientItemId: target.clientItemId,
+            reason: 'PUBLISHED_EXPLANATION_JA_KEPT'
+          }
+        ]
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+      expect((await publishedOf(index!)).explanationJa).toBe(
+        'ポイント：公開された解説です。'
+      )
     }, 120_000)
 
     // A passage that other questions share changes only all together (#1196).
