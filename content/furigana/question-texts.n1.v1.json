@@ -12654,6 +12654,934 @@
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
+      "textMd5": "3e52f9ed4706772bc447fcd1b0f9faae",
+      "ruby": "{長年|ながねん}の{現場|げんば}{経験|けいけん}で「{培|つちか}って」きた{技術|ぎじゅつ}を、{若|わか}い{世代|せだい}に{伝|つた}えたい。「{培|つちか}って」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "73aa1b1cf8d1431f3e7b3ea97faaa161",
+      "ruby": "ポイント：{培|つちか}う＝つちかう\n「やしなって」は「{養|やしな}って」、「うしなって」は「{失|うしな}って」、「あつかって」は「{扱|あつか}って」の{読|よ}み{方|かた}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "36241698d40d5ffa715e33fe2bd8e6e9",
+      "ruby": "핵심: {培|つちか}う = つちかう(기르다, 쌓다)\nやしなって는 「{養|やしな}って」(기르다), うしなって는 「{失|うしな}って」(잃다), あつかって는 「{扱|あつか}って」(다루다)의 읽기입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "7afa01248e527ffd815e9a9805a4f495",
+      "ruby": "{住民|じゅうみん}どうしの{信頼|しんらい}{関係|かんけい}を「{醸成|じょうせい}」するには、{長|なが}い{時間|じかん}がかかる。「{醸成|じょうせい}」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "24d56948c59517a504586b38a667ac00",
+      "ruby": "ポイント：{醸成|じょうせい}＝じょうせい\n「じょうぜい」「ようせい」「じょうそう」は{音|おと}が{違|ちが}います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "6b2500934183577fde1bdf528c997a30",
+      "ruby": "핵심: {醸成|じょうせい} = じょうせい(양성, 분위기·관계를 서서히 만들어 냄)\nじょうぜい는 「せ」에 탁음을 붙였고, ようせい는 「醸」을 「よう」로, じょうそう는 「{成|しげる}」를 「そう」로 잘못 읽은 것입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "aea4355a355879047e000320be08990d",
+      "ruby": "{新|あたら}しい{治療|ちりょう}{法|ほう}の{登場|とうじょう}で、{患者|かんじゃ}の{回復|かいふく}{率|りつ}は「{著|いちじる}しく」{向上|こうじょう}した。「{著|いちじる}しく」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "bed0b991be96a6188dc6af50075ddd0c",
+      "ruby": "ポイント：{著|いちじる}しい＝いちじるしい\n「はなはだしく」は「{甚|はなは}だしく」、「おびただしく」は「{夥|おびただ}しく」、「わずらわしく」は「{煩|わずら}わしく」の{読|よ}み{方|かた}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "4850a714d68625c18abc2274196ef8a7",
+      "ruby": "핵심: {著|いちじる}しい = いちじるしい(현저하다)\nはなはだしく는 「{甚|はなは}だしく」(정도가 심하다), おびただしく는 「{夥|おびただ}しく」(엄청나게 많다), わずらわしく는 「{煩|わずら}わしく」(번거롭다)의 읽기입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "b3c8d65ced0e0678208343f4bb7d1e12",
+      "ruby": "その{判断|はんだん}は、{当時|とうじ}の{状況|じょうきょう}を{考|かんが}えれば「{妥当|だとう}」だと{言|い}える。「{妥当|だとう}」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4b76c7a3ffdce55c3068a86744479729",
+      "ruby": "ポイント：{妥当|だとう}＝だとう\n「だっとう」「たとう」「だどう」は{音|おと}が{違|ちが}います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "d236a5b89c1f76783392267860e06333",
+      "ruby": "핵심: {妥当|だとう} = だとう(타당)\nだっとう는 없는 촉음을 넣었고, たとう는 「だ」의 탁음을 빠뜨렸고, だどう는 「と」에 탁음을 붙인 것입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "15311d0388f7b0bca98cff34d0475dab",
+      "ruby": "{市|し}は、{古|ふる}い{校舎|こうしゃ}に{耐震|たいしん}{工事|こうじ}を「{施|ほどこ}す」ことを{決|き}めた。「{施|ほどこ}す」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f3f95172b406b7ddb8eddc08be73ef79",
+      "ruby": "ポイント：{施|ほどこ}す＝ほどこす\n「もよおす」は「{催|もよお}す」、「うながす」は「{促|うなが}す」、「ほろぼす」は「{滅|ほろ}ぼす」の{読|よ}み{方|かた}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "6a6b7a687dae54b7e4f5c6db71932626",
+      "ruby": "핵심: {施|ほどこ}す = ほどこす(시행하다, 베풀다)\nもよおす는 「{催|もよお}す」(개최하다), うながす는 「{促|うなが}す」(재촉하다), ほろぼす는 「{滅|ほろ}ぼす」(멸망시키다)의 읽기입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "64f199ffdd9112cb282795e95ecce47f",
+      "ruby": "{長引|ながび}く{不況|ふきょう}で、{多|おお}くの{中小|ちゅうしょう}{企業|きぎょう}が{経営|けいえい}{難|なん}に（　）いる。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "9dd6ba5135f0302098dc324309ea6293",
+      "ruby": "{臨|のぞ}んで",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "a439116341ca2b34b17ad65f06818a4b",
+      "ruby": "{及|およ}んで",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "0830ed0fd22f95b87edeb7cf73bad22e",
+      "ruby": "{陥|おちい}って",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "0f8c303dabed5077e7b6e924057798ca",
+      "ruby": "{帯|お}びて",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "70b2032f4269d2557997efae7ec6ca0f",
+      "ruby": "ポイント：{陥|おちい}る（{悪|わる}い{状態|じょうたい}になる）\n「{経営|けいえい}{難|なん}に{陥|おちい}る」と{言|い}います。「{臨|のぞ}む」は{場面|ばめん}に{向|む}かうこと、「{及|およ}ぶ」は{範囲|はんい}が{広|ひろ}がること、「{帯|お}びる」は{性質|せいしつ}を{持|も}つことです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "8324de0cb8befa4b0ecb947044bb8afe",
+      "ruby": "핵심: {陥|おちい}る = (나쁜 상태에) 빠지다\n「{経営|けいえい}{難|なん}に{陥|おちい}る」는 경영난에 빠진다는 뜻입니다. {臨|のぞ}む는 (장면·자리에) 임하다, {及|およ}ぶ는 (범위가) 미치다, {帯|お}びる는 (성질을) 띠다라 「{経営|けいえい}{難|なん}に」와 맞지 않습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "1efe6a6cfe03fb5be24169056eaa6311",
+      "ruby": "この{地域|ちいき}では、{江戸|えど}{時代|じだい}から{続|つづ}く{祭|まつ}りが{今|いま}も（　）{受|う}け{継|つ}がれている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "70e96181464a45b02e0bac5627cb87a4",
+      "ruby": "{脈々|みゃくみゃく}と",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "bcf9289df1e3f3e8ed4a20b0b1e97f72",
+      "ruby": "{堂々|どうどう}と",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "c689b83d9c338856944a75a55f1e321a",
+      "ruby": "{淡々|たんたん}と",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "a2645c74780ecd797ac2f721f60bea61",
+      "ruby": "{黙々|もくもく}と",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "647a60ade7bb82755c18aec22b6e3cf3",
+      "ruby": "ポイント：{脈々|みゃくみゃく}と（とぎれずに{続|つづ}くようす）\n「{堂々|どうどう}と」は{自信|じしん}のあるようす、「{淡々|たんたん}と」は{感情|かんじょう}を{出|だ}さないようす、「{黙々|もくもく}と」は{黙|だま}って{続|つづ}けるようすです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "e751f6bd7500488fa28358dedc3f254a",
+      "ruby": "핵심: {脈々|みゃくみゃく}と = 면면히(끊이지 않고 이어짐)\n에도 시대부터 지금까지 끊이지 않고 이어진다는 뜻입니다. {堂々|どうどう}と는 당당하게, {淡々|たんたん}と는 담담하게, {黙々|もくもく}と는 묵묵히라 「{受|う}け{継|つ}がれている」와 맞지 않습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "1e8fffe87c4fa478d3617ef1106e5de0",
+      "ruby": "{議論|ぎろん}が（　）して、{結論|けつろん}が{出|で}ないまま{会議|かいぎ}は{終|お}わった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "15b77dfb2d7b64ba62aba1a0ec607a49",
+      "ruby": "{堂々|どうどう}{巡|めぐ}り",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "dd6b2fd4541a1c45591dd47b2184a920",
+      "ruby": "{一石二鳥|いっせきにちょう}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "19ce66049dae87ac361e7a8b0830b79e",
+      "ruby": "{単刀直入|たんとうちょくにゅう}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "d1f3d65f78050d54a378634de906379c",
+      "ruby": "{自業自得|じごうじとく}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6da20628ddf0a62e776eb435fac31d80",
+      "ruby": "ポイント：{堂々|どうどう}{巡|めぐ}り（{同|おな}じことのくり{返|がえ}しで{先|さき}に{進|すす}まない）\n「{一石二鳥|いっせきにちょう}」「{単刀直入|たんとうちょくにゅう}」「{自業自得|じごうじとく}」は、{議論|ぎろん}が{進|すす}まないようすを{表|あらわ}しません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "059d49d16a4354ea85675fb104663175",
+      "ruby": "핵심: {堂々|どうどう}{巡|めぐ}り = 같은 논의를 되풀이하며 진전이 없음\n결론이 나지 않았다는 흐름에 맞는 것은 「{堂々|どうどう}{巡|めぐ}り」입니다. {一石二鳥|いっせきにちょう}는 일석이조, {単刀直入|たんとうちょくにゅう}은 본론으로 바로 들어감, {自業自得|じごうじとく}은 자업자득이라 맞지 않습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "1b9cd68088a79668b066394a614190c8",
+      "ruby": "{新|あたら}しい{制度|せいど}を{導入|どうにゅう}するには、まだ{解決|かいけつ}すべき{課題|かだい}が（　）いる。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "e57c9cfc0449b5ac15e3a72166e6829c",
+      "ruby": "{充満|じゅうまん}して",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "2e2c68fab10638aba15f7d6ee19e7a19",
+      "ruby": "{山積|さんせき}して",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "bb3708a712303273a4d90404e4810494",
+      "ruby": "{密集|みっしゅう}して",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "ea3a1eaef6e9bdccd40116aa34a55f27",
+      "ruby": "{殺到|さっとう}して",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "382e5f84e3e202bb99e8ede4ca28c61e",
+      "ruby": "ポイント：{山積|さんせき}する（{問題|もんだい}などがたくさんたまる）\n「{充満|じゅうまん}」は{気体|きたい}などが{満|み}ちること、「{密集|みっしゅう}」は{家|いえ}や{人|ひと}が{集|あつ}まること、「{殺到|さっとう}」は{人|ひと}や{注文|ちゅうもん}が{一|いち}{度|ど}に{集|あつ}まることです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "86dfdb4db97bfd15def52f4a6090c57f",
+      "ruby": "핵심: {山積|さんせき}する = 산적하다(일·문제가 많이 쌓임)\n해결할 과제가 많이 쌓여 있다는 뜻입니다. {充満|じゅうまん}은 기체·냄새가 가득 참, {密集|みっしゅう}은 집·사람이 빽빽이 모임, {殺到|さっとう}는 사람·주문이 한꺼번에 몰림이라 「{課題|かだい}」와 맞지 않습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "e5e7ad88cfe6e6d5e99b74520d1b492a",
+      "ruby": "{部長|ぶちょう}は{細|こま}かいことには（　）しない、おおらかな{人|ひと}だ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "bce39d8c6bafebab762fa6c4d95b8995",
+      "ruby": "{没頭|ぼっとう}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "7a6cb9afa0d08b43a05872c01f48c39f",
+      "ruby": "{熱中|ねっちゅう}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "c70151347217bad81400e48791aa2b1c",
+      "ruby": "{発揮|はっき}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "83d0350b734bc76364fbb514edb7a6f7",
+      "ruby": "{頓着|とんじゃく}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "b9796be3d58446253e5ee08c717c8fcc",
+      "ruby": "ポイント：{頓着|とんじゃく}しない（{気|き}にしない）\n「{没頭|ぼっとう}」「{熱中|ねっちゅう}」は{一|ひと}つのことに{集中|しゅうちゅう}すること、「{発揮|はっき}」は{力|ちから}を{出|だ}すことです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "068274ad91c88c40c60292de91070101",
+      "ruby": "핵심: {頓着|とんじゃく}しない = 개의치 않다\n작은 일에 신경 쓰지 않는 대범한 사람이라는 뜻입니다. {没頭|ぼっとう}·{熱中|ねっちゅう}은 몰두하다, {発揮|はっき}는 발휘하다라 「{細|こま}かいことには~しない、おおらか」와 이어지지 않습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "30c1a6113a7c49bac47310a88ed289b0",
+      "ruby": "{彼|かれ}の{説明|せつめい}は「{要領|ようりょう}を{得|え}ない」。「{要領|ようりょう}を{得|え}ない」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "7995f793c8a0c42d7bb570e90ce5cdf6",
+      "ruby": "{話|はな}す{声|こえ}がとても{小|ちい}さい",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "284e8be7bdc7e536c935d1905b3fb30e",
+      "ruby": "{内容|ないよう}がたいへん{難|むずか}しい",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "607073b0faed97f75d5658dce23c20e6",
+      "ruby": "{途中|とちゅう}で{何|なん}{度|ど}も{話|はなし}が{止|と}まりがちだ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "b7aa2289557e27fa2839f0a3d6823bbc",
+      "ruby": "ポイント：{要領|ようりょう}を{得|え}ない＝ポイントがはっきりしない\n{声|こえ}の{大|おお}きさ、{内容|ないよう}の{難|むずか}しさ、{話|はなし}が{止|と}まることは{意味|いみ}が{違|ちが}います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "ad64867f53c9847d8787468e486e761c",
+      "ruby": "핵심: {要領|ようりょう}を{得|え}ない = 요점을 알 수 없다\n무엇을 말하려는지 요점이 분명하지 않다는 뜻입니다. 목소리가 작다, 내용이 어렵다, 자주 멈춘다는 것은 요점과 다른 이야기입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "7f2244785b6dee587238a00182e5a423",
+      "ruby": "{会議|かいぎ}{中|ちゅう}、{彼|かれ}は「しきりに」{時計|とけい}を{見|み}ていた。「しきりに」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "f5df758bdd050cd1f24636d10a6e24eb",
+      "ruby": "{何|なん}{度|ど}も",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "a1321f284f3d8856554d6e7bdf45c632",
+      "ruby": "{一|いち}{度|ど}だけ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e7d8e8ad0a415ad9dd37de175e78acbe",
+      "ruby": "ポイント：しきりに＝{何|なん}{度|ど}も\n「{一|いち}{度|ど}だけ」「ちらっと」「じっと」は{意味|いみ}が{違|ちが}います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "fdaad07383a74ddc7e7c275e680aead6",
+      "ruby": "핵심: しきりに = 자꾸, 여러 번 되풀이해서\n회의 중 자꾸 시계를 봤다는 뜻이라 「{何|なん}{度|ど}も」입니다. {一|いち}{度|ど}だけ(한 번만)·ちらっと(힐끗)·じっと(가만히 계속)는 뜻이 다릅니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "82896495eaee29854c15a164232e7de6",
+      "ruby": "{突然|とつぜん}の{知|し}らせを{聞|き}いて、{彼女|かのじょ}は「{途方|とほう}に{暮|く}れた」。「{途方|とほう}に{暮|く}れた」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "f6637b17b94e38b634eaf9f888cce783",
+      "ruby": "うれしくて{涙|なみだ}が{止|と}まらなくなった",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "5441c71a7adfb9df52b1959f8b9b2251",
+      "ruby": "{急|いそ}いで{家族|かぞく}に{電話|でんわ}をかけに{行|い}った",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "1827c7d4a7bef2d34638c66695849506",
+      "ruby": "すっかり{安心|あんしん}して{力|ちから}が{抜|ぬ}けた",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f073f3c3cc011dccd18c7327c98c3451",
+      "ruby": "ポイント：{途方|とほう}に{暮|く}れる＝どうしてよいかわからなくなる\nほかは{意味|いみ}が{違|ちが}います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "c3d4e9ecd14eac1e88341777e53843aa",
+      "ruby": "핵심: {途方|とほう}に{暮|く}れる = 어찌할 바를 모르다\n갑작스러운 소식에 어떻게 해야 할지 몰랐다는 뜻입니다. 기뻐서 울었다, 가족에게 전화하러 갔다, 안심했다는 뜻이 다릅니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "6fb43fc7e3f1700a9655e69be9dc2b7e",
+      "ruby": "この{計画|けいかく}の{成否|せいひ}は、{資金|しきん}の{確保|かくほ}に「かかっている」。「かかっている」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "1ca5150bd4da101ce06feb982d97b599",
+      "ruby": "は{関係|かんけい}がない",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "bf4dca2eff51735ca302d794e34b3e7b",
+      "ruby": "{先立|さきだ}って{進|すす}める",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "bc66b8e362db98d21330bdd8c8b68ea4",
+      "ruby": "{続|つづ}いて{考|かんが}える",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "19d88220916fd05a45702cdac14e1c35",
+      "ruby": "よって{決|き}まる",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e49197e4e97b71149cf6a54f841d49e3",
+      "ruby": "ポイント：〜にかかっている＝〜によって{決|き}まる\n「には{関係|かんけい}がない」「に{先立|さきだ}って{進|すす}める」「に{続|つづ}いて{考|かんが}える」は{意味|いみ}が{違|ちが}います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "f135af7ad10061457aac1bd5afb8e49b",
+      "ruby": "핵심: ~に かかっている = ~에 달려 있다\n계획의 성패가 자금 확보에 따라 결정된다는 뜻이라 「によって{決|き}まる」입니다. 관계없다, 그보다 먼저 진행한다, 그다음에 생각한다는 뜻이 다릅니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "c10552da25f5c10ae29b7926c59172b1",
+      "ruby": "{部長|ぶちょう}はいつも「{歯|は}に{衣|ころも}{着|き}せぬ」{物言|ものい}いをする。「{歯|は}に{衣|ころも}{着|き}せぬ」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "767f4beda0c071e07474c5818eb028c2",
+      "ruby": "{思|おも}ったことを{率直|そっちょく}に{言|い}う",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6c81bd865f578ea6399bea3c9d1b3f7c",
+      "ruby": "{遠回|とおまわ}しで{丁寧|ていねい}に{言|い}う",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "f4738cb0aca0732818484befd6ea30d5",
+      "ruby": "{大|おお}きな{声|こえ}で{早口|はやくち}に{言|い}う",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "9a8011e8a59a090d566a43e38f1f68f1",
+      "ruby": "{冗談|じょうだん}ばかり{交|まじ}えて{言|い}う",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "44fc8b9c48279a2a759877bb630a14c4",
+      "ruby": "ポイント：{歯|は}に{衣|ころも}{着|き}せぬ＝{思|おも}ったことを{率直|そっちょく}に{言|い}う\n「{遠回|とおまわ}しで{丁寧|ていねい}」は{反対|はんたい}の{意味|いみ}で、{声|こえ}や{冗談|じょうだん}は{関係|かんけい}ありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "4be2f81c3a602138815acd64d1e4bf90",
+      "ruby": "핵심: {歯|は}に{衣|ころも}{着|き}せぬ = 거리낌 없이 솔직하게 말하는\n생각한 것을 숨기지 않고 그대로 말한다는 뜻입니다. 돌려 말하는 정중한 말투는 반대이고, 목소리 크기·농담은 다른 이야기입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "091120bf0137281fa77bc7ccea166b99",
+      "ruby": "「ひたむき」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "d4aef36447cba6d0e60c0fb665886034",
+      "ruby": "ひたむきな{雨|あめ}が、{三|さん}{日間|にちかん}も{休|やす}まず{降|ふ}り{続|つづ}いた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6b1ff396a117d035feb9ce07ac48d904",
+      "ruby": "この{部屋|へや}は{日当|ひあ}たりがひたむきで、{住|す}みやすい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "63007ab8f0a13a2138a46bb700caf723",
+      "ruby": "{彼女|かのじょ}のひたむきな{努力|どりょく}が、ようやく{実|み}を{結|むす}んだ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "559bdef925e738c5efdff1abf06c8b17",
+      "ruby": "ひたむきな{値段|ねだん}で、{新|あたら}しいパソコンを{買|か}った。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "9d1a34bc76d9c24959c1c2cd0e3d2b77",
+      "ruby": "ポイント：ひたむき（{一|ひと}つのことに{一生懸命|いっしょうけんめい}なようす）\n{人|ひと}の{態度|たいど}に{使|つか}います。{雨|あめ}は「{激|はげ}しい」、{日当|ひあ}たりは「よい」、{値段|ねだん}は「{手頃|てごろ}な」です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "c11cf75833b7b51cab82c921889424e7",
+      "ruby": "핵심: ひたむき = 한결같이 열중함(사람의 태도)\n그녀의 한결같은 노력이 결실을 맺었다는 쓰임이 맞습니다. 비는 「{激|はげ}しい」, 햇빛은 「よくて」, 값은 「{手頃|てごろ}な」를 씁니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "97ccbab79d46a46024039439cd6f5f10",
+      "ruby": "「{切|き}り{出|だ}す」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "b480532df439122a8cd35a873ba88252",
+      "ruby": "{急|きゅう}に{雨|あめ}が{切|き}り{出|だ}したので、{傘|かさ}をさした。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6093e80f45048af29e7ab275264f0ccf",
+      "ruby": "{財布|さいふ}からお{金|かね}を{切|き}り{出|だ}して、{店員|てんいん}に{渡|わた}した。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "b74e57acce5d3db7a11b243db6cc69b3",
+      "ruby": "{疲|つか}れていたので、{電車|でんしゃ}の{中|なか}ですぐ{切|き}り{出|だ}した。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "48947462d62d33fe5a98c9476b7e7de0",
+      "ruby": "{言|い}いにくい{話|はなし}を、{彼|かれ}はようやく{切|き}り{出|だ}した。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "136b47dfa93694c85cc8cc23aa9f2747",
+      "ruby": "ポイント：{切|き}り{出|だ}す（{話|はなし}を{始|はじ}める）\n{雨|あめ}は「{降|ふ}り{出|だ}す」、お{金|かね}は「{取|と}り{出|だ}す」、{電車|でんしゃ}の{中|なか}では「{眠|ねむ}ってしまう」を{使|つか}います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "7f8d823ebc8684c882d869885b137502",
+      "ruby": "핵심: {切|き}り{出|だ}す = (말을) 꺼내다\n말하기 어려운 이야기를 겨우 꺼냈다는 쓰임이 맞습니다. 비는 「{降|ふ}り{出|だ}した」, 돈은 「{取|と}り{出|だ}して」, 잠은 「{眠|ねむ}ってしまった」를 씁니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "3b9ece8a0a45c83cdd7282bb5fd904ae",
+      "ruby": "「いたって」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "a1ee572d5cdf27d2bd99648d05246d03",
+      "ruby": "いたって{明日|あした}の{会議|かいぎ}には{出席|しゅっせき}します。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "c4e68fe59976764652d7464e3eaeceae",
+      "ruby": "{祖父|そふ}は{九|きゅう}{十|じゅう}{歳|さい}だが、いたって{元気|げんき}だ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6f01b304535f10cebcec9df0482f486e",
+      "ruby": "{彼|かれ}はいたって{約束|やくそく}の{時間|じかん}に{遅|おく}れてくる。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "b99ac505d51f3801c10a55525e4ccda3",
+      "ruby": "{料理|りょうり}がいたってできたので、{皆|みな}を{呼|よ}んだ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "51ac6cdd7ac01365d81d43b831257029",
+      "ruby": "ポイント：いたって（とても）\n{出席|しゅっせき}は「{必|かなら}ず」、{遅|おく}れるのは「いつも」、{料理|りょうり}ができたのは「やっと」です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "e7b2bf27b94e9eb959e041825d3196d4",
+      "ruby": "핵심: いたって = 매우, 지극히\n아흔 살이지만 매우 건강하다는 쓰임이 맞습니다. 꼭 참석한다는 「{必|かなら}ず」, 늘 늦는다는 「いつも」, 요리가 겨우 다 됐다는 「やっと」를 씁니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "f349e142242fe929b3bf64a29a35783a",
+      "ruby": "「とりとめのない」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "62c0a8e1772a7937ccf2c9374fb68218",
+      "ruby": "とりとめのない{事故|じこ}で、{道路|どうろ}が{渋滞|じゅうたい}している。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "69d2542a2ccfb905236b20e31dcd79fe",
+      "ruby": "{友人|ゆうじん}と、とりとめのない{話|はなし}をして{夜|よる}を{過|す}ごした。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "a9a948b33d54c523cd2c29f1e8f0be9b",
+      "ruby": "{彼|かれ}はとりとめのない{努力|どりょく}で、{試験|しけん}に{合格|ごうかく}した。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "81710c980f290876498da73b66fb5771",
+      "ruby": "この{店|みせ}のケーキは、とりとめのないおいしさだ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "933576e9e7ce942471c495f2a26450fe",
+      "ruby": "ポイント：とりとめのない（まとまりや{目的|もくてき}がない）\n{事故|じこ}は「{大|おお}きな」、{努力|どりょく}は「{並々|なみなみ}ならぬ」、おいしさは「この{上|うえ}ない」などを{使|つか}います。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "f7a679f7354d4a51a0ee3f43b261a411",
+      "ruby": "핵심: とりとめのない = 이렇다 할 요점이 없는, 두서없는\n친구와 두서없는 잡담을 했다는 쓰임이 맞습니다. 큰 사고는 「{大|おお}きな」, 대단한 노력은 「{並々|なみなみ}ならぬ」, 아주 맛있는 것은 「この{上|うえ}ない」 등을 씁니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "0097ec94c1134c32b9b5d3e4faeac961",
+      "ruby": "「{見計|みはか}らう」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "13dd23a8098e41132eaa7b9f4e88a82f",
+      "ruby": "{郵便|ゆうびん}{局|きょく}で{荷物|にもつ}の{重|おも}さを{見計|みはか}らって、{送料|そうりょう}を{払|はら}った。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "e5fd2bfac0b1e018341b3117f55aebdb",
+      "ruby": "{新|あたら}しい{制度|せいど}について、{専門|せんもん}{家|か}の{意見|いけん}を{見計|みはか}らった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "1a51cf611c6a21cfb9a84325b4c71787",
+      "ruby": "{相手|あいて}が{落|お}ち{着|つ}いた{頃|ころ}を{見計|みはか}らって、{話|はな}しかけた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "4a6cde2261457c6359f7c1234f81778b",
+      "ruby": "{試験|しけん}に{落|お}ちたのは、{勉強|べんきょう}を{見計|みはか}らったからだ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "411eec995765ef81f0299cb2a1d0a32e",
+      "ruby": "ポイント：{見計|みはか}らう（ちょうどよい{時|とき}を{考|かんが}えて{決|き}める）\n{重|おも}さは「{量|はか}る」、{意見|いけん}は「{聞|き}く」、{勉強|べんきょう}をしないことは「{怠|おこた}る」です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "1b963dbe5c0cb0a9a09e0b235edfb41f",
+      "ruby": "핵심: {見計|みはか}らう = (알맞은 때를) 가늠하다, 살피다\n상대가 진정된 때를 살펴 말을 걸었다는 쓰임이 맞습니다. 무게는 「{量|はか}って」, 의견은 「{聞|き}いた」, 공부를 게을리한 것은 「{怠|おこた}った」를 씁니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
       "textMd5": "fb99241c23a928a65126db2c7d3e23f6",
       "ruby": "{物価|ぶっか}の{上昇|じょうしょう}を「{抑制|よくせい}」するため、{政府|せいふ}は{新|あら}たな{対策|たいさく}を{打|う}ち{出|だ}した。「{抑制|よくせい}」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
       "reviewedBy": null,
