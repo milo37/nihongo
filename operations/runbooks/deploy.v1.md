@@ -185,7 +185,7 @@ bash scripts/explanation-ja-publish.sh confirm option-bias-p1   # 329개 새 버
 
 ### C-4. 후리가나 목록 적재 (#1182, #1413, 팀 실행)
 
-검수된 후리가나 목록 하나를 적재합니다. 지문 목록은 배포 때 `loadFurigana` 단계가 미리보기만 하므로, 문항 글 목록(급수별)과 함께 이 스크립트로 넣습니다. 순서: 해설·보기 정정(부록 C) → 문항 세트 공개(부록 B) → 후리가나(문항 글 후리가나는 공개 version 글에 붙음).
+검수된 후리가나 목록 하나를 적재합니다. 전제: 8f6d404b(#1415) 이후 release 배포(그 전 release는 문항 글 목록을 읽지 못해 `furigana_list_load_failed`로 끝나고 쓰기는 없음). 지문 목록은 배포 때 `loadFurigana` 단계가 미리보기만 하므로, 문항 글 목록(급수별)과 함께 이 스크립트로 넣습니다. 순서: 해설·보기 정정(부록 C) → 문항 세트 공개(부록 B) → 후리가나(문항 글 후리가나는 공개 version 글에 붙음).
 
 ```sh
 bash scripts/furigana-load.sh dry-run reading-passages.v1.json      # 쓰기 없음
