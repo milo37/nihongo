@@ -448,8 +448,8 @@
       "target": "OPTION",
       "textMd5": "1009d3d77b76e4cfadc036b873259985",
       "ruby": "{日|にち}よう{日|び}の こうえんは にぎやかです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -1480,16 +1480,16 @@
       "target": "OPTION",
       "textMd5": "852a370c5584e22f27388b9193a19c38",
       "ruby": "{日|にち}よう{日|び}は いつも へやで ほんを あびて います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "9770a9ff6604149a435720d0d02dd070",
       "ruby": "きょうは さむいので、コートを あびて {出|で}かけます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -4032,8 +4032,8 @@
       "target": "OPTION",
       "textMd5": "94c338d1a01d72189555097cd94e9891",
       "ruby": "あさから こうえんに {人|ひと}が おおぜい います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -4096,8 +4096,8 @@
       "target": "OPTION",
       "textMd5": "56b8dcff2932c7a9de0a95317409dc45",
       "ruby": "あの おとこの {人|ひと}は せが とても かるいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -4120,8 +4120,8 @@
       "target": "OPTION",
       "textMd5": "ebf736040cae09719f669b9dfc2deaaf",
       "ruby": "まいあさ {七|なな}じの でんしゃに すみます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -4144,8 +4144,8 @@
       "target": "OPTION",
       "textMd5": "da36f4efe32326805e302b41b952b78c",
       "ruby": "となりの いえの {人|ひと}は せが あまいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -4184,8 +4184,8 @@
       "target": "OPTION",
       "textMd5": "2390163ce50ca83663224382666d5954",
       "ruby": "わたしは ことし いっしょに {二|に}{十|じゅう}さいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -7447,7 +7447,7 @@
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "2eadd1e4bbbe8703b31811d3a34c8e3a",
-      "ruby": "ポイント：{聞|き}きました＝ききました\n「{聞|き}く」は「きく」で、「ました」の まえでは「きき」に なります。「もんきました」は「{聞|ぶん}」を「もん」と よんで います。「かきました」は「{書|か}きました」、「いきました」は「{行|い}きました」の よみかたです。",
+      "ruby": "ポイント：{聞|き}きました＝ききました\n「{聞|き}く」は「きく」で、「ました」の まえでは「きき」に なります。「もんきました」は「{聞|もん}」を「もん」と よんで います。「かきました」は「{書|か}きました」、「いきました」は「{行|い}きました」の よみかたです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -9784,8 +9784,8 @@
       "target": "OPTION",
       "textMd5": "9f38ca895a8d7ec3fcca3b0cbdc5868c",
       "ruby": "いまの じかんは ちょうど 12{時|じ}です。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "GRAMMAR",

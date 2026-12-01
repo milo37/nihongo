@@ -728,16 +728,16 @@
       "target": "OPTION",
       "textMd5": "31b2aa32ea245d2bc9c72e286d240cf1",
       "ruby": "この {店|みせ}の ケーキは {不便|ふべん}で {食|た}べられません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "b1fbb1cc9446d623c88671997faae38a",
       "ruby": "{弟|おとうと}は おふろで {不便|ふべん}な {声|こえ}で {歌|うた}を {歌|うた}います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -784,32 +784,32 @@
       "target": "OPTION",
       "textMd5": "cfa1eb24d577a18bc94968e2e8ed5736",
       "ruby": "{毎朝|まいあさ} {学校|がっこう}へ {行|い}く {前|まえ}に {公園|こうえん}を {遠慮|えんりょ}して {走|はし}って います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "cd78b1d1c1bae06a5442e36c25008a76",
       "ruby": "{庭|にわ}に さいた この {花|はな}は {遠慮|えんりょ}が よくて、いい においです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "bd79ba0cba1f3e5b839de93d47b6262d",
       "ruby": "{分|わ}からない ときは、{遠慮|えんりょ}しないで {聞|き}いて ください。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "f3f3afe695f4a8e1cdc670bd2c395530",
       "ruby": "きのうから {雨|あめ}が {遠慮|えんりょ}して、{川|かわ}の {水|みず}が {増|ふ}えました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -856,16 +856,16 @@
       "target": "OPTION",
       "textMd5": "15790bdb57863bb9059ec4de9b23a47b",
       "ruby": "{温|あたた}かい うちに、どうぞ だんだん {食|た}べて ください。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "d25e4cf182c412b3a7bab3002b7e0f8f",
       "ruby": "きのう {帰|かえ}りに だんだん {駅|えき}で {先生|せんせい}に {会|あ}いました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -1919,7 +1919,7 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "d390dde6251c70e17be948ef2b2b661d",
-      "ruby": "{十月|じゅうがつ}{二|に}{十|じゅう}{日|にち}に する",
+      "ruby": "{十月|じゅうがつ}{二十日|はつか}に する",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1943,7 +1943,7 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "f14e8cbeb08b0d502d6853c19ddcb49b",
-      "ruby": "ポイント：{雨|あめ}の とき＝{十月|じゅうがつ}{二|に}{十|じゅう}{日|にち}（{日|にち}）に する\n「{雨|あめ}の ときは {十月|じゅうがつ}{二|に}{十|じゅう}{日|にち}（{日|にち}）」と {書|か}いて あります。{始|はじ}まる {時間|じかん}や {場所|ばしょ}を {変|か}えるとは {書|か}いて ありません。その {年|とし}は もう しないとも {書|か}いて ありません。",
+      "ruby": "ポイント：{雨|あめ}の とき＝{十月|じゅうがつ}{二十日|はつか}（{日|にち}）に する\n「{雨|あめ}の ときは {十月|じゅうがつ}{二十日|はつか}（{日|にち}）」と {書|か}いて あります。{始|はじ}まる {時間|じかん}や {場所|ばしょ}を {変|か}えるとは {書|か}いて ありません。その {年|とし}は もう しないとも {書|か}いて ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1951,7 +1951,7 @@
       "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "4641da42ea00c5a82b2b146c0c8d0cd2",
-      "ruby": "핵심: 비 오면 = 10월 20일(일)로 미룸\n「{雨|あめ}の ときは {十月|じゅうがつ}{二|に}{十|じゅう}{日|にち}（{日|にち}）」라고 쓰여 있습니다. 시작 시간이나 장소를 바꾼다는 말은 없고, 그 해에 아예 안 한다는 말도 없습니다.",
+      "ruby": "핵심: 비 오면 = 10월 20일(일)로 미룸\n「{雨|あめ}の ときは {十月|じゅうがつ}{二十日|はつか}（{日|にち}）」라고 쓰여 있습니다. 시작 시간이나 장소를 바꾼다는 말은 없고, 그 해에 아예 안 한다는 말도 없습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -2111,7 +2111,7 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "778e1c46255d8943c7ff4c31f69a7ad0",
-      "ruby": "ポイント：{飲|の}んだ あとは {運転|うんてん}しては いけない\n「{飲|の}んだ あとは、{車|くるま}を {運転|うんてん}しないで ください」と あります。{七|なな}{才|さい}より {小|ちい}さい {子|こ}どもは {飲|の}んでは いけません。ご{飯|はん}を {食|た}べた あと {三|さん}{十|じゅう}{分|ぶん}の あいだに {飲|の}みます。{大人|おとな}は {一|いち}{日|にち}に {三|さん}{回|かい} {飲|の}みます。",
+      "ruby": "ポイント：{飲|の}んだ あとは {運転|うんてん}しては いけない\n「{飲|の}んだ あとは、{車|くるま}を {運転|うんてん}しないで ください」と あります。{七|なな}{才|さい}より {小|ちい}さい {子|こ}どもは {飲|の}んでは いけません。ご{飯|はん}を {食|た}べた あと {三|さん}{十|じゅっ}{分|ぷん}の あいだに {飲|の}みます。{大人|おとな}は {一|いち}{日|にち}に {三|さん}{回|かい} {飲|の}みます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -2792,24 +2792,24 @@
       "target": "OPTION",
       "textMd5": "ba0254338b11b674ee6775d0d574917f",
       "ruby": "{授業|じゅぎょう}で {分|わ}からない ことを {先生|せんせい}に {集|あつ}めました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "d85078bc94178fd86e6b0905a5d80673",
       "ruby": "{毎朝|まいあさ} {七|なな}{時|じ}に {家|いえ}を {集|あつ}めて、{会社|かいしゃ}へ {行|い}きます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "9213bcbbb916a588c3e7dbae445525ea",
       "ruby": "{毎朝|まいあさ} かばんに {本|ほん}を {集|あつ}めて {学校|がっこう}へ {行|い}きます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -2839,33 +2839,33 @@
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "082805daa8089e8051e72a522050715a",
-      "ruby": "きのうは {東京|とうきょう}では {一|いち}{日|にち}{中|ちゅう} なるべく {雨|あめ}が {降|お}りました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "きのうは {東京|とうきょう}では {一|いち}{日|にち}{中|じゅう} なるべく {雨|あめ}が {降|ふ}りました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "1b65cde0974effc0b02255f71fef645c",
       "ruby": "あまい {物|もの}は なるべく {食|た}べないように して います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "7ffeb89c493f84976c629bdb066b5c32",
       "ruby": "{先週|せんしゅう} {読|よ}んだ この {本|ほん}は なるべく おもしろかったです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "caf2b202b0396c942b5b0429ffa45a79",
-      "ruby": "{家|いえ}から {駅|えき}まで {歩|ある}くと なるべく {十分|じゅうぶん} かかります。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "{家|いえ}から {駅|えき}まで {歩|ある}くと なるべく {十分|じゅっぷん} かかります。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -2944,16 +2944,16 @@
       "target": "OPTION",
       "textMd5": "da6bea71b019c72e28a05a539f7e546c",
       "ruby": "{急|きゅう}に {電気|でんき}が すべって、{部屋|へや}が {暗|くら}く なりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "fa58abbdddde8bb91922c13dde6709bb",
       "ruby": "{薬|くすり}を {飲|の}んだら {熱|ねつ}が すべって、{元気|げんき}に なりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -2968,8 +2968,8 @@
       "target": "OPTION",
       "textMd5": "4b116488670427a2ef65a8d41f3abdf2",
       "ruby": "{書|か}いた {手紙|てがみ}を {駅前|えきまえ}の ポストに すべりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6224,32 +6224,32 @@
       "target": "OPTION",
       "textMd5": "2ed21e04ae62986ef3c7d3dc7ae22e01",
       "ruby": "{公園|こうえん}で {子|こ}どもが {大|おお}きな {声|こえ}で こわれました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "78a686bd35df882704b9368011bf028d",
       "ruby": "{強|つよ}い {雨|あめ}で {今日|きょう}の {試合|しあい}が こわれました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "750e59166b988737363149e96e4f7778",
       "ruby": "{駅|えき}の {前|まえ}で {古|ふる}い {友|とも}だちと こわれました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "e8ca06700cc2e60f0b43ce6d9507d28c",
       "ruby": "{落|お}とした {時計|とけい}が こわれて しまいました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6288,8 +6288,8 @@
       "target": "OPTION",
       "textMd5": "1e95f9935602c3db6b2cbcb744eea309",
       "ruby": "{毎日|まいにち} {家|いえ}で ピアノを {伝|つた}えて います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6344,8 +6344,8 @@
       "target": "OPTION",
       "textMd5": "0057f6a35620c42ad7bdf298c299c0d6",
       "ruby": "{授業|じゅぎょう}で {先生|せんせい}の {話|はなし}を よく さがしました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6400,8 +6400,8 @@
       "target": "OPTION",
       "textMd5": "d381385dad28ec2bd62665d147f5bea1",
       "ruby": "{出|だ}す {前|まえ}に {手紙|てがみ}に {切手|きって}を かざりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6416,8 +6416,8 @@
       "target": "OPTION",
       "textMd5": "16f15753e03e454dae20b756df2aac30",
       "ruby": "{朝|あさ} {起|お}きて {犬|いぬ}に えさを かざりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6448,8 +6448,8 @@
       "target": "OPTION",
       "textMd5": "6e8485c1b5684fb0c908f976e538c023",
       "ruby": "{駅前|えきまえ}の {店|みせ}の パンは いっしょうけんめい {安|やす}いです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6464,16 +6464,16 @@
       "target": "OPTION",
       "textMd5": "4695a8adafed8d50638cac4db7d9eee0",
       "ruby": "{今日|きょう}は {朝|あさ}から {雨|あめ}が いっしょうけんめい {降|ふ}って います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "90635a238687f04b4832edbf6c757aeb",
       "ruby": "{時計|とけい}を {見|み}ると、{今|いま}は いっしょうけんめい {十|じゅう}{時|じ}です。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6512,8 +6512,8 @@
       "target": "OPTION",
       "textMd5": "01cab80047b6d9c02c21a2fa5561d608",
       "ruby": "{弟|おとうと}が {遊|あそ}んで {私|わたし}の {部屋|へや}を よごれました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6560,16 +6560,16 @@
       "target": "OPTION",
       "textMd5": "e80b53d0dbc35d65d952cb27dcfd28ef",
       "ruby": "{父|ちち}は {毎日|まいにち} {電車|でんしゃ}で {会社|かいしゃ}に えらんで います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "f20f18cb9d6c326fe1fdb7619196c2d7",
       "ruby": "{部屋|へや}が {暑|あつ}いので、{窓|まど}を {全部|ぜんぶ} えらびました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6584,8 +6584,8 @@
       "target": "OPTION",
       "textMd5": "019c49bd658c69f1a725c27aa2611583",
       "ruby": "お{母|かあ}さんの かぜが {早|はや}く えらぶと いいですね。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6632,8 +6632,8 @@
       "target": "OPTION",
       "textMd5": "658018e58c9320101fdb1ef8d0307d41",
       "ruby": "{今日|きょう}は {朝|あさ}から さかんに {寒|さむ}いですね。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6728,24 +6728,24 @@
       "target": "OPTION",
       "textMd5": "d65667972588d21e973692edebb259ac",
       "ruby": "{暑|あつ}いので、{冷蔵庫|れいぞうこ}で ジュースを ひえました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "85b22631daefbec83363a4bef752855c",
       "ruby": "{昨日|きのう} {寝|ね}る {前|まえ}に {部屋|へや}の {電気|でんき}が ひえました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "18ff71fcc2092398f80034b63f0706a6",
       "ruby": "{母|はは}が {作|つく}った {熱|あつ}い スープを ひえて {飲|の}みます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6776,24 +6776,24 @@
       "target": "OPTION",
       "textMd5": "b58f914a6588894631fdb33bf6bcd7f0",
       "ruby": "では、ほとんど {来週|らいしゅう} また {会|あ}いましょう。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "be9487318f845f77ea941b688ae27a66",
       "ruby": "{駅|えき}の {前|まえ}の この {道|みち}は {夜|よる} ほとんど {危|あぶ}ないです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "cefa16652ca685461fab83b66fd186b4",
       "ruby": "{夏休|なつやす}みの {宿題|しゅくだい}は もう ほとんど {終|お}わりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6848,16 +6848,16 @@
       "target": "OPTION",
       "textMd5": "18dc7d6d3d93a762330624ac7b19fde4",
       "ruby": "{雨|あめ}なので、かさを たずねて {出|で}かけます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "aa526e965db96a6fc8966734573f014b",
       "ruby": "{毎晩|まいばん} {十|じゅう}{時|じ}に たずねて すぐ {寝|ね}ます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -7895,7 +7895,7 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "2944e2aa3c5320728d6260bd87a013e7",
-      "ruby": "ポイント：「{三月|さんがつ} {二|に}{十|じゅう}{一|いち}{日|にち}から {三|さん}{十|じゅう}{一|いち}{日|にち}までは、{引|ひ}っ{越|こ}しの ため、お{休|やす}みです」\n{今|いま}の {店|みせ}は {二|に}{十|じゅう}{日|にち}まで、{新|あたら}しい {店|みせ}は {四月|しがつ} {一|いち}{日|にち}からです。ポイントカードは {新|あたら}しい {店|みせ}でも {使|つか}えます。",
+      "ruby": "ポイント：「{三月|さんがつ} {二|に}{十|じゅう}{一|いち}{日|にち}から {三|さん}{十|じゅう}{一|いち}{日|にち}までは、{引|ひ}っ{越|こ}しの ため、お{休|やす}みです」\n{今|いま}の {店|みせ}は {二十日|はつか}まで、{新|あたら}しい {店|みせ}は {四月|しがつ} {一|いち}{日|にち}からです。ポイントカードは {新|あたら}しい {店|みせ}でも {使|つか}えます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8831,7 +8831,7 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "c4e0080e73dc9e0ff6a4ee61224b3548",
-      "ruby": "{七月|しちがつ} {十|じゅう}{二|に}{日|にち}から {二|に}{十|じゅう}{日|にち}まで",
+      "ruby": "{七月|しちがつ} {十|じゅう}{二|に}{日|にち}から {二十日|はつか}まで",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8839,7 +8839,7 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "82c3efef96d3a630ad5ff7febc4bd98c",
-      "ruby": "{七月|しちがつ} {二|に}{十|じゅう}{日|にち}",
+      "ruby": "{七月|しちがつ} {二十日|はつか}",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -16808,24 +16808,24 @@
       "target": "OPTION",
       "textMd5": "af0be707761c7bf1a9937002b0927288",
       "ruby": "{夕方|ゆうがた}に なって {雨|あめ}が {片|かた}づけて、{空|そら}が {晴|は}れました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "18f4023e88b1a3432f6f9cd4917252b4",
       "ruby": "{母|はは}が {作|つく}る {料理|りょうり}は {片|かた}づけて おいしいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "4e21d9a4f5dd028c7caaa06a4b6ae09e",
       "ruby": "{来年|らいねん} {東京|とうきょう}の {大学|だいがく}を {片|かた}づけて、{働|はたら}きたいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -16880,8 +16880,8 @@
       "target": "OPTION",
       "textMd5": "51a2f0fd0c80730fbebfa84ebb150787",
       "ruby": "{私|わたし}の {父|ちち}は {家族|かぞく}の {中|なか}で {一番|いちばん} {背|せ}が にぎやかです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -16920,16 +16920,16 @@
       "target": "OPTION",
       "textMd5": "4abc52a40ce5853d59a6ba9a0dc244b7",
       "ruby": "{姉|あね}に もらった {予定|よてい}は {赤|あか}くて きれいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "e85d417d6625e283118b14dc98870584",
       "ruby": "{夜|よる}、{予定|よてい}を {飲|の}んで、{早|はや}く {寝|ね}ました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -16968,24 +16968,24 @@
       "target": "OPTION",
       "textMd5": "dbe93269d1e9ee8c281809893c1356fb",
       "ruby": "{料理|りょうり}が たくさん あるので、なかなか {食|た}べて ください。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "7dd92923da6c83cd2725e468b89f0f90",
       "ruby": "わたしは きのう かぜで なかなか {学校|がっこう}を {休|やす}みました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "31e693be5e96f2371ab979ae9fee6ad7",
       "ruby": "あしたの {午後|ごご}、なかなか {三|さん}{時|じ}に {駅|えき}で {会|あ}いましょう。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
