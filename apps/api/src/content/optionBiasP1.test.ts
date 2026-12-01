@@ -30,6 +30,13 @@ const fixFile = fileURLToPath(
   )
 )
 
+const publishedFile = fileURLToPath(
+  new URL(
+    '../../../../content/translations/explanations-ja.v1.json',
+    import.meta.url
+  )
+)
+
 const readItems = async (name: string): Promise<Item[]> =>
   (
     JSON.parse(await readFile(join(importDirectory, name), 'utf8')) as {
@@ -117,11 +124,16 @@ describe('#1405 first option bias fix', () => {
     expect(after).toEqual(BEFORE)
   })
 
-  it('publishes the 329 rewritten questions with the explanations of the set', async () => {
+  it('publishes the 329 rewritten questions without erasing a published explanation', async () => {
     const run = await readExplanationJaFile(fixFile)
     const ids = run.items.map(({ clientItemId }) => clientItemId)
     expect(ids).toHaveLength(329)
     expect(new Set(ids).size).toBe(ids.length)
+    const published = new Map(
+      (await readExplanationJaFile(publishedFile)).items.map(
+        ({ clientItemId, explanationJa }) => [clientItemId, explanationJa]
+      )
+    )
     const setItems = new Map<string, Item>()
     for (const name of OPTION_BIAS_P1_FILE_NAMES) {
       for (const item of await readItems(name)) {
@@ -131,7 +143,12 @@ describe('#1405 first option bias fix', () => {
     for (const item of run.items) {
       const content = setItems.get(item.clientItemId)?.content
       expect(content, item.clientItemId).toBeDefined()
-      expect(item.explanationJa).toBe(content?.explanationJa ?? null)
+      // A Japanese explanation published from explanations-ja (#976, #1239,
+      // #1243) stays the published one; the set file never got it (#1417).
+      expect(item.explanationJa, item.clientItemId).toBe(
+        published.get(item.clientItemId) ?? content?.explanationJa ?? null
+      )
+      expect(item.explanationJa, item.clientItemId).not.toBeNull()
       expect(item.explanationKo).toBe(content?.explanationKo)
     }
   })

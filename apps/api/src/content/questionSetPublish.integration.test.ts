@@ -814,6 +814,34 @@ describe.sequential(
       expect(await contentRowCounts()).toEqual(counts)
     }, 120_000)
 
+    it('refuses a null explanation where the set has a Japanese one (#1417)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) => at > 8 && item.content.explanationJa != null
+      )
+      expect(index).toBeGreaterThan(8)
+      const item = all[index]!
+      const counts = await contentRowCounts()
+      expect(
+        await explainWith(
+          [
+            {
+              clientItemId: item.clientItemId,
+              explanationJa: null,
+              explanationKo: item.content.explanationKo
+            }
+          ],
+          files
+        )
+      ).toMatchObject({
+        created: 0,
+        conflicts: [
+          { clientItemId: item.clientItemId, reason: 'EXPLANATION_JA_INVALID' }
+        ]
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
     // A passage that other questions share changes only all together (#1196).
     const spacedPassage = (shared: boolean): number => {
       const all = files.flatMap((file) => file.items)

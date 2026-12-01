@@ -416,7 +416,11 @@ export const publishExplanationJa = async ({
             })
       return imported.success &&
         parsed.success &&
-        (parsed.data.explanationJa !== null || explanationJa === null)
+        // A null explanation publishes only where the set has none either;
+        // otherwise it would erase a published Japanese explanation (#1417).
+        (explanationJa === null
+          ? (content.explanationJa ?? null) === null
+          : parsed.data.explanationJa !== null)
         ? {
             fingerprint: contentFingerprint(content),
             request: parsed.data,
