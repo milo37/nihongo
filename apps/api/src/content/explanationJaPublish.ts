@@ -273,6 +273,12 @@ const planItems = async (
       conflict(questionIds.size > 1 ? 'SEVERAL_QUESTIONS' : 'NOT_PUBLISHED')
       continue
     }
+    // A null explanation never erases the published Japanese explanation,
+    // wherever that one came from (the set file or explanations-ja, #1417).
+    if (explanationJa === null && published.explanationJa !== null) {
+      conflict('PUBLISHED_EXPLANATION_JA_KEPT')
+      continue
+    }
     const keepsCurrent = keepsSetContent(published, entry)
     const target = {
       clientItemId,
@@ -416,11 +422,7 @@ export const publishExplanationJa = async ({
             })
       return imported.success &&
         parsed.success &&
-        // A null explanation publishes only where the set has none either;
-        // otherwise it would erase a published Japanese explanation (#1417).
-        (explanationJa === null
-          ? (content.explanationJa ?? null) === null
-          : parsed.data.explanationJa !== null)
+        (parsed.data.explanationJa !== null || explanationJa === null)
         ? {
             fingerprint: contentFingerprint(content),
             request: parsed.data,
