@@ -8,7 +8,7 @@
 #   $(...) and `...` are never run, and unknown keys are refused;
 # - render-origin-env.sh (PRODUCTION, #40) writes the Cloudflare token literally
 #   and refuses an empty value or one with whitespace.
-# - question-set-publish.sh (JLP-828) fetches the ten files of the deployed SHA
+# - question-set-publish.sh (JLP-828) fetches the fifty-five files of the deployed SHA
 #   and gives the command the api.env URL through the environment only.
 # - explanation-ja-publish.sh (#976) does the same with the ten files plus the
 #   Japanese explanation file.
@@ -213,7 +213,7 @@ for bad in "" "None" "two words"; do
 done
 echo "ok render-origin-env: token written literally, empty or spaced values refused"
 
-# 6. question-set-publish.sh: the ten files of the deployed SHA, the app URL by
+# 6. question-set-publish.sh: the fifty-five files of the deployed SHA, the app URL by
 # environment (never argv), confirm only in confirm mode.
 mkdir -p "$work/qs/path" "$work/qs/opt" "$work/qs/run"
 sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/qs/run|g" \
@@ -236,18 +236,18 @@ qs dry-run
 ej_previous_files='n5.v1.json n4.v1.json n3.v1.json n2.v1.json n1.v1.json n5.add.v1.json n4.add.v1.json n3.add.v1.json n2.add.v1.json n1.add.v1.json'
 ej_added_files='n5.add2.v1.json n4.add2.v1.json n3.add2.v1.json n2.add2.v1.json n1.add2.v1.json n5.kanji.v1.json n4.kanji.v1.json n3.kanji.v1.json n2.kanji.v1.json n1.kanji.v1.json n1.b1.v1.json n2.b2.v1.json n3.b3.v1.json n2.b4.v1.json n3.b5.v1.json n4.b6.v1.json n5.b7.v1.json n1.b8.v1.json'
 ej_files="$ej_previous_files $ej_added_files"
-qs_files="$ej_files n4.b9.v1.json n5.b10.v1.json n5.b11.v1.json n4.b11.v1.json n3.b11.v1.json n2.b11.v1.json n1.b11.v1.json n1.b13.v1.json n2.b13.v1.json n3.b13.v1.json n4.b13.v1.json n5.b13.v1.json n1.r3.v1.json n2.r3.v1.json n3.r3.v1.json n4.r3.v1.json n5.r3.v1.json n1.listening.v1.json n2.listening.v1.json n3.listening.v1.json n4.listening.v1.json n5.listening.v1.json"
+qs_files="$ej_files n4.b9.v1.json n5.b10.v1.json n5.b11.v1.json n4.b11.v1.json n3.b11.v1.json n2.b11.v1.json n1.b11.v1.json n1.b13.v1.json n2.b13.v1.json n3.b13.v1.json n4.b13.v1.json n5.b13.v1.json n1.r3.v1.json n2.r3.v1.json n3.r3.v1.json n4.r3.v1.json n5.r3.v1.json n1.listening.v1.json n2.listening.v1.json n3.listening.v1.json n4.listening.v1.json n5.listening.v1.json n5.g4.v1.json n4.g4.v1.json n3.g4.v1.json n2.g4.v1.json n1.g4.v1.json"
 expected_urls="$(for f in $qs_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"; done)"
 [[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
-  || { echo "question set files not the fifty names at the release SHA, in order" >&2; exit 1; }
+  || { echo "question set files not the fifty-five names at the release SHA, in order" >&2; exit 1; }
 [[ "$(ls "$work/qs/opt/content/question-set-$sha" | sort)" == "$(printf '%s\n' $qs_files | sort)" ]] \
-  || { echo "question set dir is not exactly the fifty files" >&2; exit 1; }
+  || { echo "question set dir is not exactly the fifty-five files" >&2; exit 1; }
 [[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
 ! grep -qE 'p\$\(id\)w|QUESTION_SET_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
 qs confirm
 grep -q -- '-e QUESTION_SET_CONFIRM=PUBLISH_QUESTION_SET' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if qs other 2>/dev/null; then echo "question-set-publish accepted an unknown mode" >&2; exit 1; fi
-echo "ok question-set-publish: fifty files at the release SHA, URL by environment, confirm only on confirm"
+echo "ok question-set-publish: fifty-five files at the release SHA, URL by environment, confirm only on confirm"
 
 # 7. explanation-ja-publish.sh: the twenty-eight set files and the explanation file of the
 # deployed SHA, the first ten files before #936 as the previous set, the app URL by environment (never argv), confirm only in confirm mode.

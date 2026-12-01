@@ -280,8 +280,8 @@
       "target": "OPTION",
       "textMd5": "f7980928153b0e204a0967cf9ccc9c30",
       "ruby": "{浅|あさ}い",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -5176,8 +5176,8 @@
       "target": "OPTION",
       "textMd5": "06bbaafd6e744868b76532bd8ddb2533",
       "ruby": "{貸|か}して",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -5504,8 +5504,8 @@
       "target": "OPTION",
       "textMd5": "6c09245e2fb367baccdabf8856b8d121",
       "ruby": "{短|みじか}い",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -5600,8 +5600,8 @@
       "target": "OPTION",
       "textMd5": "f5df758bdd050cd1f24636d10a6e24eb",
       "ruby": "{何|なん}{度|ど}も",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -13062,6 +13062,1126 @@
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
+      "textMd5": "bcbc4e760cf499b9a39a1936c745cb01",
+      "ruby": "{電気|でんき}{代|だい}を「{節約|せつやく}」するために、{使|つか}わない{部屋|へや}の{明|あ}かりを{消|け}している。「{節約|せつやく}」の{読|よ}み{方|かた}として{正|ただ}しいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3a0d6fbe1c5bc7298690432db3457aa6",
+      "ruby": "ポイント：{節約|せつやく}＝せつやく\n「せつかく」「せちやく」「せつやっく」は どれも {音|おと}が {違|ちが}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "4d4877181df3acf926b4cbdf685cce8f",
+      "ruby": "핵심: {節約|せつやく} = せつやく(절약)\nせつかく는 「{約|やく}」을 「かく」로, せちやく는 「せつ」를 「せち」로 잘못 읽었고, せつやっく는 없는 촉음을 넣었습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "38873103191dc00af748668b8823dcac",
+      "ruby": "あの{店|みせ}の{店員|てんいん}は、いつも「{笑顔|えがお}」で{客|きゃく}を{迎|むか}えている。「{笑顔|えがお}」の{読|よ}み{方|かた}として{正|ただ}しいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4f66e81b81f8eed58d32116ba28dced8",
+      "ruby": "ポイント：{笑顔|えがお}＝えがお\n「えかお」は「が」の{濁音|だくおん}がなく、「しょうがん」「わらいがお」は{読|よ}み{方|かた}が{違|ちが}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "eab4ff95f423f4ac2d2a04226516b09d",
+      "ruby": "핵심: {笑顔|えがお} = えがお(웃는 얼굴)\nえかお는 「が」의 탁음을 빠뜨렸고, しょうがん은 두 글자를 음독으로, わらいがお는 「{笑|え}」를 「わらい」로 읽은 틀린 읽기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "1fbb2b2290fcbf751576f755892479cb",
+      "ruby": "この{川|かわ}は{見|み}た{目|め}より「{深|ふか}い」ので、{泳|およ}がないでください。「{深|ふか}い」の{読|よ}み{方|かた}として{正|ただ}しいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f209cd8378c2548b718a598be40363e5",
+      "ruby": "ポイント：{深|ふか}い＝ふかい\n「ふるい」は「{古|ふる}い」、「こわい」は「{怖|こわ}い」、「ふとい」は「{太|ふと}い」の{読|よ}み{方|かた}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "f29a19aff38014111592d5baaf5ad0b8",
+      "ruby": "핵심: {深|ふか}い = ふかい(깊다)\nふるい는 「{古|ふる}い」(오래되다), こわい는 「{怖|こわ}い」(무섭다), ふとい는 「{太|ふと}い」(굵다)의 읽기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "5d13f291cc704dae87a9b72ad9e8f2da",
+      "ruby": "{店|みせ}の{人|ひと}にプレゼントをきれいな{紙|かみ}で「{包|つつ}んで」もらった。「{包|つつ}んで」の{読|よ}み{方|かた}として{正|ただ}しいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "7f61b98ad30aeab75a9b4d9f41c04e3e",
+      "ruby": "ポイント：{包|つつ}む＝つつむ\n「つかんで」は「つかむ」、「たのんで」は「{頼|たの}んで」、「かこんで」は「{囲|かこ}んで」の{読|よ}み{方|かた}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "06e5bf22db1dea5f72c7bc30f8369294",
+      "ruby": "핵심: {包|つつ}む = つつむ(싸다, 포장하다)\nつかんで는 「つかむ」(쥐다), たのんで는 「{頼|たの}んで」(부탁하다), かこんで는 「{囲|かこ}んで」(둘러싸다)의 읽기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "9c06f6871741d735cbdafabb53f52846",
+      "ruby": "どちらの{道|みち}を{行|い}けばいいか、すぐには「{判断|はんだん}」できなかった。「{判断|はんだん}」の{読|よ}み{方|かた}として{正|ただ}しいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4bb46afe3cd09a57a7c0c99c22d962b2",
+      "ruby": "ポイント：{判断|はんだん}＝はんだん\n「ばんだん」「はんたん」「はんどう」は{音|おと}が{違|ちが}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2571c5656c38d4aca39bf430addf7764",
+      "ruby": "핵심: {判断|はんだん} = はんだん(판단)\nばんだん은 「は」에 탁음을 붙였고, はんたん은 「だ」의 탁음을 빠뜨렸고, はんどう는 「{断|だん}」를 다르게 읽은 것입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "81c432c4b1d5f309b79b43ee4916c73a",
+      "ruby": "{弟|おとうと}はゲームに「ねっちゅう」して、{宿題|しゅくだい}をするのを{忘|わす}れた。「ねっちゅう」を{漢字|かんじ}で{書|か}くとどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "7a6cb9afa0d08b43a05872c01f48c39f",
+      "ruby": "{熱中|ねっちゅう}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "3c1caff2c206d57a6123b3315a8835b6",
+      "ruby": "熱仲",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "cb113aa98bbb12b543c758adceb864b3",
+      "ruby": "暑中",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "14d9fcd8dc0e620148c33e0353a3e264",
+      "ruby": "熱忠",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0216f946292298e90452a8a1c4dc2b84",
+      "ruby": "ポイント：ねっちゅう＝{熱中|ねっちゅう}\n「{仲|なか}」「{忠|ちゅう}」は「{中|なか}」と{同|おな}じ{音|おと}の{別|べつ}の{字|じ}です。「{暑中|しょちゅう}」は「しょちゅう」と{読|よ}む{別|べつ}の{言葉|ことば}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "81c3680b4e887cd5f2b4bae6808059bd",
+      "ruby": "핵심: ねっちゅう = {熱中|ねっちゅう}(열중)\n{熱|ねつ}{仲|なか}·{熱|ねつ}{忠|ちゅう}은 「{中|なか}」 대신 소리가 같은 「{仲|なか}」「{忠|ちゅう}」을 썼고, {暑中|しょちゅう}은 「しょちゅう」(한여름)라는 다른 말입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "d20fffe341830daab529f556ad39f775",
+      "ruby": "クラスのみんなで「きょうりょく」して、{教室|きょうしつ}をきれいにした。「きょうりょく」を{漢字|かんじ}で{書|か}くとどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "edc573f774fc427fc55315f219c98af3",
+      "ruby": "強力",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "c59de2266386e74b8a148767c6321d1f",
+      "ruby": "共力",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "49871ea51a7c1b280335f2bd0fa733e9",
+      "ruby": "{協力|きょうりょく}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "8ff0c61230a8c1b437f29e9876ddeb13",
+      "ruby": "協刀",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3560a86db0ccd5657e92bb1a8f7f1927",
+      "ruby": "ポイント：きょうりょく＝{協力|きょうりょく}\nみんなで{力|ちから}を{合|あ}わせたので「{協力|きょうりょく}」です。「{強力|きょうりょく}」は{力|ちから}が{強|つよ}いという{別|べつ}の{言葉|ことば}で、「{共|とも}{力|りょく}」「{協|きょう}{刀|とう}」はありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "5d28e6ecea9e307699426b603a4772ae",
+      "ruby": "핵심: きょうりょく = {協力|きょうりょく}(협력)\n함께 힘을 모았으므로 「{協力|きょうりょく}」입니다. {強力|きょうりょく}(강력)는 소리가 같은 다른 말이고, {共|とも}{力|りょく}·{協|きょう}{刀|とう}는 비슷한 소리·모양의 한자를 쓴 틀린 표기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "e3c02fbc6fe44584bb229a0dc9fe189f",
+      "ruby": "{遠|とお}くにいる{友達|ともだち}の{名前|なまえ}を、{大|おお}きな{声|こえ}で「さけんだ」。「さけんだ」を{漢字|かんじ}で{書|か}くとどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "7267470616cf8cde747086efebee3b45",
+      "ruby": "呼んだ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "9e31d96768d8e8d1550696dd395c025b",
+      "ruby": "叶んだ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "e0ff37b0f0e7450dab16d5dc8f4edaac",
+      "ruby": "招んだ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "68857ef2221e43f7e42dbe2a2188ce6c",
+      "ruby": "{叫|さけ}んだ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4f4baa068c5ed2c92bbf61dbbc0cc288",
+      "ruby": "ポイント：さけぶ＝{叫|さけ}ぶ\n「{呼|よ}んだ」は「よんだ」と{読|よ}む{別|べつ}の{言葉|ことば}です。「{叶|きょう}」「{招|しょう}」は「さけぶ」とは{読|よ}みません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "4cfe606b26f4dadae8f34f6ac36b5470",
+      "ruby": "핵심: さけぶ = {叫|さけ}ぶ(외치다)\n{呼|よ}んだ는 「よんだ」(불렀다)로 읽는 다른 말이고, 叶んだ·招んだ는 「さけぶ」로 읽지 않는 한자를 쓴 틀린 표기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "c996571a5230ce9d3614628db99df92a",
+      "ruby": "{野菜|やさい}には{体|からだ}に{必要|ひつよう}な「えいよう」がたくさんある。「えいよう」を{漢字|かんじ}で{書|か}くとどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "28fb29628b86e4dbc6463679ba70a97b",
+      "ruby": "栄様",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "83ff9791535315bf7134317afc6584a8",
+      "ruby": "{栄養|えいよう}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "099926b1ed75695239e16ef9b5c7c81e",
+      "ruby": "営養",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "e3cf6a39e2a934d244a1073b852dac31",
+      "ruby": "栄洋",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "74553f0e825de0dec2d9ead01e8f3ed3",
+      "ruby": "ポイント：えいよう＝{栄養|えいよう}\n「{様|よう}」「{洋|よう}」は「{養|よう}」と{同|おな}じ{音|おと}、「{営|えい}」は「{栄|えい}」と{形|かたち}が{似|に}ている{別|べつ}の{字|じ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "556e10f6efaa152aa58cffd4f6b7cd73",
+      "ruby": "핵심: えいよう = {栄養|えいよう}(영양)\n{栄|えい}{様|よう}·{栄|えい}{洋|よう}은 「{養|よう}」 대신 소리가 같은 「{様|よう}」「{洋|よう}」을, {営養|えいよう}은 「{栄|えい}」와 모양이 비슷한 「{営|えい}」을 쓴 틀린 표기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "87ab5c64dfe792f022deb191a528f5c0",
+      "ruby": "{暑|あつ}いので、ジュースに「こおり」を{入|い}れて{飲|の}んだ。「こおり」を{漢字|かんじ}で{書|か}くとどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "eab619fba24a1ea828eebee4f54a138f",
+      "ruby": "水",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "84edf3e4d988fe459600d0d2425c592b",
+      "ruby": "永",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "68406f4fa6d4692abc58b82eb29edfae",
+      "ruby": "{氷|こおり}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "11f4f8dd7b3e9a5af169d0977f5f0ec2",
+      "ruby": "泳",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "55b5b75cc53de0a3889d05363e7ac15c",
+      "ruby": "ポイント：こおり＝{氷|こおり}\n「{水|みず}」「{永|えい}」「{泳|えい}」は{形|かたち}が{似|に}ていますが、{違|ちが}う{字|じ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "63907053be8cd5a60483b5d7adac3bbc",
+      "ruby": "핵심: こおり = {氷|こおり}(얼음)\n{水|みず}(물)·{永|えい}(길 영)·{泳|えい}(헤엄칠 영)은 모양이 비슷한 다른 한자입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "dc748ee508000aead143edcc952f0517",
+      "ruby": "この{機械|きかい}は（　）が{簡単|かんたん}で、{初|はじ}めての{人|ひと}でもすぐに{使|つか}える。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "2b6bc0f293f5ca01b006206c2535ccbc",
+      "ruby": "{操作|そうさ}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "d102a9d662b1f572d245650c3c0658c1",
+      "ruby": "{製作|せいさく}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "2d6a4185ef5ade57a500f70759a3efcd",
+      "ruby": "{発明|はつめい}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "7d47c0f641d2dd234de8ca12ef30edc9",
+      "ruby": "{修理|しゅうり}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4d38f7e33d45c11a10cf6c9beb8e0faa",
+      "ruby": "ポイント：{操作|そうさ}（{機械|きかい}を{動|うご}かすこと）\nすぐに{使|つか}えるのは{操作|そうさ}が{簡単|かんたん}だからです。「{製作|せいさく}」「{発明|はつめい}」「{修理|しゅうり}」は「{使|つか}える」と{合|あ}いません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "908b462d9d8782ef4f9dc009a70e14fb",
+      "ruby": "핵심: {操作|そうさ} = 조작(기계를 다루는 것)\n처음인 사람도 바로 쓸 수 있다는 것은 다루기 쉽다는 뜻이므로 「{操作|そうさ}」입니다. {製作|せいさく}(제작)·{発明|はつめい}(발명)·{修理|しゅうり}(수리)는 「すぐに{使|つか}える」와 이어지지 않습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "643eaaaf9ba386c9c60419a57e8fc6f9",
+      "ruby": "{冷蔵庫|れいぞうこ}に{入|い}れておかないと、{牛乳|ぎゅうにゅう}が（　）しまう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "27f2bcad503733cf6a405d0a6a8095c3",
+      "ruby": "ポイント：くさる（{食|た}べ{物|もの}が{悪|わる}くなる）\n「こわれる」は{機械|きかい}など、「やぶれる」は{紙|かみ}や{服|ふく}、「ほどける」はひもに{使|つか}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "3653d1612a198aa967798a2ae7e6cbc2",
+      "ruby": "{隣|となり}の{部屋|へや}で{赤|あか}ちゃんが{寝|ね}ているので、（　）{声|ごえ}で{話|はな}してください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "b18d56d56911ef7d79775420cfed5e86",
+      "ruby": "{狭|せま}い",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6ff654a0a3a2fbac472eebebea15f2c4",
+      "ruby": "{小|ちい}さな",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "91c4a18de28820ad800818b2f05a5f3c",
+      "ruby": "ポイント：{小|ちい}さな{声|こえ}\n「{短|みじか}い」「{狭|せま}い」「{浅|あさ}い」は「{声|こえ}」には{使|つか}いません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "93ebcc76b2d9c6295fec624464e98e80",
+      "ruby": "핵심: {小|ちい}さな{声|こえ} = 작은 목소리\n아기가 자고 있으니 작은 소리로 말하라는 뜻입니다. {短|みじか}い(짧다)·{狭|せま}い(좁다)·{浅|あさ}い(얕다)는 「{声|こえ}」를 꾸미지 않습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "3990cc1dd676888d353499a398736d34",
+      "ruby": "{明日|あした}から{夏休|なつやす}みなので、{子|こ}どもたちは{朝|あさ}から（　）している。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "86908294b28ee20422542abf4cc1a516",
+      "ruby": "ポイント：わくわく（{楽|たの}しみで{落|お}ち{着|つ}かない）\n「いらいら」は{怒|おこ}っているようす、「ふらふら」は{体|からだ}がゆれるようす、「ぺこぺこ」はおなかがすいたようすです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "0e54151166e15d435d65f2193d835c9a",
+      "ruby": "{財布|さいふ}を（　）しまったので、{交番|こうばん}に{行|い}って{相談|そうだん}した。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "d1ab7f2d9218b224aebd95068fc562ea",
+      "ruby": "{預|あづ}けて",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "53fb5482076e72be6b9f79774cdb4c8f",
+      "ruby": "{拾|ひろ}って",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "1304b28ac037f384a79ff3f30791f5ec",
+      "ruby": "{落|お}として",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d2c5e77ef13014b9684cef224380194c",
+      "ruby": "ポイント：{落|お}とす（なくす）\n{財布|さいふ}をなくしたので{交番|こうばん}へ{行|い}きました。「{預|あづ}ける」「{拾|ひろ}う」「{貸|か}す」では{困|こま}ったことになりません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "d59909613109c5459684fba6d826abd8",
+      "ruby": "핵심: {落|お}とす = 떨어뜨리다, 잃어버리다\n지갑을 잃어버려 파출소에 상담하러 갔다는 뜻입니다. {預|あづ}ける(맡기다)·{拾|ひろ}う(줍다)·{貸|か}す(빌려주다)는 「~てしまった」로 곤란한 상황이 되지 않습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "cd3481f0398276535e7b87d118e04baf",
+      "ruby": "{彼|かれ}は「いつのまにか」{部屋|へや}からいなくなっていた。{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "0d4a90c91ffe53336d952b9b924f6844",
+      "ruby": "{気|き}づかないうちに",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "67818f22bb68e046486492edb27a40e6",
+      "ruby": "みんなよりずっと{先|さき}に",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6783b80729f15092534940e74ec8dd26",
+      "ruby": "ずっと{前|まえ}から",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "073748f260bbc7f333dd75f8d597e8ce",
+      "ruby": "しばらくの{間|ま}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e05da56e3c5c58d02948255501b74fee",
+      "ruby": "ポイント：いつのまにか＝{気|き}づかないうちに\nほかは{意味|いみ}が{違|ちが}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "fc693d6e9dd5be869007e255d19aad35",
+      "ruby": "핵심: いつのまにか = 어느새\n모르는 사이에 없어졌다는 뜻이라 「{気|き}づかないうちに」입니다. 「みんなよりずっと{先|さき}に」(모두보다 훨씬 먼저), 「ずっと{前|まえ}から」(오래전부터), 「しばらくの{間|ま}」(한동안)는 뜻이 다릅니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "5af8f454230ce1f33f5e5fb0f286ff54",
+      "ruby": "{駅|えき}までの{道|みち}を「たずねた」。{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "f42ac106bdb5fa78944dc9d68151ce1c",
+      "ruby": "{歩|ある}いた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "e35f0ee69717c032655caf9416667036",
+      "ruby": "{聞|き}いた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "9b7d658bf315a186bc7002bcb6fd810d",
+      "ruby": "{探|さが}した",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "7c51448a27284e019ead3b6b8af4a75b",
+      "ruby": "{教|おし}えた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "fc228d639f71a4c72de6f5fe9d06a115",
+      "ruby": "ポイント：{道|みち}をたずねる＝{道|みち}を{聞|き}く\n「{歩|ある}く」「{探|さが}す」「{教|おし}える」は、{道|みち}について{聞|き}くことではありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "b99fe3c927ba70122c2543f72e5fd9cb",
+      "ruby": "핵심: (길을) たずねる = 묻다\n「{道|みち}をたずねる」는 길을 묻는다는 뜻이라 「{聞|き}いた」입니다. {歩|ある}いた(걸었다)·{探|さが}した(찾았다)·{教|おし}えた(가르쳐 주었다)는 뜻이 다릅니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "994710a23d964182dcc15b0b5abc5d3c",
+      "ruby": "{彼|かれ}の{話|はなし}は「でたらめ」だった。{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "7c677407186d1dc23ae2ae3564dd6f96",
+      "ruby": "{長|なが}すぎる",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "28379eb3b4e2773e5914409efba422ab",
+      "ruby": "とても{面白|おもしろ}い",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a98c7fada6f2638d76c0818775e796f4",
+      "ruby": "ポイント：でたらめ＝うそばかり\n「{長|なが}すぎる」「とても{面白|おもしろ}い」「わかりにくい」は{意味|いみ}が{違|ちが}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "4396067f0689623ed2404af0854c6f79",
+      "ruby": "핵심: でたらめ = 엉터리, 근거 없는 말\n「でたらめな{話|はなし}」는 사실이 아닌 엉터리 이야기라 「うそばかり」입니다. 너무 길다·매우 재미있다·알기 어렵다는 뜻이 다릅니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "f2ecd826529352372ba624e252fc44b9",
+      "ruby": "{会議|かいぎ}の{時間|じかん}を「ずらした」。{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "1d585162ee7fd55d98b60ed501420fdf",
+      "ruby": "{決|き}めた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6a1307c21fef0a5ab8934279c3ed9059",
+      "ruby": "{変|か}えた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "84cdaa3edaa85614addbcde8bb197f99",
+      "ruby": "{守|まも}った",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "b17da5bca77c74128787ec4ab0c43257",
+      "ruby": "{忘|わす}れた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d04fd496e94a0d38081f0e88d327c428",
+      "ruby": "ポイント：ずらす＝{少|すこ}し{変|か}える\n「{決|き}めた」「{守|まも}った」「{忘|わす}れた」は{意味|いみ}が{違|ちが}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "a3400b5a4ada017643113515e79ed9c0",
+      "ruby": "핵심: ずらす = (시간·위치를) 옮기다, 늦추다\n회의 시간을 옮겼다는 뜻이라 「{変|か}えた」입니다. {決|き}めた(정했다)·{守|まも}った(지켰다)·{忘|わす}れた(잊었다)는 뜻이 다릅니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "1bb02638355e8b71a569113e9429d178",
+      "ruby": "この{店|みせ}のパンは「{評判|ひょうばん}がいい」。{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "02f902331b6c3917d641d50f8c76183b",
+      "ruby": "{値段|ねだん}がとても{安|やす}い",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "3888fe0fe2ccc8ef71946fd8fcd38371",
+      "ruby": "{多|おお}くの{人|ひと}がほめている",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "c7c62b90411c3209b9a99d3d4a15a485",
+      "ruby": "{種類|しゅるい}がとても{多|おお}い",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "4f8b1e5e18f58c4300f83f69b227e0ae",
+      "ruby": "{毎朝|まいあさ}{早|はや}く{店|みせ}で{焼|や}いている",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "de4048872eb77a200e1c962845759aa7",
+      "ruby": "ポイント：{評判|ひょうばん}がいい＝{多|おお}くの{人|ひと}がほめている\nほかは{値段|ねだん}や{種類|しゅるい}など、{評判|ひょうばん}とは{違|ちが}うことです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "edd7b56a613c3ba5d68582c1f175c806",
+      "ruby": "핵심: {評判|ひょうばん}がいい = 평판이 좋다\n많은 사람이 칭찬한다는 뜻입니다. 값이 싸다, 종류가 많다, 매일 아침 굽는다는 것은 평판과 다른 내용입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "369e0e1a5848c6480b76c9f77250137f",
+      "ruby": "「くやしい」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "df2f0e8be8205f48a19e75e50cd9ce9b",
+      "ruby": "この{部屋|へや}は{暖房|だんぼう}が{強|つよ}すぎて、くやしい。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "bcf9d216194c4c884ccdc2e61fba5bbd",
+      "ruby": "あと{一|いち}{点|てん}で{負|ま}けてしまい、とてもくやしい。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "fa9d1e95c3cf6c65bf0bf1cff166d2c2",
+      "ruby": "{久|ひさ}しぶりに{母|はは}に{会|あ}えて、くやしかった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "24abcee814fceba2e17344b8c4982e7d",
+      "ruby": "この{薬|くすり}はとても{苦|にが}くて、くやしい{味|あじ}がする。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5d2346f8abb46423c6e6625bd75e0bc6",
+      "ruby": "ポイント：くやしい（{負|ま}けたり{失敗|しっぱい}したりして{残念|ざんねん}で{腹|はら}が{立|た}つ）\n{部屋|へや}は「{暑|あつ}い」、{母|はは}に{会|あ}えたときは「うれしい」、{薬|くすり}の{味|あじ}は「{苦|にが}い」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "0d28bdd2577b07d52b04a9f3a5dc9da5",
+      "ruby": "핵심: くやしい = 분하다, 억울하다\n한 점 차로 져서 분하다는 쓰임이 맞습니다. 너무 더운 방은 「{暑|あつ}い」, 엄마를 만난 기쁨은 「うれしかった」, 쓴 약은 「{苦|にが}い」를 씁니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "ff15882be564edc94a4f5a1a555c05e7",
+      "ruby": "「たまたま」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "87799905cc1b1c3db359b44e27fa9a76",
+      "ruby": "{毎朝|まいあさ}たまたまジョギングをしている。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6309f5e847bda2c1b92807f43f20de1c",
+      "ruby": "{駅|えき}でたまたま{昔|むかし}の{友達|ともだち}に{会|あ}った。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "ab76619d7fd5529ec2a9fb11d9b690c3",
+      "ruby": "たまたま{明日|あした}は{雨|あめ}が{降|ふ}るだろう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6ae188c9e0e393ad620f7cdaeb0fac55",
+      "ruby": "{彼|かれ}はたまたま{約束|やくそく}を{守|まも}る{人|ひと}だ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "05a7686c6b760765d2a039e3c23ec2e1",
+      "ruby": "ポイント：たまたま（{偶然|ぐうぜん}）\n{毎朝|まいあさ}の{習慣|しゅうかん}は「いつも」、{天気|てんき}の{予想|よそう}は「たぶん」、{約束|やくそく}をよく{守|まも}る{人|ひと}は「{必|かなら}ず」などを{使|つか}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "b8629237fa6429334c125adfb18a88cc",
+      "ruby": "핵심: たまたま = 우연히, 마침\n역에서 우연히 옛 친구를 만났다는 쓰임이 맞습니다. 매일 하는 습관은 「いつも」, 내일 날씨 추측은 「たぶん」, 늘 약속을 지키는 사람은 「{必|かなら}ず」 등을 씁니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "cd2b858701ad0bfaeba430a5ab9bdb88",
+      "ruby": "「ほどく」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "ca22bfb35dac68db5eddb93b172ef9e6",
+      "ruby": "きつく{結|むす}んだひもを、やっとほどいた。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "04708dbaf908550ad6b9c4026d76dcb7",
+      "ruby": "{難|むずか}しい{数学|すうがく}の{問題|もんだい}を、やっとほどいた。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "0c87e15e67408e1b53bf0c16c0340aa7",
+      "ruby": "{冷凍|れいとう}の{肉|にく}を、{電子|でんし}レンジでほどいた。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "740588d85bb3789c34a46687f138742c",
+      "ruby": "けんかした{友達|ともだち}と、やっとほどいた。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ba342c6a417e3c91d4c7c2d6b717d2c8",
+      "ruby": "ポイント：ほどく（{結|むす}んだものをとく）\n{問題|もんだい}は「{解|と}く（とく）」、{肉|にく}は「{解凍|かいとう}する」、{友達|ともだち}とは「{仲直|なかなお}りする」を{使|つか}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "1d79cbdad525b43eb471b4f647da95c7",
+      "ruby": "핵심: ほどく = (매듭·끈을) 풀다\n꽉 묶은 끈을 풀었다는 쓰임이 맞습니다. 문제는 「{解|と}いた(といた)」, 언 고기는 「{解凍|かいとう}した」, 친구와는 「{仲直|なかなお}りした」라고 합니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "be9b8f4bc807f2f776ab4245fd1e63af",
+      "ruby": "「おぼれる」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "79f37c3d3b82f7d7b46547106933ee55",
+      "ruby": "{急|きゅう}に{雨|あめ}が{降|ふ}って、{服|ふく}がすっかりおぼれてしまった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "5b788b4156b6003bee242973e69bb7f9",
+      "ruby": "{眠|ねむ}くて、{授業|じゅぎょう}{中|ちゅう}に{何|なん}{度|ど}もおぼれそうになった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "b9de9d665644c0251b5fc713abc81cab",
+      "ruby": "{海|うみ}で{泳|およ}いでいた{子|こ}どもがおぼれそうになった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "e5efd5bf2deb3b57c708c1ada9727c1f",
+      "ruby": "スープを{作|つく}りすぎて、なべからおぼれてしまった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ae49c8a0c16f809a7f93944f13bc288a",
+      "ruby": "ポイント：おぼれる（{水|みず}の{中|なか}で{泳|およ}げなくなる）\n{服|ふく}は「ぬれる」、{眠|ねむ}いときは「{眠|ねむ}ってしまう」、スープは「あふれる」を{使|つか}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "9182bd192e1c05b47b22940fab780711",
+      "ruby": "핵심: おぼれる = (물에) 빠지다\n바다에서 헤엄치던 아이가 물에 빠질 뻔했다는 쓰임이 맞습니다. 비에 젖은 옷은 「ぬれて」, 졸린 것은 「{眠|ねむ}ってしまいそうに」, 넘치는 수프는 「あふれて」를 씁니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
+      "textMd5": "b5976d38dc47fea1e37acb98e7bc1705",
+      "ruby": "「{受|う}け{取|と}る」の{使|つか}い{方|かた}として{最|もっと}もよいものはどれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "40781c313ea1b6221f3debb76a81a1a9",
+      "ruby": "{授業|じゅぎょう}{中|ちゅう}、{先生|せんせい}の{質問|しつもん}に{手|て}をあげてすぐ{受|う}け{取|と}った。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "d67ed6e2a19b8111707973f9adb1d981",
+      "ruby": "{友達|ともだち}に{借|か}りていた{本|ほん}を、{昨日|きのう}{駅|えき}で{友達|ともだち}に{受|う}け{取|と}った。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "27ee69f31cbad67f5e56ca050c8a1636",
+      "ruby": "{朝|あさ}{早|はや}く{起|お}きて、{気持|きも}ちよく{新|あたら}しい{一|いち}{日|にち}を{受|う}け{取|と}った。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "3d58da666897e0e3887d1bc9a7398929",
+      "ruby": "{郵便|ゆうびん}{局|きょく}で、{母|はは}から{送|おく}られてきた{荷物|にもつ}を{受|う}け{取|と}った。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "9e1af904575e78f7eb17c0dd2ff9363b",
+      "ruby": "ポイント：{受|う}け{取|と}る（{送|おく}られたものなどをもらう）\n{質問|しつもん}は「{答|こた}える」、{借|か}りた{本|ほん}は「{返|かえ}す」、{新|あたら}しい{一|いち}{日|にち}は「{迎|むか}える」を{使|つか}います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "f3901c3b483bad65fe8bbea3f5962e1e",
+      "ruby": "핵심: {受|う}け{取|と}る = 받다, 수령하다\n엄마가 보낸 짐을 우체국에서 받았다는 쓰임이 맞습니다. 질문에는 「{答|こた}えた」, 빌린 책은 「{返|かえ}した」, 새날은 「{迎|むか}えた」를 씁니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "QUESTION_TEXT",
       "textMd5": "65057513a20da44108d53f9efb8c8003",
       "ruby": "この{店|みせ}は、ほかの{店|みせ}より「{価格|かかく}」が{安|やす}い。「{価格|かかく}」の{読|よ}み{方|かた}はどれですか。",
       "reviewedBy": null,
@@ -16886,14 +18006,6 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "d1ab7f2d9218b224aebd95068fc562ea",
-      "ruby": "{預|あづ}けて",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "VOCABULARY",
-      "target": "OPTION",
       "textMd5": "6696f4d45df425da9005c3cdb97b6277",
       "ruby": "{頂|いただ}けて",
       "reviewedBy": null,
@@ -18104,8 +19216,8 @@
       "target": "OPTION",
       "textMd5": "b0e91c12727a841da5094fc539200794",
       "ruby": "{毎日|まいにち}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "GRAMMAR",

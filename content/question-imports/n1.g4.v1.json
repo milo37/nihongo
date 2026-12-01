@@ -1,0 +1,664 @@
+{
+  "items": [
+    {
+      "clientItemId": "n1-g4-vocabulary-01",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "長年の現場経験で「培って」きた技術を、若い世代に伝えたい。「培って」の読み方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 培う = つちかう(기르다, 쌓다)\nやしなって는 「養って」(기르다), うしなって는 「失って」(잃다), あつかって는 「扱って」(다루다)의 읽기입니다.",
+        "explanationJa": "ポイント：培う＝つちかう\n「やしなって」は「養って」、「うしなって」は「失って」、「あつかって」は「扱って」の読み方です。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "やしなって"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うしなって"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あつかって"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "つちかって"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-02",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "住民どうしの信頼関係を「醸成」するには、長い時間がかかる。「醸成」の読み方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 醸成 = じょうせい(양성, 분위기·관계를 서서히 만들어 냄)\nじょうぜい는 「せ」에 탁음을 붙였고, ようせい는 「醸」을 「よう」로, じょうそう는 「成」를 「そう」로 잘못 읽은 것입니다.",
+        "explanationJa": "ポイント：醸成＝じょうせい\n「じょうぜい」「ようせい」「じょうそう」は音が違います。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "じょうぜい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "じょうせい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ようせい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "じょうそう"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-03",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "新しい治療法の登場で、患者の回復率は「著しく」向上した。「著しく」の読み方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 著しい = いちじるしい(현저하다)\nはなはだしく는 「甚だしく」(정도가 심하다), おびただしく는 「夥しく」(엄청나게 많다), わずらわしく는 「煩わしく」(번거롭다)의 읽기입니다.",
+        "explanationJa": "ポイント：著しい＝いちじるしい\n「はなはだしく」は「甚だしく」、「おびただしく」は「夥しく」、「わずらわしく」は「煩わしく」の読み方です。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はなはだしく"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "おびただしく"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いちじるしく"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "わずらわしく"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-04",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "その判断は、当時の状況を考えれば「妥当」だと言える。「妥当」の読み方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 妥当 = だとう(타당)\nだっとう는 없는 촉음을 넣었고, たとう는 「だ」의 탁음을 빠뜨렸고, だどう는 「と」에 탁음을 붙인 것입니다.",
+        "explanationJa": "ポイント：妥当＝だとう\n「だっとう」「たとう」「だどう」は音が違います。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "だっとう"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "たとう"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "だとう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "だどう"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-05",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "市は、古い校舎に耐震工事を「施す」ことを決めた。「施す」の読み方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 施す = ほどこす(시행하다, 베풀다)\nもよおす는 「催す」(개최하다), うながす는 「促す」(재촉하다), ほろぼす는 「滅ぼす」(멸망시키다)의 읽기입니다.",
+        "explanationJa": "ポイント：施す＝ほどこす\n「もよおす」は「催す」、「うながす」は「促す」、「ほろぼす」は「滅ぼす」の読み方です。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ほどこす"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "もよおす"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "うながす"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ほろぼす"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-06",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "長引く不況で、多くの中小企業が経営難に（　）いる。",
+        "passage": null,
+        "explanationKo": "핵심: 陥る = (나쁜 상태에) 빠지다\n「経営難に陥る」는 경영난에 빠진다는 뜻입니다. 臨む는 (장면·자리에) 임하다, 及ぶ는 (범위가) 미치다, 帯びる는 (성질을) 띠다라 「経営難に」와 맞지 않습니다.",
+        "explanationJa": "ポイント：陥る（悪い状態になる）\n「経営難に陥る」と言います。「臨む」は場面に向かうこと、「及ぶ」は範囲が広がること、「帯びる」は性質を持つことです。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "臨んで"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "及んで"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "陥って"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "帯びて"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-07",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "この地域では、江戸時代から続く祭りが今も（　）受け継がれている。",
+        "passage": null,
+        "explanationKo": "핵심: 脈々と = 면면히(끊이지 않고 이어짐)\n에도 시대부터 지금까지 끊이지 않고 이어진다는 뜻입니다. 堂々と는 당당하게, 淡々と는 담담하게, 黙々と는 묵묵히라 「受け継がれている」와 맞지 않습니다.",
+        "explanationJa": "ポイント：脈々と（とぎれずに続くようす）\n「堂々と」は自信のあるようす、「淡々と」は感情を出さないようす、「黙々と」は黙って続けるようすです。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "脈々と"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "堂々と"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "淡々と"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "黙々と"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-08",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "議論が（　）して、結論が出ないまま会議は終わった。",
+        "passage": null,
+        "explanationKo": "핵심: 堂々巡り = 같은 논의를 되풀이하며 진전이 없음\n결론이 나지 않았다는 흐름에 맞는 것은 「堂々巡り」입니다. 一石二鳥는 일석이조, 単刀直入은 본론으로 바로 들어감, 自業自得은 자업자득이라 맞지 않습니다.",
+        "explanationJa": "ポイント：堂々巡り（同じことのくり返しで先に進まない）\n「一石二鳥」「単刀直入」「自業自得」は、議論が進まないようすを表しません。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "堂々巡り"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "一石二鳥"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "単刀直入"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "自業自得"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-09",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "新しい制度を導入するには、まだ解決すべき課題が（　）いる。",
+        "passage": null,
+        "explanationKo": "핵심: 山積する = 산적하다(일·문제가 많이 쌓임)\n해결할 과제가 많이 쌓여 있다는 뜻입니다. 充満은 기체·냄새가 가득 참, 密集은 집·사람이 빽빽이 모임, 殺到는 사람·주문이 한꺼번에 몰림이라 「課題」와 맞지 않습니다.",
+        "explanationJa": "ポイント：山積する（問題などがたくさんたまる）\n「充満」は気体などが満ちること、「密集」は家や人が集まること、「殺到」は人や注文が一度に集まることです。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "充満して"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "山積して"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "密集して"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "殺到して"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-10",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "部長は細かいことには（　）しない、おおらかな人だ。",
+        "passage": null,
+        "explanationKo": "핵심: 頓着しない = 개의치 않다\n작은 일에 신경 쓰지 않는 대범한 사람이라는 뜻입니다. 没頭·熱中은 몰두하다, 発揮는 발휘하다라 「細かいことには~しない、おおらか」와 이어지지 않습니다.",
+        "explanationJa": "ポイント：頓着しない（気にしない）\n「没頭」「熱中」は一つのことに集中すること、「発揮」は力を出すことです。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "没頭"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "熱中"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "発揮"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "頓着"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-11",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "彼の説明は「要領を得ない」。「要領を得ない」に意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 要領を得ない = 요점을 알 수 없다\n무엇을 말하려는지 요점이 분명하지 않다는 뜻입니다. 목소리가 작다, 내용이 어렵다, 자주 멈춘다는 것은 요점과 다른 이야기입니다.",
+        "explanationJa": "ポイント：要領を得ない＝ポイントがはっきりしない\n声の大きさ、内容の難しさ、話が止まることは意味が違います。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "話す声がとても小さい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ポイントがはっきりしない"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "内容がたいへん難しい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "途中で何度も話が止まりがちだ"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-12",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "会議中、彼は「しきりに」時計を見ていた。「しきりに」に意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: しきりに = 자꾸, 여러 번 되풀이해서\n회의 중 자꾸 시계를 봤다는 뜻이라 「何度も」입니다. 一度だけ(한 번만)·ちらっと(힐끗)·じっと(가만히 계속)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：しきりに＝何度も\n「一度だけ」「ちらっと」「じっと」は意味が違います。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "何度も"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "一度だけ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ちらっと"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "じっと"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-13",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "突然の知らせを聞いて、彼女は「途方に暮れた」。「途方に暮れた」に意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 途方に暮れる = 어찌할 바를 모르다\n갑작스러운 소식에 어떻게 해야 할지 몰랐다는 뜻입니다. 기뻐서 울었다, 가족에게 전화하러 갔다, 안심했다는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：途方に暮れる＝どうしてよいかわからなくなる\nほかは意味が違います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うれしくて涙が止まらなくなった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "急いで家族に電話をかけに行った"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "すっかり安心して力が抜けた"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "どうしてよいかわからなくなった"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-14",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "この計画の成否は、資金の確保に「かかっている」。「かかっている」に意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ~に かかっている = ~에 달려 있다\n계획의 성패가 자금 확보에 따라 결정된다는 뜻이라 「によって決まる」입니다. 관계없다, 그보다 먼저 진행한다, 그다음에 생각한다는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：〜にかかっている＝〜によって決まる\n「には関係がない」「に先立って進める」「に続いて考える」は意味が違います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "は関係がない"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "先立って進める"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "続いて考える"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "よって決まる"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-15",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "部長はいつも「歯に衣着せぬ」物言いをする。「歯に衣着せぬ」に意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 歯に衣着せぬ = 거리낌 없이 솔직하게 말하는\n생각한 것을 숨기지 않고 그대로 말한다는 뜻입니다. 돌려 말하는 정중한 말투는 반대이고, 목소리 크기·농담은 다른 이야기입니다.",
+        "explanationJa": "ポイント：歯に衣着せぬ＝思ったことを率直に言う\n「遠回しで丁寧」は反対の意味で、声や冗談は関係ありません。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "思ったことを率直に言う"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "遠回しで丁寧に言う"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "大きな声で早口に言う"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "冗談ばかり交えて言う"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-16",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「ひたむき」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ひたむき = 한결같이 열중함(사람의 태도)\n그녀의 한결같은 노력이 결실을 맺었다는 쓰임이 맞습니다. 비는 「激しい」, 햇빛은 「よくて」, 값은 「手頃な」를 씁니다.",
+        "explanationJa": "ポイント：ひたむき（一つのことに一生懸命なようす）\n人の態度に使います。雨は「激しい」、日当たりは「よい」、値段は「手頃な」です。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ひたむきな雨が、三日間も休まず降り続いた。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "この部屋は日当たりがひたむきで、住みやすい。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "彼女のひたむきな努力が、ようやく実を結んだ。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ひたむきな値段で、新しいパソコンを買った。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-17",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「切り出す」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 切り出す = (말을) 꺼내다\n말하기 어려운 이야기를 겨우 꺼냈다는 쓰임이 맞습니다. 비는 「降り出した」, 돈은 「取り出して」, 잠은 「眠ってしまった」를 씁니다.",
+        "explanationJa": "ポイント：切り出す（話を始める）\n雨は「降り出す」、お金は「取り出す」、電車の中では「眠ってしまう」を使います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "急に雨が切り出したので、傘をさした。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "財布からお金を切り出して、店員に渡した。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "疲れていたので、電車の中ですぐ切り出した。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "言いにくい話を、彼はようやく切り出した。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-18",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「いたって」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: いたって = 매우, 지극히\n아흔 살이지만 매우 건강하다는 쓰임이 맞습니다. 꼭 참석한다는 「必ず」, 늘 늦는다는 「いつも」, 요리가 겨우 다 됐다는 「やっと」를 씁니다.",
+        "explanationJa": "ポイント：いたって（とても）\n出席は「必ず」、遅れるのは「いつも」、料理ができたのは「やっと」です。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "いたって明日の会議には出席します。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "祖父は九十歳だが、いたって元気だ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "彼はいたって約束の時間に遅れてくる。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "料理がいたってできたので、皆を呼んだ。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-19",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「とりとめのない」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: とりとめのない = 이렇다 할 요점이 없는, 두서없는\n친구와 두서없는 잡담을 했다는 쓰임이 맞습니다. 큰 사고는 「大きな」, 대단한 노력은 「並々ならぬ」, 아주 맛있는 것은 「この上ない」 등을 씁니다.",
+        "explanationJa": "ポイント：とりとめのない（まとまりや目的がない）\n事故は「大きな」、努力は「並々ならぬ」、おいしさは「この上ない」などを使います。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "とりとめのない事故で、道路が渋滞している。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "友人と、とりとめのない話をして夜を過ごした。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "彼はとりとめのない努力で、試験に合格した。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "この店のケーキは、とりとめのないおいしさだ。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n1-g4-vocabulary-20",
+      "content": {
+        "level": "N1",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「見計らう」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 見計らう = (알맞은 때를) 가늠하다, 살피다\n상대가 진정된 때를 살펴 말을 걸었다는 쓰임이 맞습니다. 무게는 「量って」, 의견은 「聞いた」, 공부를 게을리한 것은 「怠った」를 씁니다.",
+        "explanationJa": "ポイント：見計らう（ちょうどよい時を考えて決める）\n重さは「量る」、意見は「聞く」、勉強をしないことは「怠る」です。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "郵便局で荷物の重さを見計らって、送料を払った。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "新しい制度について、専門家の意見を見計らった。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "相手が落ち着いた頃を見計らって、話しかけた。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "試験に落ちたのは、勉強を見計らったからだ。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    }
+  ]
+}
