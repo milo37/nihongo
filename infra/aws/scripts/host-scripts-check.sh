@@ -16,6 +16,8 @@
 #   group: fourteen files at the release SHA and at bf7c0445, and the group file.
 # - reading-r3-bias-publish.sh (#1405) does the same with the reading round 3
 #   group: five files at the release SHA and at e8fcf3c9, and the group file.
+# - option-bias-p1-publish.sh (#1405) does the same with the first option bias
+#   group: twenty-six files at the release SHA and at 07742b93, and the group file.
 # - daily-push.sh (#1046) passes the URLs and the VAPID keys through the
 #   environment only, the migration URL without its password, and confirms only
 #   with send=true.
@@ -347,3 +349,37 @@ rb confirm
 grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if rb other 2>/dev/null; then echo "reading-r3-bias-publish accepted an unknown mode" >&2; exit 1; fi
 echo "ok reading-r3-bias-publish: group file and five files at the release SHA, previous set at e8fcf3c9, group input, URL by environment, confirm only on confirm"
+
+# 10. option-bias-p1-publish.sh (#1405, #1417): the group file and the twenty-six files at the
+# deployed SHA, the same twenty-six at 07742b93 as the previous set, the group input,
+# the app URL by environment (never argv), confirm only in confirm mode.
+mkdir -p "$work/ob/opt" "$work/ob/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/ob/run|g" \
+  -e "s|/opt/harumaru|$work/ob/opt|g" files/option-bias-p1-publish.sh > "$work/ob/run.sh"
+printf '%s\n' "$sha" > "$work/ob/opt/current-release"
+printf 'DATABASE_URL=%s\n' "$app_url" > "$work/ob/run/api.env"
+: > "$work/qs/urls"
+ob() { PATH="$work/qs/path:$PATH" EXPLANATION_JA_MODE="$1" bash "$work/ob/run.sh"; }
+ob_files='n1.v1.json n1.add.v1.json n1.add2.v1.json n1.b1.v1.json n1.b11.v1.json n1.b13.v1.json n2.v1.json n2.add.v1.json n2.add2.v1.json n2.b2.v1.json n2.b11.v1.json n2.b13.v1.json n3.v1.json n3.add.v1.json n3.add2.v1.json n3.b3.v1.json n3.b11.v1.json n3.b13.v1.json n4.v1.json n4.add.v1.json n4.add2.v1.json n4.b11.v1.json n5.v1.json n5.add.v1.json n5.add2.v1.json n5.b11.v1.json'
+ob dry-run
+expected_urls="$(printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/translations/option-bias-p1.v1.json\n' "$sha"
+for f in $ob_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"
+  printf 'https://raw.githubusercontent.com/milo37/nihongo/07742b93948b14c74bfd7976d04466a22edd7059/content/question-imports/%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
+  || { echo "p1 fix files not the group file and the twenty-six files at the release SHA and 07742b93" >&2; exit 1; }
+ob_dir="$work/ob/opt/content/option-bias-p1-$sha"
+[[ "$(ls "$ob_dir/set" | sort)" == "$(printf '%s\n' $ob_files | sort)" ]] \
+  && [[ "$(ls "$ob_dir/previous" | sort)" == "$(printf '%s\n' $ob_files | sort)" ]] \
+  || { echo "p1 fix set or previous dir is not exactly the twenty-six files" >&2; exit 1; }
+[[ "$(ls "$ob_dir")" == "$(printf 'option-bias-p1.v1.json\nprevious\nset')" ]] \
+  || { echo "p1 fix dir has more than the set, the previous set and the group file" >&2; exit 1; }
+[[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
+grep -q -- "-v $ob_dir:/run/option-bias-p1:ro" "$work/qs/argv" || { echo "p1 fix dir not mounted read-only" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE_GROUP=option-bias-p1' "$work/qs/argv" || { echo "p1 fix group not passed" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE=/run/option-bias-p1/option-bias-p1.v1.json' "$work/qs/argv" || { echo "p1 fix file not passed" >&2; exit 1; }
+grep -q 'api/dist/content/explanationJaPublishCommand.js' "$work/qs/argv" || { echo "not the explanation command" >&2; exit 1; }
+! grep -qE 'p\$\(id\)w|EXPLANATION_JA_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
+ob confirm
+grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
+if ob other 2>/dev/null; then echo "option-bias-p1-publish accepted an unknown mode" >&2; exit 1; fi
+echo "ok option-bias-p1-publish: group file and twenty-six files at the release SHA, previous set at 07742b93, group input, URL by environment, confirm only on confirm"
