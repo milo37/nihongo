@@ -173,7 +173,7 @@ bash scripts/explanation-ja-publish.sh confirm reading-r3-bias   # 89개 새 버
 
 ### C-3. 보기 치우침 1순위 정정 329문항 (#1405, #1417)
 
-같은 명령을 `EXPLANATION_JA_FILE_GROUP=option-bias-p1`로 돌려, 보기가 정답을 드러내던 장문·중문 독해와 용법 329문항에 새 버전(보기·해설만 새 글, 정답 번호·문제 문장 그대로)을 만듭니다. 이 중 34문항의 일본어 해설 정정도 이 실행으로 함께 게시되므로 부록 C를 다시 돌리지 않습니다. 전제: 661a223c(#1417) 이후 release 배포. 그 전 release면 묶음 파일(`content/translations/option-bias-p1.v1.json`)이 없어 내려받기에서 멈춥니다. 보통의 문항 세트 공개(부록 B)보다 먼저 합니다.
+같은 명령을 `EXPLANATION_JA_FILE_GROUP=option-bias-p1`로 돌려, 보기가 정답을 드러내던 장문·중문 독해와 용법 329문항에 새 버전(보기·해설만 새 글, 정답 번호·문제 문장 그대로)을 만듭니다. 이 중 37문항의 일본어 해설 정정도 이 실행으로 함께 게시되므로 부록 C를 다시 돌리지 않습니다. 전제: 661a223c(#1417) 이후 release 배포. 그 전 release면 묶음 파일(`content/translations/option-bias-p1.v1.json`)이 없어 내려받기에서 멈춥니다. 보통의 문항 세트 공개(부록 B)보다 먼저 합니다.
 
 ```sh
 bash scripts/explanation-ja-publish.sh dry-run option-bias-p1   # 쓰기 없음
