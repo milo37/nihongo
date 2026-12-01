@@ -147,15 +147,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "閉店後に補充や清掃ができるようになり、昼間の売り場が整った。"
+            "text": "閉店後に補充や清掃ができ、昼間の売り場が整った。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "客が大きく減り、売り上げが半分になった。"
+            "text": "客が大きく減ってしまい、売り上げが半分ほどになった。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "夜に働く人が増え、一人で店を任されることがなくなった。"
+            "text": "夜に働く人が増え、一人で店を任されなくなった。"
           },
           {
             "clientOptionKey": "option-4",
@@ -279,11 +279,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "決められた言葉以外を口にできず、客の様子に気づいても言葉にできないこと"
+            "text": "客の様子に気づいても、決められた言葉しか言えないこと"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "手順書の言葉が難しく、新人が覚えられないこと"
+            "text": "手順書の言葉が難しすぎて、新人がなかなか覚えられないこと"
           },
           {
             "clientOptionKey": "option-3",
@@ -291,7 +291,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "慣れた店員が、手順書を使わずに働くこと"
+            "text": "慣れた店員が、手順書を使わずに自分の言葉で働くこと"
           }
         ],
         "correctOptionKey": "option-1"
@@ -357,7 +357,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "海外の動物園から、動物を買い取ること"
+            "text": "海外の動物園から、珍しい動物を買い取ること"
           }
         ],
         "correctOptionKey": "option-1"
@@ -485,11 +485,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "休暇を取ると、給料が減ってしまうこと"
+            "text": "休暇を取ると、その分の給料が減ってしまうこと"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "休まず働くことを、まじめさや熱意の証しと見なす考え方"
+            "text": "休まず働くことを、熱意の証しと見なす考え方"
           }
         ],
         "correctOptionKey": "option-4"
@@ -679,11 +679,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "味が良くないこと"
+            "text": "味があまり良くないこと"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "安全性が確かめられていないこと"
+            "text": "安全性が分からないこと"
           },
           {
             "clientOptionKey": "option-4",
@@ -774,7 +774,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "患者の名前を、番号で呼ぶようにしたから"
+            "text": "患者の名前を、受付の番号で呼ぶようにしたから"
           },
           {
             "clientOptionKey": "option-2",
@@ -782,11 +782,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "受付の人が、漢字の読み方を勉強したから"
+            "text": "受付の人が、名前の漢字の読み方を勉強したから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "珍しい読み方の名前の人が、来なくなったから"
+            "text": "珍しい読み方の名前の人が、病院に来なくなったから"
           }
         ],
         "correctOptionKey": "option-2"
@@ -881,11 +881,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "話しかけられたくない客には、店に入ってほしくないため"
+            "text": "話しかけられたくない客に、来てほしくないため"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "多く買う客と、少なく買う客を分けるため"
+            "text": "多く買う客と、少しだけ買う客を分けるため"
           }
         ],
         "correctOptionKey": "option-2"
@@ -943,11 +943,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "暑がりの人が、ほかの人より多いこと"
+            "text": "暑がりの人が、ほかの人よりずっと多いこと"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "上着やひざ掛けを、職場に持ち込むこと"
+            "text": "上着やひざ掛けを、勝手に職場に持ち込むこと"
           },
           {
             "clientOptionKey": "option-4",
