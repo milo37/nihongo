@@ -122,11 +122,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "言葉が通じなければ、人と深くつながることはできない。"
+            "text": "言葉が通じなければ、人と本当に深くつながることはできない。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "英語さえできれば、どこの国でも困ることはない。"
+            "text": "英語さえできれば、世界のどこの国でも困ることはないだろう。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -411,11 +411,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "どこが悪かったかを、すぐに教えてくれた。"
+            "text": "どこが悪かったかを、負けるたびにすぐ教えてくれた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "次は勝てるように、わざと負けてくれた。"
+            "text": "次は私が勝てるように、ときどきわざと負けてくれた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -477,7 +477,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "店で買うより、自分で作るほうが安かったから"
+            "text": "店で買うより、自分で作るほうがずっと安く済んだから"
           },
           {
             "clientOptionKey": "option-2",
@@ -485,11 +485,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "中学校のころから、日曜大工が得意だったから"
+            "text": "中学生のころから、家具を作る日曜大工が得意だったから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "ホームセンターの店員に、作るように勧められたから"
+            "text": "ホームセンターの店員に、自分で作るように勧められたから"
           }
         ],
         "correctOptionKey": "option-2"
@@ -679,7 +679,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "一年で、十万円近く節約できたこと"
+            "text": "一年で、飲み物代が十万円近く節約できたこと"
           },
           {
             "clientOptionKey": "option-3",
@@ -918,7 +918,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "靴が長持ちするようになった。"
+            "text": "同じ靴を、前より長くはけるようになった。"
           }
         ],
         "correctOptionKey": "option-4"
@@ -951,7 +951,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "厚いので、汗をよく吸う。"
+            "text": "厚いので、汗をよく吸ってくれる。"
           }
         ],
         "correctOptionKey": "option-2"
