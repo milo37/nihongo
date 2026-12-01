@@ -13,6 +13,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "20fd5fa4b3e490ba5f298ffb627d9b1d",
+      "ruby": "ポイント：{駅|えき}＝えき\n「いき」「えぎ」「えく」は どれも「{駅|えき}」の よみかたでは ありません。はじめは「え」、おわりは にごらない「き」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "b4f6e97cb5f07a15114d7e66e9d6d10d",
       "ruby": "핵심: {駅|えき} = えき(역)\nいき·えぎ·えく는 모두 {駅|えき}의 읽기가 아닙니다. 첫 글자는 「え」, 끝은 맑은소리 「き」입니다.",
@@ -24,6 +32,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "87cd6e79c3ad325fc7acb705d65d6dc6",
       "ruby": "つぎの かどを「{左|ひだり}」に まがって ください。「{左|ひだり}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "da8fed234d6dc12096aed96b272ee47f",
+      "ruby": "ポイント：{左|ひだり}＝ひだり\n「みぎ」は「{右|みぎ}」、「ひがし」は「{東|ひがし}」、「にし」は「{西|にし}」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -45,6 +61,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "2eccadbd8c939b3482e023f7f630a6f4",
+      "ruby": "ポイント：{天気|てんき}＝てんき\n「でんき」は「{電気|でんき}」です。「てんぎ」「でんぎ」は まちがって にごった よみかたです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "3362de6b218ca591b6fc130df4ae8f06",
       "ruby": "핵심: {天気|てんき} = てんき(날씨)\nでんき는 {電気|でんき}(전기)입니다. てんぎ·でんぎ는 탁음이 잘못 붙은 읽기입니다.",
@@ -56,6 +80,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "f2d6a41d51c8ee29284b0a4d67c8a59a",
       "ruby": "あの {人|ひと}は かみが「{長|なが}い」です。「{長|なが}い」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "2331b459688f6054f83dc44642f3bafd",
+      "ruby": "ポイント：{長|なが}い＝ながい\n「みじかい」は「{短|みじか}い」、「ひろい」は「{広|ひろ}い」、「ちかい」は「{近|ちか}い」の よみかたです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -101,6 +133,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "711a7e480a3f0e753af2512395c972a4",
+      "ruby": "ポイント：みせ＝{店|みせ}\n「{庄|しょう}」「{広|ひろ}」「{度|ど}」は かたちが にて いますが、べつの {字|じ}です。「{広|ひろ}」は「ひろい」の かんじです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "735a64e85a79e578e64e4cda56021439",
       "ruby": "핵심: みせ = {店|みせ}(가게)\n{庄|しょう}·{広|ひろ}·{度|ど}는 모양이 비슷하지만 다른 글자입니다. {広|ひろ}는 ひろい(넓다)의 한자입니다.",
@@ -136,6 +176,14 @@
       "target": "OPTION",
       "textMd5": "a57191ca6f869d07dcae87e591f5ef2a",
       "ruby": "辛しい",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a3ef5f2c0c738f40b84168cc5cc6bff7",
+      "ruby": "ポイント：あたらしい＝{新|あたら}しい\n「{新|しん}らしい」は {送|おく}りがなが まちがって います。「{親|した}しい」は「したしい」です。「辛しい」と いう {書|か}きかたは ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -181,6 +229,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1508b23885dfba19d96c848dc1909a95",
+      "ruby": "ポイント：でんしゃ＝{電車|でんしゃ}\n「{雷|かみなり}（かみなり）」「{雪|ゆき}（ゆき）」は「{電|でん}」と かたちが にた べつの {字|じ}です。「{東|ひがし}（ひがし）」は「{車|くるま}」と にた べつの {字|じ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "ec663713d765c698a39a720a9c5a0028",
       "ruby": "핵심: でんしゃ = {電車|でんしゃ}(전철)\n{雷|かみなり}(かみなり)·{雪|ゆき}(ゆき)는 {電|でん}과 모양이 비슷한 다른 글자이고, {東|ひがし}는 {車|くるま}와 비슷한 다른 글자(ひがし)입니다.",
@@ -221,6 +277,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a254a23b5221dda3732c49b06785a43e",
+      "ruby": "ポイント：よむ＝{読|よ}む\n「{話|はなし}（はなす）」「{語|ご}」「{説|せつ}」は どれも ごんべん（{言|げん}）の ついた にた {字|じ}ですが、「よむ」とは よみません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "3a5856d5401605e0b3a9a9a591d9738a",
       "ruby": "핵심: よむ = {読|よ}む(읽다)\n{話|はなし}(はなす)·{語|ご}·{説|せつ}은 모두 말씀언변({言|げん})이 붙은 비슷한 글자지만 「よむ」로 읽지 않습니다.",
@@ -245,6 +309,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "257cd9de4cf2072b60bea9d63488a7fe",
+      "ruby": "ポイント：でんきを つける\nくらいので、でんきを つけます。「けして」は {反対|はんたい}の いみ、「しめて」は ドアなどに、「おして」は ボタンなどに つかうので、「でんき」と あいません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "0293353578b164decd8040dbfdbe8b6e",
       "ruby": "えきで ともだちを 30ぷん（　）。（　）に {入|はい}る ことばは どれですか。",
@@ -256,6 +328,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "dc3e6926d960085da5acf4d4b08a429b",
       "ruby": "きょうは（　）ですから、うみで およぎましょう。（　）に {入|はい}る ことばは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c94bf0caadf6a4f289b4baa0fabb84d6",
+      "ruby": "ポイント：あつい\nうみで およごうと いう りゆうは あついからです。「さむい」は {反対|はんたい}の りゆう、「くらい」「おそい」は りゆうに なりません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -325,9 +405,25 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0f932558adfcce01bcab36b1173aa855",
+      "ruby": "ポイント：おおい＝たくさん\n「すこし」「ぜんぜん 〜ない」「ときどき」は「おおい」と {反対|はんたい}か、いみが ちがいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "d75ff10c55e7e7c995df2224b66b8f25",
       "ruby": "「つかれる」の つかいかたが いちばん よい {文|ぶん}は どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d830b7da97de1c36607efc94f2e4d1e2",
+      "ruby": "ポイント：つかれる＝たくさん うごいて、からだが よわる\n「ペンは よく つかれます」は「つかう」と まちがえた {文|ぶん}です。「ドアを つかれて ください」は いみが ありません。「でんしゃが えきに つかれました」は「つく」と まちがえた {文|ぶん}です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -352,8 +448,16 @@
       "target": "OPTION",
       "textMd5": "1009d3d77b76e4cfadc036b873259985",
       "ruby": "{日|にち}よう{日|び}の こうえんは にぎやかです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c8b9cf61e3dda00ccd21d3ad81af7dea",
+      "ruby": "ポイント：にぎやか＝{人|ひと}が おおくて、こえや {音|おと}が たくさん ある\nみず・ねる こと・テストは「にぎやか」と あいません。「にぎやか」は {場所|ばしょ}や あつまりに つかいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -372,10 +476,34 @@
       "reviewedAt": "2026-12-01"
     },
     {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "b0dbf96a58481292e10f333a8ec523b7",
+      "ruby": "ポイント：おぼえる＝あたまに {入|い}れて わすれない\nあめ・おなか・みずは {何|なに}かを おぼえる ことが できません。みずを「おぼえて のむ」も いみが ありません。{人|ひと}が {字|じ}や ことばを おぼえる ときに つかいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "eb045b80440b55ff2a0c3409381e7664",
+      "ruby": "ポイント：{人|ひと}＋と いっしょに\n「いっしょに」の {前|まえ}には、いっしょに する {人|ひと}を あらわす「と」が {来|き}ます。「を」「へ」「で」は「いっしょに」と つながりません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
       "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "152fdafd96debd38f7abfcf0885443d4",
       "ruby": "しごとは あさ 9{時|じ}（　）ごご 5{時|じ}までです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6eb03cfd54093cdf6d9b1674d50306b9",
+      "ruby": "ポイント：Aから Bまで\n{後|うし}ろに「5{時|じ}まで」が あるので、はじまりは「から」です。「9{時|じ}まで 5{時|じ}まで」「9{時|じ}に 5{時|じ}まで」「9{時|じ}へ」では はんいに なりません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -389,6 +517,22 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "052fb2a5c90f47bcab2f969e2bc4a531",
+      "ruby": "ポイント：ます{形|がた}から「ます」を とった {形|かたち}＋たい＋です\n「です」の {前|まえ}に そのまま {来|こ}られるのは、{形容詞|けいようし}の ように つかう「のみたい」です。「のみます」「のんで」「のみ」には「です」が つきません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "01700c26bfb8c9ad08d0d4e7286b3c3f",
+      "ruby": "ポイント：〜ないで ください\nして ほしくない ことを たのむ ときは「ない{形|かたち}＋で ください」です。「とらなくて」「とらない」「とらなかった」には「ください」が つきません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "e38864257e0e8b98ae1b018e1382736f",
       "ruby": "{日|にち}よう{日|び}は そうじを したり、せんたくを（　）します。",
@@ -397,9 +541,49 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "268b522f2e6c4e9dbf3640a964e90af8",
+      "ruby": "ポイント：〜たり 〜たり する\n{前|まえ}に「したり」が あるので、{後|うし}ろも「〜たり」に そろえます。「して」「した」「しない」では くみに なりません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "abf4b3078ca66f6a7d7e413a3b490402",
+      "ruby": "ポイント：ます{形|がた}から「ます」を とった {形|かたち}＋ながら\n「ながら」は ます{形|がた}から「ます」を とった {形|かたち}（きき）に つきます。「きくながら」「きいてながら」は まちがった {形|かたち}です。「きくまえ」は「に」が ないので、{文|ぶん}が つながりません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4cc7d15fbcdb8a80a0cc7743d3d10ec7",
+      "ruby": "ポイント：〜ましょうか＝（わたしが）〜しましょうか（てつだう ことば）\nBが おれいを {言|い}って いるので、Aは てつだうと {言|い}って います。「もって ください」は おねがい、「もちたく ないです」は ことわる ことば、「もちませんでした」は {過去|かこ}の ことなので、おれいを {言|い}う ことばでは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8eaf8d9e71a0b8fa9a3096dd17477391",
+      "ruby": "ポイント：い{形容詞|けいようし} 〜い → 〜くて\nい{形容詞|けいようし}を つなぐ ときは「い」を とって「くて」を つけます。「やすいで」「やすいくて」「やすくで」は まちがった {形|かたち}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "407a8355c306c77a30a321465db1dd20",
       "ruby": "わたしは らいげつ {二十|にじゅっ}さいに（　）。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a8338c56fa5307f400c4a86a077a0956",
+      "ruby": "ポイント：ねんれい＋に なる\nねんれいが かわる ことは「〜に なります」です。「します」「あります」「います」は「{二|に}{十|じゅう}さいに」と つかいません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -421,9 +605,33 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a2042194ecfd7fccf5794b5b6271d42e",
+      "ruby": "ポイント：だけ（{後|うし}ろが ひていで ない {文|ぶん}）\n{後|うし}ろが「あります」なので「だけ」です。「しか」は「しか ありません」の ように ひていと つかいます。「を」「で」は「あります」と あいません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "23d33b0253e1e7900502d5c8b1345bb6",
+      "ruby": "ポイント：{名詞|めいし}＋の とき＝「〜の{時|とき}」\n{子|こ}どもだった「とき」に よく {遊|あそ}んだ、と いう いみです。「こどもの まえ」は {子|こ}どもの {前|まえ}（{場所|ばしょ}）の いみに なります。「こどもの あと」「こどもの から」は {文|ぶん}に なりません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "cdd26dc9f5a63e3e1409284c2fc5a240",
       "ruby": "あねは {三|さん}ねんまえから ぎんこうで（　）。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "64bf3e0f5aa75ba6c70cdaadc8f9f239",
+      "ruby": "ポイント：〜から 〜て いる＝そのときから {今|いま}まで つづいて いる\n「{三|さん}ねんまえから」は {今|いま}まで つづく ことなので「〜て います」です。「はたらきます」は これからの こと、「はたらきましょう」は さそい、「はたらきたいです」は きぼうなので、「まえから」と あいません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -445,6 +653,30 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "61f9aa5b8d5c0fecbe6a1c30ad1a6bfd",
+      "ruby": "ポイント：たぶん 〜でしょう（すいりょう）\nすいりょうは「でしょう」です。「ましょう」は さそい、「でした」は {過去|かこ}の ことで「あした」と あいません。「ください」は おねがいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0738a729b4646bdd42cad82a0dc81ebf",
+      "ruby": "ポイント：い{形容詞|けいようし} 〜い → 〜く なる\n「なる」の {前|まえ}では、い{形容詞|けいようし}は「く」に かわります。「くらい なりました」「くらいに なりました」「くらくて なりました」は まちがった {形|かたち}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5dc9522d12c97614c360c3811b61cbae",
+      "ruby": "ポイント：〜ても いいですか（きょか）\nて{形|かたち}（つかって）＋「も」です。「つかうても」「つかいても」「つかったも」は て{形|かたち}では ないので まちがいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "9e294e8c9e39873d950b58f96ec61bae",
       "ruby": "これは ＿＿ ＿＿ ＿＿ ★ です。　★に {入|はい}る ものは どれですか。",
@@ -453,9 +685,25 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5301f6329a54b4195e12c37ab6e0196c",
+      "ruby": "ポイント：{名詞|めいし}を せつめいする ことば（ははが つくった）＋{名詞|めいし}の＋{名詞|めいし}\n{正|ただ}しい {文|ぶん}：これは ははが つくった ケーキの しゃしんです。「ははが つくった」が「ケーキ」を せつめいし、「ケーキの しゃしん」で おわります。★に {入|はい}るのは「しゃしん」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "e6b845b08d2f294b5efebbd42a481d7c",
       "ruby": "＿＿ ★ ＿＿ ＿＿ ください。　★に {入|はい}る ものは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a7006e9c54b6aa072fb3f982489d2f4d",
+      "ruby": "ポイント：その＋{形容詞|けいようし}＋{名詞|めいし}を＋〜て ください\n{正|ただ}しい {文|ぶん}：その あおい かさを とって ください。「その」が いちばん {前|まえ}、「あおい」は「かさ」の すぐ {前|まえ}、「とって」は「ください」の {前|まえ}です。★に {入|はい}るのは「あおい」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -477,6 +725,14 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3f182e0ee907ceb6ecae6a36898fc103",
+      "ruby": "ポイント：〜を 〜て いる＋{名詞|めいし}\n{正|ただ}しい {文|ぶん}：あそこで しんぶんを よんで いる {人|ひと}は だれですか。「よんで いる」が「{人|ひと}」を せつめいします。★に {入|はい}るのは「よんで」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "EXPLANATION_KO",
       "textMd5": "bb8b99479a19d8da510e3eb1786c8e01",
       "ruby": "핵심: 〜を 〜て いる + 명사 = ~하고 있는 사람\n바른 문장: あそこで しんぶんを よんで いる {人|ひと}は だれですか。 「よんで いる」가 「{人|ひと}」를 꾸밉니다. ★ 자리는 「よんで」입니다.",
@@ -493,9 +749,41 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "436515d2d551bdf0a7c31593e6034a0a",
+      "ruby": "ポイント：〜くて 〜い＋{名詞|めいし}を＋〜て ください\n{正|ただ}しい {文|ぶん}：やすくて おいしい レストランを おしえて ください。「やすくて おいしい」が「レストラン」を せつめいし、「おしえて」は「ください」の {前|まえ}に {来|き}ます。★に {入|はい}るのは「レストランを」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "fffc186dbfbf0ade04b77d3c72e6e8e3",
       "ruby": "わたしは ★ ＿＿ ＿＿ ＿＿ が すきです。　★に {入|はい}る ものは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f8107dd10468137a5edd2f69e1d8221d",
+      "ruby": "ポイント：{名詞|めいし}の＋{名詞|めいし}の＋{名詞|めいし}の＋{名詞|めいし}（{大|おお}きい {場所|ばしょ} → {小|ちい}さい {場所|ばしょ} → もの）\n{正|ただ}しい {文|ぶん}：わたしは えきの まえの パンやの カレーパンが すきです。「えきの まえ」に ある「パンや」の「カレーパン」の じゅんばんです。★に {入|はい}るのは「えきの」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d5ea02fb277eab2763b0bfb07879cfed",
+      "ruby": "ポイント：「ともだちの うちで しゅくだいを します」\nがっこうは しゅくだいを する {前|まえ}に いる ところです（「がっこうの あと」と あります）。じぶんの うちには ばんごはんまでに かえります。としょかんは {出|で}て きません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "309dc5a7c538db8cb528fbf21c2d3b4a",
+      "ruby": "ポイント：「ばんごはんまでに かえります」＝ばんごはんの {前|まえ}に かえる\n「までに」は その ときより {前|まえ}と いう いみなので、ばんごはんの あとでは ありません。あしたの あさ、がっこうの まえは {書|か}いて ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -541,6 +829,14 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8839cea800052058da7868d4c7149714",
+      "ruby": "ポイント：{土|ど}よう{日|び}・{日|にち}よう{日|び}は ごごの バスが ない → ごぜんの さいごは 10{時|じ}10{分|ぷん}\n3{時|じ}30{分|ぷん}と 1{時|じ}30{分|ぷん}は ごごの バスなので、{日|にち}よう{日|び}には ありません。9{時|じ}10{分|ぷん}は ありますが、いちばん おそい バスでは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "QUESTION_TEXT",
       "textMd5": "ee4d746d83d847d24504d80c76f8d464",
       "ruby": "おとな {二人|ふたり}と こども {一人|ひとり}で のります。ぜんぶで いくらですか。",
@@ -581,6 +877,14 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d7dbbc7d6ef40df21af3d0e8f2c77f40",
+      "ruby": "ポイント：300{円|えん}×2 ＋ 150{円|えん} ＝ 750{円|えん}\n600{円|えん}は おとな {二人|ふたり}だけ、900{円|えん}は こどもも おとなの ねだんで、450{円|えん}は おとな {一人|ひとり}と こども {一人|ひとり}で {計算|けいさん}した {金|きん}がくです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "2755672ba9d0cba42c940c68bb44684e",
       "ruby": "핵심: 300{円|えん}×2 + 150{円|えん} = 750{円|えん}\n600{円|えん}은 어른 두 명만, 900{円|えん}은 아이도 어른 값으로, 450{円|えん}은 어른 한 명 + 아이 한 명으로 계산한 값입니다.",
@@ -608,6 +912,14 @@
       "target": "OPTION",
       "textMd5": "ccc6ea05e23d41805acd2532456c1f5f",
       "ruby": "さくらの {木|き}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c92835d313cab9948c08a2eab9c97b8a",
+      "ruby": "ポイント：「まどから {大|おお}きな さくらの {木|き}が {見|み}えます」\n{山|やま}、がっこう、かわは {出|で}て きません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -653,9 +965,25 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6816f9e0e2477e3aca25a73e5dd78888",
+      "ruby": "ポイント：「{本|ほん}だなが ありませんから」が りゆうです。\nへやが せまいとは {書|か}いて ありますが、くらいとは {書|か}いて ありません。ベッドや まどの {大|おお}きさの {話|はなし}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "eba411bfe46aeb12b165a2c4645c6878",
       "ruby": "핵심: 「{本|ほん}だなが ありませんから」가 이유\n방이 좁다는 말은 있지만 어둡다는 말은 없습니다. 침대 크기·창문 크기는 글에 없습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5726a734cce842272917b36d73f9098f",
+      "ruby": "ポイント：「むずかしかったですが、とても たのしかったです」\n「むずかしかった（かんたんでは ない）」と「たのしかった（つまらなく ない）」の {二|ふた}つが あって いる ものを えらびます。ほかは {一|ひと}つ いじょうが {反対|はんたい}です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -677,6 +1005,22 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "697a47631b7736bdfa5c53daa54c6582",
+      "ruby": "ポイント：「こんどは てんぷらを つくりたいです」\nつぎに したい ことは、てんぷらを つくる ことです。さかなは もう かいました。すしを もう {一|いち}ど つくる、すしを おしえる と いう {話|はなし}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4b6e742d0e498270dfc8705541290079",
+      "ruby": "ポイント：「305きょうしつで します」\n101は「では ありません」と {言|い}って いる きょうしつです。103と 350は かずを よみまちがえた ものです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "QUESTION_TEXT",
       "textMd5": "e1e1d982979730f4fc94bc54cac88088",
       "ruby": "あした {何|なに}を もって いきますか。",
@@ -692,10 +1036,26 @@
       "reviewedAt": "2026-12-01"
     },
     {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "40d5d889257be30eee3a6da96a5b7c74",
+      "ruby": "ポイント：「じしょを もって きて ください」\nしゅくだいや ノートの {話|はなし}は ありません。じしょを もって くるように {言|い}って いるので、{何|なに}も もって いかないも まちがいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "53410be341fc8e275dbc4fe2108745fd",
       "ruby": "「{毎朝|まいあさ}」 パンと たまごを たべます。「{毎朝|まいあさ}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6052c28c98d874daed630e110d251594",
+      "ruby": "ポイント：{毎朝|まいあさ}＝まいあさ\n「{毎|まい}」は「まい」、「{朝|あさ}」は「あさ」と よみます。「まいにち」は「{毎日|まいにち}」の よみかたです。「めいあさ」「まいあざ」と いう よみかたは ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -717,6 +1077,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "405d3754de1c3cff528fb22dfce1a4f9",
+      "ruby": "ポイント：{右|みぎ}＝みぎ\n「ひだり」は「{左|ひだり}」の よみかたです。「みき」「いぎ」は「みぎ」と おとが にて いますが、まちがいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "7bafe618ce7275d21ef48869524b9c76",
       "ruby": "핵심: {右|みぎ} = みぎ(오른쪽)\nひだり는 「{左|ひだり}」(왼쪽)의 읽기입니다. みき·いぎ는 「みぎ」와 소리가 비슷한 틀린 읽기입니다.",
@@ -733,6 +1101,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "9f1fe609cc9573bbf8f03336919d6d01",
+      "ruby": "ポイント：{午後|ごご}＝ごご\n「{午|ご}」も「{後|ご}」も みじかく「ご」と よみます。「ごごう」「ごうご」は のばす おとが まちがいで、「こご」は にごる おとが ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "d9d530726ae579b1fd58669efe281d6a",
       "ruby": "핵심: {午後|ごご} = ごご(오후)\n「{午|ご}」도 「{後|のち}」도 짧게 「ご」로 읽습니다. ごごう·ごうご는 장음을 잘못 넣은 것이고, こご는 탁음을 빠뜨린 것입니다.",
@@ -744,6 +1120,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "c1429fd9a74b29fdf3f2117fe5dc8712",
       "ruby": "この みせの くつは とても 「{安|やす}い」です。「{安|やす}い」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0a589635d00685ce8c72c67d8bc185a2",
+      "ruby": "ポイント：{安|やす}い＝やすい\n「たかい」は「{高|たか}い」、「やさしい」は「{易|やさ}しい・{優|やさ}しい」の よみかたです。「あんい」は「{安|やす}」の「あん」を まちがえて つかって います。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -797,6 +1181,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c3c899c99d74a687c38b2baddde8a20c",
+      "ruby": "ポイント：かわ＝{川|かわ}\n「{州|しゅう}」は「{川|かわ}」に てんが ある べつの {字|じ}です。「{小|しょう}」は「ちいさい」、「{三|さん}」は「さん」の かんじです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "d25cb1e9d7f3e2b8dde6df54466fb1f5",
       "ruby": "핵심: かわ = {川|かわ}(강)\n{州|しゅう}(주)는 {川|かわ}에 점이 들어간 다른 글자이고, {小|しょう}는 ちいさい(작다), {三|さん}은 さん(셋)의 한자입니다.",
@@ -832,6 +1224,14 @@
       "target": "OPTION",
       "textMd5": "0b9ce6c070a6cba7586931b4f11ca4b7",
       "ruby": "夕前",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f5de2391701b7267db93de6d8ea363f0",
+      "ruby": "ポイント：なまえ＝{名前|なまえ}\n「{各|かく}」は「{名|な}」と かたちが にた べつの {字|じ}、「{夕|ゆう}」は「{名|な}」の うえの ところだけです。「{箭|せん}」は したに「{前|まえ}」が ある にた {字|じ}です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -885,6 +1285,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "815e4314fb0114870e6adc06c4a5e454",
+      "ruby": "ポイント：すくない＝{少|すく}ない\n「{小|しょう}」は「ちいさい」の かんじで、てんが {一|ひと}つ ありません。「{夕|ゆう}（ゆう）」「{歩|ほ}（あるく）」は すこし にた べつの {字|じ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "8ef55ecfe81890bd63a04f030d5966c4",
       "ruby": "핵심: すくない = {少|すく}ない(적다)\n{小|しょう}는 ちいさい(작다)의 한자로, 점 하나가 없습니다. {夕|ゆう}(저녁)·{歩|ほ}(걷다)는 모양이 조금 닮은 다른 글자입니다.",
@@ -925,6 +1333,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "995732a2560a906c2a4136db8f0f31d3",
+      "ruby": "ポイント：かう＝{買|か}う\n「{貝|かい}（かい）」は「{買|ばい}」の したの ところだけです。「{員|いん}」「{質|しつ}」も「{貝|かい}」が {入|はい}って いて にて いますが、べつの {字|じ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "51a33f8a70cdb3ac8bf88c59f4252cac",
       "ruby": "핵심: かう = {買|か}う(사다)\n{貝|かい}(조개)는 {買|がい}의 아랫부분만 쓴 글자이고, {員|いん}(인원)·{質|しつ}(질)은 {貝|かい}가 들어 있어 비슷해 보이는 다른 글자입니다.",
@@ -957,9 +1373,25 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ab8d671a95f79cd63a3e4d0a2a1d9b15",
+      "ruby": "ポイント：きって＝てがみに はる {小|ちい}さい かみ\nゆうびんきょくで かって、てがみに はるのは「きって」です。「くすり」「やさい」「にく」は てがみに はりません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "0d33938caf2864b6c55c34d99ffcc20c",
       "ruby": "{先生|せんせい}の はなしが はやくて わかりませんでした。もう すこし（　）はなして ください。（　）に {入|はい}る ことばは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "b42a599b6156b745960720f1b31b3ed2",
+      "ruby": "ポイント：ゆっくり＝はやく ない ようす\nはなしが はやくて わからなかったので、「ゆっくり」はなして くださいと たのみます。「はやく」「みじかく」「たくさん」は まえの {文|ぶん}と あいません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -973,9 +1405,25 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1b065a693075c9afdda9089b86584b47",
+      "ruby": "ポイント：きらい＝すきでは ない\nほかの {三|みっ}つは「よく たべる」「すき」「たべたい」と いう いみで、「きらい」と はんたいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "6d143ddc156041cfff4230d962497071",
       "ruby": "「けさ コーヒーを のみました。」と だいたい おなじ いみの {文|ぶん}は どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a497b473d268d2a141c3205cb8098422",
+      "ruby": "ポイント：けさ＝きょうの あさ\n「けさ（{今朝|けさ}）」は きょうの あさです。きのうの あさは「きのうの あさ」、きょうの よるは「こんばん」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1005,6 +1453,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6cfc94fbb1031da40f840ca3ec243aa4",
+      "ruby": "ポイント：{出|で}かけて いる＝そとに {出|で}て、うちに いない\nほかの {三|みっ}つ（うちで ねて いる・うちに かえった・うちで まって いる）は どれも ちちが うちに いる いみです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "5652ff9336bd955c1abb4559c856662d",
       "ruby": "핵심: {出|で}かけて いる = 외출해서 집에 없다\n나머지 셋(집에서 자고 있다·집에 돌아왔다·집에서 기다리고 있다)은 모두 아버지가 집에 있다는 뜻입니다.",
@@ -1024,16 +1480,16 @@
       "target": "OPTION",
       "textMd5": "852a370c5584e22f27388b9193a19c38",
       "ruby": "{日|にち}よう{日|び}は いつも へやで ほんを あびて います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "9770a9ff6604149a435720d0d02dd070",
       "ruby": "きょうは さむいので、コートを あびて {出|で}かけます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -1053,9 +1509,25 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "76d65d2ab0dbc170d3bdf8fa1f570935",
+      "ruby": "ポイント：せまい（ばしょが ひろく ない）\nみちが せまくて {大|おお}きな {車|くるま}が とおれない {文|ぶん}が ただしいです。ケーキには あじや {大|おお}きさ、せは「ひくい」、しごとが おおい ときは「おおい」「いそがしい」を つかいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "0e95da3e0106df1932d4117fe96eab75",
       "ruby": "「すずしい」の つかいかたが いちばん よい {文|ぶん}は どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "03a0bd91efae7b4f59a566c5f561f816",
+      "ruby": "ポイント：すずしい（てんきや かぜが ちょうど よく つめたい）\nあきに なって すずしく なった {文|ぶん}が ただしいです。アイスクリームのように さわって つめたい ものは「つめたい」です。{人|ひと}や えいがには「すずしい」を つかいません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1101,6 +1573,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ae3793a65c5b4ce192e54bd5d4d7d0c3",
+      "ruby": "ポイント：{出|で}かける＝そとへ {行|い}く\nかぞくと こうえんへ {出|で}かける {文|ぶん}が ただしいです。まどは「あける」、でんきは「つける」、くつは「はく」を つかいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "e86f390d57e625a5a0610e1245a09201",
       "ruby": "핵심: {出|で}かける = 외출하다, 나가다\n가족과 공원에 나간다는 문장이 맞습니다. 창문은 あける, 불은 つける, 신발은 はく를 씁니다.",
@@ -1109,9 +1589,41 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "9d172e34fb0cfe205a298222e2212c55",
+      "ruby": "ポイント：だれが 〜ましたか\nつくった {人|ひと}を きいて いるので「が」です。「を」は もくてき、「へ」は ほうこう、「で」は ばしょや どうぐを あらわすので、「だれ」の あとに あいません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "d64de6071ffb9fa8e0a7a22a29863c31",
       "ruby": "きょうは {雨|あめ}です。（　）、あしたは はれるでしょう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c575dcd3921105809a0acd7bb4a38d06",
+      "ruby": "ポイント：でも（まえと はんたいの こと）\nきょうは {雨|あめ}、あしたは はれで、はんたいの ないようなので「でも」です。「だから」は りゆうと けっか、「それから」「そして」は つづく ことに つかいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c46344d8d3b69cbc95a8b908db3411cb",
+      "ruby": "ポイント：あした＋ます{形|がた}＝これからの こと\n「あした」なので、まだ おきて いない こと、「きます」です。「きました」「きませんでした」は すぎた こと、「きて います」は もう きて いる いみなので、「あした」と あいません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "dd26e6da4ef7bc9b2bd0e6efb058ca26",
+      "ruby": "ポイント：ものが ある＝あります\nいすのように うごかない ものには「あります」を つかいます。「います」は {人|ひと}や どうぶつ、「します」「なります」は「ある」の いみでは ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1133,6 +1645,46 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "288db765a3d3367dfbfc1334d9d34c70",
+      "ruby": "ポイント：もう＋た{形|かたち}\n「もう ぜんぶ」は もう おわった ことなので「よみました」です。「よみます」「よみましょう」は これからの こと、「よんで いません」は「ぜんぶ」よんだ ことと あいません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "290b789710ed644414f30ce2eb663dc6",
+      "ruby": "ポイント：あまり＋ない{形|かたち}\n「あまり」の あとには ない{形|かたち}が きます。「すきです」「すきでした」「すきに なりました」は どれも ない{形|かたち}では ないので、「あまり」と つながりません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "92bd39944ec9716ffb74120ddc362be7",
+      "ruby": "ポイント：た{形|かたち}＋あとで\n「たべた」の あとには「あとで」が きます。「まえに」は じしょ{形|がた}、「ながら」は ます{形|がた}に つき、「ちゅう」は どうしには つきません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "fa050d28c7bea462f937fdea512adae5",
+      "ruby": "ポイント：じしょ{形|がた}＋と（みちあんない）\n「まっすぐ いくと、えきが あります」は まっすぐ {行|い}けば えきが ある いみです。「が」「も」「を」は じょうけんを あらわせません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "cf068a18930cf48d30be8fa8f98c6ecf",
+      "ruby": "ポイント：い{形容詞|けいようし}→〜く＋どうし\nどうし「ねる」の まえでは「はやい」を「はやく」に かえます。「はやい」「はやかった」は どうしの まえに つかわず、「はやいで」と いう かたちは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "50bcedbadf2ef8a4a3a74bbfeb599b28",
       "ruby": "きのうは {雨|あめ}で、こうえんには だれ（　）いませんでした。",
@@ -1141,9 +1693,25 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1e3a56c4ab0f44df80b403e21356f158",
+      "ruby": "ポイント：だれも＋ない{形|かたち}\n「だれも いません」は {一人|ひとり}も いない いみです。「だれが」「だれを」「だれに」では、この {文|ぶん}の いみが とおりません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "00062c23e840aea621b484941c48531a",
       "ruby": "＿＿ ＿＿ ★ ＿＿ あらいます。　★に {入|はい}る ものは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4890d8c3c19c8f3a8be0ab97ca6a8dd1",
+      "ruby": "ポイント：じしょ{形|がた}＋まえに\nただしい {文|ぶん}：ごはんを たべる まえに てを あらいます。「ごはんを たべる まえに」の あとに「てを あらいます」が きます。★（{三|さん}ばんめ）は「まえに」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1165,6 +1733,14 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "fda47b337bedfdebdeee861c8ba302ba",
+      "ruby": "ポイント：ばしょに＋かざる ことば＋めいしが＋かず＋あります\nただしい {文|ぶん}：つくえの うえに あかい ペンが {二|に}{本|ほん} あります。「あかい」は「ペン」を くわしく して、かず「{二|に}{本|ほん}」は「あります」の すぐ まえに きます。★（{二|に}ばんめ）は「あかい」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "EXPLANATION_KO",
       "textMd5": "1496845199ebc70c9f8b11a35dfa6b3b",
       "ruby": "핵심: 장소に + 꾸밈말 + 명사が + 수량 + あります\n바른 문장: つくえの うえに あかい ペンが {二|に}{本|ほん} あります。 「あかい」가 「ペン」을 꾸미고, 수량 「{二|に}{本|ほん}」은 「あります」 바로 앞에 옵니다. ★ 자리(두 번째)는 「あかい」입니다.",
@@ -1181,9 +1757,25 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a7dbd1eb7fae7f9630a277b5ba8461da",
+      "ruby": "ポイント：〜ても いいですか\nただしい {文|ぶん}：すみません、この へやの まどを あけても いいですか。「この へやの」が「まど」を くわしく して、「あけても いいですか」で おわります。★（{三|さん}ばんめ）は「まどを」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "8099526005da3d5c5a70d2c93c952008",
       "ruby": "あの ＿＿ ★ ＿＿ ＿＿ が {先生|せんせい}です。　★に {入|はい}る ものは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "aefedafe48edcb09cdcf01435c017de3",
+      "ruby": "ポイント：めがねを かけて いる＋{人|ひと}\nただしい {文|ぶん}：あの めがねを かけて いる {人|ひと}が {先生|せんせい}です。「めがねを かけて いる」が「{人|ひと}」を くわしく します。★（{二|に}ばんめ）は「かけて」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1200,6 +1792,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "e18a6c9e317ccf79e1e7ece4d9025775",
       "ruby": "きょうは ＿＿ ＿＿ ★ ＿＿ ねます。　★に {入|はい}る ものは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6648e1d4b8b1d6fe12f1694dad9bf5ce",
+      "ruby": "ポイント：りゆう（〜から）＋はやく＋ねます\nただしい {文|ぶん}：きょうは しごとで つかれた から はやく ねます。「しごとで つかれた から」が りゆうで、「はやく ねます」で おわります。★（{三|さん}ばんめ）は「から」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1229,6 +1829,14 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5aa30467b6b80f9bf96ea615221b3c62",
+      "ruby": "ポイント：「{雨|あめ}の ときは、わたしの うちで いっしょに ゲームを しましょう」\n{雨|あめ}なら テニスは やめて、{山田|やまだ}さんの うちで ゲームを します。10{時|じ}は {山田|やまだ}さんの うちへ {行|い}く じかんで、えきや じぶんの うちの はなしは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "aa33ada5b6717d69e72f9afae4d39f65",
       "ruby": "핵심: 「{雨|あめ}の ときは、わたしの うちで いっしょに ゲームを しましょう」\n비가 오면 테니스는 그만두고 야마다 씨 집에서 게임을 합니다. 10시는 야마다 씨 집에 가는 시간이고, 역이나 자기 집 이야기는 없습니다.",
@@ -1253,6 +1861,22 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1ed85bf65e47969b8e8fd5669a7d1ea4",
+      "ruby": "ポイント：「ひるまで へやの そうじを して」\nひるの まえは へやの そうじを しました。えいがは ごごに みました。7{時|じ}に おきるのは いつもの {日|にち}で、きょう（{日|にち}よう{日|び}）は 9{時|じ}に おきました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "11f60caf0687984c9882adc3cf515921",
+      "ruby": "ポイント：「うちまで 50ぷん かかりました」\nきょうは あるいて 50ぷん かかりました。20ぷんは いつもの バスの じかんで、30ぷん（ちがい）や 70ぷん（ぜんぶ たした かず）は {文|ぶん}に ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "OPTION",
       "textMd5": "474140d65413de1eab7ae3725420cec0",
       "ruby": "{日本語|にほんご}がっこうに {入|はい}る",
@@ -1264,6 +1888,14 @@
       "target": "OPTION",
       "textMd5": "9cbe5e8af3c5d560d775d2f27ba99aa5",
       "ruby": "{日本|にほん}の {大学|だいがく}に {入|はい}る",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "9c5df79b7576bda94ea1f9f1b03bab36",
+      "ruby": "ポイント：「らいねん、{日本|にほん}の {大学|だいがく}に {入|はい}りたいです」\nらいねん したい ことは {日本|にほん}の {大学|だいがく}に {入|はい}る ことです。りょうりは すきな こと、{日本語|にほんご}がっこうは いま かよって いる ところです。ちゅうごくへ かえる はなしは ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1301,6 +1933,14 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8737c716b27f3c0f19de79c22f905a5d",
+      "ruby": "ポイント：150{円|えん}×2＋100{円|えん}×3＝600{円|えん}\n650{円|えん}は あかい {花|はな} 3{本|ぼん}・しろい {花|はな} 2{本|ほん}で かぞえた ねだん、750{円|えん}は 5{本|ほん} ぜんぶ 150{円|えん}、500{円|えん}は ぜんぶ 100{円|えん}で かぞえた ねだんです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "ae4a27426b49a355f1654488e88e21b6",
       "ruby": "핵심: 150{円|えん} × 2 + 100{円|えん} × 3 = 600{円|えん}\n650엔은 빨간 꽃 3송이·흰 꽃 2송이로 바꿔 센 값, 750엔은 다섯 송이를 모두 150엔으로, 500엔은 모두 100엔으로 계산한 값입니다.",
@@ -1312,6 +1952,14 @@
       "target": "OPTION",
       "textMd5": "e98bfc3b97ffde2617155574d9c52560",
       "ruby": "{先生|せんせい}が いないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "96e126432402ef7ab751040483d30eb8",
+      "ruby": "ポイント：「ねつが あるので、がっこうを やすみます」\nやすむ りゆうは ねつが ある ことです。しゅくだいは あした もって いくと {書|か}いて あり、テストや {先生|せんせい}が いない はなしは ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1336,6 +1984,14 @@
       "target": "OPTION",
       "textMd5": "ff3619e549a9dae283fc338f6ad904d4",
       "ruby": "あさから ごごまで {雨|あめ}で、よるは はれ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "15900b8a0c336f6a7312d62a0630e49b",
+      "ruby": "ポイント：「あさから ごごまで {雨|あめ}ですが、よるは はれるでしょう」\nごごまで {雨|あめ}で、よるは はれます。だから よるに ほしを みに {行|い}きます。ほかの {三|みっ}つは {雨|あめ}と はれの じかんが {文|ぶん}と ちがいます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1368,6 +2024,14 @@
       "target": "OPTION",
       "textMd5": "d280f1271dd1edf3406151a81a6d0096",
       "ruby": "1200{円|えん}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "9694e417fe85551b4fd1b747dc14b277",
+      "ruby": "ポイント：{土|ど}よう{日|び}は こども 100{円|えん} → 400{円|えん}＋100{円|えん}×2＝600{円|えん}\n800{円|えん}は ふつうの {日|にち}の こどもの ねだん（200{円|えん}）で かぞえた ねだん、500{円|えん}は こどもを {一人|ひとり}だけ かぞえた ねだん、1200{円|えん}は {三|さん}{人|にん} ぜんぶ おとなで かぞえた ねだんです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -1416,6 +2080,14 @@
       "target": "OPTION",
       "textMd5": "61f2b00e368929580ae701895aff6172",
       "ruby": "{日|にち}よう{日|び}の あさ 7{時|じ}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "39ec71f5c737509a29ed531bc498351b",
+      "ruby": "ポイント：100{円|えん}は {月|げつ}よう{日|び}～{金|きん}よう{日|び}の あさ 7{時|じ}～9{時|じ}だけ\n{火|か}よう{日|び}の あさ 8{時|じ}が あって います。{土|ど}よう{日|び}は 100{円|えん}の {日|にち}では なく、{水|すい}よう{日|び}の ごご 5{時|じ}は 100{円|えん}の じかんでは ありません。{日|にち}よう{日|び}は やすみです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -3360,8 +4032,8 @@
       "target": "OPTION",
       "textMd5": "94c338d1a01d72189555097cd94e9891",
       "ruby": "あさから こうえんに {人|ひと}が おおぜい います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -3424,8 +4096,8 @@
       "target": "OPTION",
       "textMd5": "56b8dcff2932c7a9de0a95317409dc45",
       "ruby": "あの おとこの {人|ひと}は せが とても かるいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -3448,8 +4120,8 @@
       "target": "OPTION",
       "textMd5": "ebf736040cae09719f669b9dfc2deaaf",
       "ruby": "まいあさ {七|なな}じの でんしゃに すみます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -3472,8 +4144,8 @@
       "target": "OPTION",
       "textMd5": "da36f4efe32326805e302b41b952b78c",
       "ruby": "となりの いえの {人|ひと}は せが あまいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -3512,8 +4184,8 @@
       "target": "OPTION",
       "textMd5": "2390163ce50ca83663224382666d5954",
       "ruby": "わたしは ことし いっしょに {二|に}{十|じゅう}さいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
@@ -6509,6 +7181,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "bd9c082b12fe6121a940a5f32ab9993c",
+      "ruby": "ポイント：{学校|がっこう}＝がっこう\n「{学|がく}」は あとに「こう」が くるので「がっ」に なり、「{校|こう}」は「こう」です。「がこう」は「っ」が なく、「がっこ」は のばす おとが ありません。「かっこう」は「{格好|かっこう}」の よみかたです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "f3425e11fcf936706f5008982545c3ff",
       "ruby": "핵심: {学校|がっこう} = がっこう(학교)\n「{学|がく}」는 뒤에 「こう」가 와서 「がっ」이 되고, 「{校|こう}」는 「こう」입니다. がこう는 촉음(っ)을 빠뜨린 것, がっこ는 장음을 빠뜨린 것, かっこう는 「{格好|かっこう}」(모양)의 읽기입니다.",
@@ -6520,6 +7200,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "b278e37e315000825afa6a2341f6845b",
       "ruby": "あさ ごはんを たべる 「{時間|じかん}」が ありません。「{時間|じかん}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "59d473f78f972c0717c593aeb7d8a5e5",
+      "ruby": "ポイント：{時間|じかん}＝じかん\n「{時|じ}」は「じ」、「{間|かん}」は「かん」です。「じがん」は にごる おとが まちがい、「しかん」は「{時|じ}」の にごる おとが なく、「じいかん」は ない のばす おとを {入|い}れて います。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6541,6 +7229,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "046a99ba4e05abf48d8a5e130a6dce22",
+      "ruby": "ポイント：{父|ちち}＝ちち\n「{父|ちち}」だけの ときは「ちち」と よみます。「はは」は「{母|はは}」の よみかたです。「ちぢ」は にごる おとが まちがいで、「ふう」と いう よみかたは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "93d68046ae5014e1759648cf1cbf2c43",
       "ruby": "핵심: {父|ちち} = ちち(아버지)\n혼자 쓴 「{父|ちち}」는 「ちち」입니다. はは는 「{母|はは}」(어머니)의 읽기, ちぢ는 탁음을 잘못 붙인 것, ふう는 없는 읽기입니다.",
@@ -6552,6 +7248,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "aefcfc6b2f97c06b4dd5baac2bd108ac",
       "ruby": "その 「{大|おお}きい」 かばんは だれのですか。「{大|おお}きい」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "80a7e0cc198872b001d7f49d60bc6d99",
+      "ruby": "ポイント：{大|おお}きい＝おおきい\n「{大|おお}きい」は「おお」＋「きい」で、のばす おとを「お」で {書|か}きます。「おきい」は のばす おとが なく、「だいきい」は「{大|だい}」を「だい」と よんで います。「おうきい」は のばす おとを「う」で {書|か}いた まちがいです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6573,6 +7277,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f986774343db27f930058cd71ead694e",
+      "ruby": "ポイント：{小|ちい}さい＝ちいさい\n「{小|ちい}さい」は「ちい」＋「さい」です。「ちさい」は のばす おとが なく、「しょうさい」は「{小|しょう}」を「しょう」と よんで います。「こさい」と いう よみかたは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "909b0984c3f8d265a979071bf27d717b",
       "ruby": "핵심: {小|ちい}さい = ちいさい(작다)\n「{小|ちい}さい」는 「ちい」+「さい」입니다. ちさい는 장음을 빠뜨린 것, しょうさい는 「{小|しょう}」를 음독 「しょう」로 읽은 것, こさい는 없는 읽기입니다.",
@@ -6584,6 +7296,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "92f45a782624c9249a7be23f8e2a3e90",
       "ruby": "「{月曜日|げつようび}」に としょかんへ いきます。「{月曜日|げつようび}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "44b7b91b9ac2ae20a41a4795850d89cc",
+      "ruby": "ポイント：{月曜日|げつようび}＝げつようび\nようびの「{月|げつ}」は「げつ」、「{曜日|ようび}」は「ようび」です。「がつようび」は「{一月|いちがつ}」のように {月|つき}の なまえに つかう「がつ」を つかって います。「げっようび」は「っ」が まちがいで、「つきようび」は「{月|つき}」を「つき」と よんで います。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6605,6 +7325,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "16b47fea191d9b8f502ae3caa801d26c",
+      "ruby": "ポイント：{外国|がいこく}＝がいこく\n「{外|がい}」は「がい」、「{国|こく}」は「こく」です。「がいごく」は にごる おとが まちがい、「かいこく」は「{外|がい}」の にごる おとが ありません。「そとこく」は「{外|そと}」を「そと」と よんで います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "16913bc8b7186350299f1aa506557afe",
       "ruby": "핵심: {外国|がいこく} = がいこく(외국)\n「{外|がい}」는 「がい」, 「{国|こく}」는 「こく」입니다. がいごく는 탁음을 잘못 붙인 것, かいこく는 「{外|そと}」의 탁음을 빠뜨린 것, そとこく는 「{外|そと}」를 훈독한 것입니다.",
@@ -6616,6 +7344,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "35d6da4b4de1a94383b3534a5d821bc0",
       "ruby": "ちちの 「{会社|かいしゃ}」は とうきょうに あります。「{会社|かいしゃ}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "65043292f69fe8c3f0d92d80f26320de",
+      "ruby": "ポイント：{会社|かいしゃ}＝かいしゃ\n「{会|かい}」は「かい」、「{社|しゃ}」は「しゃ」です。「がいしゃ」は「{外車|がいしゃ}」の よみかた、「かいさ」は「{社|しゃ}」の よみかたが まちがいです。「あいしゃ」は「{会|あ}う（あう）」から まちがえて います。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6637,6 +7373,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "9f3d8edb0d2c49ef6fb7472c77eff00c",
+      "ruby": "ポイント：{飲|の}みます＝のみます\n「{飲|の}む」は「のむ」で、「ます」の まえでは「のみ」に なります。「よみます」は「{読|よ}みます」、「やすみます」は「{休|やす}みます」の よみかたです。「いみます」と いう よみかたは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "3a58d745e1b6d84b119c0c2f79e9be21",
       "ruby": "핵심: {飲|の}みます = のみます(마십니다)\n「{飲|の}む」는 「のむ」이고, 「ます」 앞에서는 「のみ」가 됩니다. よみます는 「{読|よ}みます」(읽습니다), やすみます는 「{休|やす}みます」(쉽니다)의 읽기, いみます는 없는 읽기입니다.",
@@ -6648,6 +7392,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "23f77fb59a11747c20485d3f148e78d8",
       "ruby": "きのう テレビで サッカーを 「{見|み}ました」。「{見|み}ました」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1d29b3ee43586a82478ec335f84b6cb1",
+      "ruby": "ポイント：{見|み}ました＝みました\n「{見|み}る」は「みる」で、「ました」の まえでは「み」です。「けんました」は「{見|み}」を「けん」と よんで います。「みいました」は ない のばす おとを {入|い}れて います。「にました」は「{似|に}ました」の よみかたです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6669,6 +7421,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "b5c93597a3719f25511cff381cd015a0",
+      "ruby": "ポイント：{書|か}きます＝かきます\n「{書|か}く」は「かく」で、「ます」の まえでは「かき」に なります。「しょきます」は「{書|しょ}」を「しょ」と よんで います。「がきます」は にごる おとが まちがいで、「いきます」は「{行|い}きます」の よみかたです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "836aab6460aedd13a53cddaa523389c6",
       "ruby": "핵심: {書|か}きます = かきます(씁니다)\n「{書|か}く」는 「かく」이고, 「ます」 앞에서는 「かき」가 됩니다. しょきます는 「{書|しょ}」를 음독 「しょ」로 읽은 것, がきます는 탁음을 잘못 붙인 것, いきます는 「{行|い}きます」(갑니다)의 읽기입니다.",
@@ -6680,6 +7440,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "8eb73444bbdffa1ad62fee4aec46813d",
       "ruby": "せんせいに みちを 「{聞|き}きました」。「{聞|き}きました」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "2eadd1e4bbbe8703b31811d3a34c8e3a",
+      "ruby": "ポイント：{聞|き}きました＝ききました\n「{聞|き}く」は「きく」で、「ました」の まえでは「きき」に なります。「もんきました」は「{聞|もん}」を「もん」と よんで います。「かきました」は「{書|か}きました」、「いきました」は「{行|い}きました」の よみかたです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6701,6 +7469,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c3ef83f2a4a267466a28ba14012eb519",
+      "ruby": "ポイント：{話|はな}します＝はなします\n「{話|はな}す」は「はなす」で、「ます」の まえでは「はなし」に なります。「わします」は「{話|はなし}」を「わ」と よんで います。「はなしします」は「し」が {一|ひと}つ おおく、「かたします」と いう よみかたは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "0f010b59da023bb5d23b48f0a620effd",
       "ruby": "핵심: {話|はな}します = はなします(이야기합니다)\n「{話|はな}す」는 「はなす」이고, 「ます」 앞에서는 「はなし」가 됩니다. わします는 「{話|はなし}」를 음독 「わ」로 읽은 것, はなしします는 「{話|はなし}」에 「し」를 한 번 더 넣은 것, かたします는 없는 읽기입니다.",
@@ -6712,6 +7488,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "4b249b0aff8c223216f1498e76c63cdf",
       "ruby": "あした ともだちが うちに 「{来|き}ます」。「{来|き}ます」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0d3cea00edb0ffa50f735afc88032ffe",
+      "ruby": "ポイント：{来|き}ます＝きます\n「{来|く}る」は「くる」ですが、「ます」の まえでは「き」に なります。「くます」は「くる」の「く」を そのまま つかって います。「らいます」は「{来|き}」を「らい」と よみ、「こます」は「こない」の「こ」を つかって います。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6733,6 +7517,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "96d95f0389152dbe05fec295ef6c06d6",
+      "ruby": "ポイント：{西|にし}＝にし\n「{西|にし}」だけの ときは「にし」と よみます。「ひがし」は「{東|ひがし}」、「にじ」は「{虹|にじ}」の よみかたです。「にしい」は ない のばす おとを {入|い}れて います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "5e15a82e87e7cbd7d87b39124b34de9e",
       "ruby": "핵심: {西|にし} = にし(서쪽)\n혼자 쓴 「{西|にし}」는 「にし」입니다. ひがし는 「{東|ひがし}」(동쪽)의 읽기, にじ는 「{虹|にじ}」(무지개)의 읽기, にしい는 없는 장음을 넣은 것입니다.",
@@ -6744,6 +7536,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "ce302b3b5e1825fbc80612567215fda7",
       "ruby": "この みちを 「{北|きた}」へ あるいて ください。「{北|きた}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "69ddcae02f54567f7cd04103fe2d4088",
+      "ruby": "ポイント：{北|きた}＝きた\n「{北|きた}」だけの ときは「きた」と よみます。「みなみ」は「{南|みなみ}」の よみかたです。「きだ」は にごる おとが まちがいで、「ほく」は「{北|きた}」の もう {一|ひと}つの よみかたですが、「{北|きた}」だけの ときには つかいません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6765,6 +7565,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d3cd01342149dbebbf4d5717ddf3728f",
+      "ruby": "ポイント：{半分|はんぶん}＝はんぶん\n「{半|はん}」は「はん」、「{分|ぶん}」は ここでは「ぶん」です。「はんふん」は「{分|ぶん}」の にごる おとが なく、「ばんぶん」は「{半|はん}」の にごる おとが まちがいです。「はんぷん」は「{十分|じゅっぷん}（じゅっぷん）」のように じかんの ときの よみかたです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "ff5e8bde50b3d72058fcef50f4adb1f8",
       "ruby": "핵심: {半分|はんぶん} = はんぶん(절반)\n「{半|はん}」은 「はん」, 「{分|ぶん}」은 여기서 「ぶん」입니다. はんふん는 「{分|ぶん}」의 탁음을 빠뜨린 것, ばんぶん는 「{半|はん}」에 탁음을 잘못 붙인 것, はんぷん는 「{十|じゅっ}{分|ぷん}」(じゅっぷん) 같은 시간의 읽기를 쓴 것입니다.",
@@ -6776,6 +7584,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "8f7710ea57f3bbea294a86eca8d458ea",
       "ruby": "この ほんは 「{千|せん}{円|えん}」です。「{千|せん}{円|えん}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6a1638e1718f0c2494e956014b33a97d",
+      "ruby": "ポイント：{千|せん}{円|えん}＝せんえん\n「{千|せん}」は「せん」、「{円|えん}」は「えん」です。「せんねん」は「{千|せん}{年|ねん}」の よみかたです。「ぜんえん」は にごる おとが まちがいで、「せいえん」と いう よみかたは ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6797,6 +7613,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1359b79217f3b26082bc169a39b6f570",
+      "ruby": "ポイント：{車|くるま}＝くるま\n「{車|くるま}」だけの ときは「くるま」と よみます。「くろま」と いう よみかたは ありません。「ぐるま」は にごる おとが まちがいで、「しゃま」は「{車|くるま}」の もう {一|ひと}つの よみかた「しゃ」を つかって います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "b3daacf0358559e3bb40c0b311408cc1",
       "ruby": "핵심: {車|くるま} = くるま(자동차)\n혼자 쓴 「{車|くるま}」는 「くるま」입니다. くろま는 없는 읽기, ぐるま는 탁음을 잘못 붙인 것, しゃま는 「{車|くるま}」의 음독 「しゃ」를 쓴 것입니다.",
@@ -6808,6 +7632,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "6a7bd3fb937ea645c0f27213b0296a99",
       "ruby": "えきの まえに 「{男|おとこ}の{人|ひと}」が たって います。「{男|おとこ}の{人|ひと}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8bb42770cb401d78ac72f0334c3eb97d",
+      "ruby": "ポイント：{男|おとこ}の{人|ひと}＝おとこのひと\n「{男|おとこ}」は「おとこ」、「{人|ひと}」は「ひと」です。「おんなのひと」は「{女|おんな}の{人|ひと}」の よみかたです。「おどこのひと」は にごる おとが まちがいで、「だんのひと」は「{男|おとこ}」を「だん」と よんで います。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6829,6 +7661,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d05f16c351aea965f3614f6a90ce892a",
+      "ruby": "ポイント：{今月|こんげつ}＝こんげつ\n「{今|こん}」は「こん」、「{月|げつ}」は ここでは「げつ」です。「いまげつ」は「{今|いま}」を「いま」と よんで います。「こんがつ」は {月|つき}の なまえに つかう「がつ」を つかい、「こんつき」は「{月|つき}」を「つき」と よんで います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "60a6425e6d323c29dfa28e3edaceac36",
       "ruby": "핵심: {今月|こんげつ} = こんげつ(이번 달)\n「{今|こん}」은 「こん」, 「{月|げつ}」는 여기서 「げつ」입니다. いまげつ는 「{今|いま}」을 훈독 「いま」로 읽은 것, こんがつ는 달 이름에 쓰는 「がつ」를 쓴 것, こんつき는 「{月|つき}」를 훈독한 것입니다.",
@@ -6840,6 +7680,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "dbf74414ba93fee30e76819a8aea4b7b",
       "ruby": "えきの ひがし 「{出口|でぐち}」で まって います。「{出口|でぐち}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e280f6bbe52dbe6cf965d6c003fa7fc2",
+      "ruby": "ポイント：{出口|いでぐち}＝でぐち\n「{出|で}」は「で」、「{口|くち}」は あとに つくと「ぐち」に なります。「でくち」は にごる おとが ありません。「しゅつぐち」は「{出|で}」を「しゅつ」と よんで います。「だぐち」と いう よみかたは ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6861,6 +7709,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "af0ea03b74cd441e713c16df123a7e08",
+      "ruby": "ポイント：{古|ふる}い＝ふるい\n「{古|ふる}い」は「ふるい」です。「ぶるい」は にごる おとが まちがい、「こい」は「{古|こ}」を「こ」と よんで います。「ふるいい」は「い」が {一|ひと}つ おおいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "926f867a4a2a5be83d9666236b03bf23",
       "ruby": "핵심: {古|ふる}い = ふるい(낡다, 오래되다)\n「{古|ふる}い」는 「ふるい」입니다. ぶるい는 탁음을 잘못 붙인 것, こい는 「{古|ふる}」를 음독 「こ」로 읽은 것, ふるいい는 「い」를 한 번 더 넣은 것입니다.",
@@ -6872,6 +7728,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "c6596523c9a05b3399722e400f24f87f",
       "ruby": "「{道|みち}」が わからなかったので、ひとに ききました。「{道|みち}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "28faabc8fd4a083a3f41253a86fca704",
+      "ruby": "ポイント：{道|みち}＝みち\n「{道|みち}」だけの ときは「みち」と よみます。「まち」は「{町|まち}」の よみかたです。「みぢ」は にごる おとが まちがいで、「みいち」は ない のばす おとを {入|い}れて います。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -6893,6 +7757,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "641fb987b19c8bdb69d0d34d7f890b53",
+      "ruby": "ポイント：{後|うし}ろ＝うしろ\n「{後|うし}ろ」は「うしろ」です。「あとろ」は「{後|ご}」の もう {一|ひと}つの よみかた「あと」を つかって います。「うじろ」は にごる おとが まちがいで、「ごろ」は「{後|ご}」の「ご」を つかって います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "91e50745ca4209b4875cf1e8e5e57d71",
       "ruby": "핵심: {後|うし}ろ = うしろ(뒤)\n「{後|うし}ろ」는 「うしろ」입니다. あとろ는 「{後|のち}」의 다른 훈독 「あと」를 쓴 것, うじろ는 탁음을 잘못 붙인 것, ごろ는 「{後|のち}」의 음독 「ご」를 쓴 것입니다.",
@@ -6909,6 +7781,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "10a25e9ee7bfd31045f82ae5be4e584c",
+      "ruby": "ポイント：{先週|せんしゅう}＝せんしゅう\n「{先|せん}」は「せん」、「{週|しゅう}」は「しゅう」です。「さきしゅう」は「{先|さき}」を「さき」と よんで います。「せんしゅ」は のばす おとが なく、「ぜんしゅう」は にごる おとが まちがいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "2aff0c9d1a0fcb9d8b87188f409834c3",
       "ruby": "핵심: {先週|せんしゅう} = せんしゅう(지난주)\n「{先|せん}」은 「せん」, 「{週|しゅう}」는 「しゅう」입니다. さきしゅう는 「{先|さき}」을 훈독 「さき」로 읽은 것, せんしゅ는 장음을 빠뜨린 것, ぜんしゅう는 탁음을 잘못 붙인 것입니다.",
@@ -6920,6 +7800,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "7c7d3a8c5f90da2943706471acf0a9c9",
       "ruby": "ちちは まいあさ 「{新聞|しんぶん}」を よみます。「{新聞|しんぶん}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a6de979e512d5da08dddbbb39f32a78d",
+      "ruby": "ポイント：{新聞|しんぶん}＝しんぶん\n「{新|しん}」は「しん」、「{聞|ぶん}」は ここでは「ぶん」です。「しんもん」は「{聞|ぶん}」の もう {一|ひと}つの よみかた「もん」を つかって います。「しんぷん」は「ぷ」が まちがいで、「じんぶん」は「{人文|じんぶん}」の よみかたです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8453,6 +9341,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e04147370280ce97bb71acf504730ce9",
+      "ruby": "ポイント：{山|やま}＝やま\n「かわ」は「{川|かわ}」、「うみ」は「{海|うみ}」、「そら」は「{空|そら}」の よみかたです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "00bdb337cd9cb9ff116844f2e33b6ff0",
       "ruby": "핵심: {山|やま} = やま(산)\nかわ는 {川|かわ}(강), うみ는 {海|うみ}(바다), そら는 {空|そら}(하늘)의 읽기입니다.",
@@ -8464,6 +9360,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "c8eab720ce98a6eb996e092867ab03f7",
       "ruby": "つめたい「{水|みず}」を のみたいです。「{水|みず}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "aef4daabd6138e612a6f237e9953ba71",
+      "ruby": "ポイント：{水|みず}＝みず\n「みせ」は「{店|みせ}」、「みみ」は「{耳|みみ}」、「みち」は「{道|みち}」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8485,6 +9389,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "01d6bb6a50c6f4fe173304d7168ffb9f",
+      "ruby": "ポイント：{先生|せんせい}＝せんせい\nさいごの「い」まで よみます。「せんせ」は「い」が ありません。「せんぜい」は にごって います。「せいせい」は「{先|さき}」の よみかたでは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "b7e4fabac184308c3d9fc1535b03dc7f",
       "ruby": "핵심: {先生|せんせい} = せんせい(선생님)\n끝의 「い」까지 읽어야 합니다. せんせ는 「い」가 빠졌고, せんぜい는 탁음이 붙었고, せいせい는 「{先|さき}」의 읽기가 아닙니다.",
@@ -8501,6 +9413,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d2afcd80070dd983fe15fbbb29487bc6",
+      "ruby": "ポイント：{白|しろ}い＝しろい\n「くろい」は「{黒|くろ}い」、「あかい」は「{赤|あか}い」、「あおい」は「{青|あお}い」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "25668528d3ced8a4ade875ea45b3e060",
       "ruby": "핵심: {白|しろ}い = しろい(하얗다)\nくろい는 {黒|くろ}い(검다), あかい는 {赤|あか}い(빨갛다), あおい는 {青|あお}い(파랗다)입니다.",
@@ -8512,6 +9432,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "4ea0388e1dab134a590379788a5cbd54",
       "ruby": "「{来週|らいしゅう}」また {会|あ}いましょう。「{来週|らいしゅう}」の よみかたは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "bcc4c98867cab32eeb18a54d1dba04ae",
+      "ruby": "ポイント：{来週|らいしゅう}＝らいしゅう（つぎの {週|しゅう}）\n「らいしゅ」は「う」が ありません。「こんしゅう」は「{今週|こんしゅう}」、「せんしゅう」は「{先週|せんしゅう}」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8557,6 +9485,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d2df2721e48cd22a1b2359f81d626989",
+      "ruby": "ポイント：はな＝{花|はな}\n「{草|くさ}」は くさ、「{木|き}」は き、「{茶|ちゃ}」は ちゃです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "d2172903b43d6d1b461bbf691fcc365b",
       "ruby": "핵심: はな = {花|はな}(꽃)\n{草|くさ}는 くさ(풀), {木|き}는 き(나무), {茶|ちゃ}는 ちゃ(차)입니다.",
@@ -8568,6 +9504,14 @@
       "target": "OPTION",
       "textMd5": "78e4f46b19a7eaf866315379b285e494",
       "ruby": "{耳|みみ}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "7aef23bf538337f2c989a8b7fca5e8a9",
+      "ruby": "ポイント：みみ＝{耳|みみ}\n「{目|め}」は め、「{口|くち}」は くち、「{手|て}」は てです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8613,6 +9557,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "80738ca8042fc8486773be785dcf8ee3",
+      "ruby": "ポイント：たかい＝{高|たか}い（ねだんが {高|たか}い・せが {高|たか}い）\n「{安|やす}い」は やすい、「{長|なが}い」は ながい、「{古|ふる}い」は ふるいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "16488d2d8317d355f455484584dd8f3c",
       "ruby": "핵심: たかい = {高|たか}い(비싸다·높다)\n{安|やす}い는 やすい(싸다), {長|なが}い는 ながい(길다), {古|ふる}い는 ふるい(오래되다)입니다.",
@@ -8653,6 +9605,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1ece5a7bce44ed3f67578e8e45cb87c2",
+      "ruby": "ポイント：やすみ＝{休|やす}み\n「{体|からだ}（からだ）」「{木|き}（き）」「{本|ほん}（ほん）」は「{休|きゅう}」と かたちが にて いる べつの かんじで、「やすみ」とは よみません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "8a263d5333c77227bcfe0ccc42091688",
       "ruby": "핵심: やすみ = {休|やす}み(쉼·휴일)\n{体|からだ}(からだ), {木|き}(き), {本|ほん}(ほん)은 「{休|きゅう}」와 모양이 비슷한 다른 한자라 「やすみ」로 읽지 않습니다.",
@@ -8664,6 +9624,14 @@
       "target": "QUESTION_TEXT",
       "textMd5": "9bca04bf5a2e053f9023dd04d9fddd87",
       "ruby": "へやが あついので、まどを（　）かぜを いれましょう。（　）に {入|はい}る ことばは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "da11b12681b2568c08637bb0d806a0b9",
+      "ruby": "ポイント：まどを あける\nかぜを いれるには、まどを あけます。「しめて」は {反対|はんたい}、「きって」は はさみなどで きる こと、「おいて」は ものを おく ことで、いみが あいません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8701,9 +9669,25 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f962035fa35c3e3a270de4c795012c1c",
+      "ruby": "ポイント：〜が＝{前|まえ}と {後|うし}ろが {反対|はんたい}の ないよう\n「が」の {後|うし}ろに よくない こと（たかい）が あるので、{前|まえ}には いい ことが {入|はい}ります。「まずい」「ふるい」「わるい」は よくない ことなので あいません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "a38275dea73e0b52d3171bd47cf1bf27",
       "ruby": "「わたしの へやは せまいです。」と だいたい おなじ いみの {文|ぶん}は どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c625f4e6da5809e2c643c729fdd91528",
+      "ruby": "ポイント：せまい＝ひろく ない\n「ひろいです」は {反対|はんたい}の いみです。「あかるく ない」は くらい こと、「きたなく ない」は きれいだと いう ことで、「せまい」とは ちがいます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8725,6 +9709,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5cf9a4d12d824e3417c254ed3e325689",
+      "ruby": "ポイント：おととい＝{二日|ふつか}まえ\n「きのう」は {一|いち}{日|にち}まえ、「あした」は つぎの {日|にち}、「あさって」は {二日|ふつか}あとです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "5c9db40c05a61990a61cdf8c11f3b942",
       "ruby": "핵심: おととい = {二日|ふつか}まえ(그저께)\nきのう는 어제(하루 전), あした는 내일, あさって는 모레입니다.",
@@ -8741,6 +9733,14 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c9867af13c026eb16dc6539fafb9af77",
+      "ruby": "ポイント：やさしい＝かんたん\n「むずかしい」は {反対|はんたい}の いみです。「ながい」「たいへん」も いみが ちがいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "00faa00071598c03e48e72316127545c",
       "ruby": "「わたる」の つかいかたが いちばん よい {文|ぶん}は どれですか。",
@@ -8749,9 +9749,25 @@
     },
     {
       "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f0c1922e95f69be8f11567cf50af1653",
+      "ruby": "ポイント：わたる＝はしや みちを こえて むこうへ いく\nドアは「あける」、でんわは「かける」、ごはんは「たべる」を つかいます。「わたる」は はし・みち・{川|かわ}など、こえる ところに だけ つかいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "f48b1d44187466b5ab5258bb9deb0b74",
       "ruby": "「しずか」の つかいかたが いちばん よい {文|ぶん}は どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d4ea9a611987cffef962528d53f6a40c",
+      "ruby": "ポイント：しずか＝{音|おと}が ない\nカレーは「からい」、せは「たかい」、てんきは「いい」を つかいます。「しずか」は {音|おと}に ついて つかいます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8768,14 +9784,54 @@
       "target": "OPTION",
       "textMd5": "9f38ca895a8d7ec3fcca3b0cbdc5868c",
       "ruby": "いまの じかんは ちょうど 12{時|じ}です。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ea7df3f95ca0dc4da15f5593729ecf04",
+      "ruby": "ポイント：で＝{手段|しゅだん}（のりものなど）\nのりものなど、{手段|しゅだん}には「で」を つかいます。「に」は つく ところ、「を」は もくてきご、「が」は {主語|しゅご}を あらわします。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "c20bf2cd477ce4efbdc9fa5e49c59618",
       "ruby": "つくえの {上|うえ}（　）ねこが います。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "af587a68cdc5381da1689de257db0791",
+      "ruby": "ポイント：{場所|ばしょ}＋に いる／ある\nいる {場所|ばしょ}、ある {場所|ばしょ}には「に」を つかいます。「で」は {動作|どうさ}を する {場所|ばしょ}、「を」は もくてきご、「へ」は いく ほうこうです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "484c0c0bbe41639927f4314f7c51284c",
+      "ruby": "ポイント：〜が＝{前|まえ}と {後|うし}ろが {反対|はんたい}の ないよう\n「さむい」と「あたたかい」が {反対|はんたい}なので「が」です。「から」は りゆう、「と」は「〜と いっしょに」や「〜と（じょうけん）」、「や」は ならべる ときに つかいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "95da592dcd603024653bb6cca9eac256",
+      "ruby": "ポイント：い{形容詞|けいようし}の {過去|かこ}＝〜かったです\nい{形容詞|けいようし}は「い」を「かった」に かえて、「です」を つけます。「〜いでした」「〜かったでした」「〜いだったです」は まちがった {形|かたち}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e30328454b6924c1a623f05df01ff778",
+      "ruby": "ポイント：〜てから＝〜した あとで（する → して）\n「する」の て{形|かたち}は「して」です。「しって」「しで」「し」は ない {形|かたち}なので、「から」の {前|まえ}に つかえません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8789,6 +9845,46 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8c2e8a0e4a2f613f9526291e314b625f",
+      "ruby": "ポイント：どこへも 〜ません＝どこにも {行|い}かない\n「ぎもんし＋も＋ひてい」で「ぜんぶ 〜ない」の いみに なります。「へか」は ひていと つかいません。「へは」「へを」は「どこ」の {後|うし}ろに つきません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c950f42318e33528ec67af50275344e3",
+      "ruby": "ポイント：な{形容詞|けいようし}を つなぐ ときは「〜で」\nな{形容詞|けいようし}を つなぐ ときは「で」です。「くて」は い{形容詞|けいようし}、「に」は {動詞|どうし}の {前|まえ}、「な」は {名詞|めいし}の {前|まえ}で つかいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "21639881511ea7cb29ab9e2858b6cf5a",
+      "ruby": "ポイント：ます{形|がた}から「ます」を とった {形|かたち}＋に いく＝もくてき\nもくてきを {言|い}う ときは、ます{形|がた}から「ます」を とった {形|かたち}（み）に「に」を つけます。{辞書|じしょ}{形|がた}・て{形|かたち}・た{形|かたち}は「に」の {前|まえ}に {来|き}ません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3de5bdac971a6ade02c4a18699683c8f",
+      "ruby": "ポイント：〜て ください（とる → とって）\n「とる」の て{形|かたち}は「とって」です。「とりて」は ない {形|かたち}です。た{形|かたち}や {辞書|じしょ}{形|がた}には「ください」が つきません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e64f07f2bd8842227a970d95c243c7fc",
+      "ruby": "ポイント：まだ 〜て いません＝{今|いま}まで して いない\n{今|いま}まで して いない ようすは「〜て いません」です。「たべました」「たべて います」は「まだ」と いみが {反対|はんたい}です。「たべませんでした」は {過去|かこ}の ある ときの ことなので、「まだ」と あいません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "c26a18a754b700ef28f4945a25db3b8e",
       "ruby": "わたしは まいばん 11{時|じ}（　）ねます。",
@@ -8797,9 +9893,25 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a12597bceddb54209d19373dc881c672",
+      "ruby": "ポイント：じこく＋に\nきまった じこくには「に」を つけます。「で」は {場所|ばしょ}・{手段|しゅだん}、「を」は もくてきご、「が」は {主語|しゅご}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "fca7bff66d5dbad5dda5038deb0ef7b1",
       "ruby": "ごはんを たべる（　）、{手|て}を あらいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3d48f4ae34c577d420bad915eb2258c3",
+      "ruby": "ポイント：{辞書|じしょ}{形|がた}＋まえに\n「あとで」は た{形|かたち}（たべた あとで）、「ながら」は ます{形|がた}から「ます」を とった {形|かたち}（たべながら）、「てから」は て{形|かたち}（たべてから）に つくので、{辞書|じしょ}{形|がた}の {後|うし}ろに {来|き}ません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8821,6 +9933,14 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f021ed8d16c6112c82821b55896de78c",
+      "ruby": "ポイント：{名詞|めいし}＋だから＝りゆう\n{名詞|めいし}の {後|うし}ろに「から」を つける ときは「だ」を {入|い}れて「だから」に します。「なから」「でから」は ない {形|かたち}です。{名詞|めいし}に「から」を そのまま つけると「〜から（はじまり）」の いみに なります。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "e548522c71e62a6bc960fa77e276047e",
       "ruby": "へやの ＿＿ ＿＿ ★ ＿＿ あります。　★に {入|はい}る ものは どれですか。",
@@ -8832,6 +9952,14 @@
       "target": "OPTION",
       "textMd5": "31cf5d2338796646f08756674878e09a",
       "ruby": "{大|おお}きな",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3d8f48f0717ab5083bcf766af2346e58",
+      "ruby": "ポイント：{場所|ばしょ}に＋{名詞|めいし}を せつめいする ことば＋{名詞|めいし}が ある\n{正|ただ}しい {文|ぶん}：へやの なかに {大|おお}きな いすが あります。「なかに」が {場所|ばしょ}で、「{大|おお}きな」は「いす」の すぐ {前|まえ}に {来|き}ます。★に {入|はい}るのは「{大|おお}きな」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8853,9 +9981,25 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f240a8a6329c5dfa8350fa57e758be85",
+      "ruby": "ポイント：Aと Bを 〜て ください\n{正|ただ}しい {文|ぶん}：ここに なまえと でんわ ばんごうを かいて ください。「でんわ ばんごう」は いっしょに つかい、「かいて ください」で おわります。★に {入|はい}るのは「ばんごうを」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "0e64a4a6c12bb2cf62508ba1bbba6d4a",
       "ruby": "わたしの ＿＿ ＿＿ ★ ＿＿ に すんで います。　★に {入|はい}る ものは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f1e7465e9a3f89fe8540d7371b1c1da5",
+      "ruby": "ポイント：{場所|ばしょ}に すんで いる\n{正|ただ}しい {文|ぶん}：わたしの あには いま とうきょうの ちかくに すんで います。「わたしの」の {後|うし}ろは「あには」、「とうきょうの」は「ちかく」の {前|まえ}です。★に {入|はい}るのは「とうきょうの」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8869,9 +10013,25 @@
     },
     {
       "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "74baef2a35e894499017517753c3e4c7",
+      "ruby": "ポイント：だれの もの\n{正|ただ}しい {文|ぶん}：この かさは だれの ものですか。「この」の {後|うし}ろは「かさは」で、「だれの もの」が つづきます。★に {入|はい}るのは「の」です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "5b330b7d9bec8c4374f1d87e45b17091",
       "ruby": "＿＿ ＿＿ ★ ＿＿ でんきを けします。　★に {入|はい}る ものは どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "GRAMMAR",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ccbd7c87445c7a8e2e35436a9c4a505e",
+      "ruby": "ポイント：{辞書|じしょ}{形|がた}＋まえに\n{正|ただ}しい {文|ぶん}：よる ねる まえに へやの でんきを けします。「ねる まえに」が つづき、「へやの」は「でんき」の すぐ {前|まえ}です。★に {入|はい}るのは「まえに」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8904,6 +10064,14 @@
       "target": "OPTION",
       "textMd5": "717793b6035f0b14a05a085e400e5faa",
       "ruby": "{木村|きむら}さんに でんわする こと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4fcbd2be904f49528f6beb9ec107b734",
+      "ruby": "ポイント：「さきに {店|みせ}に {入|はい}って ください」が おねがい\n{木村|きむら}さんは おくれるので、さきに {店|みせ}に {入|はい}って ほしいと {言|い}って います。{駅|えき}で まつ ことは {書|か}いて ありません。のみものは もう たのんで あります。でんわの {話|はなし}は ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -8957,6 +10125,14 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "76779f38ecd38c16a18e4e51ca93e4ec",
+      "ruby": "ポイント：「{東口|ひがしぐち}を {出|で}て、すぐ {右|みぎ}」\n{店|みせ}は {東口|ひがしぐち}を {出|で}て すぐ {右|みぎ}です。{東口|ひがしぐち}の {中|なか}、{西口|にしぐち}、とおい ところとは {書|か}いて ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "d93d04f8cc4f7b545bbaf1700817e696",
       "ruby": "핵심: 「{東口|ひがしぐち}を {出|で}て、すぐ {右|みぎ}」\n가게는 동쪽 출구를 나와 바로 오른쪽입니다. 출구 안, 서쪽 출구, 먼 곳이라는 말은 없습니다.",
@@ -8997,6 +10173,14 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4a95676b491f4f3cac19cf44e7860780",
+      "ruby": "ポイント：「ごごは … うちで {本|ほん}を {読|よ}みました」\nごごの ことは さいごの {文|ぶん}です。さんぽと あねとの {外出|がいしゅつ}は あさ、カレーは ひるです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "d54e669dea8866435ae74e6d8984d38c",
       "ruby": "핵심: 「ごごは … うちで {本|ほん}を {読|よ}みました」\n오후 일은 마지막 문장입니다. 산책과 언니와의 외출은 아침, 카레는 점심입니다.",
@@ -9008,6 +10192,14 @@
       "target": "OPTION",
       "textMd5": "0cc7efef31b7c74241b00dddaefc11cf",
       "ruby": "{本|ほん}を かったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "592ddef546ad726ba9857f033b65ef3f",
+      "ruby": "ポイント：「{雨|あめ}が ふりましたから」＝りゆう\n「から」の {前|まえ}が りゆうです。つかれた こと、あねが いない こと、{本|ほん}を かった ことは {書|か}いて ありません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -9045,9 +10237,25 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8f7d8ad6c834a28b35c7834845c6784a",
+      "ruby": "ポイント：{土|ど}よう{日|び}・{日|にち}よう{日|び}は ごご 5{時|じ}まで\n{土|ど}よう{日|び}は ごご 5{時|じ}に しまるので、6{時|じ}には もう しまって います。やすみの {日|ひ}は {月|げつ}よう{日|び}で、よる 7{時|じ}まで あいて いるのは {火|か}よう{日|び}から {金|きん}よう{日|び}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "QUESTION_TEXT",
       "textMd5": "4045bbbf1648da870569fbbd3cc30883",
       "ruby": "{本|ほん}は {一人|ひとり} {何|なん}さつまで かりる ことが できますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f366e140ed2feb035be0be55769819e6",
+      "ruby": "ポイント：「{一人|ひとり} 5さつまで」\n{一人|ひとり} 5さつまでです。2は かりる きかん（2{週間|しゅうかん}）、7と 9は しまる じかんと あく じかんです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
@@ -9085,6 +10293,14 @@
     },
     {
       "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "81b5aa174cf7c410fedeb5452029af78",
+      "ruby": "ポイント：「{大学|だいがく}で {日本|にほん}の えいがを べんきょう」\n{大学|だいがく}では {日本|にほん}の えいがを べんきょうして います。りょうりは しゅみです。かんこくの えいが、{日本|にほん}の うたの {話|はなし}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "23fc64680b82f59303227bac779af6b8",
       "ruby": "핵심: 「{大学|だいがく}で {日本|にほん}の えいがを べんきょう」\n대학에서는 일본 영화를 공부합니다. 요리는 취미이고, 한국 영화·일본 노래 이야기는 없습니다.",
@@ -9112,6 +10328,30 @@
       "target": "OPTION",
       "textMd5": "1492441d2199096e967ff7805726ce47",
       "ruby": "{大学|だいがく}で えいがを べんきょうします。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "963cbe3fc2c883586eda18ae26e5212d",
+      "ruby": "ポイント：「ともだちと いっしょに … つくります」\n{週|しゅう}まつは ともだちと いっしょに かんこくの りょうりを つくります。ともだちの うちへ あそびに いくとは {書|か}いて ありません。レストランと {大学|だいがく}の {話|はなし}は {週|しゅう}まつの ことでは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8ffbd32a7cba6e93344b4ff01d231ae4",
+      "ruby": "ポイント：1000 −（100×3 ＋ 200）＝ 500\nりんご 3つで 300{円|えん}、パンが 200{円|えん}で、ぜんぶで 500{円|えん}です。1000{円|えん} {出|だ}したので、おつりは 500{円|えん}です。700{円|えん}は りんごを 1つで {計算|けいさん}した {金|きん}がく、800{円|えん}は パンだけ、300{円|えん}は りんご 3つの ねだんです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ba5e7343904436f580f9e27b1649601c",
+      "ruby": "ポイント：「りんごは 1つ 100{円|えん}」\nりんご 1つは 100{円|えん}です。200{円|えん}は パン、300{円|えん}は りんご 3つ、500{円|えん}は おつりです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },
