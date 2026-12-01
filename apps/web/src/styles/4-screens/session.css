@@ -15,14 +15,6 @@
   font-weight: 700;
   color: rgb(var(--color-ink));
 }
-/* JLP-1012: an iOS 26 home screen app blurs the strip under the status bar.
-   There, plain header space takes the blur and the bar sits clear below it.
-   Safari and Chrome tabs are not standalone, so they stay as they were. */
-@media (display-mode: standalone) {
-  .study-session-header {
-    padding-top: 2.5rem;
-  }
-}
 /* JLP-865 r2: the passage head is one row, tail mark + label over a gray
    line; the text has no rules and indents prose lines only. */
 .study-passage-head {
@@ -271,6 +263,8 @@ label:has(input:checked) .study-option-text {
      wide for a passage (two columns), narrow otherwise. */
   .study-session {
     width: 100%;
+    --study-session-bar-height: 3.5rem;
+    --study-sticky-top: 0px;
     --study-column: 760px;
     --study-gutter: 1rem;
   }
@@ -289,7 +283,7 @@ label:has(input:checked) .study-option-text {
   .study-session-bar {
     margin-inline: auto;
     display: flex;
-    height: 3.5rem;
+    height: var(--study-session-bar-height);
     max-width: var(--container-6xl);
     align-items: center;
     gap: var(--spacing);
@@ -341,10 +335,30 @@ label:has(input:checked) .study-option-text {
       var(--tw-numeric-fraction,);
   }
   .study-session-header {
+    background-color: rgb(var(--color-surface));
+  }
+  /* JLP-1012: the line under the level stays where it was; the bar above
+     it now sticks on its own. */
+  .study-session-meta {
     border-bottom-style: solid;
     border-bottom-width: var(--border-width-default);
     border-color: rgb(var(--color-line));
-    background-color: rgb(var(--color-surface));
+  }
+  /* JLP-1012: iOS 26 blurs a home screen app's top edge unless an opaque,
+     full width sticky box sits there (WebKit fixedContainerEdges). The bar
+     sticks below the PC layout, whose passage column sticks instead. */
+  @media (width < 64rem) {
+    .study-session-header {
+      position: sticky;
+      top: 0;
+      z-index: var(--z-header);
+    }
+    .study-session {
+      --study-sticky-top: var(--study-session-bar-height);
+    }
+  }
+  .study-card-stage {
+    scroll-margin-top: var(--study-sticky-top);
   }
   .study-session-jump:focus-visible {
     outline-style: solid;
@@ -362,8 +376,8 @@ label:has(input:checked) .study-option-text {
     }
   }
   @media (width >= 64rem) {
-    .study-session-bar {
-      height: 4rem;
+    .study-session {
+      --study-session-bar-height: 4rem;
     }
   }
   /* Notices above the question: supply gap, draft saving, stale session. */
@@ -613,7 +627,7 @@ label:has(input:checked) .study-option-text {
   }
   /* Reading passage: focus ring, sticky column on PC, text. */
   .study-passage {
-    scroll-margin-top: 1rem;
+    scroll-margin-top: calc(var(--study-sticky-top) + 1rem);
   }
   .study-passage-text {
     letter-spacing: 0.02em;
