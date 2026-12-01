@@ -7,6 +7,7 @@ import { Icon } from '@nihongo/browser/common/components/Icon'
 import { formatNumber } from '@nihongo/browser/libs/localeFormatters'
 import { resolveUiLocale } from '@nihongo/browser/i18n/types'
 import { JaText } from '@common/components/JaText'
+import { useGradedFurigana } from '@app/practice/session/useFurigana'
 import { jaTextProps } from '@common/libs/jaSpacing'
 import type { ResultQuestionDetailProps } from '@app/practice/result/ResultQuestionDetail'
 
@@ -84,8 +85,12 @@ export const ResultAnswerComparison = ({
   const correctOption = item.question.options.find(
     (option) => option.id === item.correctOptionId
   )
+  const furigana = useGradedFurigana(item.question.furigana)
   return (
-    <dl className="study-result-answer-comparison">
+    <dl
+      className="study-result-answer-comparison"
+      data-furigana={furigana.isOn || undefined}
+    >
       <div>
         <dt
           className={
@@ -97,7 +102,14 @@ export const ResultAnswerComparison = ({
         <dd {...(selectedOption ? jaTextProps(selectedOption.text) : {})}>
           {selectedOption ? (
             <>
-              {selectedOption.label}. <JaText text={selectedOption.text} />
+              {selectedOption.label}.{' '}
+              <JaText
+                ruby={furigana.ruby(
+                  selectedOption.text,
+                  item.question.furigana?.options?.[selectedOption.id]
+                )}
+                text={selectedOption.text}
+              />
             </>
           ) : (
             t('items.unanswered')
@@ -109,7 +121,14 @@ export const ResultAnswerComparison = ({
         <dd {...(correctOption ? jaTextProps(correctOption.text) : {})}>
           {correctOption ? (
             <>
-              {correctOption.label}. <JaText text={correctOption.text} />
+              {correctOption.label}.{' '}
+              <JaText
+                ruby={furigana.ruby(
+                  correctOption.text,
+                  item.question.furigana?.options?.[correctOption.id]
+                )}
+                text={correctOption.text}
+              />
             </>
           ) : (
             t('items.correctAnswerUnavailable')

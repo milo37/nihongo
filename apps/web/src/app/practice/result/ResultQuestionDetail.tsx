@@ -1,3 +1,4 @@
+import { useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { ReactElement } from 'react'
 import type { StudyResultItemView } from '@app/practice/adapters/studyResultView'
@@ -12,6 +13,9 @@ import { resolveUiLocale } from '@nihongo/browser/i18n/types'
 import { JaText } from '@common/components/JaText'
 import { jaTextProps } from '@common/libs/jaSpacing'
 import { SamePassageNote } from '@app/practice/components/SamePassageNote'
+import { QuestionPassage } from '@app/practice/session/components/QuestionPassage'
+import { useGradedFurigana } from '@app/practice/session/useFurigana'
+import { PassageHead } from '@app/practice/session/components/QuestionPassageSections'
 import {
   ResultAnswerComparison,
   ResultManageButtons
@@ -44,6 +48,9 @@ export const ResultQuestionDetail = ({
   const locale = resolveUiLocale(i18n.resolvedLanguage)
   const formattedOrdinal = formatNumber(ordinal, locale)
   const status = getResultStatus(item)
+  const passageRef = useRef<HTMLElement>(null)
+  const furigana = useGradedFurigana(item.question.furigana)
+  const readings = item.question.furigana
   // One language per screen: a Japanese screen shows only tags with a
   // Japanese name, and none from the Korean-only legacy result (no summaries).
   const tagLabels = item.question.tagSummaries
@@ -95,19 +102,41 @@ export const ResultQuestionDetail = ({
         />
       ) : null}
       {item.question.passage ? (
-        <div
+        // #1389: the solve screen's passage, ふりがな switch included.
+        <QuestionPassage
+          key={item.question.id}
           className="study-result-passage"
-          {...jaTextProps(item.question.passage)}
-        >
-          <JaText text={item.question.passage} />
+          furigana={item.question.passageFurigana}
+          hasOtherFurigana={furigana.hasOther}
+          isDecorative={false}
+          isSamePassage={false}
+          passage={item.question.passage}
+          passageAudio={null}
+          passageRef={passageRef}
+          push={undefined}
+        />
+      ) : furigana.hasOther ? (
+        // furi3: no passage, so the same head row named 「문제」 holds the
+        // switch for the question, options and explanation.
+        <div className="study-passage study-result-passage">
+          <PassageHead
+            hasAudio={false}
+            hasFurigana
+            isFuriganaOn={furigana.isFuriganaOn}
+            label="question"
+          />
         </div>
       ) : null}
       <h2
         id="selected-result-question-title"
         className="study-result-question-copy"
+        data-furigana={furigana.isOn || undefined}
         {...jaTextProps(item.question.questionText)}
       >
-        <JaText text={item.question.questionText} />
+        <JaText
+          ruby={furigana.ruby(item.question.questionText, readings?.question)}
+          text={item.question.questionText}
+        />
       </h2>
       <ResultAnswerComparison item={item} />
       <section
@@ -118,6 +147,11 @@ export const ResultQuestionDetail = ({
         <Explanation
           explanationJa={item.explanationJa}
           explanationKo={item.explanationKo}
+          rubyJa={furigana.ruby(
+            item.explanationJa ?? '',
+            readings?.explanationJa
+          )}
+          rubyKo={furigana.ruby(item.explanationKo, readings?.explanationKo)}
         />
       </section>
     </article>
