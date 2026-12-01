@@ -28,9 +28,10 @@ const reviewedFuriganaSchema = z
   .nullable()
   .optional()
 
-export const reviewedQuestionOptionSchema = publicQuestionOptionSchema.safeExtend({
-  textFurigana: reviewedFuriganaSchema
-})
+export const reviewedQuestionOptionSchema =
+  publicQuestionOptionSchema.safeExtend({
+    textFurigana: reviewedFuriganaSchema
+  })
 
 export const reviewedQuestionSchema = publicPracticeQuestionSchema
   .safeExtend({
