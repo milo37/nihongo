@@ -8,12 +8,20 @@ import {
   parseFuriganaPassageList,
   planFuriganaPassageList
 } from './furiganaPassageList.js'
+import {
+  FURIGANA_TEXT_LEVELS,
+  collectImportedTexts,
+  parseFuriganaTextList,
+  planFuriganaTextList
+} from './furiganaTextList.js'
 
 /**
  * #1182: writes content/furigana/reading-passages.v1.json from the reading
  * passages of content/question-imports. A development tool: the analyzer
  * (lindera, IPADIC dictionary) is a dev dependency and this file stays out of
  * the build. Reviewed entries are never overwritten. Prints one JSON line.
+ * #1413: also writes question-texts.<level>.v1.json (question text, options,
+ * explanations) for each level.
  */
 const GENERATOR = 'lindera-wasm-nodejs-ipadic 2.0.0 (IPADIC)'
 const root = fileURLToPath(new URL('../../../../', import.meta.url))
@@ -52,6 +60,38 @@ const run = async (): Promise<void> => {
     GENERATOR
   )
   await writeFile(listFile, `${JSON.stringify(next, null, 2)}\n`)
+  const imported = collectImportedTexts(files)
+  const textCounts: Record<string, { texts: number; reviewed: number }> = {}
+  let textKanjiWithoutReading = 0
+  for (const level of FURIGANA_TEXT_LEVELS) {
+    const file = resolve(
+      root,
+      `content/furigana/question-texts.${level.toLowerCase()}.v1.json`
+    )
+    const currentTexts = await readFile(file).then(
+      (bytes) => parseFuriganaTextList(bytes),
+      (error: NodeJS.ErrnoException) => {
+        if (error.code === 'ENOENT') return null
+        throw error
+      }
+    )
+    const nextTexts = planFuriganaTextList(
+      level,
+      imported,
+      currentTexts,
+      draft,
+      GENERATOR
+    )
+    await writeFile(file, `${JSON.stringify(nextTexts, null, 2)}\n`)
+    textCounts[level] = {
+      texts: nextTexts.texts.length,
+      reviewed: nextTexts.texts.filter((entry) => entry.reviewedBy !== null)
+        .length
+    }
+    textKanjiWithoutReading += nextTexts.texts
+      .filter((entry) => entry.target !== 'EXPLANATION_KO')
+      .flatMap((entry) => kanjiWithoutReading(entry.ruby)).length
+  }
   const unread = next.passages.flatMap((entry) =>
     kanjiWithoutReading(entry.ruby)
   )
@@ -61,7 +101,9 @@ const run = async (): Promise<void> => {
       passages: next.passages.length,
       reviewed: next.passages.filter((entry) => entry.reviewedBy !== null)
         .length,
-      kanjiWithoutReading: unread.length
+      kanjiWithoutReading: unread.length,
+      texts: textCounts,
+      textKanjiWithoutReading
     })}\n`
   )
 }
