@@ -182,3 +182,16 @@ bash scripts/explanation-ja-publish.sh confirm option-bias-p1   # 329개 새 버
 
 - 서버에서 배포된 SHA의 26개 파일(`OPTION_BIAS_P1_FILE_NAMES`)과 묶음 파일, 그리고 #1417 직전 dev(07742b93)의 같은 26개(지금 공개된 보기 글로 문제 찾기용)를 받습니다. 329문항은 07742b93과 main c17f1087(STAGING 공개분)에서 내용이 같습니다. SSM comment `option-bias-p1-publish <mode>`. terraform 변경 없음.
 - 기대: dry run에서 329문항이 새 버전 대상. 329가 아니면 confirm하지 말고 JSON 한 줄을 BE에 보냅니다. confirm 뒤 다시 돌리면 0건입니다.
+
+### C-4. 후리가나 목록 적재 (#1182, #1413, 팀 실행)
+
+검수된 후리가나 목록 하나를 적재합니다. 지문 목록은 배포 때 `loadFurigana` 단계가 미리보기만 하므로, 문항 글 목록(급수별)과 함께 이 스크립트로 넣습니다. 순서: 해설·보기 정정(부록 C) → 문항 세트 공개(부록 B) → 후리가나(문항 글 후리가나는 공개 version 글에 붙음).
+
+```sh
+bash scripts/furigana-load.sh dry-run reading-passages.v1.json      # 쓰기 없음
+bash scripts/furigana-load.sh load reading-passages.v1.json
+bash scripts/furigana-load.sh dry-run question-texts.n5.v1.json     # n5 → n4 → n3 → n2 → n1, 급수마다 dry-run 뒤 load
+```
+
+- 서버에서 배포된 SHA의 `content/furigana/<파일>` 하나를 받아 읽기 전용으로 붙이고, 배포 단계와 같은 migration 로그인(migrate.env)으로 실행합니다. 허용 파일 6개 밖은 받기 전에 거부합니다. SSM comment `furigana-load <mode> <file>`, 서버 제한 15분. terraform 변경 없음.
+- 출력은 `status …`와 JSON 한 줄(`furigana_list_dry_run`/`furigana_list_loaded`). 문항 글 목록은 그 급수의 지문 아닌 행만 지우고 다시 넣습니다. 기대 수(`reviewed` 등)는 BE가 실행 전에 알려 준 값과 맞춰 보고, 다르면 load하지 않고 JSON 한 줄을 BE에 보냅니다.
