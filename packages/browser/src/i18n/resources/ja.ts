@@ -757,6 +757,7 @@ export const jaCoreResources = {
       },
       question: {
         passageLabel: '文章',
+        questionLabel: '問題',
         furiganaLabel: 'ふりがなを表示',
         furiganaNone: 'この文章にはまだふりがながありません。',
         samePassage: '前の問題と同じ文章',

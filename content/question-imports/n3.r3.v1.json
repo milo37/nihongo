@@ -225,7 +225,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "部活動の試合に負けて、落ち込んでいたこと"
+            "text": "試合に負けて、落ち込んでいたこと"
           }
         ],
         "correctOptionKey": "option-4"
@@ -250,7 +250,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "司会の人と、顔見知りだったから"
+            "text": "司会の人と、前から顔見知りだったから"
           },
           {
             "clientOptionKey": "option-3",
@@ -320,11 +320,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "男の子は、家で料理を作るべきだ。"
+            "text": "男の子は、自分の家で料理を作るべきだ。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "食堂を続けるには、お金が足りない。"
+            "text": "食堂を続けていくには、お金が足りない。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -444,15 +444,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "子どものころから"
+            "text": "小さい子どものころから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "母に作り方を書いてもらってから"
+            "text": "母のノートをもらってから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "梅干しを作るのを手伝い始めてから"
+            "text": "梅干し作りを手伝ってから"
           },
           {
             "clientOptionKey": "option-4",
@@ -543,7 +543,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "恥ずかしいので、声をかけないようにしようと思っている。"
+            "text": "次も、声をかけないでおこうと思っている。"
           },
           {
             "clientOptionKey": "option-2",
@@ -555,7 +555,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "電車では、いつも立っていようと思っている。"
+            "text": "電車では、立っていようと思っている。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -654,7 +654,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "おばあさんへのあいさつのしかた"
+            "text": "長い時間迷うこと"
           }
         ],
         "correctOptionKey": "option-3"
@@ -712,15 +712,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "金曜日に、店に電話する。"
+            "text": "金曜日に、自分で店に電話する。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "会費を、水曜日までに払う。"
+            "text": "会費を、水曜日までに幹事に払う。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "新入社員に、メールを送る。"
+            "text": "新入社員に、おわびのメールを送る。"
           }
         ],
         "correctOptionKey": "option-1"
