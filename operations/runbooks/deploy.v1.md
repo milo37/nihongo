@@ -169,4 +169,4 @@ bash scripts/explanation-ja-publish.sh confirm reading-r3-bias   # 89개 새 버
 ```
 
 - 서버에서 배포된 SHA의 r3 5개 파일(n1~n5 r3)과 묶음 파일, 그리고 #1410 직전 dev(e8fcf3c9)의 같은 5개(지금 공개된 보기 글로 문제 찾기용)를 받습니다. SSM comment `reading-r3-bias-publish <mode>`. terraform 변경 없음.
-- 기대: dry run에서 89문항이 새 버전 대상. 89가 아니면 confirm하지 말고 JSON 한 줄을 BE에 보냅니다. confirm 뒤 다시 돌리면 0건입니다.
+- 기대: dry run의 새 버전 대상 = 묶음 파일 항목 중 아직 안 돌린 수(#1410만이면 89, 남은 49문항 PR 뒤에는 e8fcf3c9 대비 누적이라 BE가 알려 준 수). 이미 돌린 문항은 건너뜀으로 나오므로 옛 세트는 늘 e8fcf3c9입니다. 기대 수가 아니면 confirm하지 말고 JSON 한 줄을 BE에 보냅니다. confirm 뒤 다시 돌리면 0건입니다.
