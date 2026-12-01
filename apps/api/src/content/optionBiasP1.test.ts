@@ -130,9 +130,10 @@ describe('#1405 first option bias fix', () => {
     expect(ids).toHaveLength(329)
     expect(new Set(ids).size).toBe(ids.length)
     const published = new Map(
-      (await readExplanationJaFile(publishedFile)).items.map(
-        ({ clientItemId, explanationJa }) => [clientItemId, explanationJa]
-      )
+      (await readExplanationJaFile(publishedFile)).items.map((item) => [
+        item.clientItemId,
+        item
+      ])
     )
     const setItems = new Map<string, Item>()
     for (const name of OPTION_BIAS_P1_FILE_NAMES) {
@@ -146,10 +147,15 @@ describe('#1405 first option bias fix', () => {
       // A Japanese explanation published from explanations-ja (#976, #1239,
       // #1243) stays the published one; the set file never got it (#1417).
       expect(item.explanationJa, item.clientItemId).toBe(
-        published.get(item.clientItemId) ?? content?.explanationJa ?? null
+        published.get(item.clientItemId)?.explanationJa ??
+          content?.explanationJa ??
+          null
       )
       expect(item.explanationJa, item.clientItemId).not.toBeNull()
-      expect(item.explanationKo).toBe(content?.explanationKo)
+      expect(item.explanationKo, item.clientItemId).toBe(
+        published.get(item.clientItemId)?.explanationKo ??
+          content?.explanationKo
+      )
     }
   })
 })
