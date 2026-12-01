@@ -85,7 +85,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "あたらしい くつでは なかったから"
+            "text": "くつが ふるいから"
           },
           {
             "clientOptionKey": "option-3",
@@ -93,7 +93,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "学校で ころんだから"
+            "text": "くつを かったから"
           }
         ],
         "correctOptionKey": "option-1"
@@ -118,11 +118,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "すてた"
+            "text": "すてて しまった"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あたらしい くつを かった"
+            "text": "どろが ついて いる"
           },
           {
             "clientOptionKey": "option-4",
@@ -151,7 +151,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "テストを やすむ"
+            "text": "がっこうの テストを やすむ"
           },
           {
             "clientOptionKey": "option-3",
@@ -240,8 +240,8 @@
         "difficulty": "NORMAL",
         "questionText": "かえる まえに 何を しましたか。",
         "passage": "日よう日、いもうとと こうえんへ いきました。いもうとは 4さいです。こうえんの すなばで、いっしょに 大きい 山を つくりました。山の 中に トンネルも つくりました。かえる まえに、手を きれいに あらいました。",
-        "explanationKo": "핵심: 「かえる まえに、手を きれいに あらいました」\n청소·주스·사진은 나오지 않습니다.",
-        "explanationJa": "ポイント：「かえる まえに、手を きれいに あらいました」\nそうじ、ジュース、しゃしんの はなしは ありません。",
+        "explanationKo": "핵심: 「かえる まえに、手を きれいに あらいました」\n여동생과 놀았지만 같이 잤다는 말은 없고, 주스·사진도 나오지 않습니다.",
+        "explanationJa": "ポイント：「かえる まえに、手を きれいに あらいました」\nいもうとと あそびましたが、いっしょに ねた はなしは ありません。ジュース、しゃしんの はなしも ありません。",
         "tagNames": ["reading.detail"],
         "options": [
           {
@@ -250,7 +250,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "すなばを そうじした"
+            "text": "いもうとと ねた"
           },
           {
             "clientOptionKey": "option-3",
@@ -287,7 +287,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "まどの ちかく"
+            "text": "きょうしつの まどの ちかく"
           },
           {
             "clientOptionKey": "option-4",
@@ -312,7 +312,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ペンギン"
+            "text": "さかなや ペンギン"
           },
           {
             "clientOptionKey": "option-2",
@@ -324,7 +324,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "すいぞくかんの レストラン"
+            "text": "レストラン"
           }
         ],
         "correctOptionKey": "option-3"
@@ -522,7 +522,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "駅"
+            "text": "えきまえ"
           }
         ],
         "correctOptionKey": "option-3"
@@ -543,7 +543,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "20日（火）の ごご"
+            "text": "20日（火）"
           },
           {
             "clientOptionKey": "option-2",
@@ -555,7 +555,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "やめる"
+            "text": "やめに なる"
           }
         ],
         "correctOptionKey": "option-3"
@@ -584,7 +584,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ねこが 2ひき"
+            "text": "くろい ねこが 2ひき"
           },
           {
             "clientOptionKey": "option-4",
@@ -621,7 +621,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "おゆが あつい おふろ"
+            "text": "あつい おふろ"
           }
         ],
         "correctOptionKey": "option-3"
@@ -669,13 +669,13 @@
         "difficulty": "NORMAL",
         "questionText": "ゆうたさんは うちに かえったら、何を しますか。",
         "passage": "ゆうたへ\nきょうは しごとで おそく なります。かえるのは よる 8時ごろです。うちの かぎは ポストの 中に あります。ポストの ばんごうは 1234です。かえったら、まどを あけて ください。れいぞうこに ジュースが あります。\n母",
-        "explanationKo": "핵심: 「かえったら、まどを あけて ください」\n저녁·전화·쇼핑은 나오지 않습니다.",
-        "explanationJa": "ポイント：「かえったら、まどを あけて ください」\nばんごはん、でんわ、かいものの はなしは ありません。",
+        "explanationKo": "핵심: 「かえったら、まどを あけて ください」\n저녁·전화 이야기는 없고, 밤 8시쯤 돌아오는 것은 어머니입니다.",
+        "explanationJa": "ポイント：「かえったら、まどを あけて ください」\nばんごはん、でんわの はなしは ありません。よる 8時ごろ かえるのは 母です。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ばんごはんを つくる"
+            "text": "ごはんを つくる"
           },
           {
             "clientOptionKey": "option-2",
@@ -687,7 +687,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "かいものに いく"
+            "text": "よる 8時に かえる"
           }
         ],
         "correctOptionKey": "option-2"
@@ -749,7 +749,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "雪が すくなかったから"
+            "text": "その 日は 雪が すくなかったから"
           },
           {
             "clientOptionKey": "option-4",
@@ -873,7 +873,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "うたう 人に あった"
+            "text": "うたう 人に ホールで あった"
           },
           {
             "clientOptionKey": "option-2",
