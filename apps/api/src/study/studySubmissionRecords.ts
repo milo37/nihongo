@@ -1,31 +1,4 @@
-import {
-  listeningScriptSchema,
-  type ListeningAudioRef,
-  type ListeningScript
-} from '@nihongo/contracts/question/listening'
-import type { QuestionType } from '@nihongo/contracts/common/enum'
-import { releaseListeningAudio } from '../content/listeningAudio.js'
-
-/** #1368: after the answer a listening question brings its script and audio. */
-const listeningReview = (
-  questionType: QuestionType,
-  script: unknown,
-  options: ReadonlyArray<{ readonly text: string }>
-): {
-  listeningScript?: ListeningScript
-  listeningAudio?: ListeningAudioRef | null
-} => {
-  if (script === null) return {}
-  const listeningScript = listeningScriptSchema.parse(script)
-  return {
-    listeningScript,
-    listeningAudio: releaseListeningAudio().refFor({
-      questionType,
-      script: listeningScript,
-      optionTexts: options.map(({ text }) => text)
-    })
-  }
-}
+import { listeningReview } from '../question/listeningReview.js'
 import { randomUUID } from 'node:crypto'
 import { applyWrongNoteReview } from '@nihongo/domain/review/apply-wrong-note-review'
 
@@ -36,6 +9,10 @@ import {
   type StudySessionStatus
 } from '../generated/prisma/client.js'
 import { toPassageFurigana } from '../question/passageFurigana.js'
+import {
+  findTextFurigana,
+  toReviewedReadings
+} from '../question/reviewedFurigana.js'
 import { type ExistingStudyOwner } from './studySessionRepository.js'
 
 import {
@@ -139,6 +116,12 @@ export const loadStudyResultRecord = async (
             questionVersionId: true
           }
         })
+  // #1413: readings of the question text, options and explanations.
+  const textFurigana = await findTextFurigana(
+    client,
+    questionVersionIds,
+    options.map(({ id }) => id)
+  )
   const tags =
     questionVersionIds.length === 0
       ? []
@@ -246,6 +229,11 @@ export const loadStudyResultRecord = async (
       correctOptionId: questionVersion.correctOptionId,
       explanationKo: questionVersion.explanationKo,
       explanationJa: questionVersion.explanationJa,
+      readings: toReviewedReadings(
+        questionVersion,
+        optionsByVersionId.get(questionVersion.id) ?? [],
+        textFurigana
+      ),
       ...listeningReview(
         questionVersion.questionType,
         questionVersion.listeningScript,

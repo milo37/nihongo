@@ -695,7 +695,7 @@ describe('question catalog PostgreSQL integration', () => {
     ).rejects.toBe(rollback)
   })
 
-  it('후리가나 표는 대상 하나에 한 줄, 검수 표시는 함께, 앱은 읽기만 한다 (#1182)', async () => {
+  it('후리가나 표는 대상 하나에 한 줄, 검수 표시는 함께, 앱은 읽기만 한다 (#1182, #1413)', async () => {
     // The probe writes as the fixture owner in a rolled-back transaction;
     // only the current-source run has that connection.
     if (!isCurrentSourceIntegration) return
@@ -764,6 +764,34 @@ describe('question catalog PostgreSQL integration', () => {
             DELETE FROM "ReadingPassage" WHERE "id" = ${passage?.id}::uuid
           `,
           'Furigana_passageId_fkey'
+        )
+        // #1413: a version has one row per target (question text and the two
+        // explanations), and those targets take the version key only.
+        const [version] = await transaction.$queryRaw<{ id: string }[]>`
+          SELECT "id"::text AS "id" FROM "QuestionVersion"
+          ORDER BY "id" LIMIT 1
+        `
+        const insertVersion = (target: string) => transaction.$executeRaw`
+          INSERT INTO "Furigana" ("target", "questionVersionId", "textMd5",
+            "segments", "origin")
+          VALUES (${target}::"FuriganaTarget", ${version?.id}::uuid,
+            md5(${text}), '[]', 'AUTO')
+        `
+        for (const target of [
+          'QUESTION_TEXT',
+          'EXPLANATION_JA',
+          'EXPLANATION_KO'
+        ]) {
+          expect(await insertVersion(target)).toBe(1)
+        }
+        await refuses(
+          () => insertVersion('EXPLANATION_JA'),
+          'Furigana_questionVersionId_target_key'
+        )
+        await refuses(() => insertVersion('OPTION'), 'Furigana_target_check')
+        await refuses(
+          () => insert('EXPLANATION_KO', 'AUTO', null),
+          'Furigana_target_check'
         )
         throw rollback
       })

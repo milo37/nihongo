@@ -207,8 +207,8 @@
         "difficulty": "EASY",
         "questionText": "毎朝 六時に 「起きて」、散歩を します。「起きて」の 読み方は どれですか。",
         "passage": null,
-        "explanationKo": "핵심: 起きる = おきる(일어나다)\nいきて는 「生きて」(살아서), きて는 「来て·着て」의 읽기이고, たきて는 없는 읽기입니다.",
-        "explanationJa": "ポイント：起きる＝おきる\n「いきて」は「生きて」、「きて」は「来て・着て」の 読み方で、「たきて」と いう 読み方は ありません。",
+        "explanationKo": "핵심: 起きる = おきる(일어나다)\nいきて는 「生きて」(살아서), あきて는 「飽きて」(질려서)의 읽기이고, たきて는 없는 읽기입니다.",
+        "explanationJa": "ポイント：起きる＝おきる\n「いきて」は「生きて」、「あきて」は「飽きて」の 読み方で、「たきて」と いう 読み方は ありません。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -217,7 +217,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "きて"
+            "text": "あきて"
           },
           {
             "clientOptionKey": "option-3",
@@ -240,8 +240,8 @@
         "difficulty": "EASY",
         "questionText": "あの 店では 古い 本を 「売って」 います。「売って」の 読み方は どれですか。",
         "passage": null,
-        "explanationKo": "핵심: 売る = うる(팔다)\nかって는 「買って」(사서)의 읽기, ばいって는 「売」의 음독 「ばい」를 붙인 것, うて는 「っ」을 빠뜨린 것입니다.",
-        "explanationJa": "ポイント：売る＝うる\n「かって」は「買って」の 読み方、「ばいって」は「売」の 音「ばい」を 使った もの、「うて」は 小さい「っ」が ありません。",
+        "explanationKo": "핵심: 売る = うる(팔다)\nかって는 「買って」(사서), うたって는 「歌って」(노래하고)의 읽기, ばいって는 「売」의 음독 「ばい」를 붙인 것입니다.",
+        "explanationJa": "ポイント：売る＝うる\n「かって」は「買って」、「うたって」は「歌って」の 読み方、「ばいって」は「売」の 音「ばい」を 使った ものです。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -258,7 +258,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "うて"
+            "text": "うたって"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1665,19 +1665,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "子どもが 大きな 声で こわれました。"
+            "text": "公園で 子どもが 大きな 声で こわれました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "雨で 今日の 試合が こわれました。"
+            "text": "強い 雨で 今日の 試合が こわれました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "駅で 古い 友だちと こわれました。"
+            "text": "駅の 前で 古い 友だちと こわれました。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "落とした 時計が こわれて、動かなく なりました。"
+            "text": "落とした 時計が こわれて しまいました。"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1702,7 +1702,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "毎日 ピアノを 伝えて います。"
+            "text": "毎日 家で ピアノを 伝えて います。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1735,7 +1735,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "先生の 話を よく さがしました。"
+            "text": "授業で 先生の 話を よく さがしました。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1768,7 +1768,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "手紙に 切手を かざりました。"
+            "text": "出す 前に 手紙に 切手を かざりました。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1776,7 +1776,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "犬に えさを かざりました。"
+            "text": "朝 起きて 犬に えさを かざりました。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1797,7 +1797,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "この 店の パンは いっしょうけんめい 安いです。"
+            "text": "駅前の 店の パンは いっしょうけんめい 安いです。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1805,11 +1805,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "朝から 雨が いっしょうけんめい 降って います。"
+            "text": "今日は 朝から 雨が いっしょうけんめい 降って います。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "今は いっしょうけんめい 十時です。"
+            "text": "時計を 見ると、今は いっしょうけんめい 十時です。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1834,7 +1834,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "弟が 部屋を よごれました。"
+            "text": "弟が 遊んで 私の 部屋を よごれました。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1863,11 +1863,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "毎日 電車で 会社に えらんで います。"
+            "text": "父は 毎日 電車で 会社に えらんで います。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "暑いので、窓を えらびました。"
+            "text": "部屋が 暑いので、窓を 全部 えらびました。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1875,7 +1875,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "かぜが 早く えらぶと いいですね。"
+            "text": "お母さんの かぜが 早く えらぶと いいですね。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1904,7 +1904,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "今日は さかんに 寒いですね。"
+            "text": "今日は 朝から さかんに 寒いですね。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1966,15 +1966,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "冷蔵庫で ジュースを ひえました。"
+            "text": "暑いので、冷蔵庫で ジュースを ひえました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "寝る 前に 電気が ひえました。"
+            "text": "昨日 寝る 前に 部屋の 電気が ひえました。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "熱い スープを ひえて 飲みます。"
+            "text": "母が 作った 熱い スープを ひえて 飲みます。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1995,15 +1995,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ほとんど 来週 また 会いましょう。"
+            "text": "では、ほとんど 来週 また 会いましょう。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この 道は 夜 ほとんど 危ないです。"
+            "text": "駅の 前の この 道は 夜 ほとんど 危ないです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "宿題は ほとんど 終わりました。"
+            "text": "夏休みの 宿題は もう ほとんど 終わりました。"
           },
           {
             "clientOptionKey": "option-4",
@@ -2036,11 +2036,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "かさを たずねて 出かけます。"
+            "text": "雨なので、かさを たずねて 出かけます。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "毎晩 十時に たずねて 寝ます。"
+            "text": "毎晩 十時に たずねて すぐ 寝ます。"
           }
         ],
         "correctOptionKey": "option-2"

@@ -1,0 +1,1258 @@
+{
+  "items": [
+    {
+      "clientItemId": "n5-g4-grammar-01",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "きのう デパートへ 行きました。くつを かいたかったです。（　）、いい くつが ありませんでした。",
+        "explanationKo": "핵심: でも = 하지만(앞과 반대되는 내용)\n신발을 사고 싶었는데 좋은 신발이 없었다는, 기대와 반대되는 내용이 이어지므로 「でも」입니다. それから·そして는 일을 차례로 이어 말할 때, だから는 앞이 이유일 때 씁니다.",
+        "explanationJa": "ポイント：でも（まえと はんたいの こと）\nくつを かいたかったのに、いい くつが なかったので「でも」です。「それから」「そして」は つぎの ことを いう とき、「だから」は まえが りゆうの ときに つかいます。",
+        "tagNames": ["grammar.contrast-connect"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "でも"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "それから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "だから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "そして"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-02",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "けさは 七時に おきました。シャワーを あびました。（　）、あさごはんを たべました。",
+        "explanationKo": "핵심: それから = 그리고 나서(다음에 한 일)\n일어나서 샤워하고, 그다음에 아침을 먹었다는 순서이므로 「それから」입니다. でも는 반대 내용, だから는 앞이 이유일 때, では는 이야기를 바꾸거나 정리할 때 써서 맞지 않습니다.",
+        "explanationJa": "ポイント：それから（つぎに した こと）\nシャワーの あとで あさごはんを たべたので「それから」です。「でも」は はんたいの こと、「だから」は りゆう、「では」は はなしを かえる ときに つかいます。",
+        "tagNames": ["grammar.time-change"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "でも"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "だから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "それから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "では"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-03",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "きょうは あさから あめが たくさん ふって います。（　）、どこへも 行かないで、いえで ほんを よみます。",
+        "explanationKo": "핵심: だから = 그래서(앞이 이유)\n비가 많이 와서 집에서 책을 읽는다는, 앞이 이유이고 뒤가 결과인 흐름이므로 「だから」입니다. でも는 반대 내용, それから는 다음에 한 일, じゃあ는 대화에서 상대 말을 받을 때 써서 맞지 않습니다.",
+        "explanationJa": "ポイント：だから（まえが りゆう）\nあめが ふって いるので いえに います。だから「だから」です。「でも」は はんたいの こと、「それから」は つぎの こと、「じゃあ」は はなしことばで あいての ことばを うける ときに つかいます。",
+        "tagNames": ["grammar.cause-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "でも"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "だから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "それから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "じゃあ"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-04",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "わたしの へやには まどが 二つ あります。まどから こうえん（　）みえます。こどもたちが よく そこで あそんで います。",
+        "explanationKo": "핵심: 명사 + が + みえる = ~이 보이다\n「みえる」(보이다)는 보이는 것에 「が」를 씁니다. を는 「みる」처럼 목적어를 받는 동사에, で는 동작하는 장소, へ는 가는 방향에 씁니다.",
+        "explanationJa": "ポイント：〜が みえる\n「みえる」の まえは「が」です。「を」は「みる」の ときに つかいます。「で」は なにかを する ばしょ、「へ」は 行く ほうです。",
+        "tagNames": ["grammar.particle"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "を"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "で"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "が"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "へ"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-05",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "にちようびに ともだち（　）いっしょに うみへ 行きました。うみで およいで、それから すしを たべました。",
+        "explanationKo": "핵심: 사람 + と いっしょに = ~와 함께\n친구와 함께 바다에 갔다는 뜻이므로 「と」입니다. を는 목적어, が는 주어, で는 장소·수단이라 「いっしょに」 앞에 오지 않습니다.",
+        "explanationJa": "ポイント：ひと＋と いっしょに\nともだちと いっしょに 行ったので「と」です。「を」「が」「で」は「いっしょに」の まえに つかいません。",
+        "tagNames": ["grammar.particle"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "を"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "と"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "が"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "で"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-06",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "きょうは とても あついですね。つめたい ジュースが（　）です。",
+        "explanationKo": "핵심: ます형 + たい = ~하고 싶다\n더운 날 차가운 주스를 마시고 싶다는 마음이므로 「のみたい」입니다. 「ジュースが」 뒤에 「のんでです」「のみです」「のまないです」는 문장이 되지 않습니다.",
+        "explanationJa": "ポイント：〜たい（したい こと）\nあついので つめたい ジュースを のみたいです。「ジュースが」の あとに「のんでです」「のみです」「のまないです」は いいません。",
+        "tagNames": ["grammar.must-will"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "のんで"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "のみたい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "のみ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "のまない"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-07",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "A「あしたは やすみですね。いっしょに こうえんへ（　）。」\nB「いいですね。行きましょう。」",
+        "explanationKo": "핵심: ~ませんか = ~하지 않을래요?(권유)\nB가 「いいですね。行きましょう」라고 받으므로 A는 내일 같이 가자고 권하고 있습니다. 「行きましたか」는 과거, 「行って いますか」는 지금 하고 있는 일, 「行きませんでした」는 과거 부정이라 「あした」와 맞지 않습니다.",
+        "explanationJa": "ポイント：〜ませんか（さそう ことば）\nBが「いいですね」と こたえて いるので、Aは さそって います。「行きましたか」「行きませんでした」は まえの こと、「行って いますか」は いまの ことです。",
+        "tagNames": ["grammar.must-will"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "行きましたか"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "行って いますか"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "行きませんでした"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "行きませんか"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-08",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "うちでは、ごはんを たべる（　）、かならず てを あらいます。ははが いつも そう いいます。",
+        "explanationKo": "핵심: 사전형 + まえに = ~하기 전에\n밥을 먹기 전에 손을 씻는다는 뜻이므로 「たべる まえに」입니다. あとで는 「たべた あとで」처럼 た형 뒤에 오고, ながら·たり는 「たべながら」「たべたり」처럼 ます형·た형에 붙어 「たべる」 뒤에 올 수 없습니다.",
+        "explanationJa": "ポイント：じしょけい＋まえに\nごはんを たべる まえに てを あらいます。「あとで」は「たべた あとで」、「ながら」は「たべながら」、「たり」は「たべたり」と いうので、「たべる」の あとに つきません。",
+        "tagNames": ["grammar.time-change"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "あとで"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "まえに"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ながら"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "たり"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-09",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "ははは「しゅくだいが おわったら、テレビを みても いいですよ」と いいます。だから、わたしは まいにち しゅくだいを（　）、テレビを みます。",
+        "explanationKo": "핵심: て형 + から = ~하고 나서\n엄마가 숙제가 끝나면 TV를 봐도 된다고 했으므로 숙제를 하고 나서 TV를 봅니다. 「する まえに」「しないで」「しながら」는 숙제를 끝내기 전에 TV를 보는 뜻이 되어 엄마 말과 어긋납니다.",
+        "explanationJa": "ポイント：〜てから（あとで）\nははは「しゅくだいが おわったら」と いって いるので、しゅくだいを してから テレビを みます。ほかは しゅくだいが おわる まえに テレビを みる いみに なります。",
+        "tagNames": ["grammar.time-change"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "する まえに"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "しないで"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "しながら"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "してから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-10",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "あさごはんに たまごを たべたいです。でも、れいぞうこを あけると、たまごが 一つ（　）ありません。",
+        "explanationKo": "핵심: 수량 + しか + ない = ~밖에 없다\n「ありません」과 함께 「一つしか ありません」(하나밖에 없다)이 됩니다. だけ는 「一つだけ あります」처럼 긍정과 함께 쓰고, を·が는 「一つを ありません」「一つが ありません」처럼 문장이 되지 않습니다.",
+        "explanationJa": "ポイント：〜しか ＋ ない\n「一つしか ありません」は 一つだけ ある いみです。「だけ」は「一つだけ あります」と いいます。「一つを ありません」「一つが ありません」とは いいません。",
+        "tagNames": ["grammar.scope-emphasis"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "しか"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "だけ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "を"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "が"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-11",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "A「バスと でんしゃと どちらが はやいですか。」\nB「でんしゃの（　）はやいです。バスは みちが こんで いますから。」",
+        "explanationKo": "핵심: ~の ほうが + 형용사 = ~쪽이 더 ~하다\n「どちらが」로 물었으므로 「でんしゃの ほうが はやい」로 답합니다. より는 「バスより」처럼 비교 대상에, だけ는 한정, から는 이유·출발점이라 「でんしゃの」 뒤에 맞지 않습니다.",
+        "explanationJa": "ポイント：AとBと どちらが 〜か → Aの ほうが 〜\n「どちらが」の こたえは「〜の ほうが」です。「より」は「バスより」の ように くらべる ものの あとに つかいます。",
+        "tagNames": ["grammar.scope-emphasis"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "より"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "だけ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "から"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ほうが"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-12",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "やまださんへ\nわたしは ごご 三時に かえります。それまで へやで まって（　）。\nリー",
+        "explanationKo": "핵심: て형 + ください = ~해 주세요(부탁)\n세 시에 돌아오니 그때까지 방에서 기다려 달라는 메모이므로 「まって ください」입니다. 「まって います」「まって いました」는 쓰는 사람이 기다린다는 뜻이 되어 밖에 있는 리 씨와 맞지 않고, 「まって ありました」는 말이 되지 않습니다.",
+        "explanationJa": "ポイント：〜て ください（たのむ）\nリーさんは いま いません。やまださんに まって もらいたいので「まって ください」です。「まって います」「まって いました」は じぶんが まつ いみです。",
+        "tagNames": ["grammar.conjugation"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ください"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "います"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いました"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ありました"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-13",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "〈わたしの 一日〉\nわたしは まいあさ 六時（　）おきます。それから、いぬと いっしょに こうえんを さんぽします。",
+        "explanationKo": "핵심: 시각 + に = ~에(때)\n여섯 시에 일어난다는 때를 나타내므로 「に」입니다. を는 목적어, で는 장소·수단, が는 주어라 시각 뒤에 오지 않습니다.",
+        "explanationJa": "ポイント：じかん＋に\n「六時に おきます」の ように、じかんの あとは「に」です。「を」「で」「が」は つかいません。",
+        "tagNames": ["grammar.particle"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "を"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "で"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "に"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "が"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-14",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "えきの まえに あたらしい レストランが できました。ねだんが やすいです。（　）、とても おいしいです。",
+        "explanationKo": "핵심: そして = 그리고(좋은 점을 더함)\n값이 싸고, 거기에 맛도 좋다는 같은 방향의 내용을 더하므로 「そして」입니다. でも는 반대 내용, だから는 앞이 이유, それでは는 이야기를 바꿀 때 씁니다.",
+        "explanationJa": "ポイント：そして（よい ことを たす）\nやすくて おいしい、と いい ことを ならべるので「そして」です。「でも」は はんたい、「だから」は りゆう、「それでは」は はなしを かえる ときです。",
+        "tagNames": ["grammar.contrast-connect"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "でも"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "だから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "そして"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "それでは"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-15",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "A「きのうは（　）へ 行きましたか。」\nB「としょかんへ 行きました。ほんを 三さつ かりました。」",
+        "explanationKo": "핵심: どこ = 어디(장소를 묻는 말)\nB가 「としょかんへ」라고 장소로 답하므로 「どこへ」입니다. だれ는 사람, いつ는 때, なに는 물건을 묻는 말입니다.",
+        "explanationJa": "ポイント：どこ（ばしょを きく）\nBは「としょかんへ」と ばしょを こたえて いるので「どこ」です。「だれ」は ひと、「いつ」は とき、「なに」は ものを ききます。",
+        "tagNames": ["grammar.particle"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "どこ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "だれ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いつ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "なに"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-16",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "きのうは とても（　）です。だから、あつい コートを きて でかけました。",
+        "explanationKo": "핵심: い형용사 과거 = ~かった\n어제의 일이므로 「さむい」의 과거 「さむかったです」입니다. 「さむいでした」는 い형용사에 쓰지 않는 틀린 활용이고, 「さむくてです」「さむくです」는 문장이 되지 않습니다.",
+        "explanationJa": "ポイント：い けいようしの かこ → 〜かった\nきのうの ことなので「さむかったです」です。「さむいでした」は まちがいです。「さむくてです」「さむくです」も いいません。",
+        "tagNames": ["grammar.conjugation"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "さむいでした"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "さむくて"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "さむく"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "さむかった"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-17",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "わたしの へやには テレビが ありません。あたらしい テレビが（　）です。こんどの やすみに デパートへ 見に 行きます。",
+        "explanationKo": "핵심: 명사 + が + ほしい = ~을 갖고 싶다\n방에 TV가 없어서 새 TV를 갖고 싶다는 뜻이므로 「ほしいです」입니다. 「ありますです」「ありませんです」「なりますです」는 「です」와 이어지지 않습니다.",
+        "explanationJa": "ポイント：〜が ほしい\nテレビが ないので、あたらしい テレビが ほしいです。「あります」「ありません」「なります」の あとに「です」は つきません。",
+        "tagNames": ["grammar.must-will"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "あります"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ほしい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ありません"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "なります"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-grammar-18",
+      "content": {
+        "level": "N5",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "EASY",
+        "questionText": "ぶんしょうの（　）に 入る いちばん いい ものは どれですか。",
+        "passage": "としょかんでは ほかの 人が べんきょうして います。大きな こえで（　）ください。",
+        "explanationKo": "핵심: ない형 + で ください = ~하지 말아 주세요\n다른 사람이 공부하고 있으니 큰 소리로 말하지 말라는 부탁이므로 「はなさないで」입니다. 「はなして ください」는 반대 뜻이고, 「はなさなくて ください」「はなしたり ください」는 틀린 형태입니다.",
+        "explanationJa": "ポイント：〜ないで ください（しないで ほしい）\nほかの 人が べんきょうして いるので、大きな こえで はなさないで ください。「はなして ください」は はんたいの いみです。「はなさなくて」「はなしたり」は「ください」に つきません。",
+        "tagNames": ["grammar.conjugation"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はなさないで"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "はなして"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "はなさなくて"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "はなしたり"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-01",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "あしたの 「午前」は いえに います。「午前」の よみかたは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 午前 = ごぜん(오전)\nごうぜん은 「ご」를 길게 읽었고, ごせん은 「ぜ」의 탁음을 빠뜨렸습니다. ごまえ는 「前」를 훈독(まえ)으로 잘못 읽은 것입니다.",
+        "explanationJa": "ポイント：午前＝ごぜん\n「ごうぜん」は「ご」を ながく よみ、「ごせん」は「ぜ」の にごる おとが ありません。「ごまえ」は「前」を「まえ」と よんだ まちがいです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ごぜん"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ごうぜん"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ごせん"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ごまえ"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-02",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "「火曜日」に かんじの テストが あります。「火曜日」の よみかたは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 火曜日 = かようび(화요일)\nひようび는 「火」를 훈독(ひ)으로 읽었고, かよび는 「よう」를 짧게, かようひ는 「び」의 탁음을 빠뜨렸습니다.",
+        "explanationJa": "ポイント：火曜日＝かようび\n「ひようび」は「火」を「ひ」と よみ、「かよび」は「よう」が みじかく、「かようひ」は「び」の にごる おとが ありません。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ひようび"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "かよび"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "かようひ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "かようび"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-03",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "あねは 「四月」から だいがくせいに なります。「四月」の よみかたは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 四月 = しがつ(4월)\n달 이름의 4는 「し」로 읽습니다. よんがつ는 「よん」으로, しげつ는 「月」를 げつ로, よつき는 둘 다 다르게 읽은 것입니다.",
+        "explanationJa": "ポイント：四月＝しがつ\nつきの なまえでは 四を「し」と よみます。「よんがつ」「しげつ」「よつき」は まちがいです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "しがつ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "よんがつ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "しげつ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "よつき"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-04",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "ちちは まいあさ 「九時」に かいしゃへ 行きます。「九時」の よみかたは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 九時 = くじ(9시)\n시각의 9는 「く」로 읽습니다. きゅうじ는 「きゅう」로, くうじ는 「く」를 길게, ここのじ는 「ここの(つ)」로 잘못 읽은 것입니다.",
+        "explanationJa": "ポイント：九時＝くじ\nじかんの 九は「く」と よみます。「きゅうじ」「くうじ」「ここのじ」は まちがいです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "くじ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "きゅうじ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "くうじ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ここのじ"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-05",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "「外」で こどもたちが あそんで います。「外」の よみかたは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 外 = そと(밖)\n밖에서 아이들이 논다는 뜻이므로 「そと」입니다. ほか(다른 것)·がい(外国의 がい)도 外의 읽기지만 이 문장에는 맞지 않고, なか는 「中」(안)의 읽기입니다.",
+        "explanationJa": "ポイント：外＝そと\nこどもが そとで あそんで います。「ほか」「がい」も 外の よみかたですが、ここでは あいません。「なか」は「中」の よみかたです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ほか"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "そと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "がい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "なか"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-06",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "「らいげつ」から なつやすみです。「らいげつ」を かんじで かくと どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: らいげつ = 来月(다음 달)\n米月은 「来」와 모양이 비슷한 「米」를, 来目은 「月」와 비슷한 「目」를, 未月은 「来」와 비슷한 「未」를 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：らいげつ＝来月\n「米」「未」は「来」と、「目」は「月」と かたちが にて いますが、ちがう かんじです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "来月"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "米月"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "来目"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "未月"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-07",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "あにの 「こうこう」は えきの ちかくに あります。「こうこう」を かんじで かくと どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: こうこう = 高校(고등학교)\n高枚는 「校」와 모양이 비슷한 「枚」를, 高交는 음이 같은 「交」를, 京校는 「高」와 비슷한 「京」을 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：こうこう＝高校\n「枚」「京」は かたちが にて いる かんじ、「交」は おなじ おとの かんじで、どれも まちがいです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "高枚"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "高交"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "京校"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "高校"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-08",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "よる、ははに 「でんわ」を しました。「でんわ」を かんじで かくと どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: でんわ = 電話(전화)\n電語는 「話」 대신 같은 言변의 「語」를, 雷話는 「電」과 비슷한 「雷」를, 電活은 「話」와 비슷한 「活」을 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：でんわ＝電話\n「語」「活」は「話」と、「雷」は「電」と かたちが にて いますが、ちがう かんじです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "電語"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "雷話"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "電話"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "電活"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-09",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "つくえの 上に 「ほん」が 二さつ あります。「ほん」を かんじで かくと どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ほん = 本(책)\n木(나무)는 가로획이 없고, 休는 사람 인(亻)이 붙은 「やすむ」, 末은 위 가로획이 긴 다른 한자입니다.",
+        "explanationJa": "ポイント：ほん＝本\n「木」「休」「末」は「本」と かたちが にて いますが、ちがう かんじです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "木"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "本"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "休"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "末"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-10",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "「まいにち」 にほんごを べんきょうします。「まいにち」を かんじで かくと どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: まいにち = 毎日(매일)\n母日은 「毎」와 비슷한 「母」를, 毎目은 「日」와 비슷한 「目」를, 海日은 「毎」에 물 수(氵)가 붙은 「海」를 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：まいにち＝毎日\n「母」「海」は「毎」と、「目」は「日」と かたちが にて いますが、ちがう かんじです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "母日"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "毎日"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "毎目"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "海日"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-11",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "EASY",
+        "questionText": "きのうは あまり ねませんでした。とても ねむいので、きょうは はやく（　）。（　）に 入る ことばは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ねる = 자다\n졸려서 오늘은 일찍 잔다는 뜻이므로 「ねます」입니다. おきます(일어나다)·あそびます(놀다)·でかけます(외출하다)는 「ねむいので」와 이어지지 않습니다.",
+        "explanationJa": "ポイント：ねる\nねむいので はやく ねます。「おきます」「あそびます」「でかけます」は「ねむいので」と あいません。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "おきます"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "あそびます"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ねます"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "でかけます"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-12",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "EASY",
+        "questionText": "あの みせの ラーメンは とても（　）です。いつも 人が たくさん ならんで います。（　）に 入る ことばは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ゆうめい = 유명함\n늘 사람이 줄을 서 있으므로 유명한 가게입니다. しずか(조용함)·ひま(한가함)는 사람이 많은 것과 반대이고, ていねい(정중함)는 라면 맛을 말할 때 쓰지 않습니다.",
+        "explanationJa": "ポイント：ゆうめい\n人が たくさん ならんで いるので ゆうめいです。「しずか」「ひま」は 人が おおい ことと あいません。「ていねい」は ラーメンには つかいません。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "しずか"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ひま"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ゆうめい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ていねい"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-13",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "EASY",
+        "questionText": "さむいので、あつい おちゃを（　）ください。（　）に 入る ことばは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: おちゃを いれる = 차를 타다(끓이다)\n추워서 뜨거운 차를 타 달라는 부탁이므로 「いれて」입니다. きって(자르다)·あらって(씻다)·しめて(닫다)는 「おちゃを」와 함께 쓰지 않습니다.",
+        "explanationJa": "ポイント：おちゃを いれる\nあつい おちゃを いれて ください。「きる」「あらう」「しめる」は おちゃには つかいません。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "きって"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "あらって"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "しめて"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "いれて"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-14",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "EASY",
+        "questionText": "つくえの 上に えんぴつが 三（　）あります。（　）に 入る ことばは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ~ほん(本) = 가늘고 긴 것을 세는 말(三本 = さんぼん)\n연필은 가늘고 길어서 「本」으로 세고, 3 뒤에서는 「ぼん」이 됩니다. まい는 종이·셔츠처럼 얇은 것, さつ는 책, だい는 차·기계를 셉니다.",
+        "explanationJa": "ポイント：えんぴつ → 〜本（三本＝さんぼん）\nほそくて ながい ものは「本」で かぞえます。「まい」は かみなど うすい もの、「さつ」は ほん、「だい」は くるまなどです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "まい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ぼん"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "さつ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "だい"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-15",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "EASY",
+        "questionText": "わたしの（　）は 四人です。ちちと ははと あにと わたしです。（　）に 入る ことばは どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: かぞく = 가족\n아버지·어머니·형(오빠)·나 네 명이므로 「かぞく」입니다. きょうだい(형제)는 형과 나 두 명뿐이고, ともだち·せんせい는 가족이 아닙니다.",
+        "explanationJa": "ポイント：かぞく\nちち、はは、あに、わたしの 四人は かぞくです。「きょうだい」は あにと わたしの 二人です。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "きょうだい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "かぞく"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ともだち"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "せんせい"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-16",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「おととい えいがを みました。」と だいたい おなじ いみの 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: おととい = 그저께(이틀 전)\n「おととい」는 「ふつか まえ」(이틀 전)입니다. みっか まえ는 사흘 전, ふつか あと는 모레, きのうの よる는 어젯밤이라 날이 다릅니다.",
+        "explanationJa": "ポイント：おととい＝ふつか まえ\n「みっか まえ」は 三日 まえ、「ふつか あと」は あさって、「きのうの よる」は きのうです。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "みっか まえに えいがを みました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ふつか あとに えいがを みます。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "きのうの よる えいがを みました。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ふつか まえに えいがを みました。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-17",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「わたしは らいねん はたちに なります。」と だいたい おなじ いみの 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: はたち = 스무 살\n내년에 스무 살이 되므로 지금은 열아홉 살입니다. 스물한 살·열여덟 살은 나이가 맞지 않고, 내년에 열아홉 살이 된다는 것도 한 살 어긋납니다.",
+        "explanationJa": "ポイント：はたち＝二十さい\nらいねん 二十さいに なるので、いまは 十九さいです。ほかは としが あいません。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "わたしは いま じゅうきゅうさいです。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "わたしは いま にじゅういっさいです。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "わたしは いま じゅうはっさいです。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "わたしは らいねん じゅうきゅうさいです。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-18",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「やまださんは きのう がっこうを やすみました。」と だいたい おなじ いみの 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: がっこうを やすむ = 학교를 쉬다(결석하다)\n학교를 쉬었다는 것은 학교에 오지 않았다는 뜻입니다. 늦게 왔다·일찍 왔다는 학교에 온 것이고, 학교에서 계속 잤다도 학교에 있었던 것이라 뜻이 다릅니다.",
+        "explanationJa": "ポイント：がっこうを やすむ＝がっこうへ 行かない・こない\nほかの 文は どれも がっこうへ きて いるので いみが ちがいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "やまださんは きのう がっこうへ おくれて きました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "やまださんは きのう がっこうで ずっと ねて いました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "やまださんは きのう がっこうへ きませんでした。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "やまださんは きのう がっこうへ はやく きました。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-19",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「わたしは まいあさ さんぽを します。」と だいたい おなじ いみの 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: さんぽ = 산책(천천히 걷기)\n산책은 밖을 걷는 것이므로 「そとを あるきます」입니다. はしります는 달리기, あそびます는 놀기라 산책과 다르고, まいばん은 매일 밤이라 때가 다릅니다.",
+        "explanationJa": "ポイント：さんぽ＝そとを あるく こと\n「はしる」「あそぶ」は さんぽと ちがいます。「まいばん」は よるなので、「まいあさ」と ちがいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "わたしは まいあさ そとを はしります。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "わたしは まいあさ そとで あそびます。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "わたしは まいあさ そとを あるきます。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "わたしは まいばん そとを あるきます。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-g4-vocabulary-20",
+      "content": {
+        "level": "N5",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「たなかさんは わたしの おばです。」と だいたい おなじ いみの 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: おば = 이모·고모(부모의 자매)\n어머니의 여동생은 「おば」입니다. 아버지의 남동생은 「おじ」, 어머니의 어머니는 「そぼ」(할머니), 이모의 아이는 사촌이라 다릅니다.",
+        "explanationJa": "ポイント：おば＝ちちや ははの あね・いもうと\n「ちちの おとうと」は おじ、「ははの おかあさん」は そぼ、「ははの あねの こども」は いとこです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "たなかさんは わたしの ちちの おとうとです。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "たなかさんは わたしの ははの おかあさんです。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "たなかさんは わたしの ははの あねの こどもです。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "たなかさんは わたしの ははの いもうとです。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    }
+  ]
+}

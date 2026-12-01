@@ -1,5 +1,12 @@
 import { useSyncExternalStore } from 'react'
+import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import { cachedStorage } from '@nihongo/browser/libs/storage'
+import type { JaRuby } from '@common/components/JaText'
+import {
+  hasGradedFurigana,
+  textRuby
+} from '@app/practice/session/passageFurigana'
+import type { GradedFurigana } from '@app/practice/session/passageFurigana'
 
 const FURIGANA_KEY = 'harumaru:furigana:v1'
 
@@ -29,4 +36,23 @@ export const useFurigana = (): boolean =>
 /** Tests only: forget the value read from storage. */
 export const resetFuriganaForTest = (): void => {
   isOn = undefined
+}
+
+/**
+ * furi3: after grading one switch turns on the passage and the question,
+ * option and explanation readings. `isOn` is true only when those other
+ * readings exist, for the wider line spacing.
+ */
+export const useGradedFurigana = (furigana: GradedFurigana | undefined) => {
+  const isFuriganaOn = useFurigana()
+  const hasOther = hasGradedFurigana(furigana)
+  return {
+    hasOther,
+    isFuriganaOn,
+    isOn: hasOther && isFuriganaOn,
+    ruby: (
+      text: string,
+      segments: readonly FuriganaSegment[] | null | undefined
+    ): readonly JaRuby[] | undefined => textRuby(text, segments, isFuriganaOn)
+  }
 }

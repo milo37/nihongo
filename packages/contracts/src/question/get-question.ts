@@ -52,7 +52,8 @@ export const comparePublicQuestionTags = (
   return compareUnicodeScalarValues(left.id, right.id)
 }
 
-const publicQuestionOptionSchema = z
+// #1413: the result extends it with the option's readings.
+export const publicQuestionOptionSchema = z
   .object({
     id: opaqueIdSchema,
     label: z.enum(['1', '2', '3', '4']),

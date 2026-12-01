@@ -4,7 +4,9 @@ import {
   trimWrongNoteTagLabel,
   type WrongNoteSummary
 } from '@nihongo/contracts/wrong-note/list-wrong-notes'
+import { listeningScriptSchema } from '@nihongo/contracts/question/listening'
 import { toPublicPracticeQuestion } from '../question/questionMapper.js'
+import { withReviewedReadings } from '../question/reviewedFurigana.js'
 import type {
   HistoricalQuestionSummaryRecord,
   HistoricalReviewedQuestionRecord,
@@ -21,13 +23,23 @@ export class WrongNoteMapperIntegrityError extends Error {
   }
 }
 
+/**
+ * The list line of a wrong note. #1368: a quick response question has no
+ * question text, so its line is the first line of its dialogue.
+ */
 export const createWrongNoteQuestionPreview = (
-  questionText: string
+  questionText: string,
+  listeningScript?: unknown
 ): string => {
-  const characters = [...questionText]
+  const script =
+    questionText.trim().length === 0
+      ? listeningScriptSchema.safeParse(listeningScript)
+      : undefined
+  const text = script?.success ? script.data[0]!.text : questionText
+  const characters = [...text]
 
   if (characters.length <= QUESTION_PREVIEW_MAX_LENGTH) {
-    return questionText
+    return text
   }
 
   return `${characters.slice(0, QUESTION_PREVIEW_MAX_LENGTH - 3).join('')}...`
@@ -92,7 +104,10 @@ const toWrongNoteSummaryFromQuestion = (
     level: question.level,
     subject: question.subject,
     questionType: question.questionType,
-    questionPreview: createWrongNoteQuestionPreview(question.questionText),
+    questionPreview: createWrongNoteQuestionPreview(
+      question.questionText,
+      question.listeningScript
+    ),
     wrongCount: record.wrongCount,
     correctStreak: record.correctStreak,
     status: record.status,
@@ -112,24 +127,38 @@ const toReviewedQuestion = (question: HistoricalReviewedQuestionRecord) => {
     )
   }
 
-  return {
-    ...toPublicPracticeQuestion({
-      id: question.id,
-      questionVersionId: question.questionVersionId,
-      level: question.level,
-      subject: question.subject,
-      questionType: question.questionType,
-      passage: question.passage,
-      passageFurigana: question.passageFurigana,
-      questionText: question.questionText,
-      difficulty: question.difficulty,
-      options: question.options,
-      tags: question.tags
-    }),
-    correctOptionId: question.correctOptionId,
-    explanationKo: question.explanationKo,
-    explanationJa: question.explanationJa
-  }
+  return withReviewedReadings(
+    {
+      ...toPublicPracticeQuestion({
+        id: question.id,
+        questionVersionId: question.questionVersionId,
+        level: question.level,
+        subject: question.subject,
+        questionType: question.questionType,
+        passage: question.passage,
+        passageFurigana: question.passageFurigana,
+        questionText: question.questionText,
+        difficulty: question.difficulty,
+        ...(question.listeningAudio === undefined
+          ? {}
+          : { listeningAudio: question.listeningAudio }),
+        options: question.options,
+        tags: question.tags
+      }),
+      correctOptionId: question.correctOptionId,
+      explanationKo: question.explanationKo,
+      explanationJa: question.explanationJa,
+      // #1368: a listening question's dialogue, as on the result.
+      ...(question.listeningScript === undefined
+        ? {}
+        : {
+            listeningScript: question.listeningScript.map((line) => ({
+              ...line
+            }))
+          })
+    },
+    question.readings
+  )
 }
 
 export const toWrongNoteDetail = (

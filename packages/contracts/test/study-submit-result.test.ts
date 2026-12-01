@@ -13,6 +13,7 @@ import {
   submitStudySessionV2HeadersSchema,
   submitStudySessionV2ResponseSchema
 } from '../src/study/submit-study-session.js'
+import { publicPracticeQuestionSchema } from '../src/question/get-question.js'
 
 const id = (index: number): string =>
   `018f6b7a-1f4b-7d5e-8a91-${index.toString(16).padStart(12, '0')}`
@@ -317,6 +318,64 @@ describe('study submit/result contracts', () => {
         false
       )
     }
+  })
+
+  it('채점 뒤 문제 문장·보기·해설 후리가나는 결과에만 실린다 (#1413)', () => {
+    const reading = [{ start: 0, length: 1, reading: 'えき' }]
+    const withReadings = {
+      ...firstQuestion,
+      questionText: '駅の前',
+      questionTextFurigana: reading,
+      options: firstQuestion.options.map((option, index) => ({
+        ...option,
+        textFurigana: index === 0 ? reading : null
+      })),
+      explanationJa: '駅',
+      explanationJaFurigana: reading,
+      explanationKoFurigana: null
+    }
+    const withItem = (question: unknown) => ({
+      ...result,
+      items: [{ ...result.items[0], question }, result.items[1]]
+    })
+    expect(
+      getStudyResultResponseSchema.parse(withItem(withReadings)).items[0]
+        ?.question
+    ).toEqual(withReadings)
+    // Absent fields stay valid for an older response.
+    expect(getStudyResultResponseSchema.safeParse(result).success).toBe(true)
+    expect(
+      getStudyResultResponseSchema.safeParse(
+        withItem({
+          ...withReadings,
+          explanationJaFurigana: [{ start: 0, length: 1, reading: 'エキ' }]
+        })
+      ).success
+    ).toBe(false)
+
+    // While solving, the strict practice question refuses every reading but
+    // the passage's.
+    const { correctOptionId, explanationKo, explanationJa, ...practice } =
+      firstQuestion
+    void correctOptionId
+    void explanationKo
+    void explanationJa
+    expect(publicPracticeQuestionSchema.safeParse(practice).success).toBe(true)
+    expect(
+      publicPracticeQuestionSchema.safeParse({
+        ...practice,
+        questionTextFurigana: reading
+      }).success
+    ).toBe(false)
+    expect(
+      publicPracticeQuestionSchema.safeParse({
+        ...practice,
+        options: practice.options.map((option) => ({
+          ...option,
+          textFurigana: null
+        }))
+      }).success
+    ).toBe(false)
   })
 
   it('operation별 닫힌 오류 code를 강제한다', () => {

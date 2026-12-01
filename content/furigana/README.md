@@ -16,6 +16,24 @@ for example `{駅|えき}の{前|まえ}に`.
 - Learners see reviewed readings only, and only while the passage text is the
   text they were made for.
 
+## Question text, options and explanations (#1413)
+
+`question-texts.<level>.v1.json` (one file per level) holds the readings
+shown after the answer: on the result, the finished retry and the wrong note
+detail, never while solving. One entry per distinct text: `subject`,
+`target` (`QUESTION_TEXT`, `OPTION`, `EXPLANATION_JA`, `EXPLANATION_KO`),
+the md5 of the text and the ruby. Only texts with kanji are listed. A Korean
+explanation has readings on its Japanese words only; a listening question
+lists its explanations only (its script, question text and options come with
+the listening script list).
+
+- The same generator writes these files; review them the same way.
+- Load one level per run with the same command:
+  `FURIGANA_LIST_FILE=content/furigana/question-texts.n5.v1.json …`. Every
+  question version or option of that level with the entry's text gets the
+  row; rows of that level whose entry left the file or is no longer reviewed
+  are deleted. Passage rows are not touched.
+
 ## Source of the automatic readings
 
 The first readings come from the morphological analyzer
