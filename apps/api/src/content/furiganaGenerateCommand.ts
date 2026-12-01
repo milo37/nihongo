@@ -2,6 +2,7 @@ import { readFile, readdir, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { TokenizerBuilder } from 'lindera-wasm-nodejs-ipadic'
+import { readExplanationJaFile } from './explanationJaPublish.js'
 import { draftRuby, kanjiWithoutReading } from './furiganaRuby.js'
 import {
   collectImportedPassages,
@@ -27,6 +28,10 @@ const GENERATOR = 'lindera-wasm-nodejs-ipadic 2.0.0 (IPADIC)'
 const root = fileURLToPath(new URL('../../../../', import.meta.url))
 const importDirectory = resolve(root, 'content/question-imports')
 const listFile = resolve(root, 'content/furigana/reading-passages.v1.json')
+const publishedExplanationFile = resolve(
+  root,
+  'content/translations/explanations-ja.v1.json'
+)
 
 type Token = { surface: string; reading?: string }
 
@@ -60,7 +65,11 @@ const run = async (): Promise<void> => {
     GENERATOR
   )
   await writeFile(listFile, `${JSON.stringify(next, null, 2)}\n`)
-  const imported = collectImportedTexts(files)
+  const published = await readExplanationJaFile(publishedExplanationFile)
+  const imported = collectImportedTexts(
+    files,
+    new Map(published.items.map((item) => [item.clientItemId, item]))
+  )
   const textCounts: Record<string, { texts: number; reviewed: number }> = {}
   let textKanjiWithoutReading = 0
   for (const level of FURIGANA_TEXT_LEVELS) {

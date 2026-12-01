@@ -74,6 +74,34 @@ describe('#1413 question text furigana list', () => {
     ])
   })
 
+  it('explanations-ja로 공개된 해설은 문제 파일 해설 대신 그 글을 모은다', () => {
+    const texts = collectImportedTexts(
+      [
+        {
+          items: [
+            { clientItemId: 'q-1', ...item({ explanationJa: '駅の前。' }) },
+            { clientItemId: 'q-2', ...item({ explanationJa: '本の前。' }) },
+            { clientItemId: 'q-3', ...item({ explanationJa: '前の駅。' }) }
+          ]
+        }
+      ],
+      new Map([
+        ['q-1', { explanationJa: '駅の前です。', explanationKo: '本은 ほん.' }],
+        ['q-3', { explanationJa: null }]
+      ])
+    )
+    expect(
+      texts
+        .filter(({ target }) => target.startsWith('EXPLANATION'))
+        .map(({ target, text }) => [target, text])
+    ).toEqual([
+      ['EXPLANATION_JA', '駅の前です。'],
+      ['EXPLANATION_KO', '本은 ほん.'],
+      ['EXPLANATION_JA', '本の前。'],
+      ['EXPLANATION_KO', '駅은 えき로 읽습니다.']
+    ])
+  })
+
   it('한국어 해설은 일본어 덩어리만 읽기를 단다', () => {
     expect(draftKoreanRuby('핵심: 駅前 = えきまえ(역 앞)', draft)).toBe(
       '핵심: {駅|えき}{前|まえ} = えきまえ(역 앞)'
