@@ -18,6 +18,8 @@
 #   group: five files at the release SHA and at e8fcf3c9, and the group file.
 # - option-bias-p1-publish.sh (#1405) does the same with the first option bias
 #   group: twenty-six files at the release SHA and at 07742b93, and the group file.
+# - furigana-load.sh (#1413) fetches one of the six content/furigana lists at the
+#   release SHA, mounts it read-only and loads only in load mode.
 # - daily-push.sh (#1046) passes the URLs and the VAPID keys through the
 #   environment only, the migration URL without its password, and confirms only
 #   with send=true.
@@ -383,3 +385,32 @@ ob confirm
 grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if ob other 2>/dev/null; then echo "option-bias-p1-publish accepted an unknown mode" >&2; exit 1; fi
 echo "ok option-bias-p1-publish: group file and twenty-six files at the release SHA, previous set at 07742b93, group input, URL by environment, confirm only on confirm"
+
+# 11. furigana-load.sh (#1413): one allowed list at the deployed SHA, mounted
+# read-only, no URL on argv, the confirm only in load mode, anything else refused.
+mkdir -p "$work/fl/opt" "$work/fl/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/fl/run|g" \
+  -e "s|/opt/harumaru|$work/fl/opt|g" files/furigana-load.sh > "$work/fl/run.sh"
+printf '%s\n' "$sha" > "$work/fl/opt/current-release"
+fl() { PATH="$work/qs/path:$PATH" FURIGANA_MODE="$1" FURIGANA_FILE="$2" bash "$work/fl/run.sh"; }
+fl_dir="$work/fl/opt/content/furigana-$sha"
+for f in reading-passages.v1.json question-texts.n5.v1.json question-texts.n1.v1.json; do
+  : > "$work/qs/urls"
+  fl dry-run "$f"
+  [[ "$(cat "$work/qs/urls")" == "https://raw.githubusercontent.com/milo37/nihongo/$sha/content/furigana/$f" ]] \
+    || { echo "furigana list not fetched at the release SHA" >&2; exit 1; }
+  grep -q -- "-v $fl_dir:/run/furigana:ro" "$work/qs/argv" || { echo "furigana dir not mounted read-only" >&2; exit 1; }
+  grep -q -- "-e FURIGANA_LIST_FILE=/run/furigana/$f" "$work/qs/argv" || { echo "furigana list not passed" >&2; exit 1; }
+  grep -q 'capability api/dist/content/furiganaLoadCommand.js' "$work/qs/argv" || { echo "not the furigana load command" >&2; exit 1; }
+  ! grep -qE 'FURIGANA_LOAD_CONFIRM|DATABASE_URL|postgresql://' "$work/qs/argv" || { echo "dry run argv has the confirm or a URL" >&2; exit 1; }
+done
+fl load question-texts.n4.v1.json
+grep -q -- '-e FURIGANA_LOAD_CONFIRM=LOAD_FURIGANA' "$work/qs/argv" || { echo "load mode without the confirm" >&2; exit 1; }
+: > "$work/qs/urls"
+if fl load question-texts.n6.v1.json 2>/dev/null; then echo "furigana-load accepted an unknown list" >&2; exit 1; fi
+if fl load ../question-imports/n5.v1.json 2>/dev/null; then echo "furigana-load accepted a path" >&2; exit 1; fi
+if fl confirm reading-passages.v1.json 2>/dev/null; then echo "furigana-load accepted an unknown mode" >&2; exit 1; fi
+[[ ! -s "$work/qs/urls" ]] || { echo "furigana-load fetched before refusing" >&2; exit 1; }
+[[ "$(ls "$fl_dir" | sort)" == "$(printf '%s\n' question-texts.n1.v1.json question-texts.n4.v1.json question-texts.n5.v1.json reading-passages.v1.json)" ]] \
+  || { echo "furigana dir has more than the fetched lists" >&2; exit 1; }
+echo "ok furigana-load: one allowed list at the release SHA, read-only mount, no URL on argv, confirm only on load"
