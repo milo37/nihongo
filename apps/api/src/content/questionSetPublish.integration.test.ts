@@ -836,10 +836,48 @@ describe.sequential(
       ).toMatchObject({
         created: 0,
         conflicts: [
-          { clientItemId: item.clientItemId, reason: 'EXPLANATION_JA_INVALID' }
+          {
+            clientItemId: item.clientItemId,
+            reason: 'PUBLISHED_EXPLANATION_JA_KEPT'
+          }
         ]
       })
       expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
+    it('keeps a Japanese explanation published from the explanation file, though the set has none (#1417)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const [, index] = all.flatMap((item, at) =>
+        at > 8 &&
+        item.content.explanationJa == null &&
+        item.content.passage == null
+          ? [at]
+          : []
+      )
+      expect(index).toBeGreaterThan(8)
+      const target = all[index!]!
+      const item = (explanationJa: string | null) => ({
+        clientItemId: target.clientItemId,
+        explanationJa,
+        explanationKo: target.content.explanationKo
+      })
+      expect(
+        await explainWith([item('ポイント：公開された解説です。')], files)
+      ).toMatchObject({ published: 1, conflicts: [], failures: [] })
+      const counts = await contentRowCounts()
+      expect(await explainWith([item(null)], files)).toMatchObject({
+        created: 0,
+        conflicts: [
+          {
+            clientItemId: target.clientItemId,
+            reason: 'PUBLISHED_EXPLANATION_JA_KEPT'
+          }
+        ]
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+      expect((await publishedOf(index!)).explanationJa).toBe(
+        'ポイント：公開された解説です。'
+      )
     }, 120_000)
 
     // A passage that other questions share changes only all together (#1196).
