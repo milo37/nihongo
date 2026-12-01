@@ -122,7 +122,9 @@ export const bundleCeilings = Object.freeze({
   // #1360 runtime dependency update (19 packages incl. react 19.3; operator
   // decision 2026-12-01: raise to the measured value). CI on #1414 abaefc45:
   // 1,605,653 measured (dev 1,561,875, +43,778).
-  totalRawBytes: 1_606_000
+  // #1408 sticky header and dvh shell on top of #1414: 1,606,389 measured
+  // (+736). Inside the operator cap of 1,610,000 (JLP-1001).
+  totalRawBytes: 1_607_000
 })
 
 export const approvedStaticAssetPaths = Object.freeze([
