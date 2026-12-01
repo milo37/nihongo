@@ -8,12 +8,36 @@ import {
   wrongNoteStatusSchema
 } from '../common/enum.js'
 import { opaqueIdSchema } from '../common/id.js'
-import { publicPracticeQuestionSchema } from '../question/get-question.js'
+import {
+  furiganaSegmentSchema,
+  publicPracticeQuestionSchema,
+  publicQuestionOptionSchema
+} from '../question/get-question.js'
 
 const nonBlankTextSchema = z.string().trim().min(1)
 
+/**
+ * #1413: reviewed readings of one text shown after the answer, in the same
+ * shape as passageFurigana; null when the text has none. A Korean
+ * explanation has groups over its Japanese words only. These come with the
+ * result and the wrong note only: the practice question is strict, so a
+ * reading sent while solving fails the contract.
+ */
+const reviewedFuriganaSchema = z
+  .array(furiganaSegmentSchema)
+  .nullable()
+  .optional()
+
+export const reviewedQuestionOptionSchema = publicQuestionOptionSchema.safeExtend({
+  textFurigana: reviewedFuriganaSchema
+})
+
 export const reviewedQuestionSchema = publicPracticeQuestionSchema
   .safeExtend({
+    options: z.array(reviewedQuestionOptionSchema).min(3).max(4),
+    questionTextFurigana: reviewedFuriganaSchema,
+    explanationJaFurigana: reviewedFuriganaSchema,
+    explanationKoFurigana: reviewedFuriganaSchema,
     correctOptionId: opaqueIdSchema,
     explanationKo: nonBlankTextSchema,
     explanationJa: nonBlankTextSchema.nullable(),
