@@ -33,7 +33,10 @@ const historicalReviewedQuestionSchema = z
     tags: z.array(historicalWrongNoteQuestionTagSchema).min(1),
     correctOptionId: reviewedQuestionSchema.shape.correctOptionId,
     explanationKo: reviewedQuestionSchema.shape.explanationKo,
-    explanationJa: reviewedQuestionSchema.shape.explanationJa
+    explanationJa: reviewedQuestionSchema.shape.explanationJa,
+    // #1368: a listening question's audio and dialogue, as on the result.
+    listeningAudio: reviewedQuestionSchema.shape.listeningAudio,
+    listeningScript: reviewedQuestionSchema.shape.listeningScript
   })
   .strict()
   .superRefine((question, context) => {

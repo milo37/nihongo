@@ -1,6 +1,11 @@
 import { randomUUID } from 'node:crypto'
 import { getDashboardInsightsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-insights'
 import { getDashboardStatsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-stats'
+import { getWrongNoteResponseSchema } from '@nihongo/contracts/wrong-note/get-wrong-note'
+import {
+  listReviewListQuerySchema,
+  listReviewListResponseSchema
+} from '@nihongo/contracts/wrong-note/list-review-list'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import { issueOwnedSession } from '../auth/ownedSessionAuthority.js'
 import { parseApiEnvironment } from '../config/env.js'
@@ -21,6 +26,12 @@ import { createPrismaDashboardInsightsRepository } from './dashboardInsightsRepo
 import { createPrismaDashboardRepository } from './dashboardRepository.js'
 import { createDashboardService } from './dashboardService.js'
 import { createDashboardInsightsService } from './dashboardInsightsService.js'
+import { createPrismaWrongNoteRepository } from '../wrong-note/wrongNoteRepository.js'
+import { createWrongNoteService } from '../wrong-note/wrongNoteService.js'
+import {
+  createPrismaWrongNoteReviewListRepository,
+  createWrongNoteReviewListService
+} from '../wrong-note/wrongNoteReviewList.js'
 import {
   createPrismaStudyGoalRepository,
   createStudyGoalService
@@ -58,6 +69,12 @@ const submissionRepository = createPrismaStudySubmissionRepository(
 )
 const insightsService = createDashboardInsightsService(
   createPrismaDashboardInsightsRepository(database.client)
+)
+const wrongNoteService = createWrongNoteService(
+  createPrismaWrongNoteRepository(database.client)
+)
+const reviewListService = createWrongNoteReviewListService(
+  createPrismaWrongNoteReviewListRepository(database.client)
 )
 const statsService = createDashboardService(
   createPrismaDashboardRepository(database.client)
@@ -480,7 +497,7 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
     }
   })
 
-  it('#1368 published listening questions, sets and wrong notes never reach the dashboard', async () => {
+  it('#1368 listening questions, sets and wrong notes stay off the dashboard; the wrong note detail brings the dialogue', async () => {
     const before = await insightsService.getDashboardInsights({
       sessionToken: ownerSessionToken,
       userId: ownerUserId
@@ -518,7 +535,12 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
     ]
     const originals = await adminDatabase.client.questionVersion.findMany({
       where: { id: { in: versionIds } },
-      select: { id: true, subject: true, questionType: true }
+      select: {
+        id: true,
+        subject: true,
+        questionType: true,
+        questionText: true
+      }
     })
     // Turn rows into listening ones in place, as if the listening import had
     // published them and the member had studied a listening set through the
@@ -539,6 +561,8 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
           data: {
             subject: 'LISTENING',
             questionType: 'QUICK_RESPONSE',
+            // A quick response question has no question text.
+            questionText: '',
             listeningScript: [{ speaker: 'N', text: '聴解のテストです。' }]
           }
         })
@@ -565,6 +589,12 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
       return { insights, stats }
     }
 
+    const plainDetail = getWrongNoteResponseSchema.parse(
+      await wrongNoteService.getWrongNote(ownerUserId, repeatedQuestionId)
+    )
+    expect(plainDetail.question).not.toHaveProperty('listeningScript')
+    expect(plainDetail.question).not.toHaveProperty('listeningAudio')
+
     try {
       await toListening([unanswered.currentPublishedVersionId!])
       const published = await readDashboard()
@@ -578,6 +608,46 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
         })
       )
       await readDashboard()
+
+      // #1368 v5: the wrong note detail of that question brings its dialogue
+      // and audio slot, with the options as text, like the result.
+      const detail = getWrongNoteResponseSchema.parse(
+        await wrongNoteService.getWrongNote(ownerUserId, repeatedQuestionId)
+      )
+      expect(detail.question.subject).toBe('LISTENING')
+      // No question text: the list line is the first dialogue line.
+      expect(detail.wrongNote.questionPreview).toBe('聴解のテストです。')
+      // The review list line of the same note, in whichever state it is.
+      const reviewItems = []
+      for (const state of ['TO_REVIEW', 'REVIEWED'] as const) {
+        const page = listReviewListResponseSchema.parse(
+          await reviewListService.listReviewList(
+            ownerUserId,
+            listReviewListQuerySchema.parse({ state, pageSize: 100 })
+          )
+        )
+        reviewItems.push(...page.items)
+      }
+      expect(
+        reviewItems.find(({ questionId }) => questionId === repeatedQuestionId)
+      ).toMatchObject({
+        subject: 'LISTENING',
+        questionPreview: '聴解のテストです。'
+      })
+      expect(detail.question.listeningScript).toEqual([
+        { speaker: 'N', text: '聴解のテストです。' }
+      ])
+      // No audio list in this release yet, so the slot is there and null.
+      expect(detail.question).toHaveProperty('listeningAudio', null)
+      expect(detail.question.options.map(({ text }) => text)).toEqual(
+        (
+          await adminDatabase.client.questionOption.findMany({
+            where: { questionVersionId: repeated.currentPublishedVersionId! },
+            orderBy: { ordinal: 'asc' },
+            select: { text: true }
+          })
+        ).map(({ text }) => text)
+      )
     } finally {
       await asReplica(async (transaction) => {
         for (const original of originals) {
@@ -586,6 +656,7 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
             data: {
               subject: original.subject,
               questionType: original.questionType,
+              questionText: original.questionText,
               listeningScript: Prisma.DbNull
             }
           })

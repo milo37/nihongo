@@ -11,7 +11,9 @@ import {
 import {
   EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES,
   EXPLANATION_JA_SET_FILE_NAMES,
+  KANJI_READING_KANA_FILE_NAMES,
   QUESTION_SET_FILE_NAMES,
+  READING_R3_FILE_NAMES,
   readQuestionSet
 } from './questionSetPublish.js'
 
@@ -59,6 +61,12 @@ describe('question set files (JLP-828)', () => {
     ])
     expect(hostScriptFileLists('explanation-ja-publish.sh')[0]).toEqual([
       ...EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES
+    ])
+    expect(hostScriptFileLists('kanji-reading-kana-publish.sh')).toEqual([
+      [...KANJI_READING_KANA_FILE_NAMES]
+    ])
+    expect(hostScriptFileLists('reading-r3-bias-publish.sh')).toEqual([
+      [...READING_R3_FILE_NAMES]
     ])
   })
 

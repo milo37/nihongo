@@ -1,6 +1,11 @@
 import type { WrongNoteSummary } from '@nihongo/contracts/wrong-note/list-wrong-notes'
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
+import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
+import { listeningReview } from '../question/listeningReview.js'
 import { toPassageFurigana } from '../question/passageFurigana.js'
 
 interface HistoricalQuestionTagRecord {
@@ -20,6 +25,8 @@ export interface HistoricalQuestionSummaryRecord {
   readonly level: WrongNoteSummary['level']
   readonly questionText: string
   readonly questionType: WrongNoteSummary['questionType']
+  /** #1368: listening only; the list line of a question without text. */
+  readonly listeningScript?: ListeningScript
   readonly questionVersionId: string
   readonly subject: WrongNoteSummary['subject']
   readonly tags: readonly HistoricalQuestionTagRecord[]
@@ -33,6 +40,7 @@ export interface HistoricalReviewedQuestionRecord extends HistoricalQuestionSumm
   readonly options: readonly HistoricalQuestionOptionRecord[]
   readonly passage: string | null
   readonly passageFurigana: readonly FuriganaSegment[] | null
+  readonly listeningAudio?: ListeningAudioRef | null
 }
 
 export interface WrongNoteReadRecord {
@@ -135,6 +143,7 @@ const detailVersionSelect = {
       furigana: { select: { origin: true, textMd5: true, segments: true } }
     }
   },
+  listeningScript: true,
   questionText: true,
   correctOptionId: true,
   explanationKo: true,
@@ -212,7 +221,12 @@ const toDetailRecord = (
     explanationJa: version.explanationJa,
     difficulty: version.difficulty,
     options: version.options,
-    tags: toTags(tags)
+    tags: toTags(tags),
+    ...listeningReview(
+      version.questionType,
+      version.listeningScript,
+      version.options
+    )
   }
 })
 
