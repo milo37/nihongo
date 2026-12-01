@@ -1698,7 +1698,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あめなので、かさを おします。"
+            "text": "そとは あめなので、かさを おします。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1706,7 +1706,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "さむいので、シャツを おします。"
+            "text": "けさは さむいので、シャツを おします。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1731,15 +1731,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "けさ かった パンは わかいです。"
+            "text": "けさ みせで かった パンは わかいです。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この へやは とても わかいです。"
+            "text": "この ホテルの へやは とても わかいです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "きょうの みずは わかいです。"
+            "text": "きょうの プールの みずは わかいです。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1768,15 +1768,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "こうえんで しゃしんを つくりました。"
+            "text": "ともだちと こうえんで しゃしんを つくりました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "きのう しゅくだいを つくりました。"
+            "text": "きのうの よる しゅくだいを つくりました。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "よる ともだちに でんわを つくりました。"
+            "text": "きのうの よる ともだちに でんわを つくりました。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1797,11 +1797,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "こうえんに 人が おおぜい います。"
+            "text": "あさから こうえんに 人が おおぜい います。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "コップに みずが おおぜい あります。"
+            "text": "この コップに みずが おおぜい あります。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1809,7 +1809,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "さいふに おかねが おおぜい 入って います。"
+            "text": "さいふに おかねが おおぜい あります。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1838,7 +1838,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "さむいので、まどを ぬぎます。"
+            "text": "へやが さむいので、まどを ぬぎます。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1871,11 +1871,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あの 人は せが かるいです。"
+            "text": "あの おとこの 人は せが とても かるいです。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "きょうは そらが かるくて きれいです。"
+            "text": "きょうは そらが かるくて とても きれいです。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1900,7 +1900,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "えきの まえで バスを すんで います。"
+            "text": "あさ、えきの まえで バスを すんで います。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1908,7 +1908,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "まいあさ でんしゃに すみます。"
+            "text": "まいあさ 七じの でんしゃに すみます。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1933,15 +1933,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "きょうは あまい ふくを きます。"
+            "text": "きょうは あかくて あまい ふくを きます。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この へやは とても あまいです。"
+            "text": "あねの へやは ひろくて とても あまいです。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "あの 人は せが あまいです。"
+            "text": "となりの いえの 人は せが あまいです。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1966,11 +1966,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "あさから あめが おりて います。"
+            "text": "きょうは あさから あめが おりて います。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ねる まえに でんきを おります。"
+            "text": "よる ねる まえに でんきを おりました。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1995,11 +1995,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "わたしは いっしょに 二十さいです。"
+            "text": "わたしは ことし いっしょに 二十さいです。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この ペンは いっしょに やすいです。"
+            "text": "この あかい ペンは いっしょに やすいです。"
           },
           {
             "clientOptionKey": "option-3",
@@ -2007,7 +2007,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "きょうは いっしょに さむいです。"
+            "text": "きょうは あさから いっしょに さむいです。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -2040,7 +2040,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この ケーキは ひまで おいしいです。"
+            "text": "あの みせの ケーキは ひまで おいしいです。"
           }
         ],
         "correctOptionKey": "option-2"
