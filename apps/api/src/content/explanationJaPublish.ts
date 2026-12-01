@@ -27,6 +27,8 @@ import {
 /**
  * The Japanese explanation file planning hands over (#976). An item may also
  * carry a corrected Korean explanation, which the new version takes too.
+ * #1405: a fix run may give null for a question without a Japanese
+ * explanation; it publishes the set's new content and keeps that null.
  */
 const explanationFileSchema = z
   .object({
@@ -36,7 +38,7 @@ const explanationFileSchema = z
         z
           .object({
             clientItemId: z.string().min(1),
-            explanationJa: z.string().min(1),
+            explanationJa: z.string().min(1).nullable(),
             explanationKo: z.string().min(1).optional()
           })
           .strict()
@@ -49,7 +51,7 @@ export interface ExplanationJaFile {
   readonly sha256: string
   readonly items: ReadonlyArray<{
     clientItemId: string
-    explanationJa: string
+    explanationJa: string | null
     explanationKo?: string | undefined
   }>
 }
@@ -414,7 +416,7 @@ export const publishExplanationJa = async ({
             })
       return imported.success &&
         parsed.success &&
-        parsed.data.explanationJa !== null
+        (parsed.data.explanationJa !== null || explanationJa === null)
         ? {
             fingerprint: contentFingerprint(content),
             request: parsed.data,
