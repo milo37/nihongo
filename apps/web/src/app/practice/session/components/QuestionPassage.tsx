@@ -31,7 +31,9 @@ import {
  * (the tail mark is the only red) and one block per source line.
  */
 export const QuestionPassage = ({
+  className,
   furigana,
+  hasOtherFurigana = false,
   isDecorative,
   isSamePassage,
   passage,
@@ -39,7 +41,12 @@ export const QuestionPassage = ({
   passageRef,
   push
 }: {
+  /** #1389: the result and review screens add their own spacing class. */
+  className?: string
   furigana: readonly FuriganaSegment[] | null | undefined
+  /** furi3: the graded question, options or explanation have readings, so
+   * this one switch also turns them on. */
+  hasOtherFurigana?: boolean
   isDecorative: boolean
   /** #986: the question before has this passage; fold it to three lines. */
   isSamePassage: boolean
@@ -52,7 +59,7 @@ export const QuestionPassage = ({
   const { t } = useTranslation('practice')
   const isFuriganaOn = useFurigana()
   // #1182: [] (no kanji) and null (not reviewed yet) both have no readings.
-  const hasFurigana = Boolean(furigana?.length)
+  const hasFurigana = Boolean(furigana?.length) || hasOtherFurigana
   const textId = useId()
   // #986: folded until opened; the card remounts this per question, so the
   // next same-passage question folds again.
@@ -79,7 +86,11 @@ export const QuestionPassage = ({
       ref={passageRef}
       aria-label={isDecorative ? undefined : t('session.question.passageLabel')}
       role={isDecorative ? 'presentation' : undefined}
-      className="study-push study-passage"
+      className={
+        className
+          ? `study-push study-passage ${className}`
+          : 'study-push study-passage'
+      }
       data-push={push}
       tabIndex={isDecorative ? undefined : 0}
     >

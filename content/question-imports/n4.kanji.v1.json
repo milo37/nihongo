@@ -537,7 +537,7 @@
         "difficulty": "EASY",
         "questionText": "映画は 七時に 「始まります」。「始まります」の 読み方は どれですか。",
         "passage": null,
-        "explanationKo": "핵심: 始まります = はじまります(시작됩니다)\n「始まる」는 「はじまる」입니다. しまります는 「閉まります」(닫힙니다)의 읽기, はじめります는 없는 읽기, はちまります는 탁음을 빠뜨린 것입니다.",
+        "explanationKo": "핵심: 始まります = はじまります(시작됩니다)\n「始まる」는 「はじまる」입니다. しまります는 「閉まります」(닫힙니다), きまります는 「決まります」(정해집니다)의 읽기, はちまります는 탁음을 빠뜨린 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -551,7 +551,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "はじめります"
+            "text": "きまります"
           },
           {
             "clientOptionKey": "option-4",
@@ -570,7 +570,7 @@
         "difficulty": "NORMAL",
         "questionText": "妹は ピアノを 「習って」 います。「習って」の 読み方は どれですか。",
         "passage": null,
-        "explanationKo": "핵심: 習って = ならって(배우고)\n「習う」는 「ならう」이고, 「て」 앞에서는 「ならっ」이 됩니다. なろって는 없는 읽기, しゅうって는 「習」를 음독 「しゅう」로 읽은 것, ならて는 촉음(っ)을 빠뜨린 것입니다.",
+        "explanationKo": "핵심: 習って = ならって(배우고)\n「習う」는 「ならう」이고, 「て」 앞에서는 「ならっ」이 됩니다. なろって는 없는 읽기, しゅうって는 「習」를 음독 「しゅう」로 읽은 것, わらって는 「笑って」(웃고)의 읽기입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -584,7 +584,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ならて"
+            "text": "わらって"
           },
           {
             "clientOptionKey": "option-4",
@@ -603,7 +603,7 @@
         "difficulty": "NORMAL",
         "questionText": "よく 「考えて」から 答えを 書いて ください。「考えて」の 読み方は どれですか。",
         "passage": null,
-        "explanationKo": "핵심: 考えて = かんがえて(생각하고)\n「考える」는 「かんがえる」입니다. かんかえて는 탁음을 빠뜨린 것, こうえて는 「考」를 음독 「こう」로 읽은 것, かんがいて는 없는 읽기입니다.",
+        "explanationKo": "핵심: 考えて = かんがえて(생각하고)\n「考える」는 「かんがえる」입니다. かんかえて는 탁음을 빠뜨린 것, こうえて는 「考」를 음독 「こう」로 읽은 것, かぞえて는 「数えて」(세고)의 읽기입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -621,7 +621,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "かんがいて"
+            "text": "かぞえて"
           }
         ],
         "correctOptionKey": "option-2"

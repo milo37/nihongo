@@ -1,4 +1,5 @@
 import type { GetWrongNoteResponse } from '@nihongo/contracts/wrong-note/get-wrong-note'
+import { mockPassageFurigana } from '@mocks/data/passageFurigana'
 import { normalizeQuestionTagText } from '@nihongo/contracts/question/get-question'
 import {
   compareWrongNoteTagLabels,
@@ -130,6 +131,7 @@ const toContractReviewedQuestion = (record: MockCanonicalWrongNoteRecord) => {
     subject: record.lastWrongQuestion.subject,
     questionType: record.lastWrongQuestion.questionType,
     passage: record.lastWrongQuestion.passage,
+    passageFurigana: mockPassageFurigana(record.lastWrongQuestion.passage),
     questionText: record.lastWrongQuestion.questionText,
     options: record.lastWrongQuestion.options.map(({ id, label, text }) => ({
       id: toContractOptionId(id),

@@ -42,7 +42,7 @@
         "difficulty": "EASY",
         "questionText": "インターネットで注文した本が、今朝「届いた」。「届いた」の読み方として正しいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 届く = とどく(도착하다, 닿다)\n「届いた」는 とどいた입니다. とどけた는 「届けた」(보냈다, 신고했다)로 오쿠리가나가 다르고, ついた는 「着いた」, ふいた는 「吹いた」의 읽기입니다.",
+        "explanationKo": "핵심: 届く = とどく(도착하다, 닿다)\n「届いた」는 とどいた입니다. とどろいた는 「轟いた」(울려 퍼졌다), ついた는 「着いた」, ふいた는 「吹いた」의 읽기입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -52,7 +52,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "とどけた"
+            "text": "とどろいた"
           },
           {
             "clientOptionKey": "option-3",

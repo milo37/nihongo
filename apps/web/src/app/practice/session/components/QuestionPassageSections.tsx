@@ -7,7 +7,8 @@ import { SheetTail } from '@common/components/manuscript/ManuscriptSheet'
 
 /**
  * The passage head row: its name, [듣기] when there is audio, and the
- * furigana switch.
+ * furigana switch. furi3: a graded question without a passage uses the same
+ * row named 「문제」, without audio.
  */
 export const PassageHead = ({
   audio,
@@ -18,15 +19,15 @@ export const PassageHead = ({
   label = 'passage',
   onOpenForAudio
 }: {
-  audio: ReturnType<typeof usePassageAudio>
-  audioRowId: string
+  audio?: ReturnType<typeof usePassageAudio>
+  audioRowId?: string
   hasAudio: boolean
   hasFurigana: boolean
   isFuriganaOn: boolean
   /** #1368: a listening question's head names the audio, with no switch. */
-  label?: 'passage' | 'listening'
+  label?: 'passage' | 'question' | 'listening'
   /** #986: opens a folded passage before the bar shows. */
-  onOpenForAudio: () => void
+  onOpenForAudio?: () => void
 }): ReactElement => {
   const { t } = useTranslation('practice')
   return (
@@ -35,9 +36,11 @@ export const PassageHead = ({
       {t(
         label === 'listening'
           ? 'session.question.listeningLabel'
-          : 'session.question.passageLabel'
+          : label === 'question'
+            ? 'session.question.questionLabel'
+            : 'session.question.passageLabel'
       )}
-      {hasAudio ? (
+      {hasAudio && audio ? (
         <button
           aria-controls={audio.isOpen ? audioRowId : undefined}
           aria-disabled={audio.isWaiting || undefined}
@@ -53,7 +56,7 @@ export const PassageHead = ({
                   if (audio.isWaiting) return
                   // #986: the reading word must be visible, so a folded
                   // passage opens with the bar and stays open after it.
-                  onOpenForAudio()
+                  onOpenForAudio?.()
                   audio.open()
                 }
           }
