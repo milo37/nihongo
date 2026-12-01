@@ -12870,16 +12870,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0ded35076e1b5e9a90191196f9a0b9f6",
-      "ruby": "{白|しろ}い ケーキ",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
-      "textMd5": "3466fc5ecf2b81ddcb82a9d67856b7d3",
-      "ruby": "{二|ふた}つとも",
+      "textMd5": "f654006b4fa58bd3a929fbf80d513215",
+      "ruby": "{白|しろ}い ほうの ケーキ",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -12918,16 +12910,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5b23ae4c9d30094efc754a82a1d6aff1",
-      "ruby": "ケーキを もう {一|ひと}つ {買|か}って くる",
+      "textMd5": "5290349dba5b36e8abbec7cd8b3379d9",
+      "ruby": "ケーキを {一|ひと}つ {買|か}って くる",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e59fb0945e9d075a277343fa5f935b64",
-      "ruby": "アンナさんと ケーキを {食|た}べる",
+      "textMd5": "a8bf5e5fb7f057880992a4bc318af08c",
+      "ruby": "{家|いえ}で ケーキを {食|た}べる",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -12982,16 +12974,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c42e6dc785053975bb0320aa6f3fa436",
-      "ruby": "{本|ほん}を {返|かえ}す {日|ひ}",
+      "textMd5": "f6a6e98266e1e90c2a664196529ac171",
+      "ruby": "{図書館|としょかん}に {本|ほん}を {返|かえ}さなければ ならない {日|ひ}",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4de8d1f6dac097e119920157bda2d5ae",
-      "ruby": "{図書館|としょかん}に ある {本|ほん}の {名前|なまえ}",
+      "textMd5": "189d0e0f702a9f61c3391db00a89b30e",
+      "ruby": "{図書館|としょかん}で かりられる {本|ほん}の {名前|なまえ}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13022,8 +13014,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "933fb2a723b1a5dfc69639587e1a0996",
-      "ruby": "こたつを {使|つか}う",
+      "textMd5": "63734ed4ad9cc79f632414f01dcf132b",
+      "ruby": "こたつを {使|つか}って あたためる",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13038,8 +13030,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e9f28b03b13562cafede79ac7762b648",
-      "ruby": "テーブルの {下|した}だけ あたためる",
+      "textMd5": "8d71c875a51d89fca6f23b2352f534a0",
+      "ruby": "テーブルの {下|した}を あたためる",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13078,8 +13070,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "462ffb41f617287c03eb4d4bdc795d19",
-      "ruby": "{部屋|へや} {全体|ぜんたい}が あたたかく なる ところ",
+      "textMd5": "521189fe7a1cb6e712fe02d173fbb256",
+      "ruby": "{部屋|へや}が あたたかく なる ところ",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13182,8 +13174,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f4525d7bb3bd943dcbff8fef6d689b7f",
-      "ruby": "{書類|しょるい}を {十|じゅう}{五|ご}まい {書|か}く",
+      "textMd5": "053c7094640cccfd2306b51dcfda5bc5",
+      "ruby": "{書類|しょるい}を {十|じゅう}{五|ご}まい {自分|じぶん}で {書|か}く",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13230,8 +13222,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0cec7ebd55aa286d05893e94097d9edc",
-      "ruby": "あしたの {会議|かいぎ}に {出|で}る",
+      "textMd5": "e35e3056894a5f8259488845582807d6",
+      "ruby": "あしたの {会議|かいぎ}に {自分|じぶん}も {出|で}る",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13246,8 +13238,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7d4b103ab1e3de1e2a7daf1ee8005ede",
-      "ruby": "{書類|しょるい}を {自分|じぶん}で コピーする",
+      "textMd5": "ef51524e6db46f358f21b157de64bf84",
+      "ruby": "{書類|しょるい}を {自分|じぶん}で {十|じゅう}まい コピーする",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13294,8 +13286,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "45ba75644f8834ca14d0684e42fe24af",
-      "ruby": "{山|やま}の {道|みち}が わからなかったから",
+      "textMd5": "0a54019cf8494515a5a371a8c4ff6d9f",
+      "ruby": "{道|みち}が わからなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13574,8 +13566,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a258b5b8d16d80a141fd885a126921ed",
-      "ruby": "{男|おとこ}の {人|ひと}は みんな {白|しろ}い ネクタイを する",
+      "textMd5": "f62acbec0c87c880b0b450465f6ab2c2",
+      "ruby": "{男|おとこ}の お{客|きゃく}さんは みんな {白|しろ}い ネクタイを する",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13590,8 +13582,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "df0a414f9506f1b783807dd449744f9d",
-      "ruby": "お{客|きゃく}さんは プレゼントを わたさない",
+      "textMd5": "465b711ccea096e8c4f4d01dd5db11ec",
+      "ruby": "お{客|きゃく}さんは プレゼントを {一|ひと}つも わたさない",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13774,8 +13766,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "fa6b32d345644f596f5d06cc80ed6cd5",
-      "ruby": "スケート{場|じょう}の {入|い}り{口|くち}",
+      "textMd5": "c0c93cd06f0717112a7d690a832387a2",
+      "ruby": "スケート{場|じょう}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13798,8 +13790,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b5977ec97d912b6816eaa7ddf9e66de0",
-      "ruby": "さとしさんの {家|いえ}",
+      "textMd5": "92cad8357a186add343010af7ac4835d",
+      "ruby": "{学校|がっこう}の {前|まえ}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13894,8 +13886,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d77bf392e977a7863775fa565f883a77",
-      "ruby": "{店|みせ}が {休|やす}みで、だれも {出|で}なかった",
+      "textMd5": "237e9d469eb8f44125af964a784aca24",
+      "ruby": "その {日|ひ}は {店|みせ}が {休|やす}みで、{電話|でんわ}に だれも {出|で}なかった",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13910,8 +13902,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e8acf0644287257d9b871b88331e3d01",
-      "ruby": "{店|みせ}の {人|ひと}が {英語|えいご}で {話|はな}して くれた",
+      "textMd5": "d5a28abcf844721c8f9ef1352bfe97ad",
+      "ruby": "{店|みせ}の {人|ひと}が {英語|えいご}で {話|はな}して くれて、{予約|よやく}が できた",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13942,16 +13934,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "feb9af123be9b1794a084dc4e5b788c8",
-      "ruby": "コーヒーが {店|みせ}より {安|やす}いから",
+      "textMd5": "cba2e802ce3c27ee8c3471705e192fb6",
+      "ruby": "コーヒーが {店|みせ}で {買|か}うより {安|やす}いから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1737fcef357814b9d8bbc0ff43dfffcd",
-      "ruby": "{家|いえ}の {中|なか}に あるから",
+      "textMd5": "2af083c3e66052596c1c6a8518757595",
+      "ruby": "あたたかい {飲|の}み{物|もの}しか {買|か}えないから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -14070,8 +14062,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ee0cc00e59c4c1f9f0699d8105c49d9f",
-      "ruby": "{野菜|やさい}を {入|い}れないで {作|つく}った",
+      "textMd5": "e29e6c3323c69e11f975ba05f0cf0fd0",
+      "ruby": "{野菜|やさい}を {一|ひと}つも {入|い}れないで {作|つく}った",
       "reviewedBy": null,
       "reviewedAt": null
     },

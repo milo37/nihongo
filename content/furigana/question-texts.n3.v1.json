@@ -13654,8 +13654,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ed1b5fa9ed2d1fd4e531b87c6905c5b6",
-      "ruby": "{部|ぶ}{活動|かつどう}の{試合|しあい}に{負|ま}けて、{落|お}ち{込|こ}んでいたこと",
+      "textMd5": "9d7ffa1187deb184e19c6d9e8b81a2eb",
+      "ruby": "{試合|しあい}に{負|ま}けて、{落|お}ち{込|こ}んでいたこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13694,8 +13694,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "48beb2711d706fe88ff532660c649d7a",
-      "ruby": "{司会|しかい}の{人|ひと}と、{顔見知|かおみし}りだったから",
+      "textMd5": "0763e8172eee658e280ab7fb01df0424",
+      "ruby": "{司会|しかい}の{人|ひと}と、{前|まえ}から{顔見知|かおみし}りだったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -13814,16 +13814,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a922d21fa989ad6a5497413cbb194e63",
-      "ruby": "{男|おとこ}の{子|こ}は、{家|いえ}で{料理|りょうり}を{作|つく}るべきだ。",
+      "textMd5": "859f4e8b024168ef462a474bbdea633a",
+      "ruby": "{男|おとこ}の{子|こ}は、{自分|じぶん}の{家|いえ}で{料理|りょうり}を{作|つく}るべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "056e2cc3d27576c2da53cee224afdf9b",
-      "ruby": "{食堂|しょくどう}を{続|つづ}けるには、お{金|かね}が{足|た}りない。",
+      "textMd5": "2fe494bc3e86400e114e834bfc251e08",
+      "ruby": "{食堂|しょくどう}を{続|つづ}けていくには、お{金|かね}が{足|た}りない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -14022,24 +14022,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "fd56e0d7528b25c6de58fa895e6fcf4e",
-      "ruby": "{子|こ}どものころから",
+      "textMd5": "9ea752bee026e5b444ba6a9ffba1db6f",
+      "ruby": "{小|ちい}さい{子|こ}どものころから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f1df9594cbf1cc15d30e281cecf314d7",
-      "ruby": "{母|はは}に{作|つく}り{方|かた}を{書|か}いてもらってから",
+      "textMd5": "0f617c628c5f5a46520090424b4f06fa",
+      "ruby": "{母|はは}のノートをもらってから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b9b22ef52b3dc2d302399d1d73ae7368",
-      "ruby": "{梅干|うめぼ}しを{作|つく}るのを{手伝|てつだ}い{始|はじ}めてから",
+      "textMd5": "0887c69eb3fe1af8bc3e5edefae5ae3a",
+      "ruby": "{梅干|うめぼ}し{作|づく}りを{手伝|てつだ}ってから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -14190,8 +14190,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0ae508d45c9a88caa9ee470db1328fd0",
-      "ruby": "{恥|は}ずかしいので、{声|こえ}をかけないようにしようと{思|おも}っている。",
+      "textMd5": "66fc39415b4df9de475177efc761cfb3",
+      "ruby": "{次|つぎ}も、{声|こえ}をかけないでおこうと{思|おも}っている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -14214,8 +14214,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "de63a7e470aafff760e68dcccdb9825c",
-      "ruby": "{電車|でんしゃ}では、いつも{立|た}っていようと{思|おも}っている。",
+      "textMd5": "c7e28ce5001857a579269449eab1b09e",
+      "ruby": "{電車|でんしゃ}では、{立|た}っていようと{思|おも}っている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -14373,6 +14373,14 @@
     },
     {
       "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "06a7ed85a727e81288354e02bb37ce69",
+      "ruby": "{長|なが}い{時間|じかん}{迷|まよ}うこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "3d6a31a33067071642fce573c6660993",
       "ruby": "ポイント：「あの{店|みせ}で{私|わたし}は、お{金|かね}の{使|つか}い{方|かた}を{少|すこ}しずつ{覚|おぼ}えたのだと{思|おも}う」\n{百|ひゃく}{円|えん}で{何|なに}を{買|か}うか{迷|まよ}い、{計算|けいさん}を{間違|まちが}えるとおばあさんが{教|おし}えてくれました。",
@@ -14462,24 +14470,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "dbedd11dbf0ba51ef16d622b602e85a6",
-      "ruby": "{金曜日|きんようび}に、{店|みせ}に{電話|でんわ}する。",
+      "textMd5": "80ef4f7ecb7d15b344a7a7a48e543a57",
+      "ruby": "{金曜日|きんようび}に、{自分|じぶん}で{店|みせ}に{電話|でんわ}する。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1d74d12b86e112c8bba33729720c1613",
-      "ruby": "{会費|かいひ}を、{水曜日|すいようび}までに{払|はら}う。",
+      "textMd5": "3b4c20fdb25cc46297884743a9defed7",
+      "ruby": "{会費|かいひ}を、{水曜日|すいようび}までに{幹事|かんじ}に{払|はら}う。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ecae784b24f9a9b4f4a48496ffa198b4",
-      "ruby": "{新入|しんにゅう}{社員|しゃいん}に、メールを{送|おく}る。",
+      "textMd5": "b29ad8b3787f79a0b124d08e8d6c6eb7",
+      "ruby": "{新入|しんにゅう}{社員|しゃいん}に、おわびのメールを{送|おく}る。",
       "reviewedBy": null,
       "reviewedAt": null
     },

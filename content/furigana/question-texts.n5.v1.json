@@ -7037,14 +7037,6 @@
     },
     {
       "subject": "READING",
-      "target": "OPTION",
-      "textMd5": "a69f011d0edc30865a1def345417eb48",
-      "ruby": "{学校|がっこう}で ころんだから",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "6cccd3b09829e805db19daf596eff9d8",
       "ruby": "ポイント：「ごごから {雨|あめ}が ふって、どろが ついて、くつが くろく なりました」\n{母|はは}と あらって、また {白|しろ}く なりました。",
@@ -7230,16 +7222,16 @@
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "55fa020e26311daf373923f078e51da0",
-      "ruby": "ポイント：「かえる まえに、{手|て}を きれいに あらいました」\nそうじ、ジュース、しゃしんの はなしは ありません。",
+      "textMd5": "90c6862c2aca7856f40283a99b4b23b5",
+      "ruby": "ポイント：「かえる まえに、{手|て}を きれいに あらいました」\nいもうとと あそびましたが、いっしょに ねた はなしは ありません。ジュース、しゃしんの はなしも ありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "7ebd3fb7be3e2271c4da31a58e5c54c7",
-      "ruby": "핵심: 「かえる まえに、{手|て}を きれいに あらいました」\n청소·주스·사진은 나오지 않습니다.",
+      "textMd5": "af7ade7ea8ad6020102c57319bddd65a",
+      "ruby": "핵심: 「かえる まえに、{手|て}を きれいに あらいました」\n여동생과 놀았지만 같이 잤다는 말은 없고, 주스·사진도 나오지 않습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7493,14 +7485,6 @@
     },
     {
       "subject": "READING",
-      "target": "OPTION",
-      "textMd5": "f9485cd4bc8110eb66c8dce8397b229a",
-      "ruby": "{駅|えき}",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "4864a8751e8ccd11579ad794ae60ea79",
       "ruby": "ポイント：「あさ 9{時|じ}に こうえんに {来|き}て ください。ほいくえんでは ありません」\nほいくえんでは なく、こうえんです。",
@@ -7526,8 +7510,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "905cbad2bfc54fd3daf8dfe3a0aee6a9",
-      "ruby": "20{日|にち}（{火|ひ}）の ごご",
+      "textMd5": "6834c3098877736ef256165cb65ea418",
+      "ruby": "20{日|にち}（{火|ひ}）",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7670,6 +7654,22 @@
     {
       "subject": "READING",
       "target": "OPTION",
+      "textMd5": "0c86a9df36ed3707322e928f46d341e5",
+      "ruby": "よる 8{時|じ}に かえる",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0820111af73740888d1c599f6771ac48",
+      "ruby": "ポイント：「かえったら、まどを あけて ください」\nばんごはん、でんわの はなしは ありません。よる 8{時|じ}ごろ かえるのは {母|はは}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
       "textMd5": "2adc2a68e72cc67dcd7751d21501e1ab",
       "ruby": "ひとりで {上手|じょうず}に {下|した}まで すべった",
       "reviewedBy": null,
@@ -7694,8 +7694,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "23eb71580ce7c8e80f5c56cbd378d40e",
-      "ruby": "{雪|ゆき}が すくなかったから",
+      "textMd5": "ee52ce93ed6177c8e9609c17a11a0d86",
+      "ruby": "その {日|ひ}は {雪|ゆき}が すくなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7822,8 +7822,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1a992d150ff28f17dc81d1ef3450a28b",
-      "ruby": "うたう {人|ひと}に あった",
+      "textMd5": "bdb99e7c5c252351f23467c46bb95671",
+      "ruby": "うたう {人|ひと}に ホールで あった",
       "reviewedBy": null,
       "reviewedAt": null
     },

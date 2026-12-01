@@ -80,6 +80,32 @@ describe('#1413 reviewed readings after the answer', () => {
         { id: 'o-3', label: '2', text: 'えき' }
       ]
     }
+    // #1413 QA: every target hides a draft or a row made for another text.
+    const hidden = toReviewedReadings(
+      {
+        id: 'v-1',
+        questionText: '駅はどこ',
+        explanationJa: null,
+        explanationKo: '駅은 えき'
+      },
+      [],
+      [
+        row(
+          'QUESTION_TEXT',
+          { questionVersionId: 'v-1' },
+          reviewed('駅はどこですか', EKI)
+        ),
+        row(
+          'EXPLANATION_KO',
+          { questionVersionId: 'v-1' },
+          { ...reviewed('駅은 えき', EKI), origin: 'AUTO' }
+        )
+      ]
+    )
+    expect(hidden.questionTextFurigana).toBeNull()
+    expect(hidden.explanationJaFurigana).toBeNull()
+    expect(hidden.explanationKoFurigana).toBeNull()
+
     expect(withReviewedReadings(question, undefined)).toBe(question)
     expect(withReviewedReadings(question, readings)).toEqual({
       id: 'q',
