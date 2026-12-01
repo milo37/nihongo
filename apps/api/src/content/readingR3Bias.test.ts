@@ -85,9 +85,9 @@ describe('reading round 3 option bias fix (#1405)', () => {
     }
   })
 
-  it('runs the 89 rewritten questions with the explanations of the set', async () => {
+  it('runs the 137 rewritten questions (89 + 48) with the explanations of the set', async () => {
     const fix = await readExplanationJaFile(fixFile)
-    expect(fix.items).toHaveLength(89)
+    expect(fix.items).toHaveLength(137)
     const items = new Map<string, Item['content']>()
     for (const name of READING_R3_FILE_NAMES) {
       for (const { clientItemId, content } of await readItems(name))
@@ -101,6 +101,6 @@ describe('reading round 3 option bias fix (#1405)', () => {
     }
     expect(
       new Set(fix.items.map(({ clientItemId }) => clientItemId)).size
-    ).toBe(89)
+    ).toBe(137)
   })
 })

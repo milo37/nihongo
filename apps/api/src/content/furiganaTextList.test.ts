@@ -1,0 +1,167 @@
+import { describe, expect, it } from 'vitest'
+import { md5 } from './furiganaPassageList.js'
+import {
+  collectImportedTexts,
+  draftKoreanRuby,
+  parseFuriganaTextList,
+  planFuriganaTextList,
+  type FuriganaTextEntry
+} from './furiganaTextList.js'
+
+// A stand-in analyzer: every kanji reads as one of a fixed few.
+const READINGS: Record<string, string> = { 駅: 'えき', 前: 'まえ', 本: 'ほん' }
+const draft = (text: string): string =>
+  text.replace(/[駅前本]/gu, (char) => `{${char}|${READINGS[char]}}`)
+
+const item = (content: Record<string, unknown>) => ({
+  content: {
+    level: 'N5',
+    subject: 'VOCABULARY',
+    questionText: '駅はどこですか。',
+    explanationJa: null,
+    explanationKo: '駅은 えき로 읽습니다.',
+    options: [{ text: 'えき' }, { text: '本' }, { text: '本' }],
+    ...content
+  }
+})
+
+const entry = (
+  target: FuriganaTextEntry['target'],
+  ruby: string,
+  text: string,
+  reviewed = false
+): FuriganaTextEntry => ({
+  subject: 'VOCABULARY',
+  target,
+  textMd5: md5(text),
+  ruby,
+  reviewedBy: reviewed ? 'content' : null,
+  reviewedAt: reviewed ? '2026-12-01' : null
+})
+
+describe('#1413 question text furigana list', () => {
+  it('글자마다 한 번, 한자가 있는 글만, 청해는 해설만 모은다', () => {
+    const texts = collectImportedTexts([
+      {
+        items: [
+          item({}),
+          item({ explanationJa: '駅の前です。' }),
+          item({
+            subject: 'LISTENING',
+            questionText: '駅で何をしますか。',
+            explanationKo: '本을 삽니다.'
+          }),
+          item({ level: 'N4' })
+        ]
+      }
+    ])
+    expect(
+      texts.map(({ level, subject, target, text }) => [
+        level,
+        subject,
+        target,
+        text
+      ])
+    ).toEqual([
+      ['N5', 'VOCABULARY', 'QUESTION_TEXT', '駅はどこですか。'],
+      ['N5', 'VOCABULARY', 'OPTION', '本'],
+      ['N5', 'VOCABULARY', 'EXPLANATION_KO', '駅은 えき로 읽습니다.'],
+      ['N5', 'VOCABULARY', 'EXPLANATION_JA', '駅の前です。'],
+      ['N5', 'LISTENING', 'EXPLANATION_KO', '本을 삽니다.'],
+      ['N4', 'VOCABULARY', 'QUESTION_TEXT', '駅はどこですか。'],
+      ['N4', 'VOCABULARY', 'OPTION', '本'],
+      ['N4', 'VOCABULARY', 'EXPLANATION_KO', '駅은 えき로 읽습니다.']
+    ])
+  })
+
+  it('explanations-ja로 공개된 해설은 문제 파일 해설 대신 그 글을 모은다', () => {
+    const texts = collectImportedTexts(
+      [
+        {
+          items: [
+            { clientItemId: 'q-1', ...item({ explanationJa: '駅の前。' }) },
+            { clientItemId: 'q-2', ...item({ explanationJa: '本の前。' }) },
+            { clientItemId: 'q-3', ...item({ explanationJa: '前の駅。' }) }
+          ]
+        }
+      ],
+      new Map([
+        ['q-1', { explanationJa: '駅の前です。', explanationKo: '本은 ほん.' }],
+        ['q-3', { explanationJa: null }]
+      ])
+    )
+    expect(
+      texts
+        .filter(({ target }) => target.startsWith('EXPLANATION'))
+        .map(({ target, text }) => [target, text])
+    ).toEqual([
+      ['EXPLANATION_JA', '駅の前です。'],
+      ['EXPLANATION_KO', '本은 ほん.'],
+      ['EXPLANATION_JA', '本の前。'],
+      ['EXPLANATION_KO', '駅은 えき로 읽습니다.']
+    ])
+  })
+
+  it('한국어 해설은 일본어 덩어리만 읽기를 단다', () => {
+    expect(draftKoreanRuby('핵심: 駅前 = えきまえ(역 앞)', draft)).toBe(
+      '핵심: {駅|えき}{前|まえ} = えきまえ(역 앞)'
+    )
+  })
+
+  it('검수본은 그대로 두고, 같은 글의 검수 읽기를 다시 쓰고, 급수 밖은 뺀다', () => {
+    const imported = collectImportedTexts([
+      { items: [item({}), item({ level: 'N4' })] }
+    ])
+    const kept = entry(
+      'QUESTION_TEXT',
+      '{駅|えき}はどこですか。',
+      '駅はどこですか。',
+      true
+    )
+    const stale = entry('OPTION', '{前|まえ}', '前')
+    const next = planFuriganaTextList(
+      'N5',
+      imported,
+      {
+        schemaVersion: 1,
+        generator: 'old',
+        level: 'N5',
+        texts: [kept, stale]
+      },
+      draft,
+      'test'
+    )
+    expect(next.level).toBe('N5')
+    expect(next.generator).toBe('test')
+    expect(next.texts).toEqual([
+      kept,
+      entry('OPTION', '{本|ほん}', '本'),
+      entry(
+        'EXPLANATION_KO',
+        '{駅|えき}은 えき로 읽습니다.',
+        '駅은 えき로 읽습니다.'
+      )
+    ])
+    // The written list reads back.
+    expect(parseFuriganaTextList(JSON.stringify(next))).toEqual(next)
+  })
+
+  it('글자 불일치·중복·청해 문제 문장·검수 표시 짝을 거부한다', () => {
+    const list = (texts: unknown[]) =>
+      JSON.stringify({ schemaVersion: 1, generator: 't', level: 'N5', texts })
+    const good = entry('OPTION', '{本|ほん}', '本')
+    expect(() => parseFuriganaTextList(list([good]))).not.toThrow()
+    expect(() =>
+      parseFuriganaTextList(list([{ ...good, ruby: '{前|まえ}' }]))
+    ).toThrow()
+    expect(() => parseFuriganaTextList(list([good, good]))).toThrow(
+      /Duplicate/u
+    )
+    expect(() =>
+      parseFuriganaTextList(list([{ ...good, subject: 'LISTENING' }]))
+    ).toThrow()
+    expect(() =>
+      parseFuriganaTextList(list([{ ...good, reviewedBy: 'content' }]))
+    ).toThrow()
+  })
+})

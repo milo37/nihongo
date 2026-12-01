@@ -15,11 +15,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "白い ケーキ"
+            "text": "白い ほうの ケーキ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "二つとも"
+            "text": "りょうほうの ケーキ"
           },
           {
             "clientOptionKey": "option-3",
@@ -48,11 +48,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ケーキを もう 一つ 買って くる"
+            "text": "ケーキを 一つ 買って くる"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "アンナさんと ケーキを 食べる"
+            "text": "家で ケーキを 食べる"
           },
           {
             "clientOptionKey": "option-3",
@@ -89,11 +89,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "本を 返す 日"
+            "text": "図書館に 本を 返さなければ ならない 日"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "図書館に ある 本の 名前"
+            "text": "図書館で かりられる 本の 名前"
           }
         ],
         "correctOptionKey": "option-1"
@@ -114,7 +114,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "こたつを 使う"
+            "text": "こたつを 使って あたためる"
           },
           {
             "clientOptionKey": "option-2",
@@ -122,7 +122,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "テーブルの 下だけ あたためる"
+            "text": "テーブルの 下を あたためる"
           },
           {
             "clientOptionKey": "option-4",
@@ -147,7 +147,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "部屋 全体が あたたかく なる ところ"
+            "text": "部屋が あたたかく なる ところ"
           },
           {
             "clientOptionKey": "option-2",
@@ -217,7 +217,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "書類を 十五まい 書く"
+            "text": "書類を 十五まい 自分で 書く"
           },
           {
             "clientOptionKey": "option-3",
@@ -246,7 +246,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あしたの 会議に 出る"
+            "text": "あしたの 会議に 自分も 出る"
           },
           {
             "clientOptionKey": "option-2",
@@ -254,7 +254,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "書類を 自分で コピーする"
+            "text": "書類を 自分で 十まい コピーする"
           },
           {
             "clientOptionKey": "option-4",
@@ -283,7 +283,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "山の 道が わからなかったから"
+            "text": "道が わからなかったから"
           },
           {
             "clientOptionKey": "option-3",
@@ -448,7 +448,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "男の 人は みんな 白い ネクタイを する"
+            "text": "男の お客さんは みんな 白い ネクタイを する"
           },
           {
             "clientOptionKey": "option-3",
@@ -456,7 +456,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "お客さんは プレゼントを わたさない"
+            "text": "お客さんは プレゼントを 一つも わたさない"
           }
         ],
         "correctOptionKey": "option-3"
@@ -543,7 +543,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "スケートの くつ"
+            "text": "スケートぐつ"
           },
           {
             "clientOptionKey": "option-2",
@@ -576,7 +576,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "スケート場の 入り口"
+            "text": "スケート場"
           },
           {
             "clientOptionKey": "option-2",
@@ -588,7 +588,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "さとしさんの 家"
+            "text": "学校の 前"
           }
         ],
         "correctOptionKey": "option-2"
@@ -646,7 +646,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "店が 休みで、だれも 出なかった"
+            "text": "その 日は 店が 休みで、電話に だれも 出なかった"
           },
           {
             "clientOptionKey": "option-3",
@@ -654,7 +654,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "店の 人が 英語で 話して くれた"
+            "text": "店の 人が 英語で 話して くれて、予約が できた"
           }
         ],
         "correctOptionKey": "option-3"
@@ -675,11 +675,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "コーヒーが 店より 安いから"
+            "text": "コーヒーが 店で 買うより 安いから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "家の 中に あるから"
+            "text": "あたたかい 飲み物しか 買えないから"
           },
           {
             "clientOptionKey": "option-3",
@@ -749,7 +749,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "野菜を 入れないで 作った"
+            "text": "野菜を 一つも 入れないで 作った"
           },
           {
             "clientOptionKey": "option-4",

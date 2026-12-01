@@ -1729,8 +1729,6 @@
 }
 .review-passage {
   margin: 24px 0;
-  line-height: 1.85;
-  white-space: pre-line;
 }
 .review-options {
   display: grid;
@@ -1917,9 +1915,6 @@
 }
 .study-result-passage {
   margin-top: 24px;
-  line-height: 1.8;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
 }
 .study-result-answer-comparison {
   display: grid;
@@ -2453,4 +2448,19 @@ html:lang(ja) .auth-consent {
   .study-inline-save {
     min-height: 68px;
   }
+}
+/* furi3: with readings over the question, answers and option boxes, the
+   lines open to the passage's ruby spacing (17px text on 32px lines) so a
+   reading does not touch the line above or the box edge. */
+:is(
+  .study-result-question-copy,
+  .review-question,
+  .study-result-answer-comparison,
+  .review-answer-comparison,
+  .review-options
+)[data-furigana] {
+  line-height: 1.9;
+}
+.review-options[data-furigana] li {
+  padding-block: 1em;
 }
