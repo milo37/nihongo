@@ -758,6 +758,90 @@ describe.sequential(
       expect(await contentRowCounts()).toEqual(counts)
     }, 120_000)
 
+    it('publishes rewritten options and keeps a missing Japanese explanation (#1405)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) =>
+          at > 8 &&
+          item.content.explanationJa == null &&
+          item.content.passage == null
+      )
+      expect(index).toBeGreaterThan(8)
+      const item = all[index]!
+      const distractor = item.content.options.find(
+        (option) => option.clientOptionKey !== item.content.correctOptionKey
+      )!
+      const newer = newerSet(index, (content) => ({
+        ...content,
+        options: content.options.map((option) =>
+          option.clientOptionKey === distractor.clientOptionKey
+            ? { ...option, text: `${option.text}（改）` }
+            : option
+        )
+      }))
+      const items = [
+        {
+          clientItemId: item.clientItemId,
+          explanationJa: null,
+          explanationKo: item.content.explanationKo
+        }
+      ]
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 1,
+        published: 1,
+        conflicts: [],
+        failures: []
+      })
+      const version = await database.client.questionVersion.findUniqueOrThrow({
+        where: {
+          id: (await questionOf(index)).currentPublishedVersionId as string
+        },
+        select: {
+          explanationJa: true,
+          options: { select: { text: true } }
+        }
+      })
+      expect(version.explanationJa).toBeNull()
+      expect(version.options.map(({ text }) => text)).toContain(
+        `${distractor.text}（改）`
+      )
+      const counts = await contentRowCounts()
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 0,
+        skippedPublished: 1,
+        conflicts: []
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
+    it('refuses a null explanation where the set has a Japanese one (#1417)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) => at > 8 && item.content.explanationJa != null
+      )
+      expect(index).toBeGreaterThan(8)
+      const item = all[index]!
+      const counts = await contentRowCounts()
+      expect(
+        await explainWith(
+          [
+            {
+              clientItemId: item.clientItemId,
+              explanationJa: null,
+              explanationKo: item.content.explanationKo
+            }
+          ],
+          files
+        )
+      ).toMatchObject({
+        created: 0,
+        conflicts: [
+          { clientItemId: item.clientItemId, reason: 'EXPLANATION_JA_INVALID' }
+        ]
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
     // A passage that other questions share changes only all together (#1196).
     const spacedPassage = (shared: boolean): number => {
       const all = files.flatMap((file) => file.items)

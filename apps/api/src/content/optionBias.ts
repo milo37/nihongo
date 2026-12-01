@@ -85,7 +85,6 @@ export const OPTION_BIAS_EXEMPT_FILE_NAMES: readonly string[] = [
   'n5.b10.v1.json',
   'n5.b11.v1.json',
   'n4.b11.v1.json',
-  'n3.b11.v1.json',
   'n2.b11.v1.json',
   'n1.b11.v1.json',
   'n1.b13.v1.json',

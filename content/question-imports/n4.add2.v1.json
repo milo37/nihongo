@@ -547,15 +547,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "分からない ことを 先生に 集めました。"
+            "text": "授業で 分からない ことを 先生に 集めました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "毎朝 七時に 家を 集めます。"
+            "text": "毎朝 七時に 家を 集めて、会社へ 行きます。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "かばんに 本を 集めて 学校へ 行きます。"
+            "text": "毎朝 かばんに 本を 集めて 学校へ 行きます。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -576,19 +576,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "きのうは 一日中 なるべく 雨が 降りました。"
+            "text": "きのうは 東京では 一日中 なるべく 雨が 降りました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "体に 悪いので、あまい 物は なるべく 食べないように して います。"
+            "text": "あまい 物は なるべく 食べないように して います。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この 本は なるべく おもしろかったです。"
+            "text": "先週 読んだ この 本は なるべく おもしろかったです。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "駅まで なるべく 十分 かかります。"
+            "text": "家から 駅まで 歩くと なるべく 十分 かかります。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -642,11 +642,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "電気が すべって、部屋が 暗く なりました。"
+            "text": "急に 電気が すべって、部屋が 暗く なりました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "熱が すべって、元気に なりました。"
+            "text": "薬を 飲んだら 熱が すべって、元気に なりました。"
           },
           {
             "clientOptionKey": "option-3",
@@ -654,7 +654,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "手紙を ポストに すべりました。"
+            "text": "書いた 手紙を 駅前の ポストに すべりました。"
           }
         ],
         "correctOptionKey": "option-3"
