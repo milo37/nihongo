@@ -111,15 +111,25 @@ export const parseFuriganaTextList = (
   return list
 }
 
+/** A published explanation that replaced the one of its import file. */
+export interface PublishedExplanation {
+  readonly explanationJa: string | null
+  readonly explanationKo?: string | undefined
+}
+
 /**
  * The texts with kanji of the question import files, once each per level,
- * subject and target, in file order.
+ * subject and target, in file order. An explanation published through
+ * content/translations/explanations-ja.v1.json is the text learners see, so it
+ * takes the place of the import file's one (#1413).
  */
 export const collectImportedTexts = (
-  files: readonly unknown[]
+  files: readonly unknown[],
+  published: ReadonlyMap<string, PublishedExplanation> = new Map()
 ): ImportedText[] => {
   const textSchema = z.string().nullable().optional()
   const itemSchema = z.object({
+    clientItemId: z.string().optional(),
     content: z.object({
       level: z.enum(FURIGANA_TEXT_LEVELS),
       subject: z.enum(SUBJECTS),
@@ -144,15 +154,25 @@ export const collectImportedTexts = (
     texts.push({ level: content.level, subject: content.subject, target, text })
   }
   for (const file of files) {
-    for (const { content } of fileSchema.parse(file).items) {
+    for (const { clientItemId, content } of fileSchema.parse(file).items) {
+      const shown =
+        clientItemId === undefined ? undefined : published.get(clientItemId)
       if (content.subject !== 'LISTENING') {
         add(content, 'QUESTION_TEXT', content.questionText)
         for (const option of content.options ?? []) {
           add(content, 'OPTION', option.text)
         }
       }
-      add(content, 'EXPLANATION_JA', content.explanationJa)
-      add(content, 'EXPLANATION_KO', content.explanationKo)
+      add(
+        content,
+        'EXPLANATION_JA',
+        shown === undefined ? content.explanationJa : shown.explanationJa
+      )
+      add(
+        content,
+        'EXPLANATION_KO',
+        shown?.explanationKo ?? content.explanationKo
+      )
     }
   }
   return texts
