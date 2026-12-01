@@ -606,24 +606,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "c3469308ee657b30880495801e43a6b1",
-      "ruby": "{駅|えき}までは{歩|ある}いて{十|じゅう}{分|ぶん}の{手間|てま}だ。",
+      "textMd5": "b6d39670229a7051144f5cb3b1b8cb6e",
+      "ruby": "ここから{駅|えき}までは、{歩|ある}いて{十分|じゅうぶん}ほどの{手間|てま}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "e2e01e41fec184b9653eb61cbe13e8c6",
-      "ruby": "{食事|しょくじ}の{前|まえ}に、{手間|てま}をきれいに{洗|あら}う。",
+      "textMd5": "f655dde06318966328bf06691eaa4d95",
+      "ruby": "{食事|しょくじ}の{前|まえ}に、{石|せっ}けんで{手間|てま}をきれいに{洗|あら}う。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "2da7e76175a9403731b7225a65742b6d",
-      "ruby": "{彼|かれ}は{手間|てま}が{広|ひろ}くて、{知|し}り{合|あ}いが{多|おお}い。",
+      "textMd5": "4727564f8e0489fbfdecafb97f5aa655",
+      "ruby": "{営業|えいぎょう}の{彼|かれ}は{手間|てま}が{広|ひろ}くて、{知|し}り{合|あ}いが{多|おお}い。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -702,24 +702,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "fdcfbea16bdfe777dddfc990e9206f9b",
-      "ruby": "{忙|いそが}しくても、せめて{週|しゅう}に{一|いち}{度|ど}は{家族|かぞく}に{電話|でんわ}したい。",
+      "textMd5": "4eb32c8af0948266412d5433018510a8",
+      "ruby": "{忙|いそが}しくても、せめて{週|しゅう}に{一|いち}{度|ど}は{電話|でんわ}したい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "62af44392a6241d10064207756c440e6",
-      "ruby": "{調|しら}べてみると、せめて{彼|かれ}が{犯人|はんにん}だった。",
+      "textMd5": "7cc07c4887683c7ba31ac978d7a3a299",
+      "ruby": "{警察|けいさつ}が{調|しら}べてみると、せめて{彼|かれ}が{犯人|はんにん}だった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "55a28ce8ad5942f7c1d7a857894bcda4",
-      "ruby": "この{本|ほん}は{思|おも}ったよりせめて{面白|おもしろ}かった。",
+      "textMd5": "a4f59785b18a4dfeaa99093689170326",
+      "ruby": "{借|か}りたこの{本|ほん}は{思|おも}ったよりせめて{面白|おもしろ}かった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -750,8 +750,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "2e67459a4f3fa9f46d490097bffb4cf9",
-      "ruby": "{駅前|えきまえ}に{新|あたら}しいパン{屋|や}が{打|う}ち{明|あ}けた。",
+      "textMd5": "c5d002351f7eb4e2e3ee516fd2cd5b62",
+      "ruby": "{先月|せんげつ}、{駅前|えきまえ}に{新|あたら}しいパン{屋|や}が{打|う}ち{明|あ}けた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -774,8 +774,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "9fd61da4ab096d4d1b3d99a349fbb960",
-      "ruby": "{箱|はこ}を{打|う}ち{明|あ}けて、{中身|なかみ}を{確|たし}かめた。",
+      "textMd5": "bcf9b29020cc5afbd242c6ea97d034e2",
+      "ruby": "{届|とど}いた{箱|はこ}を{打|う}ち{明|あ}けて、{中身|なかみ}を{確|たし}かめた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1326,32 +1326,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "db88a18b00a9ae154b2326745eec4bf4",
-      "ruby": "{修理|しゅうり}{代|だい}が{思|おも}ったより{高|たか}かったから",
+      "textMd5": "42e5aa609f1ae11b2feac48015ac6586",
+      "ruby": "{修理|しゅうり}{代|だい}が、{新|あたら}しい{物|もの}の{半分|はんぶん}もかかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2d24fdc2213ae577869d1df2b94bf7a5",
-      "ruby": "{直|なお}してくれた{店主|てんしゅ}の{様子|ようす}を{思|おも}い{出|だ}すから",
+      "textMd5": "22662dcd561c6fab5278ce6d2a0f76aa",
+      "ruby": "{直|なお}してくれた{人|ひと}の{手|て}つきがよみがえるから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2de6be2db18b63d61cfe67e4066ca03c",
-      "ruby": "{新|あたら}しい{扇風機|せんぷうき}を{買|か}うお{金|かね}がないから",
+      "textMd5": "90c3ada627440dda52e186b36f67c54d",
+      "ruby": "{新|あたら}しい{扇風機|せんぷうき}を{買|か}うお{金|かね}が、{今|いま}はないから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4139a56e5542fff26ee84c301fb6ec0c",
-      "ruby": "{古|ふる}い{扇風機|せんぷうき}のほうが{性能|せいのう}がよいから",
+      "textMd5": "f3ce78d6b310d5d7238381cdf816958f",
+      "ruby": "{新|あたら}しい{製品|せいひん}より、{古|ふる}い{扇風機|せんぷうき}の{性能|せいのう}がよいから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1374,8 +1374,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b4a0284ee75a5db4798d594e5b9217aa",
-      "ruby": "{物|もの}を{直|なお}して{使|つか}うことで、{物|もの}との{向|む}き{合|あ}い{方|かた}が{変|か}わる。",
+      "textMd5": "44c02dea08cc84bc191c027d5b8cb6ff",
+      "ruby": "{修理|しゅうり}して{使|つか}い{続|つづ}けると、{物|もの}への{気持|きも}ちが{変|か}わってくる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1390,8 +1390,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c4df70ffec8362de6afe717920abb5e5",
-      "ruby": "{修理|しゅうり}は{手間|てま}がかかるので、{人|ひと}には{勧|すす}められない。",
+      "textMd5": "dae4222b6d3778165381139545488ea5",
+      "ruby": "{修理|しゅうり}は{手間|てま}がかかるので、{人|ひと}にはあまり{勧|すす}められない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1406,32 +1406,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "23e6dd87f7b71fc149fba62eb93f6a4b",
-      "ruby": "{料理|りょうり}の{味|あじ}がよくなかったから",
+      "textMd5": "909025b10845dfb75b73cfc9b31ec507",
+      "ruby": "{料理|りょうり}の{味|あじ}が、あまりよくなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "78765ea2ec1040c738141b1693effa0d",
-      "ruby": "{店|みせ}の{人|ひと}の{態度|たいど}が{悪|わる}かったから",
+      "textMd5": "8b292df6014b4fa91cde5866d8acac00",
+      "ruby": "{店|みせ}の{人|ひと}との{会話|かいわ}が{楽|たの}しくなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "463276a3a593c2297c00074199b4ed22",
-      "ruby": "{料理|りょうり}の{値段|ねだん}が{高|たか}すぎたから",
+      "textMd5": "f8b324871079905d6169e9654698e9ee",
+      "ruby": "{料理|りょうり}の{値段|ねだん}が、{少|すこ}し{高|たか}すぎたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "28d51b6d68b296c1e0a0c0e883d1d9ce",
-      "ruby": "{店|みせ}の{場所|ばしょ}や{席|せき}の{広|ひろ}さに{不満|ふまん}を{持|も}つ{人|ひと}がいたから",
+      "textMd5": "7de2fbae672836b2baaa605bdd54bd62",
+      "ruby": "{立地|りっち}や{席|せき}の{狭|せま}さが{不評|ふひょう}だったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1494,8 +1494,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4a91c81fdaa344f41d4e66f896dd8bb6",
-      "ruby": "{混雑|こんざつ}を{避|さ}けて、{自分|じぶん}に{合|あ}った{時間|じかん}に{働|はたら}けるようにするため",
+      "textMd5": "da337728123d1b623393e334e302f19a",
+      "ruby": "{混|こ}む{時間|じかん}を{避|さ}け、{各自|かくじ}が{都合|つごう}のよい{時間|じかん}に{働|はたら}くため",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1510,16 +1510,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "96b30fdb2290e7a15ac0c6d4980460f0",
-      "ruby": "{社員|しゃいん}の{一|いち}{日|にち}の{勤務|きんむ}{時間|じかん}を{短|みじか}くするため",
+      "textMd5": "6aee7d54a24aec8d7f9adcc5fd437511",
+      "ruby": "{社員|しゃいん}の{一|いち}{日|にち}の{勤務|きんむ}{時間|じかん}を、8{時間|じかん}より{短|みじか}くするため",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cf2142c627f30bf483a48bca67155178",
-      "ruby": "{社員|しゃいん}にアンケートに{答|こた}えてもらうため",
+      "textMd5": "42193e1ebd49cd29c460d15a85d3d118",
+      "ruby": "アンケートで、{社員|しゃいん}の{希望|きぼう}する{時刻|じこく}を{集|あつ}めるため",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1534,8 +1534,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1c05ed336e60719ac8cb1b70cd4efd9a",
-      "ruby": "{出勤|しゅっきん}{時刻|じこく}は、{一|いち}か{月|げつ}ごとに{変|か}えることができる。",
+      "textMd5": "e0e54ed0d4113fd519940b3749b4c6cc",
+      "ruby": "{出勤|しゅっきん}{時刻|じこく}は、{月|つき}{単位|たんい}で{選|えら}び{直|なお}すことができる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1558,8 +1558,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5672a2d790715c51437a23625d6e472f",
-      "ruby": "{試行|しこう}{期間|きかん}が{終|お}われば、{必|かなら}ず{正式|せいしき}に{実施|じっし}される。",
+      "textMd5": "6fe063994b9abc2c233ccb7b0ae2f284",
+      "ruby": "{試行|しこう}{期間|きかん}が{終|お}わると、そのまま{正式|せいしき}に{実施|じっし}される。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1574,8 +1574,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7a952ae395a1e6ff4580f83f279f70f2",
-      "ruby": "{子|こ}どもの{生徒|せいと}に{追|お}い{越|こ}されるなど、{上達|じょうたつ}の{遅|おそ}さに{落|お}ち{込|こ}んだから",
+      "textMd5": "fb1410674f1cf967d0cbe7001476cfa0",
+      "ruby": "{小学生|しょうがくせい}に{先|さき}を{越|こ}され、{上達|じょうたつ}しない{自分|じぶん}に{落|お}ち{込|こ}んだから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1614,8 +1614,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ffe2b7be2684edb842079c2b488ebffa",
-      "ruby": "{大人|おとな}は、{毎日|まいにち}{決|き}まった{時間|じかん}{練習|れんしゅう}することがいちばん{大切|たいせつ}だ。",
+      "textMd5": "343832b4377cd1fead8b88d0b8f06730",
+      "ruby": "{大人|おとな}は、{毎日|まいにち}{決|き}まった{時間|じかん}{練習|れんしゅう}することが{大切|たいせつ}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -1630,8 +1630,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4f039d3ae50cc3ae67252edde880b6e5",
-      "ruby": "{大人|おとな}の{学|まな}びは、{結果|けっか}を{急|いそ}がず、{学|まな}ぶ{過程|かてい}を{楽|たの}しめるところによさがある。",
+      "textMd5": "446b0eab15cd9510223cc15b0a020137",
+      "ruby": "{大人|おとな}は、{上達|じょうたつ}を{急|いそ}がずに{学|まな}ぶこと{自体|じたい}を{楽|たの}しめる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2302,16 +2302,16 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "dac60b8a4a5a091fd670353d90fd3932",
-      "ruby": "{落|お}としたさいふを、{交番|こうばん}まで{取|と}り{寄|よ}せた。",
+      "textMd5": "2b2eb737f59bc5ddbe11cdcba2b5aa32",
+      "ruby": "{駅|えき}で{落|お}としたさいふを、{近|ちか}くの{交番|こうばん}まで{取|と}り{寄|よ}せた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "bccdccc724e4f7158876150e863195f5",
-      "ruby": "{店|みせ}に{在庫|ざいこ}がなかったので、メーカーから{取|と}り{寄|よ}せてもらった。",
+      "textMd5": "192c52fa5b58fb6973b0144842dd263f",
+      "ruby": "{店|みせ}に{在庫|ざいこ}がなかったので、メーカーから{取|と}り{寄|よ}せた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2326,8 +2326,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "3b37d58d4b44821153b9780b822643d0",
-      "ruby": "{箱|はこ}から{本|ほん}を{一|いち}{冊|さつ}{取|と}り{寄|よ}せて{読|よ}み{始|はじ}めた。",
+      "textMd5": "c0f4f4e974beeeecbefc6ec286d5ca87",
+      "ruby": "{本棚|ほんだな}の{箱|はこ}から{古|ふる}い{本|ほん}を{一|いち}{冊|さつ}{取|と}り{寄|よ}せて{読|よ}み{始|はじ}めた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2350,24 +2350,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "86fa0d6950e00cff5d5431be30c14486",
-      "ruby": "{最近|さいきん}、{目安|めやす}が{悪|わる}くなったので{眼鏡|めがね}を{作|つく}った。",
+      "textMd5": "d368b85b7f8e8526a9da03918d31e196",
+      "ruby": "{最近|さいきん}、{目安|めやす}が{悪|わる}くなったので{新|あたら}しい{眼鏡|めがね}を{作|つく}った。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "de4ff4014d29716b2340d34d8064eaec",
-      "ruby": "{夏休|なつやす}みの{旅行|りょこう}の{目安|めやす}を、{友人|ゆうじん}に{話|はな}した。",
+      "textMd5": "5f711519547383c2ba84682727b76ff7",
+      "ruby": "{夏休|なつやす}みの{家族|かぞく}{旅行|りょこう}の{目安|めやす}を、{友人|ゆうじん}に{詳|くわ}しく{話|はな}した。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "0214959a845b9c9e5d6ee9823c21b816",
-      "ruby": "{彼|かれ}は{目安|めやす}が{鋭|するど}くて、{少|すこ}し{怖|こわ}い{感|かん}じがする。",
+      "textMd5": "4ce9de75c35b1344dc6aa4dea298bfb2",
+      "ruby": "{新|あたら}しい{上司|じょうし}は{目安|めやす}が{鋭|するど}くて、{少|すこ}し{怖|こわ}い{感|かん}じがする。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2406,24 +2406,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "12044997eb75543504144bf5f4bd294b",
-      "ruby": "このスープはにわかに{熱|あつ}いので、{気|き}をつけてください。",
+      "textMd5": "f149f2c542f21dcc7be42abeb3b61d22",
+      "ruby": "このスープはにわかに{熱|あつ}いので、{気|き}をつけて。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "b96e3b73b05666b232f81a1c507f5121",
-      "ruby": "{駅|えき}までは、ここからにわか{遠|とお}い。",
+      "textMd5": "1fcb739d325499eef0c92c35957f62ed",
+      "ruby": "ここから{駅|えき}までは、{歩|ある}いて{行|い}くとにわか{遠|とお}い。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "774320cf474fd347fbd464013651fa27",
-      "ruby": "{彼|かれ}は{毎日|まいにち}にわかに{練習|れんしゅう}を{続|つづ}けている。",
+      "textMd5": "cce1974441d04009c2058eaba05c113a",
+      "ruby": "{彼|かれ}は{大会|たいかい}のために、{毎日|まいにち}にわかに{練習|れんしゅう}を{続|つづ}けている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2446,24 +2446,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "950d43322652d03adfa7a7d921a660aa",
-      "ruby": "{会議|かいぎ}の{資料|しりょう}を、{出席|しゅっせき}{者|しゃ}{全員|ぜんいん}に{配慮|はいりょ}した。",
+      "textMd5": "bd45c9cf854162fcb75e2d2c0afbaf6a",
+      "ruby": "{明日|あした}の{会議|かいぎ}の{資料|しりょう}を、{出席|しゅっせき}{者|しゃ}{全員|ぜんいん}に{配慮|はいりょ}した。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "8a498647e5a5be8b6e3d3fb45da5554e",
-      "ruby": "{毎朝|まいあさ}、{近所|きんじょ}の{家|いえ}に{新聞|しんぶん}を{配慮|はいりょ}している。",
+      "textMd5": "ec0366d1c03ae05eb1003fb5688a2a48",
+      "ruby": "{兄|あに}は{毎朝|まいあさ}{早|はや}く、{近所|きんじょ}の{家|いえ}に{新聞|しんぶん}を{配慮|はいりょ}している。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "b78de9abe4bfd6e78525e014bd0502b3",
-      "ruby": "{試験|しけん}の{結果|けっか}は、{来週|らいしゅう}の{月曜日|げつようび}に{配慮|はいりょ}される。",
+      "textMd5": "28f92846f79dd30aa0829b31d5362092",
+      "ruby": "{入学|にゅうがく}{試験|しけん}の{結果|けっか}は、{来週|らいしゅう}の{月曜日|げつようび}に{配慮|はいりょ}される。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2886,8 +2886,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8bb2a2392b171d81e3f9a168daba2151",
-      "ruby": "{来月|らいげつ}{一|いち}{日|にち}にアプリをダウンロードする。",
+      "textMd5": "6488ca4693767ef655f26123e5a9a1db",
+      "ruby": "{来月|らいげつ}{一|いち}{日|にち}{以降|いこう}にアプリを{入|い}れる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2902,24 +2902,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3583b7f98f23c29db92ec44ae73e8aba",
-      "ruby": "{来月|らいげつ}{以降|いこう}に{店員|てんいん}に{尋|たず}ねる。",
+      "textMd5": "655f8856902ed0c683e7f7bff182b63f",
+      "ruby": "{来月|らいげつ}{以降|いこう}に、{店員|てんいん}に{申|もう}し{出|で}る。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9151dd124861c5c7a1b6fed102b75e47",
-      "ruby": "{今月|こんげつ}{末|まつ}までにレジで{申|もう}し{出|で}る。",
+      "textMd5": "e052959f8f05b9609794bf7fe0d5a547",
+      "ruby": "{今月|こんげつ}{中|ちゅう}に、レジで{店員|てんいん}に{伝|つた}える。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "67e32f0d481dfd337b062fe640aaf8e1",
-      "ruby": "핵심: 「{今月|こんげつ}{末|まつ}までにレジでお{申|もう}し{出|で}いただければ、アプリへ{移|うつ}すことができます」\n다음 달부터는 옮길 수 없다고 했습니다. 영수증은 앱을 안 쓰는 사람에게 포인트 수를 알리는 방법일 뿐입니다.",
+      "textMd5": "23ec33d08cdcd7952eddd22a9fb9bea2",
+      "ruby": "핵심: 「{今月|こんげつ}{末|まつ}までにレジでお{申|もう}し{出|で}いただければ、アプリへ{移|うつ}すことができます」\n다음 달부터는 옮길 수 없으므로 다음 달에 앱을 설치하거나 신청해도 늦습니다. 영수증은 앱을 안 쓰는 사람에게 포인트 수를 알리는 방법일 뿐입니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2934,24 +2934,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "00513b6ca448ca16cc8b25ace9feadde",
-      "ruby": "{英語|えいご}の{勉強|べんきょう}が{嫌|きら}いになったから",
+      "textMd5": "8dcf7642444f37d31962b0959b406ff5",
+      "ruby": "{英語|えいご}の{勉強|べんきょう}が、{三月|さんがつ}ごろに{嫌|いや}になったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3ea9239b4f5a4d7d7046c1fb1b75efaf",
-      "ruby": "いくつも{立|た}てた{目標|もくひょう}が、どれも{続|つづ}かなかったから",
+      "textMd5": "84e4d378f8ee315f2597446f81c558ea",
+      "ruby": "たくさんの{目標|もくひょう}が、どれも{途中|とちゅう}で{終|お}わったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ca3bcf1447437bd9fec80531156b11b1",
-      "ruby": "{忙|いそが}しくて{運動|うんどう}する{時間|じかん}がなかったから",
+      "textMd5": "f17282e9d28682a177309176fb554d9f",
+      "ruby": "{忙|いそが}しくて、{毎日|まいにち}{運動|うんどう}する{時間|じかん}がなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2966,8 +2966,8 @@
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "eb3fe7ce59d083420b796f10b5d67e9c",
-      "ruby": "핵심: 「どれも{三月|さんがつ}ごろにはやめてしまい…そこで、{五|ご}{年|ねん}{前|まえ}から{目標|もくひょう}を{一|ひと}つにし」\n여러 목표가 하나도 이어지지 않은 것이 이유입니다. 영어가 싫어졌다는 말은 없고, 필자는 오히려 큰 목표보다 이어 가는 것이 중요하다고 했습니다.",
+      "textMd5": "73347f102ba6e449e16bc14742d1985f",
+      "ruby": "핵심: 「どれも{三月|さんがつ}ごろにはやめてしまい…そこで、{五|ご}{年|ねん}{前|まえ}から{目標|もくひょう}を{一|ひと}つにし」\n여러 목표가 하나도 이어지지 않은 것이 이유입니다. 3월쯤 그만둔 것은 모든 목표이고 영어가 싫어졌다는 말은 없으며, 필자는 오히려 큰 목표보다 이어 가는 것이 중요하다고 했습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2982,40 +2982,40 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7bc24466d93cbf45e63d58eb9d904d98",
-      "ruby": "{家賃|やちん}が{都会|とかい}より{高|たか}いこと",
+      "textMd5": "886b3e21d461130411fcdbe5e9cd69ed",
+      "ruby": "{古|ふる}い{家|いえ}の{家賃|やちん}が、{都会|とかい}より{高|たか}いこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "33ebcd3f36c9869cb8fb609971ac7ec2",
-      "ruby": "{町|まち}の{外|そと}から{来|く}る{人|ひと}が{少|すく}ないこと",
+      "textMd5": "aaf6a71a3b88e49a22eb182646d9d2ff",
+      "ruby": "{町|まち}の{外|そと}から{訪|おとず}れる{人|ひと}が、{少|すく}ないこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5fe65f76e4cafa6bc06671baa51be006",
-      "ruby": "{地元|じもと}の{人|ひと}が{店|みせ}を{利用|りよう}しないこと",
+      "textMd5": "618aa709ed69ea83c48c97564fa6fc23",
+      "ruby": "{地元|じもと}の{人|ひと}が、{店|みせ}にあまり{立|た}ち{寄|よ}らないこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b16f10d8eac85a026ec2fd7c61a5ae02",
-      "ruby": "{修理|しゅうり}に{費用|ひよう}がかかり、{続|つづ}けられない{店|みせ}もあること",
+      "textMd5": "15fab89619e013c892cad223e43c8f5b",
+      "ruby": "{直|なお}す{費用|ひよう}が{高|たか}く、{閉店|へいてん}する{店|みせ}もあること",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "3245bbbf2e730aa82960d216e7b736ff",
-      "ruby": "핵심: 「ただし、{課題|かだい}もある。{古|ふる}い{家|いえ}は{修理|しゅうり}に{思|おも}った{以上|いじょう}の{費用|ひよう}がかかる」\n집세는 도시보다 싸고, 바깥에서 오는 사람과 지역 사람의 이용은 오히려 좋은 점으로 나옵니다.",
+      "textMd5": "5f8351c775bf0eb05f366a303764e23a",
+      "ruby": "핵심: 「ただし、{課題|かだい}もある。{古|ふる}い{家|いえ}は{修理|しゅうり}に{思|おも}った{以上|いじょう}の{費用|ひよう}がかかる」\n집세는 도시보다 싸고, 바깥에서 오는 사람이 늘었다는 것과 지역 사람이 들르는 것은 오히려 좋은 점으로 나옵니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -3038,16 +3038,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c858b538dc1d37d88521e62dcd89234f",
-      "ruby": "{長|なが}く{眠|ねむ}りすぎると、{起|お}きた{後|のち}に{頭|あたま}がぼんやりすることがある。",
+      "textMd5": "5cd16e7ad0ec777aa601530df009cf22",
+      "ruby": "{眠|ねむ}る{時間|じかん}が{長|なが}すぎると、{目覚|めざ}めた{後|のち}に{頭|あたま}が{働|はたら}かない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d5ca9710b98efeed79047380ae2b2743",
-      "ruby": "{昼寝|ひるね}の{時間|じかん}を{認|みと}める{会社|かいしゃ}は、まだ{一|ひと}つもない。",
+      "textMd5": "0a10aa66e2b3cfd3d8b5d0648a9c0a1d",
+      "ruby": "{昼寝|ひるね}の{時間|じかん}を{認|みと}める{会社|かいしゃ}は、だんだん{減|へ}ってきている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -3062,8 +3062,8 @@
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "3e42287c9bd8b282421438f6a81818e7",
-      "ruby": "핵심: 「{三|さん}{十|じゅう}{分|ふん}{以上|いじょう}{眠|ねむ}ると…{起|お}きた{後|のち}かえって{頭|あたま}がぼんやりする」\n30분 이상은 오히려 좋지 않고, 낮잠을 인정하는 회사도 「{出|で}てきた」고 했습니다. 다나카 씨는 처음에 동료 눈치를 봤을 뿐, 권유받았다는 말은 없습니다.",
+      "textMd5": "8085944a9adfbcb12697fadd2b55590f",
+      "ruby": "핵심: 「{三|さん}{十|じゅう}{分|ふん}{以上|いじょう}{眠|ねむ}ると…{起|お}きた{後|のち}かえって{頭|あたま}がぼんやりする」\n30분 이상은 오히려 좋지 않고, 낮잠을 인정하는 회사는 「{出|で}てきた」(생겨났다)고 했으니 줄고 있다는 것은 틀립니다. 다나카 씨는 처음에 동료 눈치를 봤을 뿐, 권유받았다는 말은 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -3078,32 +3078,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6ac5b6a92c970f7b3e1ef9ef130a3a8d",
-      "ruby": "{自分|じぶん}でやってみることで、{子|こ}どもが{得|え}るものが{大|おお}きいと{分|わ}かったから",
+      "textMd5": "6324667008f708ae96a171c936b0539f",
+      "ruby": "{娘|むすめ}にとって、{自分|じぶん}で{作|つく}る{経験|けいけん}は{意味|いみ}が{大|おお}きいから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e057acb7d8c416b8222c79d4a2956c9f",
-      "ruby": "{娘|むすめ}と{作|つく}ると{台所|だいどころ}が{汚|よご}れないから",
+      "textMd5": "7df15759078ec90ab08cbe4487c205c3",
+      "ruby": "{娘|むすめ}と{作|つく}ると、{台所|だいどころ}が{汚|よご}れずに{早|はや}く{終|お}わって{楽|らく}だから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4ddc9e3c29696c5447477935ba87585a",
-      "ruby": "{娘|むすめ}が{料理|りょうり}を{早|はや}く{作|つく}れるようになったから",
+      "textMd5": "15aca0d507c3587be771065cc8474642",
+      "ruby": "{娘|むすめ}が、{前|まえ}より{料理|りょうり}を{早|はや}く{作|つく}れるようになったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "105968ee6ab49bb1d2ed4a249fa76ee0",
-      "ruby": "{娘|むすめ}がにんじんを{好|す}きになったから",
+      "textMd5": "736d323598b96cd13f2e82fdafe97e0d",
+      "ruby": "{娘|むすめ}が、{苦手|にがて}だったにんじんを{好|す}きになったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -3134,8 +3134,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "036aed086b71b4a2a89e257cd8a4936d",
-      "ruby": "{近所|きんじょ}の{人|ひと}とのつながりがあったから",
+      "textMd5": "47c2451c81f3d92f508287d06e4f5ec8",
+      "ruby": "{近所|きんじょ}の{人|ひと}たちとの{交流|こうりゅう}に{支|ささ}えられたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -3166,8 +3166,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cdb49cee466eb64772a3dd1e4be4728f",
-      "ruby": "{失敗|しっぱい}しても、そこから{学|まな}んで{次|つぎ}に{生|い}かすことが{大切|たいせつ}だ。",
+      "textMd5": "ea0fcecd34a824a758f5536924562ace",
+      "ruby": "うまくいかなくても、その{経験|けいけん}を{次|つぎ}に{役立|やくだ}てるべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5590,16 +5590,16 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "3214e1f24f329f111497f81a4ecb68cb",
-      "ruby": "この{料理|りょうり}は{見当|けんとう}が{多|おお}すぎる。",
+      "textMd5": "209886aebd75130c37d053ee49d1d0e2",
+      "ruby": "この{店|みせ}の{料理|りょうり}は{見当|けんとう}が{多|おお}すぎて、{食|た}べきれない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "363c462bf0bdaa3a4ade8816797d565a",
-      "ruby": "{先生|せんせい}に{見当|けんとう}の{電話|でんわ}をかけた。",
+      "textMd5": "5904d14e5d96e5af977a56b90a8c7fc7",
+      "ruby": "{卒業|そつぎょう}{式|しき}のあと、{先生|せんせい}に{見当|けんとう}の{電話|でんわ}をかけた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5646,8 +5646,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "2e385f6ac30c159b1a7c8aa6d27193d5",
-      "ruby": "{毎朝|まいあさ}{七|なな}{時|じ}に{家|いえ}を{発揮|はっき}する。",
+      "textMd5": "919dda27fceb4c21095fd4c2045f9498",
+      "ruby": "{私|わたし}は{毎朝|まいあさ}{七|なな}{時|じ}に{家|いえ}を{発揮|はっき}する。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5686,32 +5686,32 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "5484cc78c9d80c1f16409c27e0892267",
-      "ruby": "{彼|かれ}は{心当|こころあ}たりがやさしい{人|ひと}だ。",
+      "textMd5": "dc88f27ae8d4f80e54506e33fc8222f8",
+      "ruby": "クラスの{中|なか}でも、{彼|かれ}は{特|とく}に{心当|こころあ}たりがやさしい{人|ひと}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "9c81915d0ba4c90b5a7878ea2519f232",
-      "ruby": "{心当|こころあ}たりに、ありがとうと{言|い}いたい。",
+      "textMd5": "eebbdc937ae9173013c83dc2e92f7025",
+      "ruby": "{卒業|そつぎょう}{式|しき}の{日|ひ}に、{心当|こころあ}たりにありがとうと{言|い}いたい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "77db01f0bf53c96a0e718882025cfa00",
-      "ruby": "この{部屋|へや}は{心当|こころあ}たりがよくて{明|あか}るい。",
+      "textMd5": "d3913493c3daad8a3e7665c2995cf9f7",
+      "ruby": "{南|みなみ}{向|む}きのこの{部屋|へや}は{心当|こころあ}たりがよくて{明|あか}るい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "7b43da3206e7dcf8685e5f96efc76755",
-      "ruby": "{財布|さいふ}をなくしたが、{心当|こころあ}たりの{場所|ばしょ}はすべて{探|さが}した。",
+      "textMd5": "bd93c2438e0131686a244508e2ada8e1",
+      "ruby": "{財布|さいふ}をなくしたが、{心当|こころあ}たりの{場所|ばしょ}は{全部|ぜんぶ}{探|さが}した。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5750,24 +5750,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "f5159d5f1c6794120a33dc362bcc4728",
-      "ruby": "{電車|でんしゃ}が{駅|えき}に{取|と}り{扱|あつか}った。",
+      "textMd5": "1861a1cd07dfbdca73511559ce3056e1",
+      "ruby": "{予定|よてい}より{五|ご}{分|ふん}{遅|おく}れて、{電車|でんしゃ}が{駅|えき}に{取|と}り{扱|あつか}った。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "ede8fd476a6467803b7f2b42609100de",
-      "ruby": "{彼|かれ}は{毎朝|まいあさ}{公園|こうえん}を{取|と}り{扱|あつか}っている。",
+      "textMd5": "2b92d39782ed37057cf543db7514f603",
+      "ruby": "{彼|かれ}は{毎朝|まいあさ}{犬|いぬ}を{連|つ}れて{公園|こうえん}を{取|と}り{扱|あつか}っている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "4fe48e4eaa6e49dd4b7ab938489e48c4",
-      "ruby": "{雨|あめ}が{急|きゅう}に{取|と}り{扱|あつか}ってきた。",
+      "textMd5": "08d1f2643abbb1569b4c03bdad8993d6",
+      "ruby": "{午後|ごご}になって、{雨|あめ}が{急|きゅう}に{取|と}り{扱|あつか}ってきた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5798,8 +5798,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "75cb8b36cc7e8030c5124b9aa0c8c870",
-      "ruby": "この{部屋|へや}は{窓|まど}が{大|おお}きくてまぎらわしい。",
+      "textMd5": "3b893b571568b38efa1ff6436c370376",
+      "ruby": "{新|あたら}しく{借|か}りたこの{部屋|へや}は、{窓|まど}が{大|おお}きくてまぎらわしい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5822,8 +5822,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "d0b395344394e1452954f9fd6184b60e",
-      "ruby": "この{二|ふた}つの{薬|くすり}は{名前|なまえ}がまぎらわしいので{注意|ちゅうい}してください。",
+      "textMd5": "e6e267e5109ead1c7c504bba6ebfd051",
+      "ruby": "{二|ふた}つの{薬|くすり}の{名前|なまえ}がまぎらわしいので、{注意|ちゅうい}しよう。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5862,16 +5862,16 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "5e7c0c1a13a32df1a74f14c380432653",
-      "ruby": "このパンはいっそう{三|さん}{百|ひゃく}{円|えん}です。",
+      "textMd5": "0f03dcec6e17f6c44183cfe09887a3a6",
+      "ruby": "あの{店|みせ}のこのパンは、いっそう{三|さん}{百|ひゃく}{円|えん}です。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "06c3dbf33c6272c29fa2437d5436d5fb",
-      "ruby": "{彼|かれ}はいっそう{遅刻|ちこく}したことがない。",
+      "textMd5": "d07488efccc8ff028717176a1acfe1a0",
+      "ruby": "まじめな{彼|かれ}は、いっそう{遅刻|ちこく}したことがない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5910,16 +5910,16 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "b55c4037f764217f127382a52b4ed26b",
-      "ruby": "{旅行|りょこう}の{気配|けはい}を{立|た}てた。",
+      "textMd5": "ee3c09b545db6f3fb87775d7eae4148c",
+      "ruby": "{家族|かぞく}で{夏休|なつやす}みの{旅行|りょこう}の{気配|けはい}を{立|た}てた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "5200e661758ac589fa2d49c2272f202c",
-      "ruby": "このスープは{気配|けはい}がうすい。",
+      "textMd5": "1ffb1cedb5e0687ed71079431ad3cc5e",
+      "ruby": "{母|はは}が{作|つく}ったこのスープは{気配|けはい}がうすい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5966,8 +5966,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "608067443b609f74526aa9e38776dd64",
-      "ruby": "ご{飯|はん}を{打|う}ち{合|あ}わせして{食|た}べた。",
+      "textMd5": "4ae482c1814b63bdd4587347a18c0b69",
+      "ruby": "{昨日|きのう}の{残|のこ}りのご{飯|はん}を{打|う}ち{合|あ}わせして{食|た}べた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5982,8 +5982,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "b19e3ae4e7fb5d15f83577425353aee9",
-      "ruby": "{雨|あめ}が{打|う}ち{合|あ}わせに{降|ふ}ってきた。",
+      "textMd5": "d244f3b6f5049180ef47e7931d6d1256",
+      "ruby": "{夕方|ゆうがた}になって、{雨|あめ}が{打|う}ち{合|あ}わせに{降|ふ}ってきた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6022,32 +6022,32 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "772cc8dd6106bdac693c12582e81c7e5",
-      "ruby": "{熱|ねつ}が{下|さ}がって、かぜがずれた。",
+      "textMd5": "5968992cb5f20054419f421d6e477d16",
+      "ruby": "{薬|くすり}を{飲|の}んだら{熱|ねつ}が{下|さ}がって、かぜがずれた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "8c602734ba650cc48661eb5bcbaae3cf",
-      "ruby": "{机|つくえ}の{位置|いち}が{少|すこ}しずれているので、{直|なお}してください。",
+      "textMd5": "15b13068ff05aeea6ad5840edf3cd643",
+      "ruby": "{机|つくえ}の{位置|いち}が{少|すこ}しずれているので、{直|なお}そう。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "7b5c21e0de83cc523d1d654ca081627d",
-      "ruby": "{友|とも}だちに{本|ほん}をずれて{返|かえ}した。",
+      "textMd5": "ae301e7a63b01bca6d2f16ba690aacbc",
+      "ruby": "{先月|せんげつ}、{友|とも}だちに{本|ほん}をずれて、{今日|きょう}{返|かえ}した。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "45722a80dae1758780bed1a46d3a88b4",
-      "ruby": "{毎朝|まいあさ}{六|ろく}{時|じ}にずれて、{散歩|さんぽ}をする。",
+      "textMd5": "428dd66c36ae11cdc236d71b21913c1c",
+      "ruby": "{毎朝|まいあさ}{六|ろく}{時|じ}にずれて、{公園|こうえん}で{散歩|さんぽ}をする。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6094,8 +6094,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "f6bf3416ac4ee70947670e1094dc2b22",
-      "ruby": "{彼|かれ}の{家|いえ}は{駅|えき}から{有効|ゆうこう}に{近|ちか}い。",
+      "textMd5": "b14664c6a56a237e7efe1700abb53c20",
+      "ruby": "{彼|かれ}の{家|いえ}は{駅|えき}から{有効|ゆうこう}に{近|ちか}くて{便利|べんり}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6150,8 +6150,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "7d1a776288fba287e035a5a1081bac0a",
-      "ruby": "{駅|えき}まですがすがしく{遠|とお}い。",
+      "textMd5": "fe805b53d72856dc1e1b9d2fd43db95e",
+      "ruby": "ここから{駅|えき}まですがすがしく{遠|とお}い。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6182,24 +6182,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "2db4f5e69a9c79ad15e0324649fe5e83",
-      "ruby": "ドアに{手|て}がけて{開|あ}けた。",
+      "textMd5": "6e34c5e0eb0af6b1c196ac908da00b47",
+      "ruby": "{重|おも}いドアに{手|て}がけて、ゆっくり{開|あ}けた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "3df8b336ba84f89e40080d1850f5555a",
-      "ruby": "{毎朝|まいあさ}、{手|て}がけてから{朝|あさ}ご{飯|はん}を{食|た}べる。",
+      "textMd5": "e07b3d272cdc62bc99b019e1f724cecf",
+      "ruby": "{毎朝|まいあさ}、きれいに{手|て}がけてから{朝|あさ}ご{飯|はん}を{食|た}べる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "bbec1d83ae5d660f1b064c5fcc707183",
-      "ruby": "{友|とも}だちの{手|て}がけて{引|ひ}っ{越|こ}しをした。",
+      "textMd5": "f7239432f488dc78ee6bdc6e94b9efbd",
+      "ruby": "{週末|しゅうまつ}に、{友|とも}だちの{手|て}がけて{引|ひ}っ{越|こ}しをした。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6238,24 +6238,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "16d80228eb0df7c854b5ed2ab0d889fb",
-      "ruby": "{仕事|しごと}で{必要|ひつよう}な{統計|とうけい}を、{質問|しつもん}できる{環境|かんきょう}で{基礎|きそ}から{学|まな}びたかったから",
+      "textMd5": "5bf1a155960769e0df4945f5a45c4c40",
+      "ruby": "{仕事|しごと}に{要|い}る{統計|とうけい}を、{質問|しつもん}しながら{基礎|きそ}から{学|まな}びたかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a81391744fe7af4f0cdd12bdc797a0ec",
-      "ruby": "{若|わか}い{学生|がくせい}たちと{一緒|いっしょ}に、グループで{課題|かだい}に{取|と}り{組|く}みたかったから",
+      "textMd5": "cb25b62ac2705e97c7d3987c55199b02",
+      "ruby": "{若|わか}い{学生|がくせい}たちと、グループで{課題|かだい}に{取|と}り{組|く}みたかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c50981e1b7ab4c55e6edeb8950bb309f",
-      "ruby": "{会社|かいしゃ}から、{大学|だいがく}で{勉強|べんきょう}するように{言|い}われたから",
+      "textMd5": "1645510f4b300b8c020cf4baf83dcc24",
+      "ruby": "{会社|かいしゃ}から、{夜間|やかん}コースで{統計|とうけい}を{学|まな}ぶように{言|い}われたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6302,16 +6302,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c85adb33ce7a7f156157922dca23d15d",
-      "ruby": "{家族|かぞく}に{応援|おうえん}されながら、{勉強|べんきょう}を{続|つづ}けている{点|てん}",
+      "textMd5": "19bb14e408245f9e570cf1c7a4c48f8c",
+      "ruby": "{家族|かぞく}に{応援|おうえん}されながら、{休日|きゅうじつ}も{勉強|べんきょう}を{続|つづ}けている{点|てん}",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0662f897fc880070ac01502bc7031ee5",
-      "ruby": "{仕事|しごと}の{経験|けいけん}があるので、{学|まな}んだことがどこで{役立|やくだ}つかが{分|わ}かる{点|てん}",
+      "textMd5": "cd27a7aa58f7445ac169bc523cd6d381",
+      "ruby": "{実務|じつむ}の{経験|けいけん}から、{習|なら}った{内容|ないよう}の{使|つか}い{道|みち}がすぐ{見|み}える{点|てん}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6358,24 +6358,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2bec933d4154a3deb962a814877cbae6",
-      "ruby": "{短|みじか}い{会話|かいわ}でも、その{日|ひ}{唯一|ゆいいつ}の{会話|かいわ}になることがあった。",
+      "textMd5": "9d7b3334e3b296d5050b3c74c632f1a7",
+      "ruby": "ほんの{一言|ひとこと}でも、{一|いち}{日|にち}で{唯一|ゆいいつ}の{会話|かいわ}になる{日|ひ}があった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c93d6c3911459dff853e13fa0b72976a",
-      "ruby": "{店員|てんいん}と{長|なが}く{話|はな}すので、レジに{時間|じかん}がかかった。",
+      "textMd5": "ea8d629deb696544bbe51d055e800511",
+      "ruby": "{店員|てんいん}と{長|なが}く{話|はな}すので、レジに{時間|じかん}がかかっていた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "252a449750914f630ad5424413390e9b",
-      "ruby": "{高齢|こうれい}{者|しゃ}だけが、{店員|てんいん}と{会話|かいわ}をしていた。",
+      "textMd5": "5cb19356b621117561ae809e26c5f473",
+      "ruby": "{一人暮|ひとりぐ}らしの{高齢|こうれい}{者|しゃ}だけが、{店員|てんいん}と{会話|かいわ}を{楽|たの}しんでいた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6398,48 +6398,48 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0c05029084f6320c732f8c450d3bdbab",
-      "ruby": "{機械|きかい}のレジと{店員|てんいん}のいるレジの{両方|りょうほう}を{残|のこ}し、{客|きゃく}が{選|えら}べるようにするのがよい。",
+      "textMd5": "fcb9a8fd746cf23e599b304ca58c40f7",
+      "ruby": "{機械|きかい}と{人|ひと}のレジを{両方|りょうほう}{置|お}き、{客|きゃく}が{選|えら}べるようにするとよい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "74bb5ff57f3ae8d0a383b1a3ddec03a6",
-      "ruby": "{会話|かいわ}の{機会|きかい}を{守|まも}るため、{機械|きかい}のレジはやめるべきだ。",
+      "textMd5": "0223d59b926482360350a787dc061916",
+      "ruby": "{会話|かいわ}の{機会|きかい}を{守|まも}るため、{機械|きかい}のレジは{減|へ}らしていくべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "357f4c5fe94701c8f2d61c1b87b26459",
-      "ruby": "{人|ひと}{手不足|てぶそく}なので、すべてのレジを{機械|きかい}にするべきだ。",
+      "textMd5": "44a9d915aa8fe0d09a15b07e9b10c2f2",
+      "ruby": "{人手|ひとで}{不足|ふそく}を{補|おぎな}うため、レジはできるだけ{機械|きかい}にするべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "43f384812c06691e058ce65070fe93a2",
-      "ruby": "{高齢|こうれい}{者|しゃ}は、{機械|きかい}のレジの{使|つか}い{方|かた}を{覚|おぼ}えるべきだ。",
+      "textMd5": "e82ac544003e49d05e8f1d77354d5de8",
+      "ruby": "{高齢|こうれい}{者|しゃ}は、{店員|てんいん}に{頼|たよ}らず{機械|きかい}のレジの{使|つか}い{方|かた}を{覚|おぼ}えるべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "d3c16cdb60f6746314957a3b02d2ea56",
-      "ruby": "ポイント：「どちらか{一方|いっぽう}を{選|えら}ぶことではなく、{両方|りょうほう}を{残|のこ}すことではないだろうか」\n{筆者|ひっしゃ}は「すべてを{昔|むかし}に{戻|もど}すべきだとは{思|おも}わない」と{述|の}べているので、{機械|きかい}のレジをやめるは{誤|あやま}りです。すべて{機械|きかい}にするのでもなく、{高齢|こうれい}{者|しゃ}が{覚|おぼ}えるべきだという{話|はなし}もありません。",
+      "textMd5": "8cfd7ac0571251e938281e10a8f911c2",
+      "ruby": "ポイント：「どちらか{一方|いっぽう}を{選|えら}ぶことではなく、{両方|りょうほう}を{残|のこ}すことではないだろうか」\n{筆者|ひっしゃ}は「すべてを{昔|むかし}に{戻|もど}すべきだとは{思|おも}わない」と{述|の}べているので、{機械|きかい}のレジを{減|へ}らすは{誤|あやま}りです。できるだけ{機械|きかい}にするのでもなく、{高齢|こうれい}{者|しゃ}が{一|いち}{人|にん}で{覚|おぼ}えるべきだという{話|はなし}もありません（{店員|てんいん}が{駆|か}け{寄|よ}って{説明|せつめい}した{様子|ようす}を{好意|こうい}{的|てき}に{書|か}いています）。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "b34ab584cc52471f9dc66c74d6e9a309",
-      "ruby": "핵심: 「どちらか{一方|いっぽう}を{選|えら}ぶことではなく、{両方|りょうほう}を{残|のこ}すことではないだろうか」\n필자는 「すべてを{昔|むかし}に{戻|もど}すべきだとは{思|おも}わない」고 했으니 기계 계산대를 없애자는 것은 틀립니다. 반대로 전부 기계로 하자는 것도 아니고, 고령자가 배워야 한다는 말은 없습니다.",
+      "textMd5": "6da7d71af20e515fb661e3cf0a531d52",
+      "ruby": "핵심: 「どちらか{一方|いっぽう}を{選|えら}ぶことではなく、{両方|りょうほう}を{残|のこ}すことではないだろうか」\n필자는 「すべてを{昔|むかし}に{戻|もど}すべきだとは{思|おも}わない」고 했으니 기계 계산대를 줄이자는 것은 틀립니다. 반대로 되도록 기계로 하자는 것도 아니고, 고령자가 혼자 배워야 한다는 말은 없습니다(점원이 다가와 도와준 일을 좋게 보았습니다).",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6510,24 +6510,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "850979cba0603dd93264b8497f4cc37f",
-      "ruby": "{毎朝|まいあさ}{席|せき}を{探|さが}すのが{面倒|めんどう}だという{声|こえ}が{多|おお}かったから",
+      "textMd5": "cbe3d0370b39e93e86a41af22aa0032e",
+      "ruby": "{毎朝|まいあさ}{席|せき}を{探|さが}すのが{面倒|めんどう}だという{社員|しゃいん}の{声|こえ}が{多|おお}かったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c4fd30183665cf9817c1affbcfca9cd6",
-      "ruby": "どこに{誰|だれ}がいるのか、{分|わ}からなくなったから",
+      "textMd5": "b84b997d96b6da0d33bd133a04857cb8",
+      "ruby": "どこに{誰|だれ}が{座|すわ}っているのか、{分|わ}からなくなったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9b4b512086acd14cba33bab6230067b1",
-      "ruby": "{集中|しゅうちゅう}したいときに、{周|まわ}りの{話|はな}し{声|ごえ}が{気|き}になることがあるから",
+      "textMd5": "157e714af2203873cd5da3d1ddee8f9f",
+      "ruby": "{集中|しゅうちゅう}したい{人|ひと}には、{周囲|しゅうい}の{声|こえ}が{気|き}になることがあるから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6566,32 +6566,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "66c744ca9227d97d42bc15896effc92d",
-      "ruby": "{周|まわ}りの{子|こ}がみんな{通|とお}っていて、{自分|じぶん}の{子|こ}だけ{何|なに}もしないのが{心配|しんぱい}だったから",
+      "textMd5": "3c8cff5356cebc8d2de418915a8eca4c",
+      "ruby": "わが{子|こ}だけ{何|なに}もしていないことが{不安|ふあん}だったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7a51cc72fbfea850b4d07a21010662e5",
-      "ruby": "{娘|むすめ}が、たくさんの{習|なら}い{事|ごと}をしたいと{言|い}ったから",
+      "textMd5": "a48d8ea37bd15b14f931377528e4f5c9",
+      "ruby": "{娘|むすめ}が、{友達|ともだち}と{同|おな}じ{習|なら}い{事|ごと}をしたいと{言|い}ったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "21c75be6b3a23c4add260106717b20f6",
-      "ruby": "{放課後|ほうかご}に、{遊|あそ}ぶ{場所|ばしょ}が{近|ちか}くになかったから",
+      "textMd5": "e1c8e450f399be6ef333014656d2e5d4",
+      "ruby": "{放課後|ほうかご}に、{友達|ともだち}と{遊|あそ}ぶ{場所|ばしょ}が{近|ちか}くになかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c688e22c9765c53ecf7044391806e4db",
-      "ruby": "{娘|むすめ}に、{絵|え}を{描|えが}くことをやめさせたかったから",
+      "textMd5": "79a53495584b75209d5cbd34536326f0",
+      "ruby": "{娘|むすめ}に、{家|いえ}で{絵|え}を{描|えが}くことをやめさせたかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6630,24 +6630,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "14545e9bae53a05c6b288380813ae00d",
-      "ruby": "{帰|かえ}ってくると、すぐに{色鉛筆|いろえんぴつ}を{広|ひろ}げて{楽|たの}しそうにしている。",
+      "textMd5": "37c116d1d9a94dc8e972e1c4062931f0",
+      "ruby": "{家|いえ}に{帰|かえ}ると、さっそく{楽|たの}しげに{絵|え}を{描|えが}いている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cef73509a275b65c74930c048f8ddb20",
-      "ruby": "{空|あ}いた{時間|じかん}に、{塾|じゅく}の{宿題|しゅくだい}をしている。",
+      "textMd5": "2bf5c1c8773cdfd5f2d8f4f1896800e9",
+      "ruby": "{空|あ}いた{水曜日|すいようび}に、{塾|じゅく}の{宿題|しゅくだい}をまとめてしている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "24cfe030143c92bd14d5fb10c437ed62",
-      "ruby": "{新|あたら}しい{習|なら}い{事|ごと}を、{自分|じぶん}で{探|さが}している。",
+      "textMd5": "472be680c29b8eddd6b3a13ed121f4b1",
+      "ruby": "ピアノの{代|か}わりに、{新|あたら}しい{習|なら}い{事|ごと}を{探|さが}している。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6678,32 +6678,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0afb861e8e866a1e31f2994b4f121bfe",
-      "ruby": "{自分|じぶん}の{部屋|へや}はなく、すべての{場所|ばしょ}を{共同|きょうどう}で{使|つか}う。",
+      "textMd5": "da95f3e7a257ced1b8cb013e0b56c46c",
+      "ruby": "{自分|じぶん}の{部屋|へや}はなく、{寝|ね}る{部屋|へや}も{六|ろく}{人|にん}で{共同|きょうどう}で{使|つか}っている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "78b01be7d519b6772ba3ae7af3f1461c",
-      "ruby": "{住|す}んでいるのは、{同|おな}じ{会社|かいしゃ}で{働|はたら}く{人|ひと}たちだ。",
+      "textMd5": "b1d9ffd9c3f93ddebf4b68c21a93171f",
+      "ruby": "{住|す}んでいるのは、{同|おな}じ{会社|かいしゃ}で{働|はたら}く{六|ろく}{人|にん}の{若|わか}い{社員|しゃいん}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "635eb4cacb3472204f815cfd7c9e178d",
-      "ruby": "{一人暮|ひとりぐ}らしの{部屋|へや}より{家賃|やちん}が{安|やす}く、{家具|かぐ}もそろっていた。",
+      "textMd5": "bcf580bcd422a7ae2408e2f8775ff6c2",
+      "ruby": "{一|いち}{人|にん}で{部屋|へや}を{借|か}りるより{安|やす}く、{家具|かぐ}も{初|はじ}めからあった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ea586202b5ae361850df2d8335235893",
-      "ruby": "{住|す}み{始|はじ}めてから、もめごとは{一|いち}{度|ど}も{起|お}きていない。",
+      "textMd5": "828668904029fc18c74cb98372c5e4fc",
+      "ruby": "{住|す}み{始|はじ}めてから、{住人|じゅうにん}どうしで{気|き}まずくなったことはない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6734,16 +6734,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "600900bed214974a8bdecd1ad688d164",
-      "ruby": "{風呂|ふろ}や{台所|だいどころ}を{使|つか}う{時間|じかん}を、{細|こま}かく{決|き}めたから",
+      "textMd5": "46a227b9e88c2022b4ee9b55285d491f",
+      "ruby": "{風呂|ふろ}の{順番|じゅんばん}や{台所|だいどころ}の{使|つか}い{方|かた}を、{細|こま}かく{決|き}めたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0440192ada96ec795f90b14a9a7cab9d",
-      "ruby": "{月|つき}に{一|いち}{度|ど}{集|あつ}まって、{困|こま}っていることを{話|はな}し{合|あ}うようにしたから",
+      "textMd5": "5f88d9719938bce3c16e7653dbbca788",
+      "ruby": "{毎月|まいつき}{話|はな}し{合|あ}いの{場|ば}を{設|もう}け、{不満|ふまん}をためなくなったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6798,24 +6798,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "84c656cc98ee98eb673ef4e20b8dc4bd",
-      "ruby": "{筆者|ひっしゃ}の{家|いえ}の{近|ちか}くに、{引|ひ}っ{越|こ}してきた。",
+      "textMd5": "4ea5be79ac16ed39ae7a2ae41c53f8b9",
+      "ruby": "{筆者|ひっしゃ}の{家|いえ}の{近|ちか}くに、{猫|ねこ}と{一緒|いっしょ}に{引|ひ}っ{越|こ}してきた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5a6f764ae87d2884ed6ec66c7efcac2b",
-      "ruby": "{毎日|まいにち}のように{外出|がいしゅつ}するようになり、{表情|ひょうじょう}も{明|あか}るくなった。",
+      "textMd5": "5ba432dc373c9b94f0426bce43c57a3b",
+      "ruby": "よく{出|で}かけるようになり、{顔|かお}つきも{明|あか}るくなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "48bb9285c51b36b96969f48477ebdab4",
-      "ruby": "{近所|きんじょ}の{人|ひと}に、{猫|ねこ}の{世話|せわ}を{頼|たの}むようになった。",
+      "textMd5": "cad213b7066e57af4db9e19d0dc95e4b",
+      "ruby": "{近所|きんじょ}の{人|ひと}に、{猫|ねこ}の{世話|せわ}を{毎日|まいにち}{頼|たの}むようになった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6846,8 +6846,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "95ba545d914e823f0ecf68de94c2742d",
-      "ruby": "もしものときの{対応|たいおう}をあらかじめ{決|き}めておけば、{飼|か}ってもよい。",
+      "textMd5": "594599deae4c935636155146bb8f384a",
+      "ruby": "{万一|まんいち}の{場合|ばあい}にどうするかを{先|さき}に{決|き}めておけば、{飼|か}ってよい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6910,24 +6910,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7853fb1421f74cff5e19e1d182b0ef2b",
-      "ruby": "{余計|よけい}なお{世話|せわ}だと{思|おも}われたり、{断|ことわ}られたりするのが{心配|しんぱい}だったから",
+      "textMd5": "b806e0dd8ff8c22daf41c789433a64b7",
+      "ruby": "{迷惑|めいわく}がられたり、{断|ことわ}られたりするのが{気|き}になったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c82a4e83465006b9f54a21f6abfdb85d",
-      "ruby": "{急|いそ}いでいて、{手伝|てつだ}う{時間|じかん}がなかったから",
+      "textMd5": "d8f8ea053b5f0511c35a8ac4aac0a48b",
+      "ruby": "{急|いそ}いでいたので、{手伝|てつだ}う{時間|じかん}の{余裕|よゆう}がなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f2bae4432fb6098de7b1c45f9d9cb47c",
-      "ruby": "{高校生|こうこうせい}が{手伝|てつだ}うのを、{待|ま}っていたから",
+      "textMd5": "4d7710a8dade67db07f65ac97c967f1d",
+      "ruby": "{後|うし}ろから{来|き}た{高校生|こうこうせい}が、{手伝|てつだ}うのを{待|ま}っていたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6958,32 +6958,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e53625229d4fedcb01cad6522bc41e31",
-      "ruby": "{必要|ひつよう}ないときは、{声|こえ}をかけないでほしい。",
+      "textMd5": "e4bb52b3101a5b3112db659f6b6084ea",
+      "ruby": "{手伝|てつだ}いが{必要|ひつよう}ないときは、{声|こえ}をかけないでほしい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3865af54b8a8d2c72e1a9d585d8cb777",
-      "ruby": "{断|ことわ}られても、{手伝|てつだ}いを{続|つづ}けてほしい。",
+      "textMd5": "f1f588bd38268c0878a12b7afdc9ced9",
+      "ruby": "{断|ことわ}られても、そのまま{手伝|てつだ}いを{続|つづ}けてほしい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a0887c72e4823bc529500b96d4ad3393",
-      "ruby": "{腕|うで}をしっかりつかんで、{案内|あんない}してほしい。",
+      "textMd5": "1df6feac0b339fd7fbaff8aab5bc1549",
+      "ruby": "{腕|うで}をしっかりつかんで、{駅|えき}まで{案内|あんない}してほしい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "039d720c1682f3bed0a68870d76438ff",
-      "ruby": "{急|きゅう}に{体|からだ}に{触|ふ}れず、まず{手伝|てつだ}いが{必要|ひつよう}かを{聞|き}いてほしい。",
+      "textMd5": "d44222a95a168f07c06f70ef3ec07b25",
+      "ruby": "{急|きゅう}に{触|ふ}れず、{手助|てだす}けがいるかまず{聞|き}いてほしい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7014,32 +7014,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b170bd7a12b4568914714837736fa617",
-      "ruby": "スマートフォンで{払|はら}う{客|きゃく}が、まったく{来|こ}ないこと",
+      "textMd5": "53c1bcae61f3317ea6f3c4b788b7d835",
+      "ruby": "スマートフォンで{払|はら}う{若|わか}い{客|きゃく}が、{減|へ}ってきたこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "aae04e4e86a35a1a0c3395aae0e345d8",
-      "ruby": "おつりを{用意|ようい}する{手間|てま}が、{増|ふ}えたこと",
+      "textMd5": "15504cb6406b755808fc1176ffd59266",
+      "ruby": "おつりを{用意|ようい}する{手間|てま}が、{前|まえ}より{増|ふ}えたこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ab6f4072efecd316e609012c46548f93",
-      "ruby": "{支払|しはら}いのたびに、{店|みせ}が{手数料|てすうりょう}を{払|はら}わなければならないこと",
+      "textMd5": "ba97e67eebccd818fa3a174ba7680d2b",
+      "ruby": "{払|はら}ってもらうごとに、{店|みせ}{側|がわ}に{手数料|てすうりょう}がかかること",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "fa18eb3aca85cabe32da0398b19f7da5",
-      "ruby": "{高齢|こうれい}の{客|きゃく}が、{現金|げんきん}で{払|はら}えなくなったこと",
+      "textMd5": "dd6d0b9170e486a3907dd709b8ed1459",
+      "ruby": "{高齢|こうれい}の{客|きゃく}が、{現金|げんきん}で{払|はら}えなくなってしまったこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7070,24 +7070,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1e1d09da2a7e1664ddef8e061a8794c5",
-      "ruby": "{小|ちい}さな{店|みせ}に{負担|ふたん}が{偏|かたよ}らないよう、{手数料|てすうりょう}の{仕組|しく}みなどを{見直|みなお}すべきだ。",
+      "textMd5": "0271f5beaac3d78b0119f6b2a161ca77",
+      "ruby": "{小|ちい}さな{店|みせ}だけが{損|そん}をしないよう、{手数料|てすうりょう}を{考|かんが}え{直|なお}すべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "bed6d43ca238437fe394f6611f2a74df",
-      "ruby": "{高齢|こうれい}{者|しゃ}のために、{現金|げんきん}を{使|つか}わない{支払|しはら}いを{広|ひろ}げるべきではない。",
+      "textMd5": "73fe6cfcc5e23b82ae9eb8241067767d",
+      "ruby": "{高齢|こうれい}の{客|きゃく}のために、{現金|げんきん}{以外|いがい}の{支払|しはら}いは{広|ひろ}げるべきでない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6ea64015de2a115cbdc48de1851d6acd",
-      "ruby": "すべての{店|みせ}が、{現金|げんきん}での{支払|しはら}いをやめるべきだ。",
+      "textMd5": "984746586b528146200652a34a2631fb",
+      "ruby": "どの{店|みせ}も、いずれは{現金|げんきん}での{支払|しはら}いをやめていくべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7126,24 +7126,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2653bb1630984474d08004aa7c1d296a",
-      "ruby": "{運動|うんどう}{不足|ふそく}を{医者|いしゃ}に{注意|ちゅうい}されたから",
+      "textMd5": "a3ccb8b208de7da93bffb5e97b3bf3dc",
+      "ruby": "{医者|いしゃ}から、{運動|うんどう}が{足|た}りないと{言|い}われたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "485b6d0c40d86ce3156f784f55e4f008",
-      "ruby": "{町|まち}の{昔|むかし}の{話|はなし}を、{聞|き}きたかったから",
+      "textMd5": "fbb29bb09155a3cb0a206b672d3d7205",
+      "ruby": "{町|まち}の{昔|むかし}の{話|はなし}を、{聞|き}いてみたかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ab452a3242563f8983a05ff02f8409d6",
-      "ruby": "ジムの{料金|りょうきん}が、{高|たか}くなったから",
+      "textMd5": "2fb57b60e98b1fe8d906e42fc26484f0",
+      "ruby": "ジムの{料金|りょうきん}が、{前|まえ}より{高|たか}くなったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7174,16 +7174,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c9d6f25f1f202448f4287c9b01206cbf",
-      "ruby": "{体操|たいそう}のおかげで、{体重|たいじゅう}が{大|おお}きく{減|へ}った。",
+      "textMd5": "cecd47572e8ed74b232cdca7c05d7f76",
+      "ruby": "{毎朝|まいあさ}の{体操|たいそう}のおかげで、{体重|たいじゅう}が{大|おお}きく{減|へ}った。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "75f0c88af0943d64c04b939981533ba6",
-      "ruby": "{若|わか}い{人|ひと}が{多|おお}く、{同|おな}じ{年代|ねんだい}の{友達|ともだち}ができた。",
+      "textMd5": "0f39ee298230846fd512cb31fa90b1e6",
+      "ruby": "{四|よん}{十|じゅう}{代|だい}の{若|わか}い{人|ひと}が{多|おお}く、{同|おな}じ{年代|ねんだい}の{友達|ともだち}ができた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7198,24 +7198,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cff221e10affd5bc16e8ce43e773711c",
-      "ruby": "{体操|たいそう}の{後|のち}のおしゃべりが{楽|たの}しく、{町|まち}とのつながりができた。",
+      "textMd5": "1e12c0dd27634dbdf60ee4f1261857e1",
+      "ruby": "{体操|たいそう}{後|ご}の{雑談|ざつだん}が{楽|たの}しく、{町|まち}に{知|し}り{合|あ}いが{増|ふ}えた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "2fd3627916791a072fea6170a7d0e1fd",
-      "ruby": "ポイント：「{体操|たいそう}そのものより、その{後|ご}のおしゃべりが{楽|たの}しい」\nほとんどが{七|なな}{十|じゅう}{代|だい}{以上|いじょう}で、{四|よん}{十|じゅう}{代|だい}の{筆者|ひっしゃ}が{一番|いちばん}{若|わか}いです。{体重|たいじゅう}や{大変|たいへん}だったという{話|はなし}はありません。",
+      "textMd5": "2411a0940b7c3d4b0d228cac3a5b6e64",
+      "ruby": "ポイント：「{体操|たいそう}そのものより、その{後|ご}のおしゃべりが{楽|たの}しい」\nほとんどが{七|なな}{十|じゅう}{代|だい}{以上|いじょう}で、{四|よん}{十|じゅう}{代|だい}の{筆者|ひっしゃ}が{一番|いちばん}{若|わか}いので、{同|おな}じ{年代|ねんだい}の{友達|ともだち}ができたというのは{誤|あやま}りです。{体重|たいじゅう}や{大変|たいへん}だったという{話|はなし}はありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "142b06b03ed2eb751f844aa57bcb38e2",
-      "ruby": "핵심: 「{体操|たいそう}そのものより、その{後|ご}のおしゃべりが{楽|たの}しい」\n대부분 70대 이상이고 40대인 필자가 제일 젊습니다. 체중이나 힘들었다는 이야기는 없습니다.",
+      "textMd5": "5450e028379869d147d46530f0d811fb",
+      "ruby": "핵심: 「{体操|たいそう}そのものより、その{後|ご}のおしゃべりが{楽|たの}しい」\n대부분 70대 이상이고 40대인 필자가 제일 젊으므로 같은 또래 친구가 생겼다는 것은 틀립니다. 체중이나 힘들었다는 이야기는 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7230,8 +7230,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "aeeede05d3e27bb252e637b3a30267a1",
-      "ruby": "スーパーより、どの{商品|しょうひん}も{安|やす}く{買|か}える。",
+      "textMd5": "1a73e67ede5410b366c799233fc7bea6",
+      "ruby": "スーパーより、どの{商品|しょうひん}も{少|すこ}しずつ{安|やす}く{買|か}える。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7246,16 +7246,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4a14d68275da347102f8e016ebe9fc1b",
-      "ruby": "{重|おも}さを{量|はか}らなくても、すぐに{買|か}える。",
+      "textMd5": "6f71776c473cdd2b22f1c4f17db8f048",
+      "ruby": "{重|おも}さを{量|はか}らなくても、すぐに{必要|ひつよう}な{分|ぶん}を{買|か}える。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "daadd13c92a3c6c13b0fecd615c5d21f",
-      "ruby": "{必要|ひつよう}な{分|ぶん}だけ{買|か}えるので、{使|つか}い{切|き}れずに{捨|す}てることがなくなった。",
+      "textMd5": "49a0f10dedcdc52052f9e8591f5836c7",
+      "ruby": "{要|い}る{量|りょう}だけ{買|か}うので、{物|もの}を{無駄|むだ}にしなくなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7294,24 +7294,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3c375fa86d9a81cf1fd4045ddf82c361",
-      "ruby": "{値段|ねだん}が{高|たか}いので、{無駄|むだ}が{多|おお}い。",
+      "textMd5": "19c73b5592fefbd0bd4588fb33e27ab3",
+      "ruby": "{値段|ねだん}が{少|すこ}し{高|たか}いので、かえって{無駄|むだ}が{多|おお}い。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "af3d49aa868db5881852cc27006414a4",
-      "ruby": "ごみは{減|へ}るが、{生活|せいかつ}は{不便|ふべん}になった。",
+      "textMd5": "240794319302ebec3cd442637314765e",
+      "ruby": "ごみは{減|へ}ったが、{暮|く}らしは{前|まえ}より{不便|ふべん}になった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a646190970a93a180ce2b4dc3a92fa00",
-      "ruby": "{少|すこ}し{手間|てま}はかかるが、{暮|く}らしが{軽|かる}くなった。",
+      "textMd5": "e622d3b906535dc7811a788323638b38",
+      "ruby": "{手間|てま}は{少|すこ}し{増|ふ}えたが、{生活|せいかつ}が{身軽|みがる}になった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7342,8 +7342,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "55d5c2be829b8ca5643c463986bc1ecc",
-      "ruby": "{快速|かいそく}より{早|はや}く{会社|かいしゃ}に{着|つ}けるようになった。",
+      "textMd5": "3a3a4055ebff5c4d81c748ade81d2184",
+      "ruby": "{快速|かいそく}に{乗|の}るより、{早|はや}く{会社|かいしゃ}に{着|つ}けるようになった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7358,16 +7358,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "aedcbf5bc5df590ef1d457c09c50b021",
-      "ruby": "{座|すわ}って{本|ほん}を{読|よ}めるようになり、{落|お}ち{着|つ}いて{会社|かいしゃ}に{行|い}けるようになった。",
+      "textMd5": "9fa82a3ec6708f2f85851ff7fa2cf580",
+      "ruby": "{座|すわ}って{読書|どくしょ}ができ、ゆったりした{気分|きぶん}で{出勤|しゅっきん}できる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cd447aef203a6f80a9b40f92b662bc95",
-      "ruby": "{満員|まんいん}の{電車|でんしゃ}で、{疲|つか}れることが{多|おお}くなった。",
+      "textMd5": "039a37a554b24cb1f863465fafc51a2a",
+      "ruby": "{満員|まんいん}の{電車|でんしゃ}で、{疲|つか}れることが{前|まえ}より{多|おお}くなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7398,16 +7398,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ae4985ba3fd81ad2338dce064af8e66e",
-      "ruby": "{毎朝|まいあさ}の{通勤|つうきん}には、できるだけ{早|はや}い{電車|でんしゃ}を{選|えら}ぶべきだ。",
+      "textMd5": "ba579d95bd0909f0bdf5144f1e5d876e",
+      "ruby": "{毎朝|まいあさ}の{通勤|つうきん}には、なるべく{早|はや}い{電車|でんしゃ}を{選|えら}ぶべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "fe0cca912d814058641819296d49a51c",
-      "ruby": "{時間|じかん}の{過|す}ごし{方|かた}を{考|かんが}えれば、{遠回|とおまわ}りが{近道|ちかみち}になることもある。",
+      "textMd5": "354db5ead95b7236cdf6eb8c4803a87a",
+      "ruby": "{過|す}ごし{方|かた}{次第|しだい}で、{遠回|とおまわ}りが{近道|ちかみち}になる{場合|ばあい}もある。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7422,8 +7422,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9980d0784d7fd2d8d65e6e76800f8a35",
-      "ruby": "{満員|まんいん}{電車|でんしゃ}を{避|さ}けるために、{会社|かいしゃ}の{近|ちか}くに{住|す}むべきだ。",
+      "textMd5": "659e2284190204e71d8705d9a363ad7d",
+      "ruby": "{満員|まんいん}{電車|でんしゃ}を{避|さ}けるため、{会社|かいしゃ}の{近|ちか}くに{住|す}むべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7454,16 +7454,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0373333a4130e1f4874ad7414b4f089b",
-      "ruby": "{近所|きんじょ}に、{新|あたら}しい{銭湯|せんとう}ができたから",
+      "textMd5": "ac6d6adf3b59dcba3c4f6ab4e1e152f9",
+      "ruby": "{近所|きんじょ}に、{新|あたら}しい{大|おお}きな{銭湯|せんとう}ができたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "60571ccb565d36e429fbb7d3e62f3eb7",
-      "ruby": "{客|きゃく}どうしのトラブルが、{増|ふ}えたから",
+      "textMd5": "885892ca55e7a6543f152ca8a1457fd3",
+      "ruby": "{客|きゃく}どうしのトラブルが、{年々|ねんねん}{増|ふ}えたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7478,8 +7478,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f864bc7ee62af73d251a013d98e1905f",
-      "ruby": "{風呂|ふろ}を{直|なお}す{費用|ひよう}が、{払|はら}えなくなったから",
+      "textMd5": "c35d688efe0c85f4452234509ed4c3bb",
+      "ruby": "{風呂|ふろ}が{壊|こわ}れたまま、{直|なお}す{費用|ひよう}が{払|はら}えないから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7510,8 +7510,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "677bdb06d7c6cc53335500d8e1eab2b4",
-      "ruby": "{家|いえ}の{風呂|ふろ}より、{料金|りょうきん}が{安|やす}いところ",
+      "textMd5": "775db23aee3de6dcfee04d66fef0f66d",
+      "ruby": "{家|いえ}の{風呂|ふろ}より、{料金|りょうきん}が{安|やす}くて{得|え}なところ",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7526,16 +7526,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0dc6a4b9a800b5b5171130098629716e",
-      "ruby": "{町|まち}の{昔|むかし}の{様子|ようす}が、{写真|しゃしん}で{分|わ}かるところ",
+      "textMd5": "0f1978112898cc67535e0398f6ddea7d",
+      "ruby": "{町|まち}の{昔|むかし}の{様子|ようす}が、{壁|かべ}の{写真|しゃしん}で{分|わ}かるところ",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "db4720c27eeeac7a57806b739d5f44c4",
-      "ruby": "{知|し}らない{人|ひと}どうしが、{自然|しぜん}に{言葉|ことば}を{交|か}わせるところ",
+      "textMd5": "8e395deb44ca1266d4a644f0f9641d70",
+      "ruby": "{見知|みし}らぬ{人|ひと}と、{湯船|ゆぶね}で{気軽|きがる}に{話|はな}せるところ",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7566,8 +7566,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f57bb000af2a1c55b111feadad1b71b1",
-      "ruby": "{思|おも}っていたとおり、{古|ふる}くて{難|むずか}しかった。",
+      "textMd5": "1b4767c34726cac1d083bb9b488827dc",
+      "ruby": "{思|おも}っていたとおり、{古|ふる}くて{難|むずか}しい{話|はなし}ばかりだった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7582,32 +7582,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3292bac2dd200dd3f052cc811ac7ce9b",
-      "ruby": "{二|に}{時間|じかん}は{長|なが}すぎて、{途中|とちゅう}で{疲|つか}れてしまった。",
+      "textMd5": "d2b61cbf173a8a501a553bf4bcd6d260",
+      "ruby": "{二|に}{時間|じかん}は{長|なが}すぎて、{途中|とちゅう}で{集中|しゅうちゅう}が{切|き}れてしまった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2bca6d7403f687d60cc20d7ee814afd4",
-      "ruby": "{道具|どうぐ}がほとんどないのに、{頭|あたま}の{中|なか}に{風景|ふうけい}が{浮|う}かんで{引|ひ}き{込|こ}まれた。",
+      "textMd5": "85a712280b94b6c74d30a1a242737521",
+      "ruby": "{少|すく}ない{道具|どうぐ}でも、{情景|じょうけい}が{目|め}に{浮|う}かび{夢中|むちゅう}になった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "288b53df1d0d42aa4bc8e548cc055f7d",
-      "ruby": "ポイント：「{頭|あたま}の{中|なか}に{江戸|えど}の{町|まち}の{風景|ふうけい}が{浮|う}かんでくるのだ」\n{難|むずか}しいと{思|おも}っていたのは{行|い}く{前|まえ}の{考|かんが}えで、{話|はな}し{手|て}は{一|いち}{人|にん}で{何|なん}{人|にん}もの{人物|じんぶつ}を{演|えん}じ{分|わ}けます。{疲|つか}れたという{話|はなし}はなく、{次|つぎ}の{公演|こうえん}も{行|い}くと{決|き}めています。",
+      "textMd5": "9e0b315812093a9ebc686121bdc64ba2",
+      "ruby": "ポイント：「{頭|あたま}の{中|なか}に{江戸|えど}の{町|まち}の{風景|ふうけい}が{浮|う}かんでくるのだ」\n{難|むずか}しいと{思|おも}っていたのは{行|い}く{前|まえ}の{考|かんが}えで、{話|はな}し{手|て}は{一|いち}{人|にん}で{何|なん}{人|にん}もの{人物|じんぶつ}を{演|えん}じ{分|わ}けます。{途中|とちゅう}で{集中|しゅうちゅう}が{切|き}れたという{話|はなし}はなく「すっかり{引|ひ}き{込|こ}まれてしまった」とあり、{次|つぎ}の{公演|こうえん}も{行|い}くと{決|き}めています。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "7fb2f77eae90f5cdedb3afd9656dd2be",
-      "ruby": "핵심: 「{頭|あたま}の{中|なか}に{江戸|えど}の{町|まち}の{風景|ふうけい}が{浮|う}かんでくるのだ」\n어렵다는 것은 가기 전의 생각이고, 화자는 한 명이 여러 인물을 연기합니다. 지쳤다는 말은 없고 다음 공연도 가기로 했습니다.",
+      "textMd5": "afa837a7041b1389883a4e6ccb396074",
+      "ruby": "핵심: 「{頭|あたま}の{中|なか}に{江戸|えど}の{町|まち}の{風景|ふうけい}が{浮|う}かんでくるのだ」\n어렵다는 것은 가기 전의 생각이고, 화자는 한 명이 여러 인물을 연기합니다. 도중에 집중이 끊겼다는 말은 없고 「すっかり{引|ひ}き{込|こ}まれてしまった」고 했으며, 다음 공연도 가기로 했습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7622,24 +7622,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "420ca0f94413b1dab55077eb132a6a88",
-      "ruby": "{聞|き}く{人|ひと}が、{自分|じぶん}で{場面|ばめん}を{思|おも}い{描|えが}いて{楽|たの}しむ{点|てん}",
+      "textMd5": "49524e7333b5c580f78f4412de5881b5",
+      "ruby": "{聞|き}き{手|て}が{想像|そうぞう}して、{場面|ばめん}を{頭|あたま}の{中|なか}で{作|つく}る{点|てん}",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5a9900a85b7f154e1ce216043d0891c8",
-      "ruby": "{何|なに}もかも、{目|め}で{見|み}て{分|わ}かるように{見|み}せてくれる{点|てん}",
+      "textMd5": "ab64668910611b5f7802973dca7b38d9",
+      "ruby": "{何|なに}もかも、{目|め}で{見|み}て{分|わ}かるように{見|み}せる{点|てん}",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c59959367e0409db3d9eb58cd72c35c3",
-      "ruby": "{話|はな}し{手|て}が、{毎回|まいかい}{違|ちが}う{物語|ものがたり}を{作|つく}る{点|てん}",
+      "textMd5": "2e1d5adf2e41f61bc2ca79255a0ece46",
+      "ruby": "{話|はな}し{手|て}が、{毎回|まいかい}{違|ちが}う{物語|ものがたり}を{作|つく}って{話|はな}す{点|てん}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7678,32 +7678,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e4549f06b8faadc6219d63a583e26cbd",
-      "ruby": "{耳|みみ}の{不自由|ふじゆう}な{同僚|どうりょう}が、{話|はなし}の{輪|わ}に{入|い}れずにいるように{見|み}えたから",
+      "textMd5": "7a3dcbb261a89333c3b8361654230430",
+      "ruby": "{同僚|どうりょう}が、{雑談|ざつだん}に{加|くわ}われずにいるように{思|おも}えたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e378ceee7f21a2e360a7bb9b8d069f91",
-      "ruby": "{同僚|どうりょう}と、{仕事|しごと}の{話|はなし}ができなかったから",
+      "textMd5": "5be25b2c1b35ee810e06132ebe624b25",
+      "ruby": "{耳|みみ}の{不自由|ふじゆう}な{同僚|どうりょう}と、{仕事|しごと}の{話|はなし}ができなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "200653b75fe88792c08289b811ff8739",
-      "ruby": "{会社|かいしゃ}から、{手話|しゅわ}を{習|なら}うように{言|い}われたから",
+      "textMd5": "c5ee89297607f13fdb832326935fa61d",
+      "ruby": "{会社|かいしゃ}から、{市|し}の{講座|こうざ}で{手話|しゅわ}を{習|なら}うように{言|い}われたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "500bf43bb00bbcbc5bd06bfaaed9f619",
-      "ruby": "{市|し}の{講座|こうざ}の{先生|せんせい}に、{勧|すす}められたから",
+      "textMd5": "abc3cc31fe83bc6c3750651801d8281c",
+      "ruby": "{市|し}の{講座|こうざ}の{先生|せんせい}に、{手話|しゅわ}を{習|なら}うよう{勧|すす}められたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7734,8 +7734,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "600f57213086227088e10420045cc5b2",
-      "ruby": "{顔|かお}の{表情|ひょうじょう}によって、{伝|つた}わる{意味|いみ}が{変|か}わる。",
+      "textMd5": "ca6c9d4ed8ef74427403aa0d8e829eaa",
+      "ruby": "{表情|ひょうじょう}が{変|か}わると、{手話|しゅわ}の{意味|いみ}も{違|ちが}ってくる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7790,32 +7790,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6c8a8492ce702a7ab20951a9583087ce",
-      "ruby": "お{金|かね}を{払|はら}わない{人|ひと}がいないように、{誰|だれ}かが{見張|みは}っているから",
+      "textMd5": "76d7e36ecf5a77850dacf1d84cbd6893",
+      "ruby": "お{金|かね}を{払|はら}わない{人|ひと}が{出|で}ないよう、{誰|だれ}かが{見張|みは}っているから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ce844f8dd1df4e97bf3a7936cb982191",
-      "ruby": "{野菜|やさい}の{値段|ねだん}が、スーパーよりずっと{安|やす}いから",
+      "textMd5": "26ab65195fb882cc9c6ce158536d14bb",
+      "ruby": "{野菜|やさい}の{値段|ねだん}が、{町|まち}のスーパーよりずっと{安|やす}いから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b2fea4d115d493a3178e778d547ecbc9",
-      "ruby": "{売|う}る{側|がわ}と{買|か}う{側|がわ}が、{顔|かお}を{合|あ}わせなくても{互|たが}いを{信頼|しんらい}しているから",
+      "textMd5": "e30f75f91af9762686b7cd73b306bd97",
+      "ruby": "{会|あ}わなくても、{売|う}り{手|て}と{買|か}い{手|て}が{信|しん}じ{合|あ}っているから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cb6df3ce0df132dd853ddf9cef90c881",
-      "ruby": "お{金|かね}が{足|た}りないときは、{後|あと}で{払|はら}いに{来|く}るきまりがあるから",
+      "textMd5": "36d816fa5e9b441f83e7efbbf269310a",
+      "ruby": "お{金|かね}が{足|た}りないときは、{後|あと}で{払|はら}いに{来|く}るきまりだから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7846,16 +7846,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3b750fef822e5317e3ac4443a101a267",
-      "ruby": "{友人|ゆうじん}たちは、{互|たが}いの{仕事|しごと}や{暮|く}らしを{熱心|ねっしん}に{比|くら}べていた。",
+      "textMd5": "7850320e21e3ef7769e86cd8097de693",
+      "ruby": "{友人|ゆうじん}たちは、{互|たが}いの{仕事|しごと}や{暮|く}らしを{比|くら}べていた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c25ef7d12eb2423497101995334eefe3",
-      "ruby": "{仕事|しごと}や{暮|く}らしを{比|くら}べる{場|ば}ではなく、{気取|きど}らずに{話|はな}せる{場|ば}だった。",
+      "textMd5": "8c4cdff37c6da1b185353908d836ec0e",
+      "ruby": "{誰|だれ}も{近況|きんきょう}を{比|くら}べたりせず、{肩|かた}の{力|ちから}を{抜|ぬ}いて{話|はな}せた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7870,8 +7870,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3a5f5b9a9176f7c7473810d73c13714b",
-      "ruby": "{仲|なか}の{良|よ}かった{友達|ともだち}とは、ずっと{連絡|れんらく}を{取|と}り{合|あ}っていた。",
+      "textMd5": "98e76301850e90acc0bfdfe86f647c77",
+      "ruby": "{仲|なか}の{良|よ}かった{友達|ともだち}とは、ずっと{連絡|れんらく}を{取|と}っていた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -7958,32 +7958,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e8d2a62b1d33449deb0dac29b15a21ff",
-      "ruby": "{散歩|さんぽ}を{始|はじ}めてから、{仕事|しごと}の{悩|なや}みがなくなった。",
+      "textMd5": "7f503488256392d17045c38be4487536",
+      "ruby": "{散歩|さんぽ}を{始|はじ}めてから、{仕事|しごと}の{悩|なや}みがすっかりなくなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ac166823ce9f6bb494091bdebbb6268e",
-      "ruby": "{昼間|ひるま}には{気|き}づかない{町|まち}の{様子|ようす}に、{目|め}が{向|む}くようになった。",
+      "textMd5": "db9e36c283d52e7ba79ddb03dadc231d",
+      "ruby": "{日|にち}{中|ちゅう}は{見落|みお}としていた{町|まち}の{姿|すがた}に、{気|き}づくようになった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "03a1d8f15a04a5753ec2663d7ec4bf80",
-      "ruby": "{夜|よる}は{人|ひと}が{多|おお}いので、ゆっくり{歩|ある}けない。",
+      "textMd5": "c5436759f75c89a5cbca4669b005ddc3",
+      "ruby": "{夜|よる}は{人通|ひとどお}りが{多|おお}いので、ゆっくり{歩|ある}くことができない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d9eee69ee15a86f64843b77dd0e291af",
-      "ruby": "{散歩|さんぽ}をすると{目|め}がさえて、{眠|ねむ}れなくなった。",
+      "textMd5": "d578d041c625b796f78db9fb8a3fddf7",
+      "ruby": "{散歩|さんぽ}をすると{目|め}がさえて、かえって{眠|ねむ}れなくなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8022,24 +8022,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2909719059b881f8be679bfa49c25bb3",
-      "ruby": "{伝統|でんとう}どおりでなくても、{着物|きもの}に{親|した}しむ{人|ひと}が{増|ふ}えるのはよいことだ。",
+      "textMd5": "e495639a2143a33c6c355b2aca985beb",
+      "ruby": "{正|ただ}しい{着|ちゃく}{方|かた}でなくても、{着物|きもの}に{触|ふ}れる{人|ひと}が{増|ふ}えるとよい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5cc5aecd94d5d196757314dfabb2ce7f",
-      "ruby": "{着物|きもの}を{着|き}る{前|まえ}に、{正|ただ}しい{着|き}{方|かた}を{学|まな}ぶべきだ。",
+      "textMd5": "1e899de984d1091d11c446ddde5de3df",
+      "ruby": "{着物|きもの}を{借|か}りる{前|まえ}に、まず{正|ただ}しい{着|き}{方|かた}を{学|まな}んでおくべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5fbb195e194ffc1702da412af38a4ea5",
-      "ruby": "{外国|がいこく}から{来|き}た{旅行|りょこう}{者|しゃ}だけに、{着物|きもの}を{貸|か}すべきだ。",
+      "textMd5": "032a4f59d38839bb54573f2a1fa519d7",
+      "ruby": "{外国|がいこく}から{来|き}た{旅行|りょこう}{者|しゃ}だけに、{着物|きもの}を{貸|か}すようにすべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8094,8 +8094,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "805b6c980bb69fc49995e21b1c56889b",
-      "ruby": "{祖母|そぼ}がいなくなると、その{言葉|ことば}を{家族|かぞく}の{中|なか}で{使|つか}う{人|ひと}がいなくなるから",
+      "textMd5": "aed2ff8cd4a40671b44080f5615566c6",
+      "ruby": "{祖母|そぼ}の{死後|しご}、その{言葉|ことば}を{使|つか}う{家族|かぞく}が{絶|た}えてしまうから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8126,8 +8126,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a2a2b9b18a2f67303f59b216a687ff2e",
-      "ruby": "{息子|むすこ}が{写真|しゃしん}や{出来事|できごと}を{送|おく}るようになり、{食卓|しょくたく}の{会話|かいわ}も{増|ふ}えた。",
+      "textMd5": "08c6be6e6917ec8c91187ced7a66b99e",
+      "ruby": "{息子|むすこ}が{近況|きんきょう}を{送|おく}るようになり、{食事|しょくじ}{中|ちゅう}の{話|はなし}も{弾|はず}んだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8142,16 +8142,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "27c26c28f904dbd8d9c128abd7cc8013",
-      "ruby": "{夕食|ゆうしょく}の{連絡|れんらく}が、うまく{伝|つた}わらなくなった。",
+      "textMd5": "e76ce0bdd950db328e2d7008f895f7bb",
+      "ruby": "{夕食|ゆうしょく}がいらないという{連絡|れんらく}が、{伝|つた}わりにくくなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "016fdd2bba086be4f5b9ad2eb85b4ac1",
-      "ruby": "{家族|かぞく}の{会話|かいわ}は、すべてメッセージで{済|す}むようになった。",
+      "textMd5": "d1a148b62cf5111a04337c2413d83bf1",
+      "ruby": "{家族|かぞく}の{会話|かいわ}は、ほとんどメッセージで{済|す}むようになった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8198,16 +8198,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8549b39b5b64122c69be707863e832e1",
-      "ruby": "{自分|じぶん}で{選|えら}んだことに{時間|じかん}を{使|つか}えるようになったことが{大|おお}きい。",
+      "textMd5": "315cfc34da35b3c1d883b625d41d4916",
+      "ruby": "{好|す}きなことに{時間|じかん}を{使|つか}えるようになったのが{大|おお}きい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "37ce2c0d00f0d531a4795c91e8b43483",
-      "ruby": "テレビがないと、{夜|よる}の{時間|じかん}が{長|なが}すぎて{退屈|たいくつ}だ。",
+      "textMd5": "7a08e97f3fe87fab221ef7e37e68d25b",
+      "ruby": "テレビがないと、{夜|よる}の{時間|じかん}が{長|なが}すぎて{退屈|たいくつ}してしまう。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8238,8 +8238,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "124e65af7ec8dda9518d1b22ea85c140",
-      "ruby": "チームは{負|ま}けたが、{応援|おうえん}する{時間|じかん}そのものが{楽|たの}しかった。",
+      "textMd5": "c6a943117e677ac9e140ae789d15eae2",
+      "ruby": "{試合|しあい}には{負|ま}けたが、{皆|みな}で{声|こえ}を{出|だ}す{時間|じかん}が{楽|たの}しかった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8254,16 +8254,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ea4296c5785912e0104196655e156cbe",
-      "ruby": "テレビで{見|み}るのと、ほとんど{変|か}わらなかった。",
+      "textMd5": "4d48f050fcb04ad505ad80ce5bc7a29b",
+      "ruby": "テレビで{見|み}るのと、{迫力|はくりょく}はほとんど{変|か}わらなかった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1768cbc97579df2c359310bd1250138f",
-      "ruby": "チームが{負|ま}けている{間|ま}、{客席|きゃくせき}は{静|しず}かだった。",
+      "textMd5": "312729c818a10e6addd3aa19a3ecdeac",
+      "ruby": "チームが{負|ま}けている{間|ま}は、{客席|きゃくせき}の{声|こえ}が{小|ちい}さくなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8294,32 +8294,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "dd805ac5726a113abd4dabaa3df119f8",
-      "ruby": "{役職|やくしょく}の{名前|なまえ}が、{長|なが}くて{覚|おぼ}えにくいから",
+      "textMd5": "aba11d3e6f86327b770d9fad053d7ef4",
+      "ruby": "{役職|やくしょく}の{名前|なまえ}が{長|なが}くて、{会議|かいぎ}のときに{呼|よ}びにくいから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "26ce6e3325a283a333d9789aae47a326",
-      "ruby": "{会議|かいぎ}の{時間|じかん}を、もっと{短|みじか}くしたいから",
+      "textMd5": "228d820c2c21edcc6d415a449645bf20",
+      "ruby": "{会議|かいぎ}の{時間|じかん}を、もっと{短|みじか}くしたいと{社長|しゃちょう}が{考|かんが}えたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "27b7881aa5d253a9e483d0bb080a8d31",
-      "ruby": "{社員|しゃいん}から、{呼|よ}び{方|かた}を{変|か}えてほしいという{声|こえ}が{出|で}たから",
+      "textMd5": "3171aad2258644fd1e105722c330536a",
+      "ruby": "{若|わか}い{社員|しゃいん}から、{呼|よ}び{方|かた}を{変|か}えてほしいと{頼|たの}まれたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4991a3b18b3f3eb42ccb5b4777a42315",
-      "ruby": "{上下|じょうげ}の{関係|かんけい}が{意識|いしき}されて、{若|わか}い{社員|しゃいん}が{意見|いけん}を{言|い}いにくくなるから",
+      "textMd5": "3d0d851fbb96a884ecfa6441d274ad21",
+      "ruby": "{役職|やくしょく}で{呼|よ}ぶと、{若手|わかて}が{上|うえ}の{人|ひと}に{意見|いけん}を{言|い}いづらいから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8742,8 +8742,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9968abe996d751369ea72ee40b2f5a8b",
-      "ruby": "{毎朝|まいあさ}{走|はし}っても、{体力|たいりょく}がなかなかつかなかったから",
+      "textMd5": "96f77ad24f5af34309a3b2b6d634c2a9",
+      "ruby": "{毎朝|まいあさ}{走|はし}っても、{山|やま}を{登|のぼ}る{体力|たいりょく}がなかなかつかなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8758,40 +8758,40 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "275ada4e262c9b05b3f315231e969927",
-      "ruby": "{家族|かぞく}に、{山|やま}に{行|い}くのをやめるように{言|い}われたから",
+      "textMd5": "ab0cfab5644163d6adab3a489ed4a52f",
+      "ruby": "{家族|かぞく}に、{行|ゆ}き{先|さき}と{帰|かえ}りの{時間|じかん}を{伝|つた}えるよう{言|い}われたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "71fc7634120a9e7a131858cc52891431",
-      "ruby": "{暗|くら}くなって{山|やま}を{下|お}りられなくなり、{計画|けいかく}の{大切|たいせつ}さに{気|き}づいたから",
+      "textMd5": "2e08f5a97942bc37c3ff1abedf3b5276",
+      "ruby": "{道|みち}に{迷|まよ}って{下山|げざん}が{遅|おく}れ、{計画|けいかく}の{大事|だいじ}さを{思|おも}い{知|し}ったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "4ded9f768b7c73bce4420480bebb3483",
-      "ruby": "ポイント：「{山|やま}で{困|こま}るのは、{体力|たいりょく}がない{人|ひと}より、{計画|けいかく}がない{人|ひと}なんだよ」\n{道|みち}を{間違|まちが}えて{暗|くら}くなった{経験|けいけん}と{同僚|どうりょう}の{言葉|ことば}から、{計画|けいかく}の{大切|たいせつ}さに{気|き}づきました。{体力|たいりょく}がつかなかった、{家族|かぞく}に{止|と}められたという{内容|ないよう}はありません。",
+      "textMd5": "c9dc0e0d0d284db7f2ae57b4735a5db2",
+      "ruby": "ポイント：「{山|やま}で{困|こま}るのは、{体力|たいりょく}がない{人|ひと}より、{計画|けいかく}がない{人|ひと}なんだよ」\n{道|みち}を{間違|まちが}えて{暗|くら}くなった{経験|けいけん}と{同僚|どうりょう}の{言葉|ことば}から、{計画|けいかく}の{大切|たいせつ}さに{気|き}づきました。{体力|たいりょく}がつかなかったという{内容|ないよう}はありません。{家族|かぞく}に{行|い}き{先|さき}と{帰|かえ}りの{時間|じかん}を{伝|つた}えるのは、その{後|ご}{筆者|ひっしゃ}が{自分|じぶん}で{始|はじ}めた{準備|じゅんび}です。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "ec55c175334b128b3b74134e560398b7",
-      "ruby": "핵심: 「{山|やま}で{困|こま}るのは、{体力|たいりょく}がない{人|ひと}より、{計画|けいかく}がない{人|ひと}なんだよ」\n길을 잃고 어두워져 불안했던 경험과 동료의 말로 계획이 중요하다는 것을 알았습니다. 체력이 안 붙었다거나 가족이 말렸다는 내용은 없습니다.",
+      "textMd5": "99544e362007f975db3c6e93c7660492",
+      "ruby": "핵심: 「{山|やま}で{困|こま}るのは、{体力|たいりょく}がない{人|ひと}より、{計画|けいかく}がない{人|ひと}なんだよ」\n길을 잃고 어두워져 불안했던 경험과 동료의 말로 계획이 중요하다는 것을 알았습니다. 체력이 안 붙었다는 내용은 없고, 가족에게 행선지와 귀가 시간을 알리는 것은 그 뒤 필자가 스스로 하게 된 준비입니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8322dc45a1a6bcba5d98273dd9b75c39",
-      "ruby": "{新|あたら}しいことを{始|はじ}めるときは、{力|ちから}を{安心|あんしん}して{使|つか}うための{準備|じゅんび}が{大切|たいせつ}だ。",
+      "textMd5": "2ccbaa61e3d7c808a56eb13e92468445",
+      "ruby": "{何|なに}かを{始|はじ}めるときは、{力|ちから}を{生|い}かすための{備|そな}えこそが{重要|じゅうよう}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8814,8 +8814,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c0b29c7d48abfcb4efa804af5f243a96",
-      "ruby": "{経験|けいけん}のある{人|ひと}と{一緒|いっしょ}なら、{計画|けいかく}を{立|た}てなくてもよい。",
+      "textMd5": "f932a2d87e5da99c3f74cc6352093050",
+      "ruby": "{経験|けいけん}のある{人|ひと}と{一緒|いっしょ}なら、{細|こま}かい{計画|けいかく}を{立|た}てなくてもよい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8854,8 +8854,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "dd5ad12ecfc3a130cdecd855e1e80bca",
-      "ruby": "{新人|しんじん}が、{会議|かいぎ}{室|しつ}の{準備|じゅんび}をしていた{社員|しゃいん}の{気配|きくば}りに{気|き}づいてカードを{渡|わた}したこと",
+      "textMd5": "09839a468be04b8a8ec4e8e723ca6232",
+      "ruby": "{新人|しんじん}が、{先輩|せんぱい}の{陰|かげ}の{気配|きくば}りに{気|き}づいて{礼|れい}を{書|か}いたこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8870,24 +8870,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a8564932a5558be9cd22b6ffd46df304",
-      "ruby": "カードを{掲示板|けいじばん}に{貼|は}らないことにしたこと",
+      "textMd5": "33ea0906a4f456e84f2f8f55d02574a8",
+      "ruby": "カードを{掲示板|けいじばん}に{貼|は}らず、{手帳|てちょう}に{挟|はさ}むようにしたこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "80112be5a83d03f1f95b2b2c861d0165",
-      "ruby": "ポイント：「{新人|しんじん}が{一|いち}{枚|まい}のカードを{渡|わた}したのである」\n{会議|かいぎ}{室|しつ}を{準備|じゅんび}していた{社員|しゃいん}の{気配|きくば}りに{感謝|かんしゃ}するカードが{貼|は}られ、{多|おお}くの{社員|しゃいん}が{読|よ}みました。それ{以来|いらい}カードが{増|ふ}えました。{会社|かいしゃ}が{強|つよ}く{求|もと}めたという{内容|ないよう}はありません。",
+      "textMd5": "e9f9500df190479bfde9629be70bf3c7",
+      "ruby": "ポイント：「{新人|しんじん}が{一|いち}{枚|まい}のカードを{渡|わた}したのである」\n{会議|かいぎ}{室|しつ}を{準備|じゅんび}していた{社員|しゃいん}の{気配|きくば}りに{感謝|かんしゃ}するカードが{貼|は}られ、{多|おお}くの{社員|しゃいん}が{読|よ}みました。それ{以来|いらい}カードが{増|ふ}えました。{会社|かいしゃ}が{強|つよ}く{求|もと}めたという{内容|ないよう}はなく、カードを{書|か}いたのは{年配|ねんぱい}の{社員|しゃいん}ではなく{新人|しんじん}です。{手帳|てちょう}に{挟|はさ}んだのはカードを{受|う}け{取|と}った{社員|しゃいん}{一|いち}{人|にん}のことで、カードは{掲示板|けいじばん}に{貼|は}られました。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "abb9c93e3aca242facbfd1fd7d1bea40",
-      "ruby": "핵심: 「{新人|しんじん}が{一|いち}{枚|まい}のカードを{渡|わた}したのである」\n회의실을 준비하던 사원의 세심함에 감사한 카드가 붙자 많은 사원이 읽었고, 그 뒤로 카드가 늘었습니다. 회사가 강요했다는 내용은 없습니다.",
+      "textMd5": "a60469c45d87549f4d8529378a3d433f",
+      "ruby": "핵심: 「{新人|しんじん}が{一|いち}{枚|まい}のカードを{渡|わた}したのである」\n회의실을 준비하던 사원의 세심함에 감사한 카드가 붙자 많은 사원이 읽었고, 그 뒤로 카드가 늘었습니다. 회사가 강요했다는 내용은 없고, 카드를 쓴 것은 연배 사원이 아니라 신입입니다. 카드를 수첩에 끼운 것은 받은 사원 한 사람의 일이고, 카드는 게시판에 붙었습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8902,32 +8902,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4becb18ac554d9fcca1c49d338c71a6e",
-      "ruby": "{周|まわ}りの{人|ひと}の{仕事|しごと}に{目|め}を{向|む}けるきっかけになっている。",
+      "textMd5": "be37e09c7cdfa641fb4dd0b681885070",
+      "ruby": "{同僚|どうりょう}の{働|はたら}きぶりに{気|き}づくきっかけを{与|あた}えてくれている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "23d16ff0fd680cdfc473c19f734e99a7",
-      "ruby": "お{礼|れい}は{口|くち}で{言|い}えばよいので、カードは{必要|ひつよう}ない。",
+      "textMd5": "9437186558b48156f8e66bf274a94235",
+      "ruby": "お{礼|れい}は{口|くち}で{言|い}えば{済|す}むので、わざわざカードは{必要|ひつよう}ない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "956047831e628a59d0632fee3be70713",
-      "ruby": "カードがあれば、{職場|しょくば}の{人間|にんげん}{関係|かんけい}はすべてうまくいく。",
+      "textMd5": "9429551d4bea3c2b7cdb241c80e668eb",
+      "ruby": "カードがあれば、{職場|しょくば}の{人間|にんげん}{関係|かんけい}は{自然|しぜん}にうまくいく。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "bd2da23de1cb78c6ce40fcec4b2fb108",
-      "ruby": "{照|て}れくさいので、{書|か}きたい{人|ひと}だけが{書|か}けばよい。",
+      "textMd5": "5777f269e64eb8777f379bbdbbf49b81",
+      "ruby": "{照|て}れくさいので、カードは{書|か}きたい{人|ひと}だけが{書|か}けばよい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8958,32 +8958,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a282905e8aa06a32c357ae34ff73fbe5",
-      "ruby": "{値段|ねだん}はできるだけ{安|やす}くしたほうが、{早|はや}く{売|う}れる。",
+      "textMd5": "5c6140650f55e253e5828c969af6e16a",
+      "ruby": "{値段|ねだん}をできるだけ{安|やす}くすれば、{早|はや}く{売|う}れるということ",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5ddc81b821690b47ac4218287fb0935e",
-      "ruby": "{物|もの}の{状態|じょうたい}をよく{確|たし}かめ、{相手|あいて}の{立場|たちば}で{説明|せつめい}を{書|か}くことが{大切|たいせつ}だ。",
+      "textMd5": "dfa65942114776d0ed77eb36e2ad6b2d",
+      "ruby": "{品物|しなもの}の{状態|じょうたい}を{調|しら}べ、{買|か}う{側|がわ}の{身|み}になって{説明|せつめい}すること",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "301e40fa2239e9e2fcaa06d59d5de80f",
-      "ruby": "{傷|きず}や{汚|よご}れは{書|か}かないほうが、{高|たか}く{売|う}れる。",
+      "textMd5": "c05922d07c795115956b90e544d3be04",
+      "ruby": "{傷|きず}や{汚|よご}れは{書|か}かないほうが、{高|たか}く{売|う}れるということ",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f978f3ceb98712ff817b19864109119f",
-      "ruby": "{遠|とお}くに{住|す}む{人|ひと}とは、{取引|とりひき}をしないほうがよい。",
+      "textMd5": "04219d812fd6edbce0d16401dc501450",
+      "ruby": "{遠|とお}くに{住|す}む{人|ひと}とは、{取引|とりひき}をしないほうがよいこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9014,16 +9014,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "192affe929c39258b0b202c9cc849c9c",
-      "ruby": "{物|もの}とのつきあい{方|かた}を{見直|みなお}すきっかけになっている。",
+      "textMd5": "2461b92b0a705bc5f878cb675374110f",
+      "ruby": "{物|もの}との{関|かか}わり{方|かた}を{考|かんが}え{直|なお}す{機会|きかい}になっている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2910131b339d619206f3313f153427dc",
-      "ruby": "{手間|てま}がかかるので、{捨|す}てたほうが{簡単|かんたん}だ。",
+      "textMd5": "56b3a5e7da5bdffce00c27f2ef058f20",
+      "ruby": "{手間|てま}がかかるので、{捨|す}てたほうがずっと{楽|らく}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9038,8 +9038,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b49ca55f66b53ee7ac71eb556b22e9eb",
-      "ruby": "お{金|かね}をもうけるための、よい{方法|ほうほう}である。",
+      "textMd5": "58c4dc8630f7b5b9b751471316950e7a",
+      "ruby": "{数|すう}{千|せん}{円|えん}でも、お{金|かね}をもうけるよい{方法|ほうほう}である。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9070,8 +9070,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "71fbb823f71610c11f68ca29b81b5156",
-      "ruby": "{誰|だれ}もはっきり{反対|はんたい}しないのに、{後|あと}で{計画|けいかく}が{変|か}わることが{理解|りかい}できなかったから",
+      "textMd5": "ab88cfb18f5bfefb8579c8efb0554d33",
+      "ruby": "{会議|かいぎ}で{賛成|さんせい}したように{見|み}えた{案|あん}が、あとで{変|か}わってしまうから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9086,16 +9086,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a7421aaea56561e5414b1d6d76e5d5ad",
-      "ruby": "{会議|かいぎ}の{時間|じかん}が{長|なが}く、{話|はなし}についていけなかったから",
+      "textMd5": "916f485ff5171f890166f75587672481",
+      "ruby": "{会議|かいぎ}の{時間|じかん}が{長|なが}すぎて、{話|はなし}の{流|なが}れについていけなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "85913b9c0fdf4f58f69820b8c0f3195f",
-      "ruby": "{上司|じょうし}が{新|あたら}しい{案|あん}について、{何|なに}も{説明|せつめい}しなかったから",
+      "textMd5": "7a88c8b97129fc975ee1d2f9411aae2e",
+      "ruby": "{上司|じょうし}が{新|あたら}しい{案|あん}を{出|だ}したのに、その{理由|りゆう}を{説明|せつめい}しなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9126,32 +9126,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "25e30878869ab19d7aa02abbfb0e1b6b",
-      "ruby": "{察|さっ}する{文化|ぶんか}は{誤解|ごかい}を{生|う}むので、なくしたほうがよい。",
+      "textMd5": "6cdac3c81f41d7178c816717166769c5",
+      "ruby": "{察|さっ}する{文化|ぶんか}は{誤解|ごかい}を{生|う}むので、なくしたほうがよいだろう。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e885c906fe046634b5c48bc2f0d9c1e5",
-      "ruby": "{外国|がいこく}から{来|き}た{人|ひと}は、{日本|にっぽん}の{察|さっ}する{文化|ぶんか}に{慣|な}れるべきだ。",
+      "textMd5": "996c7fb72146cf696151d1e746b8d3a9",
+      "ruby": "{外国|がいこく}から{来|き}た{人|ひと}は、{日本|にっぽん}の{察|さっ}する{文化|ぶんか}に{早|はや}く{慣|な}れるべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d682c9311cdf33735930c40fb864c0d9",
-      "ruby": "{会議|かいぎ}では、{反対|はんたい}の{意見|いけん}を{言|い}わないことが{思|おも}いやりだ。",
+      "textMd5": "bbb9f9d22c66f99ae2d53ccf48cf4310",
+      "ruby": "{会議|かいぎ}では、{反対|はんたい}の{意見|いけん}をはっきり{言|い}わないことが{思|おも}いやりだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2409a88822cb7716ad73eb8b00af69d3",
-      "ruby": "{大事|だいじ}なことほど、{察|さっ}してもらうのを{期待|きたい}せず、{言葉|ことば}にして{確|たし}かめるべきだ。",
+      "textMd5": "39c80e0a33a88ed87b58e96ab18389a3",
+      "ruby": "{大切|たいせつ}な{点|てん}は、{察|さっ}してもらおうとせず{口|くち}に{出|だ}して{確認|かくにん}すべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9182,32 +9182,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "36167e802eb27d9a96843ef1487c240f",
-      "ruby": "{店主|てんしゅ}が{読|よ}んで{面白|おもしろ}いと{思|おも}った{本|ほん}に、{手書|てが}きの{紹介|しょうかい}を{付|つ}けている。",
+      "textMd5": "172cbacfa7963df4c4ca335523151036",
+      "ruby": "{店|みせ}の{主人|しゅじん}が{気|き}に{入|い}った{本|ほん}に、{自筆|じひつ}の{推薦|すいせん}{文|ぶん}を{添|そ}えている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e3877a89c7334db5a3d06c3adbdff9af",
-      "ruby": "{本|ほん}を{値引|ねび}きして、ネットより{安|やす}く{売|う}っている。",
+      "textMd5": "531779c7edbbd3c6275a948badae45f2",
+      "ruby": "{本|ほん}を{少|すこ}し{値引|ねび}きして、ネットの{店|みせ}より{安|やす}く{売|う}っている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9c403cf6e4d289ee35abac64db5e4a0b",
-      "ruby": "{売|う}れている{本|ほん}だけを、{目立|めだ}つ{棚|たな}に{並|なら}べている。",
+      "textMd5": "f9db2b82ec25c61bee44de62763beded",
+      "ruby": "{売|う}れている{本|ほん}だけを{選|えら}んで、{入|い}り{口|くち}の{棚|たな}に{並|なら}べている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b60f50c4eded391de5387d75013f32bd",
-      "ruby": "{電子|でんし}{書籍|しょせき}を、{店|みせ}の{中|なか}で{買|か}えるようにしている。",
+      "textMd5": "488f3756347ee290ea4356e132238576",
+      "ruby": "{電子|でんし}{書籍|しょせき}も、{店|みせ}の{中|なか}のパソコンで{買|か}えるようにしている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9238,16 +9238,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d94f39e5fe745a4f5a5b23b9d8b411fc",
-      "ruby": "{大|おお}きな{店|みせ}と{同|おな}じくらい{多|おお}くの{本|ほん}を{置|お}くこと",
+      "textMd5": "64a1bbc8bf889666fbb4cb71c1b6ffb5",
+      "ruby": "{大|おお}きな{店|みせ}と{同|おな}じだけ{本|ほん}をそろえること",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "13678826c597d3b4fa322077aa3bbba3",
-      "ruby": "その{店|みせ}にしかないものを{持|も}つこと",
+      "textMd5": "c5755b422bb8578ccc7c5c6b6ad1f0ae",
+      "ruby": "ここにしかない{特色|とくしょく}を{店|みせ}が{持|も}つこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9270,16 +9270,16 @@
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "d48ece6a4c3f2d60074c2c1c24ecd2c1",
-      "ruby": "ポイント：「{小|ちい}さな{店|みせ}が{生|い}き{残|のこ}るには、ここにしかないものを{持|も}つしかないんです」\n{文房具|ぶんぼうぐ}の{販売|はんばい}は{店|みせ}を{支|ささ}える{方法|ほうほう}の{一|ひと}つとして{紹介|しょうかい}されているだけです。{大|おお}きな{店|みせ}やネットには「かなわない」と{述|の}べています。",
+      "textMd5": "a3d2f66a02d0c725025adcf294249f0c",
+      "ruby": "ポイント：「{小|ちい}さな{店|みせ}が{生|い}き{残|のこ}るには、ここにしかないものを{持|も}つしかないんです」\n{文房具|ぶんぼうぐ}は{店|みせ}を{支|ささ}える{方法|ほうほう}の{一|ひと}つとして{出|で}てくるだけで、{安|やす}くたくさん{売|う}るという{話|はなし}はありません。{大|おお}きな{店|みせ}やネットには「かなわない」と{言|い}っています。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "0638e54040ade5f2407fd66e1ca03b59",
-      "ruby": "핵심: 「{小|ちい}さな{店|みせ}が{生|い}き{残|のこ}るには、ここにしかないものを{持|も}つしかないんです」\n문구 판매는 가게를 지탱하는 방법의 하나로 소개되었을 뿐, 살아남기 위해 필요한 것으로 말한 것은 아닙니다. 큰 가게나 인터넷에는 「かなわない」고 했습니다.",
+      "textMd5": "e220f6bd6cb5423bff6a4fa5b04d468b",
+      "ruby": "핵심: 「{小|ちい}さな{店|みせ}が{生|い}き{残|のこ}るには、ここにしかないものを{持|も}つしかないんです」\n문구는 가게를 지탱하는 방법의 하나로 나올 뿐, 싸게 많이 판다는 말은 없습니다. 큰 가게나 인터넷에는 「かなわない」고 했습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9294,48 +9294,48 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6d7104cef070c219e67c547f9c708931",
-      "ruby": "{運動会|うんどうかい}のかけっこで、{毎年|まいとし}{最下位|さいかい}になったこと",
+      "textMd5": "6cf0ae887b3a67b38cf7cec91552aa2f",
+      "ruby": "{運動会|うんどうかい}のかけっこで、{毎年|まいとし}{最下位|さいかい}になってしまったこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d210839ab3403251ab5c7c93a3e78c95",
-      "ruby": "{担任|たんにん}の{先生|せんせい}に、もっと{速|はや}く{走|はし}るように{言|い}われたこと",
+      "textMd5": "ee78df6b53fd8c15afcb9062fcc86ddb",
+      "ruby": "{四|よん}{年生|ねんせい}の{担任|たんにん}に、もっと{速|はや}く{走|はし}るように{言|い}われたこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1695429807a51ce3fa7c5198ec1f2e02",
-      "ruby": "{運動会|うんどうかい}に、{家族|かぞく}が{一|いち}{度|ど}も{来|こ}なかったこと",
+      "textMd5": "bf57fad1a45de5ee510aa8552048359b",
+      "ruby": "{雨|あめ}が{降|ふ}って{運動会|うんどうかい}が{中止|ちゅうし}になり、{練習|れんしゅう}が{無駄|むだ}になったこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ed5685e7bbda53f4a7d83d7be68992d7",
-      "ruby": "{足|あし}が{遅|おそ}いことで、{何|なに}もできない{人間|にんげん}のように{扱|あつか}われたこと",
+      "textMd5": "e8f58e22a3bcffe88356a039a3ae65da",
+      "ruby": "{足|あし}が{遅|おそ}いだけで、{何|なに}もできない{者|もの}のように{見|み}られたこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "0299045dfbe77eca1abadc5c9b54b375",
-      "ruby": "ポイント：「つらかったのは、{足|あし}が{遅|おそ}いことで、{自分|じぶん}が{何|なに}もできない{人間|にんげん}のように{扱|あつか}われたことだ」\n{筆者|ひっしゃ}は、{苦|くる}しめたのは「{順位|じゅんい}そのものではなかった」と{述|の}べています。{担任|たんにん}の{先生|せんせい}はむしろ{励|はげ}ましてくれました。",
+      "textMd5": "688ab99d8770d2cc7aae7725ee3b01b7",
+      "ruby": "ポイント：「つらかったのは、{足|あし}が{遅|おそ}いことで、{自分|じぶん}が{何|なに}もできない{人間|にんげん}のように{扱|あつか}われたことだ」\n{筆者|ひっしゃ}は、{苦|くる}しめたのは「{順位|じゅんい}そのものではなかった」と{述|の}べています。{四|よん}{年生|ねんせい}の{担任|たんにん}の{先生|せんせい}はむしろ{励|はげ}ましてくれました。{雨|あめ}で{運動会|うんどうかい}が{中止|ちゅうし}になればいいと{願|ねが}ったことはありますが、{実際|じっさい}に{中止|ちゅうし}になったとは{書|か}かれていません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "08857e22a29adff04ec31f660a00803f",
-      "ruby": "핵심: 「つらかったのは、{足|あし}が{遅|おそ}いことで、{自分|じぶん}が{何|なに}もできない{人間|にんげん}のように{扱|あつか}われたことだ」\n필자는 자신을 괴롭힌 것은 「{順位|じゅんい}そのものではなかった」고 했습니다. 담임은 오히려 격려해 주었습니다.",
+      "textMd5": "57ec57920caa157ab97a95f36286a24d",
+      "ruby": "핵심: 「つらかったのは、{足|あし}が{遅|おそ}いことで、{自分|じぶん}が{何|なに}もできない{人間|にんげん}のように{扱|あつか}われたことだ」\n필자는 자신을 괴롭힌 것은 「{順位|じゅんい}そのものではなかった」고 했습니다. 4학년 담임은 오히려 격려해 주었습니다. 비가 와서 운동회가 중지되기를 바란 적은 있지만, 실제로 중지되었다는 말은 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9398,96 +9398,96 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f51fec29cedb39bad0d3b993e98896d6",
-      "ruby": "{置|お}いてもらった{荷物|にもつ}が、{雨|あめ}でぬれてしまったこと",
+      "textMd5": "dd9d741e0625d02cecad30253af7ad9e",
+      "ruby": "{玄関|げんかん}に{置|お}いてもらった{荷物|にもつ}が、{雨|あめ}でぬれてしまったこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8c6d9a9365d122cfa049a6238a267f82",
-      "ruby": "{三|さん}{回|かい}{目|め}の{配達|はいたつ}に{来|き}た{運転|うんてん}{手|しゅ}に{謝|あやま}られ、{恥|は}ずかしくなったこと",
+      "textMd5": "8654fc5026c519a0cf30fc0e6ae8ab45",
+      "ruby": "{再|さい}{配達|はいたつ}に{来|き}た{運転|うんてん}{手|しゅ}に{謝|あやま}られて、{気|き}まずく{思|おも}ったこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "950df228b2512ac2fb48bd650bbbf370",
-      "ruby": "{宅配|たくはい}ロッカーに、{大|おお}きな{荷物|にもつ}が{入|はい}らなかったこと",
+      "textMd5": "ef3c3e5a5ffdd7df5a6a11b8ebd6d205",
+      "ruby": "{駅|えき}の{宅配|たくはい}ロッカーに、{大|おお}きな{荷物|にもつ}が{入|はい}らなかったこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "94a39a148d45df51613943c0c54b9eeb",
-      "ruby": "{会社|かいしゃ}の{近|ちか}くに、{新|あたら}しいコンビニができたこと",
+      "textMd5": "ec4b34a4acaa94cff7b90fc732cf6b20",
+      "ruby": "{会社|かいしゃ}の{近|ちか}くに、{荷物|にもつ}を{受|う}け{取|と}れるコンビニができたこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "c0671a19b85f330c7c8c6a62aa3eec53",
-      "ruby": "ポイント：「{待|ま}たせていたのはこちらなのに、と{思|おも}うと、なんだか{恥|は}ずかしくなった。それからは」\n{雨|あめ}でぬれる、{大|おお}きな{荷物|にもつ}が{入|はい}らないというのは{各|かく}{方法|ほうほう}の{短所|たんしょ}として{紹介|しょうかい}されているだけで、{筆者|ひっしゃ}に{起|お}きたことではありません。",
+      "textMd5": "7748e2bdf12cea485732bd874b7fc01e",
+      "ruby": "ポイント：「{待|ま}たせていたのはこちらなのに、と{思|おも}うと、なんだか{恥|は}ずかしくなった。それからは」\n{雨|あめ}でぬれる、{大|おお}きな{荷物|にもつ}が{入|はい}らないというのは{各|かく}{方法|ほうほう}の{短所|たんしょ}として{紹介|しょうかい}されているだけで、{筆者|ひっしゃ}に{起|お}きたことではありません。コンビニでの{受|う}け{取|と}りも{広|ひろ}がっている{方法|ほうほう}の{一|ひと}つとして{紹介|しょうかい}されているだけで、{筆者|ひっしゃ}が{変|か}えたきっかけではありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "bc75e9372fef0655b7d1def3c4e7e64c",
-      "ruby": "핵심: 「{待|ま}たせていたのはこちらなのに、と{思|おも}うと、なんだか{恥|は}ずかしくなった。それからは」\n비에 젖거나 큰 짐이 안 들어가는 것은 각 방법의 단점으로 소개되었을 뿐, 필자에게 일어난 일이 아닙니다.",
+      "textMd5": "02e7fe8a6a5e0bf2cddf781711352ddb",
+      "ruby": "핵심: 「{待|ま}たせていたのはこちらなのに、と{思|おも}うと、なんだか{恥|は}ずかしくなった。それからは」\n비에 젖거나 큰 짐이 안 들어가는 것은 각 방법의 단점으로 소개되었을 뿐, 필자에게 일어난 일이 아닙니다. 편의점 수령도 늘어나는 방법의 하나로 소개되었을 뿐, 필자가 바꾼 계기는 아닙니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c9627e9e7a4e1b942e7fe3054ef5eb6e",
-      "ruby": "{再|さい}{配達|はいたつ}をなくすために、{置|お}き{配|はい}を{必|かなら}ず{選|えら}ぶべきだ。",
+      "textMd5": "e0a5cf512c5bf6f12e7690a351cfa2f9",
+      "ruby": "{再|さい}{配達|はいたつ}を{減|へ}らすために、{置|お}き{配|はい}を{選|えら}ぶ{人|ひと}を{増|ふ}やすべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4e81c8d7fcd3fccb68381bdbeb2b6f6f",
-      "ruby": "{届|とど}けてもらうことを{当|あ}たり{前|まえ}と{思|おも}わず、{受|う}け{取|と}る{側|がわ}も{工夫|くふう}すべきだ。",
+      "textMd5": "d1be8a417c9db29ec9800029e1dabead",
+      "ruby": "{届|とど}くのを{当然|とうぜん}と{思|おも}わず、{受|う}け{取|と}る{側|がわ}も{手間|てま}をかけるべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "758cfc33c5b24412cdd65fbb8ecb4b8c",
-      "ruby": "{宅配|たくはい}ロッカーがあれば、{再|さい}{配達|はいたつ}の{問題|もんだい}はすべて{解決|かいけつ}する。",
+      "textMd5": "84fc9ff423fb647ded8fc294fa2956ea",
+      "ruby": "{宅配|たくはい}ロッカーを{増|ふ}やせば、{再|さい}{配達|はいたつ}の{問題|もんだい}はなくなるだろう。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1325101702e6847eb8ea99e8488e4ff4",
-      "ruby": "{運転|うんてん}{手|しゅ}は、もっと{早|はや}い{時間|じかん}に{配達|はいたつ}すべきだ。",
+      "textMd5": "2de0477dde395baf9d73b7b51e06fd7b",
+      "ruby": "{便利|べんり}さを{守|まも}るため、{運転|うんてん}{手|しゅ}の{数|かず}をもっと{増|ふ}やすべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "87791dc24bb831db36e57f4eaea01c8a",
-      "ruby": "ポイント：「{荷物|にもつ}を『{届|とど}けてもらう』ことを{当|あ}たり{前|まえ}だと{思|おも}わないこと」\nどの{方法|ほうほう}にも{長所|ちょうしょ}と{短所|たんしょ}があり、{一|ひと}つですべてが{解決|かいけつ}する「わけではない」と{述|の}べています。",
+      "textMd5": "5e8bfef2c5183b058de215aca7054b4e",
+      "ruby": "ポイント：「{荷物|にもつ}を『{届|とど}けてもらう』ことを{当|あ}たり{前|まえ}だと{思|おも}わないこと」\nどの{方法|ほうほう}にも{長所|ちょうしょ}と{短所|たんしょ}があり、{一|ひと}つですべてが{解決|かいけつ}する「わけではない」と{述|の}べているので、{置|お}き{配|はい}や{宅配|たくはい}ロッカーだけで{解決|かいけつ}するというのは{誤|あやま}りです。{運転|うんてん}{手|しゅ}を{増|ふ}やすべきだという{内容|ないよう}はなく、{受|う}け{取|と}る{側|がわ}が{少|すこ}し{工夫|くふう}しようというのが{筆者|ひっしゃ}の{主張|しゅちょう}です。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "840a6353a9718ae53628520b9a59bc85",
-      "ruby": "핵심: 「{荷物|にもつ}を『{届|とど}けてもらう』ことを{当|あ}たり{前|まえ}だと{思|おも}わないこと」\n어느 방법이든 장단점이 있어 하나로 모든 문제가 해결되는 것은 「わけではない」고 했습니다.",
+      "textMd5": "a6b9c10e8471e40dba5109b103631a89",
+      "ruby": "핵심: 「{荷物|にもつ}を『{届|とど}けてもらう』ことを{当|あ}たり{前|まえ}だと{思|おも}わないこと」\n어느 방법이든 장단점이 있어 하나로 모든 문제가 해결되는 것은 「わけではない」고 했으므로, {置|お}き{配|はい}나 택배 보관함만으로 해결된다는 것은 틀립니다. 운전사 수를 늘리자는 말은 없고, 받는 쪽이 조금 궁리하자는 것이 필자의 주장입니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9510,40 +9510,40 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "309fd5d552863f96bc59d0c470292ea4",
-      "ruby": "{料理|りょうり}{人|じん}と{話|はなし}に{夢中|むちゅう}になり、{料理|りょうり}の{味|あじ}を{覚|おぼ}えていない。",
+      "textMd5": "823773d7f4fffc21fe893574d6d74003",
+      "ruby": "{料理|りょうり}{人|じん}との{話|はなし}に{夢中|むちゅう}になって、{料理|りょうり}の{味|あじ}を{覚|おぼ}えていない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "88af57b94a0b9eef5af207d1d99dcb86",
-      "ruby": "{一|いち}{人|にん}{用|よう}の{席|せき}がなく、カウンター{席|せき}を{断|ことわ}られた。",
+      "textMd5": "1bbb6ee216731fa4c8ce209361ec4a3b",
+      "ruby": "{一|いち}{人|にん}だったため、{料理|りょうり}{人|じん}から{料理|りょうり}の{説明|せつめい}を{受|う}けられなかった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d9413d234e8a73f138ccbe1831bb75a5",
-      "ruby": "{料理|りょうり}{人|じん}の{手|て}さばきや{器|うつわ}、{香|かお}りに{気|き}づき、{食事|しょくじ}をじっくり{味|あじ}わえた。",
+      "textMd5": "b3012fb26e85d21f13ac592d53b87b42",
+      "ruby": "{料理|りょうり}{人|じん}の{手元|てもと}や{器|うつわ}、{香|かお}りに{気|き}づき、ゆっくり{食事|しょくじ}を{楽|たの}しめた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "8f34658aebffa3bde8dc8f2c6389f584",
-      "ruby": "ポイント：「こんなにじっくり{食事|しょくじ}を{味|あじ}わったのは{久|ひさ}しぶりだと{感|かん}じた」\n{誰|だれ}かと{一緒|いっしょ}なら{見逃|みのが}していた{手|て}さばきや{器|うつわ}、{香|かお}りに、{一|ひと}つ{一|ひと}つ{気|き}づくことができました。",
+      "textMd5": "76b3901b8a89e6af059aa491862a896c",
+      "ruby": "ポイント：「こんなにじっくり{食事|しょくじ}を{味|あじ}わったのは{久|ひさ}しぶりだと{感|かん}じた」\n{誰|だれ}かと{一緒|いっしょ}なら{見逃|みのが}していた{手|て}さばきや{器|うつわ}、{香|かお}りに、{一|ひと}つ{一|ひと}つ{気|き}づくことができました。{店|みせ}を{出|で}るころには{周|まわ}りの{目|め}は{忘|わす}れていて、{料理|りょうり}{人|じん}は{一|いち}{人|にん}で{来|き}た{筆者|ひっしゃ}に{料理|りょうり}の{説明|せつめい}を{丁寧|ていねい}にしてくれました。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "cab6dbd8bf25674c44c0891918845154",
-      "ruby": "핵심: 「こんなにじっくり{食事|しょくじ}を{味|あじ}わったのは{久|ひさ}しぶりだと{感|かん}じた」\n누군가와 함께였다면 이야기에 빠져 놓쳤을 손놀림·그릇·향을 하나하나 알아차렸습니다.",
+      "textMd5": "4db77fd1e155a58bf829d9fc9e7833fa",
+      "ruby": "핵심: 「こんなにじっくり{食事|しょくじ}を{味|あじ}わったのは{久|ひさ}しぶりだと{感|かん}じた」\n누군가와 함께였다면 이야기에 빠져 놓쳤을 손놀림·그릇·향을 하나하나 알아차렸습니다. 가게를 나올 무렵에는 주위 시선은 잊었고, 요리사는 혼자 온 필자에게 요리 설명을 정성껏 해 주었습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9558,40 +9558,40 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d411eeee027244c8b253aa73068a66ba",
-      "ruby": "{一|いち}{人|にん}で{食事|しょくじ}をする{人|ひと}は、さびしい{人|ひと}だと{思|おも}う。",
+      "textMd5": "c98e079881e47f8910eb9213427e9918",
+      "ruby": "{一|いち}{人|にん}で{食事|しょくじ}をする{人|ひと}は、やはりさびしい{人|ひと}だと{思|おも}う。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "62d50d0d2c64b9dc906f3512d1f28f22",
-      "ruby": "{一|いち}{人|にん}{用|よう}の{席|せき}を{増|ふ}やす{店|みせ}は、これ{以上|いじょう}{増|ふ}えないほうがよい。",
+      "textMd5": "fbcae0c7a1764b50a523c742d7a2316d",
+      "ruby": "{一|いち}{人|にん}{用|よう}の{席|せき}ばかり{増|ふ}やす{店|みせ}は、{好|す}きになれない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "71192bbfce62c821d93b9c1f75f0e484",
-      "ruby": "{一|いち}{人|にん}の{時間|じかん}も{誰|だれ}かと{過|す}ごす{時間|じかん}も、どちらも{楽|たの}しめるようになりたい。",
+      "textMd5": "e563cb4862ff9abb29f4bdcda9f60079",
+      "ruby": "{一|いち}{人|にん}の{時間|じかん}も、{人|ひと}といる{時間|じかん}も、{両方|りょうほう}{楽|たの}しみたい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "477baf9858f2f9e2bf25dc9fea68657f",
-      "ruby": "ポイント：「{一|いち}{人|にん}の{時間|じかん}も、{誰|だれ}かと{過|す}ごす{時間|じかん}も、どちらも{楽|たの}しめるようになりたい」\n{誰|だれ}かと{食卓|しょくたく}を{囲|かこ}む{楽|たの}しさは「{格別|かくべつ}だ」と{述|の}べているので、{一|いち}{人|にん}のほうがおいしいというのは{誤|あやま}りです。「さびしい」と{決|き}めつけないようにしたいと{述|の}べています。",
+      "textMd5": "0a0fc82949a782755183da102d8f6245",
+      "ruby": "ポイント：「{一|いち}{人|にん}の{時間|じかん}も、{誰|だれ}かと{過|す}ごす{時間|じかん}も、どちらも{楽|たの}しめるようになりたい」\n{誰|だれ}かと{食卓|しょくたく}を{囲|かこ}む{楽|たの}しさは「{格別|かくべつ}だ」と{述|の}べているので、{一|いち}{人|にん}のほうがおいしいというのは{誤|あやま}りです。「さびしい」と{決|き}めつけないようにしたいと{述|の}べており、{一|いち}{人|にん}{用|よう}の{席|せき}を{増|ふ}やす{店|みせ}が{好|す}きではないという{内容|ないよう}はありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "39aa531c349dae90e3ad044b6e633787",
-      "ruby": "핵심: 「{一|いち}{人|にん}の{時間|じかん}も、{誰|だれ}かと{過|す}ごす{時間|じかん}も、どちらも{楽|たの}しめるようになりたい」\n누군가와 함께하는 즐거움은 「{格別|かくべつ}だ」라고 했으므로 혼자가 더 맛있다는 것은 틀립니다. 「さびしい」로 단정하지 말자고 했습니다.",
+      "textMd5": "f8a5d4f21827122153216b0f149dd698",
+      "ruby": "핵심: 「{一|いち}{人|にん}の{時間|じかん}も、{誰|だれ}かと{過|す}ごす{時間|じかん}も、どちらも{楽|たの}しめるようになりたい」\n누군가와 함께하는 즐거움은 「{格別|かくべつ}だ」라고 했으므로 혼자가 더 맛있다는 것은 틀립니다. 「さびしい」로 단정하지 말자고 했고, 1인석을 늘리는 가게를 싫어한다는 말은 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9614,24 +9614,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9bf1275f69b42fe2bc08fb2443d64d9f",
-      "ruby": "{返|かえ}さなかった{人|ひと}から、お{金|かね}を{取|と}ることにした。",
+      "textMd5": "3d40fcf91ec08949eceb95a1e58fb91e",
+      "ruby": "{返|かえ}さなかった{人|ひと}から、{傘|かさ}の{代金|だいきん}を{取|と}ることにした。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6559147309daff25fdb80ab47e114cfd",
-      "ruby": "{小学生|しょうがくせい}の{絵|え}のシールと、{次|つぎ}の{人|ひと}のことを{考|かんが}えてもらう{言葉|ことば}を{傘|かさ}に{付|つ}けた。",
+      "textMd5": "19f0e3b0d64ecde278a70f1f612798e7",
+      "ruby": "{子|こ}どもの{描|えが}いた{絵|え}と、{返却|へんきゃく}を{願|ねが}う{言葉|ことば}を{傘|かさ}に{添|そ}えた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8ca286a589dc60f6501595a3ea63e3bd",
-      "ruby": "{無料|むりょう}で{傘|かさ}を{貸|か}すのを、しばらくやめた。",
+      "textMd5": "375ae8fc707eacb5071c401fb8303bc9",
+      "ruby": "{傘|かさ}がなくなりかねないので、{無料|むりょう}の{貸|か}し{出|だ}しをやめた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9662,48 +9662,48 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "88e02b1d54814c308186caf156dfa3a3",
-      "ruby": "{傘|かさ}を{借|か}りる{人|ひと}の{数|かず}が{減|へ}ったから",
+      "textMd5": "65e75d3c2a08aa3c5d1fe41fa9447d10",
+      "ruby": "{傘|かさ}を{借|か}りる{人|ひと}の{数|かず}が、{前|まえ}より{減|へ}ったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "74ebcceb02fa67b11002b5c4ac4fc986",
-      "ruby": "{駅|えき}にたくさんの{注意|ちゅうい}{書|が}きを{貼|は}ったから",
+      "textMd5": "2c180be4f6579860442ef01a1b54b0a3",
+      "ruby": "{傘|かさ}の{柄|え}に、{返|かえ}す{日|ひ}を{書|か}いたシールを{貼|は}ったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "71494d2320329a4b08e26b5f7e427f6b",
-      "ruby": "{新|あたら}しくて{丈夫|じょうぶ}な{傘|かさ}に{取|と}り{替|か}えたから",
+      "textMd5": "f80df79cef457b6d6de0f3586a2f1cd3",
+      "ruby": "{壊|こわ}れた{傘|かさ}を、{駅員|えきいん}が{直|なお}してから{貸|か}したから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "10debe652e1edae8f64c1becba7c1254",
-      "ruby": "ルールより、{使|つか}う{人|ひと}の{気持|きも}ちに{訴|うった}えたことが{効|き}いたから",
+      "textMd5": "e8e9ee03ee9818f66adfc7c3a1652b0c",
+      "ruby": "{規則|きそく}より、{借|か}りる{人|ひと}の{心|こころ}に{働|はたら}きかけたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "e51d49a53212a764b9d1026845503bb9",
-      "ruby": "ポイント：「ルールで{縛|しば}るより、{使|つか}う{人|ひと}の{気持|きも}ちに{訴|うった}えたほうが{効|き}いたのでしょう」\n{駅員|えきいん}{自身|じしん}の{考|かんが}えです。ルールや{注意|ちゅうい}{書|が}きを{増|ふ}やしたわけではありません。",
+      "textMd5": "cf84be17e302689bc2906c5879c21e16",
+      "ruby": "ポイント：「ルールで{縛|しば}るより、{使|つか}う{人|ひと}の{気持|きも}ちに{訴|うった}えたほうが{効|き}いたのでしょう」\n{駅員|えきいん}{自身|じしん}の{考|かんが}えです。{傘|かさ}の{柄|え}に{貼|は}ったのは{返|かえ}す{日|ひ}ではなく{小学生|しょうがくせい}の{絵|え}のシールで、{壊|こわ}れた{部分|ぶぶん}を{直|なお}したのは{傘|かさ}を{返|かえ}した{人|ひと}たちです。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "8039b1869d360d76e4b83d74e4b29a72",
-      "ruby": "핵심: 「ルールで{縛|しば}るより、{使|つか}う{人|ひと}の{気持|きも}ちに{訴|うった}えたほうが{効|き}いたのでしょう」\n역무원 자신의 생각입니다. 규칙이나 주의문을 늘린 것이 아닙니다.",
+      "textMd5": "dcdb3edf30047b20ea253b29051b2ab5",
+      "ruby": "핵심: 「ルールで{縛|しば}るより、{使|つか}う{人|ひと}の{気持|きも}ちに{訴|うった}えたほうが{効|き}いたのでしょう」\n역무원 자신의 생각입니다. 우산 손잡이에 붙인 스티커는 반납일이 아니라 초등학생 그림이고, 고장 난 부분을 고친 것은 우산을 돌려준 사람들입니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9726,8 +9726,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1a7cc5ba93921a0d9a8e033a95dce3bc",
-      "ruby": "{睡眠|すいみん}{時間|じかん}が{足|た}りなくなり、{仕事|しごと}{中|ちゅう}にぼんやりするようになったから",
+      "textMd5": "94f083c1e77d3ce0fd6dad7d1f5797be",
+      "ruby": "{寝不足|ねぶそく}で、{仕事|しごと}{中|ちゅう}に{頭|あたま}が{働|はたら}かなくなったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9742,72 +9742,72 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9b048d2a5b381303227826d89234f4c9",
-      "ruby": "{出勤|しゅっきん}の{時間|じかん}が、{急|きゅう}に{早|はや}くなったから",
+      "textMd5": "61720fad5da69703385c1df8ceca5cd6",
+      "ruby": "{昼過|ひるす}ぎに、{仕事|しごと}で{大|おお}きなミスをしてしまったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "eceb79dfc202afd8536d6e35530021d1",
-      "ruby": "ポイント：「{睡眠|すいみん}{時間|じかん}が{足|た}りなくなっていたのだ。{仕事|しごと}{中|ちゅう}にぼんやりすることが{増|ふ}え」\n{朝|あさ}の{読書|どくしょ}は「{気持|きも}ちがよかった」と{述|の}べています。",
+      "textMd5": "6766c4c8d4ca57c7f781d5582a1bac2a",
+      "ruby": "ポイント：「{睡眠|すいみん}{時間|じかん}が{足|た}りなくなっていたのだ。{仕事|しごと}{中|ちゅう}にぼんやりすることが{増|ふ}え」\n{朝|あさ}の{読書|どくしょ}は「{気持|きも}ちがよかった」と{述|の}べています。ミスをしかねないと{思|おも}ってやめたのであって、{実際|じっさい}に{大|おお}きなミスをしたとは{書|か}かれていません。{家族|かぞく}の{話|はなし}もありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "74540da4a6a8462711e57a4bc37c35fd",
-      "ruby": "핵심: 「{睡眠|すいみん}{時間|じかん}が{足|た}りなくなっていたのだ。{仕事|しごと}{中|ちゅう}にぼんやりすることが{増|ふ}え」\n아침 독서는 「{気持|きも}ちがよかった」고 했습니다.",
+      "textMd5": "1f689ddb5764bf1403854b8679fa465b",
+      "ruby": "핵심: 「{睡眠|すいみん}{時間|じかん}が{足|た}りなくなっていたのだ。{仕事|しごと}{中|ちゅう}にぼんやりすることが{増|ふ}え」\n아침 독서는 「{気持|きも}ちがよかった」고 했습니다. 실수를 할까 걱정해서 그만둔 것이지 실제로 큰 실수를 했다는 말은 없고, 가족 이야기도 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1539db54020c7d56dffd646cc4d1fba9",
-      "ruby": "{十分|じゅうぶん}に{眠|ねむ}ったうえで、{自分|じぶん}の{頭|あたま}がよく{働|はたら}く{時間|じかん}を{使|つか}うのがよい。",
+      "textMd5": "9d5a195a90d1c28c4e35734e56186c35",
+      "ruby": "よく{眠|ねむ}ったうえで、{頭|あたま}の{冴|さ}える{時間|じかん}{帯|たい}を{生|い}かすとよい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "662b5b2eb71fbfa9e297f654a444c794",
-      "ruby": "{誰|だれ}でも、{早起|はやお}きをすれば{一|いち}{日|にち}を{有効|ゆうこう}に{使|つか}える。",
+      "textMd5": "a822458f397af83ab94f83365a55ddda",
+      "ruby": "{誰|だれ}でも、{早起|はやお}きさえすれば{一|いち}{日|にち}を{有効|ゆうこう}に{使|つか}えるものだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7e4561ff961790902c71d27cc268cc28",
-      "ruby": "{夜|よる}に{勉強|べんきょう}するのは、{体|からだ}によくない。",
+      "textMd5": "ab243e2855ea8dc8f8e4d81fce7439e2",
+      "ruby": "{夜|よる}に{勉強|べんきょう}するのは、{体|からだ}の{性質|せいしつ}に{合|あ}わないのでよくない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0064cf65f76e8b3ab74409cc7694967c",
-      "ruby": "{早起|はやお}きは、{二|に}{週間|しゅうかん}{続|つづ}ければ{必|かなら}ず{慣|な}れる。",
+      "textMd5": "5bee62217b288a7b3ecd865e0a01489d",
+      "ruby": "{早起|はやお}きは、{二|に}{週間|しゅうかん}ほど{続|つづ}ければ{体|からだ}が{自然|しぜん}に{慣|な}れてくる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "1df653dded8cf43bd74a599179232b8b",
-      "ruby": "ポイント：「{十分|じゅうぶん}に{眠|ねむ}ったうえで、{自分|じぶん}の{頭|あたま}がよく{働|はたら}く{時間|じかん}を{見|み}つけて{使|つか}うこと」\n{朝|ちょう}{型|がた}か{夜|よる}{型|がた}かは{体|からだ}の{性質|せいしつ}によるとしているので「{誰|だれ}でも」は{誤|あやま}りです。{今|いま}は{夜|よる}の{時間|じかん}を{勉強|べんきょう}にあてています。",
+      "textMd5": "5e5a055f3d1dc6d530ce7e631325314f",
+      "ruby": "ポイント：「{十分|じゅうぶん}に{眠|ねむ}ったうえで、{自分|じぶん}の{頭|あたま}がよく{働|はたら}く{時間|じかん}を{見|み}つけて{使|つか}うこと」\n{朝|ちょう}{型|がた}か{夜|よる}{型|がた}かは{体|からだ}の{性質|せいしつ}によるとしているので「{誰|だれ}でも」は{誤|あやま}りです。{今|いま}は{夜|よる}の{時間|じかん}を{勉強|べんきょう}にあてていて、{二|に}{週|しゅう}{目|め}にはむしろ{強|つよ}い{眠気|ねむけ}に{襲|おそ}われてやめています。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "5b308ea62ca90fec362442ab16003ecf",
-      "ruby": "핵심: 「{十分|じゅうぶん}に{眠|ねむ}ったうえで、{自分|じぶん}の{頭|あたま}がよく{働|はたら}く{時間|じかん}を{見|み}つけて{使|つか}うこと」\n아침형·저녁형은 체질에 따라 다르다고 했으므로 '누구나'는 틀립니다. 지금은 밤 시간을 공부에 쓰고 있습니다.",
+      "textMd5": "076156a4fb81b4f94949ec77afff8887",
+      "ruby": "핵심: 「{十分|じゅうぶん}に{眠|ねむ}ったうえで、{自分|じぶん}の{頭|あたま}がよく{働|はたら}く{時間|じかん}を{見|み}つけて{使|つか}うこと」\n아침형·저녁형은 체질에 따라 다르다고 했으므로 '누구나'는 틀립니다. 지금은 밤 시간을 공부에 쓰고 있고, 2주째에 오히려 졸음이 심해져 그만두었습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9822,8 +9822,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "521ab98a25bf01f0c2c0352d9e30c700",
-      "ruby": "{住民|じゅうみん}{同士|どうし}で{物|もの}を{譲|ゆず}ったり、{助|たす}け{合|あ}ったりすることが{増|ふ}えた。",
+      "textMd5": "953046054313aa3da990b9bfe95411ff",
+      "ruby": "{住民|じゅうみん}の{間|ま}で、{物|もの}のやりとりや{助|たす}け{合|あ}いが{生|う}まれた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9838,8 +9838,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "72dc64a65e5c19a26799daf2edb89538",
-      "ruby": "{掲示板|けいじばん}にお{知|し}らせを{貼|は}る{必要|ひつよう}がなくなった。",
+      "textMd5": "3f9885533dcc5c4d22bf37532217f230",
+      "ruby": "{掲示板|けいじばん}にお{知|し}らせを{貼|は}る{手間|てま}が、すっかりなくなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9894,16 +9894,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a85ab4cacc446118b2a84ee9a29d8ae4",
-      "ruby": "アプリを{使|つか}えない{人|ひと}に、{大事|だいじ}なお{知|し}らせが{届|とど}かないことがあるから",
+      "textMd5": "09c27d3e08d3afd0c968b4d2d5c8b75a",
+      "ruby": "スマホに{不慣|ふな}れな{住民|じゅうみん}には、{知|し}らせが{届|とど}かないから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "33845d5c26704fe2da8c8456ded8c1e1",
-      "ruby": "アプリを{使|つか}う{住民|じゅうみん}が、{年々|ねんねん}{減|へ}っているから",
+      "textMd5": "5a2ebf982700f1ce5bd0c37cba6248b7",
+      "ruby": "アプリを{使|つか}う{住民|じゅうみん}が、{年々|ねんねん}{少|すく}なくなっているから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9934,24 +9934,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6646dde0c6f55b3a114bc130bd21ca8b",
-      "ruby": "{植物|しょくぶつ}の{世話|せわ}に{時間|じかん}がかかり、{仕事|しごと}を{始|はじ}めるのが{遅|おそ}くなった。",
+      "textMd5": "43481b9ba01599a93b44751c75f504c0",
+      "ruby": "{植物|しょくぶつ}の{世話|せわ}に{時間|じかん}がかかり、{仕事|しごと}が{遅|おそ}くなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7a74154005963814e4e2815c532accca",
-      "ruby": "{起|お}きてすぐパソコンを{開|ひら}くようになった。",
+      "textMd5": "f2d84ff2a285c86966ef85b5f787bc3c",
+      "ruby": "{起|お}きるとすぐにパソコンを{開|ひら}くようになった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "06ee399029b5d2cc2b688ba63d2c39aa",
-      "ruby": "{水|みず}やりが、{仕事|しごと}を{始|はじ}める{前|まえ}に{気持|きも}ちを{切|き}り{替|か}える{時間|じかん}になった。",
+      "textMd5": "8b0698ba3bf4ef0725a9ed25742d53a3",
+      "ruby": "{水|みず}やりの{数|すう}{分|ふん}で、{仕事|しごと}に{向|む}かう{気持|きも}ちが{整|ととの}った。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10014,8 +10014,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "998401a69ce0be3958b44889fc2f5df6",
-      "ruby": "{毎日|まいにち}{一緒|いっしょ}に{過|す}ごし、{心|こころ}の{支|ささ}えになる{存在|そんざい}",
+      "textMd5": "a84ab60cafc88563b5ed1b4b5723d37a",
+      "ruby": "{毎日|まいにち}そばにいて、{心|こころ}を{支|ささ}えてくれる{存在|そんざい}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10046,32 +10046,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "67910853e8702f4a2ee0ce517171e89e",
-      "ruby": "{病気|びょうき}のため、{献血|けんけつ}ができなかったから",
+      "textMd5": "c3779057caa6101eb637a5c0829f16c1",
+      "ruby": "{薬|くすり}の{影響|えいきょう}で、{献血|けんけつ}ができなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "24c68f15bd012ac16da2cbcfc5f0daa8",
-      "ruby": "{献血|けんけつ}ができる{場所|ばしょ}が{近|ちか}くになかったから",
+      "textMd5": "4710c04eb25e01d919403dc6d68cc1bf",
+      "ruby": "{献血|けんけつ}できる{場所|ばしょ}が{近|ちか}くになかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b643e4d4525c47bbd897b97223e18481",
-      "ruby": "{針|はり}を{刺|さ}されるのが{怖|こわ}かったから",
+      "textMd5": "1ce438d61d4b8c1266c810993b3c8411",
+      "ruby": "{注射|ちゅうしゃ}の{針|はり}に{恐怖|きょうふ}を{感|かん}じていたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8c41c91069bd1c5ad2db3048fb7e2d16",
-      "ruby": "{献血|けんけつ}がどのように{使|つか}われるか{知|し}らなかったから",
+      "textMd5": "63c7213f028ad0a61ef085d766d8fac8",
+      "ruby": "{血液|けつえき}の{使|つか}われ{方|かた}を{知|し}らなかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10102,48 +10102,48 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5ca9d37bd8e1c7b6c34434e32e6aef3f",
-      "ruby": "{人|ひと}のためであると{同時|どうじ}に、{自分|じぶん}の{健康|けんこう}を{見|み}つめ{直|なお}す{機会|きかい}でもある。",
+      "textMd5": "cd5b4e9f5cfd8a05951fd9186126a098",
+      "ruby": "{人|ひと}の{役|やく}に{立|た}つうえ、{自分|じぶん}の{体調|たいちょう}を{振|ふ}り{返|かえ}る{場|ば}にもなる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ac2c0d51213a95259e82fef6521d7b0f",
-      "ruby": "{健康|けんこう}な{人|ひと}は、{必|かなら}ず{年|とし}に{二|に}、{三|さん}{回|かい}はするべきだ。",
+      "textMd5": "8303ab38b1ac60eb3b5e0f25f9d05f0a",
+      "ruby": "{健康|けんこう}な{人|ひと}は、{誰|だれ}でも{年|とし}に{二|に}、{三|さん}{回|かい}は{献血|けんけつ}するべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8da0fbfbbbce4129e0de605bb0d7adbf",
-      "ruby": "{痛|いた}くないので、{怖|こわ}がる{必要|ひつよう}はまったくない。",
+      "textMd5": "81534d232658f1b85c9508662f26a979",
+      "ruby": "{看護|かんご}{師|し}に{勧|すす}められて、{続|つづ}けるようになったものだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0596c829fd8af75de621b43571dd446e",
-      "ruby": "{友人|ゆうじん}に{誘|さそ}われなければ、{続|つづ}けられないものだ。",
+      "textMd5": "03eb82e9ef74e1e8b10faa509eb2b599",
+      "ruby": "{友人|ゆうじん}に{誘|さそ}われなければ、とても{続|つづ}けられないものだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "a0fc6b40d404e39ba08215cc25738fbd",
-      "ruby": "ポイント：「{献血|けんけつ}は、{人|ひと}のためであると{同時|どうじ}に、{自分|じぶん}の{健康|けんこう}を{見|み}つめ{直|なお}す{機会|きかい}にもなっている」\n{年|とし}に{二|に}、{三|さん}{回|かい}は{筆者|ひっしゃ}{自身|じしん}のことで、{誰|だれ}もがすべきだとは{言|い}っていません。「{少|すこ}しちくっとした」とも{述|の}べています。",
+      "textMd5": "1c64d12d69369bb61d73cd20ce6c5a7d",
+      "ruby": "ポイント：「{献血|けんけつ}は、{人|ひと}のためであると{同時|どうじ}に、{自分|じぶん}の{健康|けんこう}を{見|み}つめ{直|なお}す{機会|きかい}にもなっている」\n{年|とし}に{二|に}、{三|さん}{回|かい}は{筆者|ひっしゃ}{自身|じしん}のことで、{誰|だれ}もがすべきだとは{言|い}っていません。{初|はじ}めて{献血|けんけつ}したきっかけは{看護|かんご}{師|し}ではなく{友人|ゆうじん}の{誘|さそ}いで、その{後|ご}{十|じゅう}{年|ねん}、{自分|じぶん}で{続|つづ}けています。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "51984b5981533779bc9c3dc276c3cc55",
-      "ruby": "핵심: 「{献血|けんけつ}は、{人|ひと}のためであると{同時|どうじ}に、{自分|じぶん}の{健康|けんこう}を{見|み}つめ{直|なお}す{機会|きかい}にもなっている」\n필자가 1년에 2~3번 하는 것은 자기 이야기일 뿐, 모두에게 의무라고 하지 않았습니다. 「{少|すこ}しちくっとした」고 했습니다.",
+      "textMd5": "c40cb5f9cd83fb4a33e6bd102e087fab",
+      "ruby": "핵심: 「{献血|けんけつ}は、{人|ひと}のためであると{同時|どうじ}に、{自分|じぶん}の{健康|けんこう}を{見|み}つめ{直|なお}す{機会|きかい}にもなっている」\n1년에 2~3번은 필자 자신의 이야기일 뿐 모두가 해야 한다고 하지 않았습니다. 처음 헌혈한 계기는 간호사가 아니라 친구의 권유이고, 그 뒤 10년 동안 스스로 계속하고 있습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10158,8 +10158,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e2708703a2e41ae46032f89d7340b766",
-      "ruby": "{便箋|びんせん}が{高|たか}いので、{失敗|しっぱい}できないから",
+      "textMd5": "c8a290f0d90c32c758472e7997298f63",
+      "ruby": "{和紙|わし}の{便箋|びんせん}は{高|たか}いので、{書|か}き{損|そん}じできないから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10174,16 +10174,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0a8bb636cb467d0053c64ef12ac31ebd",
-      "ruby": "{書|か}き{直|なお}すのが{面倒|めんどう}なので、{書|か}く{前|まえ}に{伝|つた}えたいことをよく{考|かんが}えるから",
+      "textMd5": "cb210382cb87e5f46f470ef9d2e2a06c",
+      "ruby": "{消|け}すのが{手間|てま}なので、{内容|ないよう}を{先|さき}によく{考|かんが}えるから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "93cbe03d773b5b6c4a019272bcdcc291",
-      "ruby": "{相手|あいて}に、{字|じ}が{上手|じょうず}だと{思|おも}われたいから",
+      "textMd5": "9d3bdf9c2c6558c43ee971fbb78bb460",
+      "ruby": "{手紙|てがみ}を{送|おく}る{相手|あいて}に、{字|じ}が{上手|じょうず}だと{思|おも}われたいから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10214,16 +10214,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9e9b7e9a3b90618185109da3710d3cc0",
-      "ruby": "お{礼|れい}を{伝|つた}えたいとき",
+      "textMd5": "daa35759c5447646acdf55134a124c2b",
+      "ruby": "{人|ひと}に{感謝|かんしゃ}を{伝|つた}えたいとき",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "59beff03767b392117d886d98d14b52e",
-      "ruby": "{毎日|まいにち}の{連絡|れんらく}をするとき",
+      "textMd5": "fd7e8e37c1322f1616b180de3cf88a33",
+      "ruby": "ふだんの{連絡|れんらく}をするとき",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10278,16 +10278,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "dbebfe713f3f107178819d8523679c62",
-      "ruby": "{災害|さいがい}のとき、{管理|かんり}する{人|ひと}が{操作|そうさ}すると、{無料|むりょう}で{飲|の}み{物|もの}が{出|で}るようになる。",
+      "textMd5": "beb567531409519e4cc16176ef48428e",
+      "ruby": "{災害|さいがい}{時|じ}に{管理|かんり}{者|しゃ}が{操作|そうさ}すると、{無料|むりょう}で{飲|の}み{物|もの}が{出|で}る。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "259736004cd087ee41dde69b36c592f2",
-      "ruby": "すべての{自動|じどう}{販売|はんばい}{機|き}に、この{仕組|しく}みが{付|つ}いている。",
+      "textMd5": "88a0808c6ffb3eda3b2feff73a9fd04d",
+      "ruby": "この{仕組|しく}みは、どの{自動|じどう}{販売|はんばい}{機|き}にも{付|つ}いている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10326,24 +10326,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a32dd338c8d328c056e328f9e8c260f8",
-      "ruby": "{甥|おい}の{学校|がっこう}の{成績|せいせき}が、{急|きゅう}に{上|あ}がったから",
+      "textMd5": "e260d0bf2ab02140e18bbd8c0e710a0f",
+      "ruby": "{甥|おい}の{算数|さんすう}の{成績|せいせき}が、{時刻|じこく}{表|ひょう}のおかげで{上|あ}がったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "03aa6cc5284df65e71f2cebf0b407835",
-      "ruby": "{甥|おい}が、{時刻|じこく}{表|ひょう}を{覚|おぼ}えるのをやめたから",
+      "textMd5": "e5ffbb20455cbd80a186fc9046bc2f13",
+      "ruby": "{甥|おい}が{時刻|じこく}{表|ひょう}をやめて、{勉強|べんきょう}をするようになったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "28664b12a9554c2cb8c1790c6e9604a5",
-      "ruby": "{甥|おい}が{時刻|じこく}{表|ひょう}を{通|とお}して、{計算|けいさん}の{力|ちから}を{身|み}につけていると{分|わ}かったから",
+      "textMd5": "262322c1020a11e3ebddda2b069c5d74",
+      "ruby": "{好|す}きな{時刻|じこく}{表|ひょう}を{通|つう}じて、{計算|けいさん}の{力|ちから}が{育|そだ}っていたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10358,16 +10358,16 @@
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "940f1f06e95810e58f1445e59efba2b2",
-      "ruby": "ポイント：「{好|す}きなことを{通|とお}して、{知|し}らないうちに{計算|けいさん}の{力|ちから}が{身|み}についていたのだ」\n{甥|おい}が{足|た}し{算|ざん}や{引|ひ}き{算|ざん}をしながら{説明|せつめい}するのを{聞|き}いて{考|かんが}えを{変|か}えました。{成績|せいせき}や{先生|せんせい}の{話|はなし}はありません。",
+      "textMd5": "b4ada2538d69a0e11dc1cbe4b9af42c7",
+      "ruby": "ポイント：「{好|す}きなことを{通|とお}して、{知|し}らないうちに{計算|けいさん}の{力|ちから}が{身|み}についていたのだ」\n{甥|おい}が{足|た}し{算|ざん}や{引|ひ}き{算|ざん}をしながら{説明|せつめい}するのを{聞|き}いて{考|かんが}えを{変|か}えました。{成績|せいせき}が{上|あ}がった、{時刻|じこく}{表|ひょう}をやめたという{内容|ないよう}や、{先生|せんせい}の{話|はなし}はありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "9a4e2374c79a744d7b8362ff747dbb7f",
-      "ruby": "핵심: 「{好|す}きなことを{通|とお}して、{知|し}らないうちに{計算|けいさん}の{力|ちから}が{身|み}についていたのだ」\n조카가 덧셈·뺄셈을 하며 설명하는 것을 듣고 생각을 바꿨습니다. 성적이나 선생님 이야기는 없습니다.",
+      "textMd5": "7c77ba4a8819cd860fe8e6e386c145e5",
+      "ruby": "핵심: 「{好|す}きなことを{通|とお}して、{知|し}らないうちに{計算|けいさん}の{力|ちから}が{身|み}についていたのだ」\n조카가 덧셈·뺄셈을 하며 설명하는 것을 듣고 생각을 바꿨습니다. 성적이 올랐다거나 시간표를 그만두었다는 말, 선생님 이야기는 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10438,24 +10438,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4681ff2c92c69e29f34b5b2c6c8ac8b8",
-      "ruby": "{会社|かいしゃ}や{農家|のうか}からの{食品|しょくひん}は、{受|う}け{付|つ}けていない。",
+      "textMd5": "582158685fcf70764d00fc14763c3bb0",
+      "ruby": "{会社|かいしゃ}や{農家|のうか}からの{食品|しょくひん}は、{今|いま}は{受|う}け{付|つ}けていない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "82e2d1c46308b7c339a5e35b5982641c",
-      "ruby": "{賞味|しょうみ}{期限|きげん}が{過|す}ぎた{食品|しょくひん}でも、すべて{受|う}け{付|つ}けている。",
+      "textMd5": "1c82fbb43f3aeaa142949341361c4d8e",
+      "ruby": "{賞味|しょうみ}{期限|きげん}が{近|ちか}い{食品|しょくひん}ほど、{優先|ゆうせん}して{受|う}け{付|つ}けている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f97a01cc5e8c326f7251bad0f8d21ef4",
-      "ruby": "{一般|いっぱん}の{家庭|かてい}からの{食品|しょくひん}も、{決|き}まりに{合|あ}えば{受|う}け{付|つ}けている。",
+      "textMd5": "b3ced7ec92844ecf28247e5d7d4a87fe",
+      "ruby": "{家庭|かてい}から{持|も}ち{込|こ}まれた{食品|しょくひん}も、{条件|じょうけん}{次第|しだい}で{引|ひ}き{取|と}る。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10470,16 +10470,16 @@
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "0c1cb58465c2ba5199ca9610d946dbb3",
-      "ruby": "ポイント：「{一般|いっぱん}の{家庭|かてい}からも{食品|しょくひん}を{受|う}け{付|つ}けている」「{受|う}け{取|と}る{食品|しょくひん}には{決|き}まりがある」\n{賞味|しょうみ}{期限|きげん}まで{二|に}か{月|げつ}{以上|いじょう}あるかを{確|たし}かめています。{会社|かいしゃ}や{農家|のうか}からも{引|ひ}き{取|と}り、{無料|むりょう}で{届|とど}けています。",
+      "textMd5": "103ae2f0d761a52b9475ace404458c2d",
+      "ruby": "ポイント：「{一般|いっぱん}の{家庭|かてい}からも{食品|しょくひん}を{受|う}け{付|つ}けている」「{受|う}け{取|と}る{食品|しょくひん}には{決|き}まりがある」\n{賞味|しょうみ}{期限|きげん}まで{二|に}か{月|げつ}{以上|いじょう}あるかを{確|たし}かめていて、{期限|きげん}の{近|ちか}いものはかえって{相手|あいて}の{負担|ふたん}になりかねないと{述|の}べています。{会社|かいしゃ}や{農家|のうか}からも{引|ひ}き{取|と}り、{無料|むりょう}で{届|とど}けています。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "266cfd51aeaed1c8892812c7114a1b8f",
-      "ruby": "핵심: 「{一般|いっぱん}の{家庭|かてい}からも{食品|しょくひん}を{受|う}け{付|つ}けている」「{受|う}け{取|と}る{食品|しょくひん}には{決|き}まりがある」\n유통기한까지 두 달 이상인지 확인합니다. 기업·농가에서도 받고, 무료로 전달합니다.",
+      "textMd5": "d23cdca7cf41d6e97c8a1863aa3322c8",
+      "ruby": "핵심: 「{一般|いっぱん}の{家庭|かてい}からも{食品|しょくひん}を{受|う}け{付|つ}けている」「{受|う}け{取|と}る{食品|しょくひん}には{決|き}まりがある」\n유통기한까지 두 달 이상 남았는지 확인하고, 기한이 가까운 것은 오히려 상대의 부담이 될 수 있다고 했습니다. 기업·농가에서도 받고, 무료로 전달합니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10510,32 +10510,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "67f6c41f4e88ab73eded93e3cfc51bdb",
-      "ruby": "{歩|ある}きスマホをする{人|ひと}は、{事故|じこ}を{起|お}こしたことがある{人|ひと}ばかりだ。",
+      "textMd5": "48dd20cae4f332131ffd7088f658102e",
+      "ruby": "{歩|ある}きスマホをする{人|ひと}の{多|おお}くは、{事故|じこ}にあった{経験|けいけん}がある。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "797858a1ea579b3f71c24a2b584a819c",
-      "ruby": "{大丈夫|だいじょうぶ}だと{思|おも}っている{人|ひと}が{多|おお}いが、{実際|じっさい}には{周|まわ}りに{気|き}づくのが{大|おお}きく{遅|おく}れる。",
+      "textMd5": "3a36a8afd9e534b30a2898b56e930f48",
+      "ruby": "{平気|へいき}だと{答|こた}える{人|ひと}が{多|おお}いが、{実|じつ}は{人|ひと}に{気|き}づくのが{遅|おく}れる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "f63a4bb2ed0371d8e4e1f74c493e307b",
-      "ruby": "ポイント：「{自分|じぶん}は{周|まわ}りを{見|み}ているから{大丈夫|だいじょうぶ}だ」……「{目|め}の{前|まえ}に{人|ひと}がいても{気|き}づくのが{大|おお}きく{遅|おく}れる」\n{視野|しや}は{普段|ふだん}の{二|に}{十|じゅう}{分|ぶん}の{一|いち}ほどに{狭|せま}くなります。したことがある{人|ひと}の「{多|おお}く」が{大丈夫|だいじょうぶ}だと{答|こた}えています。",
+      "textMd5": "868d010d617d033d190b386e56a0b111",
+      "ruby": "ポイント：「{自分|じぶん}は{周|まわ}りを{見|み}ているから{大丈夫|だいじょうぶ}だ」……「{目|め}の{前|まえ}に{人|ひと}がいても{気|き}づくのが{大|おお}きく{遅|おく}れる」\n{視野|しや}は{普段|ふだん}の{二|に}{十|じゅう}{分|ぶん}の{一|いち}ほどに{狭|せま}くなります。したことがある{人|ひと}の「{多|おお}く」が{大丈夫|だいじょうぶ}だと{答|こた}えていて、{事故|じこ}にあった{経験|けいけん}があるという{調査|ちょうさ}{結果|けっか}はありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "46dbaef02aac639270ada0ffd852196e",
-      "ruby": "핵심: 「{自分|じぶん}は{周|まわ}りを{見|み}ているから{大丈夫|だいじょうぶ}だ」……「{目|め}の{前|まえ}に{人|ひと}がいても{気|き}づくのが{大|おお}きく{遅|おく}れる」\n시야는 평소의 20분의 1 정도로 좁아집니다. 해 본 사람의 「{多|おお}く」가 괜찮다고 답했습니다.",
+      "textMd5": "3db188b67476736b6c23ee12783466be",
+      "ruby": "핵심: 「{自分|じぶん}は{周|まわ}りを{見|み}ているから{大丈夫|だいじょうぶ}だ」……「{目|め}の{前|まえ}に{人|ひと}がいても{気|き}づくのが{大|おお}きく{遅|おく}れる」\n시야는 평소의 20분의 1 정도로 좁아집니다. 해 본 사람의 「{多|おお}く」가 괜찮다고 답했고, 사고를 겪은 경험이 있다는 조사 결과는 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10550,8 +10550,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b478de6e1ffa47d0a9679458ca03c9dd",
-      "ruby": "アプリの{記録|きろく}に{間違|まちが}いが{多|おお}く、{正|ただ}しい{金額|きんがく}が{分|わ}からなかった。",
+      "textMd5": "50ffdce93c36cfa5777823b4927bd158",
+      "ruby": "アプリの{記録|きろく}に{誤|あやま}りが{多|おお}く、{金額|きんがく}が{分|わ}からなかった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10566,8 +10566,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "15f9892df703be21cc7da7477789fd66",
-      "ruby": "{記録|きろく}は{続|つづ}いたが、{考|かんが}える{時間|じかん}がなくなり、お{金|かね}の{使|つか}い{方|かた}は{変|か}わっていなかった。",
+      "textMd5": "f957c9ee9c659171ea4924cde9ebec48",
+      "ruby": "{記録|きろく}は{続|つづ}いたが、{支出|ししゅつ}の{仕方|しかた}は{前|まえ}と{変|か}わらなかった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10614,8 +10614,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9345146a2eb77f601478d5a8c87de888",
-      "ruby": "{相手|あいて}の{時間|じかん}を{大切|たいせつ}にした、{分|わ}かりやすいメール",
+      "textMd5": "3b6873ff8ca6dfbe2dd329b9ab618c67",
+      "ruby": "{読|よ}み{手|て}の{時間|じかん}を{考|かんが}えた、すぐに{分|わ}かるメール",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10662,32 +10662,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "adbde90d81f8966f4fc3adbe028592c1",
-      "ruby": "{吹|ふ}き{替|か}えでは、{俳優|はいゆう}の{本当|ほんとう}の{声|こえ}が{聞|き}ける。",
+      "textMd5": "11994cf2e95c6fa4cdca7f1183478d35",
+      "ruby": "{吹|ふ}き{替|か}えのほうが、{俳優|はいゆう}の{本当|ほんとう}の{声|こえ}がよく{聞|き}ける。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "71cd03c5a5dc35aaa653278b868ea5dc",
-      "ruby": "{字幕|じまく}のほうが、せりふが{省|はぶ}かれずに{伝|つた}わる。",
+      "textMd5": "0c38e3fd2bb39edfa45a782677b31adf",
+      "ruby": "{字幕|じまく}のほうが、せりふが{省|はぶ}かれずにそのまま{伝|つた}わる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5eaee7f017e14477379082a415787320",
-      "ruby": "{字幕|じまく}では、{俳優|はいゆう}の{表情|ひょうじょう}や{背景|はいけい}の{細|こま}かいところを{見逃|みのが}していた。",
+      "textMd5": "157efc94d50f1ef10c72dc6b34a07e59",
+      "ruby": "{字幕|じまく}だと、{役者|やくしゃ}の{顔|かお}つきや{背景|はいけい}を{見落|みお}としていた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d8b4c86c2e7a2fb9af1b72fd8132a251",
-      "ruby": "{子|こ}どもは、{字幕|じまく}のほうが{内容|ないよう}を{楽|たの}しめる。",
+      "textMd5": "9fcf507a04c12ce647fa701b345996be",
+      "ruby": "{子|こ}どもは、{字幕|じまく}のほうが{内容|ないよう}をよく{楽|たの}しめる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10726,40 +10726,40 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0a580a9ffcb3b706a418a74b528a5768",
-      "ruby": "{近所|きんじょ}の{大人|おとな}たちの{投票|とうひょう}で{決|き}めた。",
+      "textMd5": "61338a22329999ffe8d7c698ff6b6431",
+      "ruby": "{近|ちか}くの{小学校|しょうがっこう}の{先生|せんせい}たちが、メーカーと{相談|そうだん}して{決|き}めた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9278c65ee8db41710e57e003b1eb7a96",
-      "ruby": "{子|こ}どもたちが{描|えが}いた{絵|え}をもとに、{市|し}の{担当|たんとう}{者|しゃ}がメーカーと{相談|そうだん}して{決|き}めた。",
+      "textMd5": "d8e986a1f322ad11cf673e551027420e",
+      "ruby": "{子|こ}どもの{絵|え}を{参考|さんこう}に、{市|し}がメーカーと{話|はな}し{合|あ}って{選|えら}んだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "292f4805ea0cd77759f46815afe665f2",
-      "ruby": "{修理|しゅうり}の{費用|ひよう}が{安|やす}いものを、{市|し}が{一|いち}{人|にん}で{選|えら}んだ。",
+      "textMd5": "8c6a96ba7c48434c13c964965c0b73fe",
+      "ruby": "{修理|しゅうり}の{費用|ひよう}が{安|やす}く{済|す}むものを、{市|し}の{担当|たんとう}{者|しゃ}だけで{選|えら}んだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "5584924525068444da357d023baad0e1",
-      "ruby": "ポイント：「{子|こ}どもたちが{描|えが}いた『こんな{遊具|ゆうぐ}がほしい』という{絵|え}をもとに、{市|し}の{担当|たんとう}{者|しゃ}がメーカーと{相談|そうだん}して{決|き}めた」\n{昔|むかし}のものほど{大|おお}きくないとしているので、{同|おな}じものを{作|つく}り{直|なお}したのではありません。",
+      "textMd5": "85d8fe79b09477b881aba191e7440f0f",
+      "ruby": "ポイント：「{子|こ}どもたちが{描|えが}いた『こんな{遊具|ゆうぐ}がほしい』という{絵|え}をもとに、{市|し}の{担当|たんとう}{者|しゃ}がメーカーと{相談|そうだん}して{決|き}めた」\n{昔|むかし}のものほど{大|おお}きくないとしているので、{同|おな}じものを{作|つく}り{直|なお}したのではありません。{意見|いけん}を{聞|き}いたのは{先生|せんせい}ではなく{子|こ}どもたちで、{市|し}の{担当|たんとう}{者|しゃ}だけで{決|き}めたのでもありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "6dbda79d691f47bfbc813cc81ae59ea5",
-      "ruby": "핵심: 「{子|こ}どもたちが{描|えが}いた『こんな{遊具|ゆうぐ}がほしい』という{絵|え}をもとに、{市|し}の{担当|たんとう}{者|しゃ}がメーカーと{相談|そうだん}して{決|き}めた」\n옛 놀이기구보다 크지 않다고 했으므로 같은 것을 다시 만든 것이 아닙니다.",
+      "textMd5": "b1bddee14a40826039dd759d5f5ac10c",
+      "ruby": "핵심: 「{子|こ}どもたちが{描|えが}いた『こんな{遊具|ゆうぐ}がほしい』という{絵|え}をもとに、{市|し}の{担当|たんとう}{者|しゃ}がメーカーと{相談|そうだん}して{決|き}めた」\n옛 놀이기구보다 크지 않다고 했으므로 같은 것을 다시 만든 것이 아닙니다. 의견을 들은 것은 선생님이 아니라 아이들이고, 시 담당자 혼자 정한 것도 아닙니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10782,8 +10782,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b761738f83099349dcc0dd7135617bdb",
-      "ruby": "{午後|ごご}になると、{集中|しゅうちゅう}{力|りょく}が{続|つづ}かないことに{悩|なや}んでいたから",
+      "textMd5": "a9b077c291d5e6cb8d372fedf4ec18ec",
+      "ruby": "{昼過|ひるす}ぎから、{仕事|しごと}への{集中|しゅうちゅう}が{続|つづ}かず{困|こま}っていたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17030,8 +17030,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "22a09c7906de6677b5bf959ed5be476b",
-      "ruby": "{駅|えき}で{偶然|ぐうぜん}{友|とも}だちを{見直|みなお}して、{声|こえ}をかけた。",
+      "textMd5": "e1d56471556af01fab337ac56120e8f5",
+      "ruby": "{帰|かえ}りに{駅|えき}で{偶然|ぐうぜん}{友|とも}だちを{見直|みなお}して、{声|こえ}をかけた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17046,8 +17046,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "20fdfc433dc858b4452eb0a4e7d3983a",
-      "ruby": "{窓|まど}から{外|そと}の{景色|けしき}をゆっくり{見直|みなお}していた。",
+      "textMd5": "53f1cdafba2ca2b5bc7eb18998273b5e",
+      "ruby": "ホテルの{窓|まど}から{外|そと}の{景色|けしき}をゆっくり{見直|みなお}していた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17086,8 +17086,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "4481afb7dfd719dd6a225fe610c98604",
-      "ruby": "{彼|かれ}はさっぱり{時間|じかん}どおりに{来|く}る。",
+      "textMd5": "d33c66f06ae880a944c6a0aa5cd43994",
+      "ruby": "まじめな{彼|かれ}はさっぱり{時間|じかん}どおりに{来|く}る。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17102,8 +17102,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "79d948ff88c3eea2410a27360e7030e4",
-      "ruby": "{雨|あめ}がさっぱり{降|ふ}り{続|つづ}いている。",
+      "textMd5": "2bc231d00a6441044081a49da6036219",
+      "ruby": "{昨日|きのう}の{夜|よる}から、{雨|あめ}がさっぱり{降|ふ}り{続|つづ}いている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17118,8 +17118,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "b3e3d0d35376acbe780e4ca937f06c51",
-      "ruby": "{雨|あめ}なので{傘|かさ}を{保|たも}って{出|で}かけた。",
+      "textMd5": "2d71e274202a86ed633b12d68459e644",
+      "ruby": "{朝|あさ}から{雨|あめ}なので、{傘|かさ}を{保|たも}って{出|で}かけた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17142,8 +17142,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "38976f78bebb055d0f7fab1fcf858a3d",
-      "ruby": "{友|とも}だちに{手紙|てがみ}を{保|たも}った。",
+      "textMd5": "3a5eec302276b7efd7ac8d966a784328",
+      "ruby": "{外国|がいこく}に{住|す}む{友|とも}だちに{手紙|てがみ}を{保|たも}った。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17534,32 +17534,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cf32bb8240f95767f0472f56a3adbeb7",
-      "ruby": "わからない{言葉|ことば}はすぐに{調|しら}べるべきだ。",
+      "textMd5": "e1d33d256793acbc7e0678d5452fcab4",
+      "ruby": "わからない{言葉|ことば}は、{検索|けんさく}してすぐに{意味|いみ}を{調|しら}べるべきだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "903b628adb3feef8eb979a4d4027c456",
-      "ruby": "{答|こた}えを{探|さが}す{途中|とちゅう}で、{新|あたら}しいことに{気|き}づくことがある。",
+      "textMd5": "6b078499423d6f322ba946aa1afd39a6",
+      "ruby": "{答|こた}えを{探|さが}す{途中|とちゅう}で、{思|おも}わぬことに{気|き}づく{場合|ばあい}がある。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f81a0da04daab14fa7fcfccbd9168275",
-      "ruby": "{道|みち}に{迷|まよ}わないことがいちばん{大切|たいせつ}だ。",
+      "textMd5": "546e171f6737c2d83fb8c2aa22ca4e67",
+      "ruby": "{答|こた}えにたどり{着|つ}くには、{近道|ちかみち}がいちばん{大切|たいせつ}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "b15d3585f6f8dc07ed8b3c3da7218b4f",
-      "ruby": "핵심: 「{遠回|とおまわ}りの{中|なか}にこそ、{思|おも}いがけない{発見|はっけん}が{潜|ひそ}んでいる」\n필자는 편리함은 인정하면서 돌아가는 과정에 뜻밖의 발견이 있다고 말합니다. 쓰지 말라는 주장은 없고(편리함은 「{否定|ひてい}しようがない」), 바로 찾아야 한다는 것은 필자가 걱정하는 쪽이며, 길 이야기는 글에 없습니다.",
+      "textMd5": "db87c94b665467262073fdb193ff339c",
+      "ruby": "핵심: 「{遠回|とおまわ}りの{中|なか}にこそ、{思|おも}いがけない{発見|はっけん}が{潜|ひそ}んでいる」\n필자는 편리함은 인정하면서 돌아가는 과정에 뜻밖의 발견이 있다고 말합니다. 쓰지 말라는 주장은 없고(편리함은 「{否定|ひてい}しようがない」), 바로 검색해야 한다거나 지름길이 가장 중요하다는 것은 필자가 걱정하는 쪽입니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17742,40 +17742,40 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a1fc3ea0d2f84b01bfa7395dcc0296b9",
-      "ruby": "{打|う}ち{合|あ}わせが{長引|ながび}いたから",
+      "textMd5": "6063f3b1f3c9431ac8640a4136f54f9e",
+      "ruby": "{打|う}ち{合|あ}わせが、{予定|よてい}より{長引|ながび}いたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "87b3ef04193343686b0d206addd68d9c",
-      "ruby": "{一部|いちぶ}の{部品|ぶひん}の{価格|かかく}がまだ{決|き}まっていないから",
+      "textMd5": "2e5c02f5458324d4e65ae689cb15d73f",
+      "ruby": "{部品|ぶひん}の{値段|ねだん}が、まだはっきりしないから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "37e3d3fe4ed72bf1709e206bea271539",
-      "ruby": "{山田|やまだ}さんの{依頼|いらい}が{遅|おそ}かったから",
+      "textMd5": "cec226e0e17aa46d902da8f13f82c1d8",
+      "ruby": "{山田|やまだ}さんからの{依頼|いらい}が、{遅|おく}れて{届|とど}いたから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b30c427ffd675c7d5d3b04fb5cc2eeb1",
-      "ruby": "{納品|のうひん}{日|び}が{変|か}わったから",
+      "textMd5": "37ceda23047a42dbfea7ac6a6488f971",
+      "ruby": "{納品|のうひん}{日|び}が、{二|に}{日|にち}ほど{後|ご}に{変|か}わったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "49d4b1b8c41b216e4349a61b3efa828c",
-      "ruby": "핵심: 「{部品|ぶひん}の{価格|かかく}が{確定|かくてい}しておらず」= 이유\n〜ておらず(~하지 않아서)가 이유를 나타냅니다. 회의 연장·의뢰 지연 이야기는 없고, 납품일은 바뀌지 않았습니다.",
+      "textMd5": "a54a5f8c80ccf92eaddbaca8c88f41a3",
+      "ruby": "핵심: 「{部品|ぶひん}の{価格|かかく}が{確定|かくてい}しておらず」= 이유\n〜ておらず(~하지 않아서)가 이유를 나타냅니다. 회의 연장·의뢰 지연 이야기는 없고, 이틀쯤 늦어지는 것은 견적서이며 납품일은 바뀌지 않았습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17790,32 +17790,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "80bdb1492afb91c8812260a47ac2643d",
-      "ruby": "{雨水|あまみず}が{一|いち}{度|ど}に{川|かわ}へ{流|なが}れ{込|こ}むから",
+      "textMd5": "0b7d29fdfb48180600141df3948ec94b",
+      "ruby": "{雨水|あまみず}がまとめて{川|かわ}へ{流|なが}れ{出|で}るから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "52f9c72393dedd9219e1f8cecaf67e46",
-      "ruby": "{二酸化炭素|にさんかたんそ}が{増|ふ}えるから",
+      "textMd5": "dabebeb23da2c0d1215d168deacc651c",
+      "ruby": "{二酸化炭素|にさんかたんそ}が、{空気|くうき}{中|ちゅう}に{増|ふ}えるから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e37980641f9666a6a5a0e1fd3c4422e8",
-      "ruby": "{雨|あめ}が{多|おお}く{降|ふ}るようになるから",
+      "textMd5": "d8dfb203ccdada65179787fb4840530c",
+      "ruby": "{雨|あめ}が、{前|まえ}より{多|おお}く{降|ふ}るようになるから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7e3cf52b9030daa17296b499384c1a0c",
-      "ruby": "{川|かわ}の{水|みず}が{少|すく}なくなるから",
+      "textMd5": "15aa5deca42a363374e41eec86d38933",
+      "ruby": "{川|かわ}へ{送|おく}り{出|だ}す{水|みず}が、{少|すく}なくなるから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17830,16 +17830,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ef10c6ecff8315e19dee399fb3c7eb81",
-      "ruby": "{森|もり}を{守|まも}ることは、{人々|ひとびと}の{生活|せいかつ}を{守|まも}ることになる。",
+      "textMd5": "df0346e36b1cf5459d7b79929aa62d9a",
+      "ruby": "{森|もり}を{守|まも}ることは、{人々|ひとびと}の{生活|せいかつ}を{守|まも}ることだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "13d39d201f96fc9c359658cf5a81926a",
-      "ruby": "{森林|しんりん}は{二酸化炭素|にさんかたんそ}を{出|だ}している。",
+      "textMd5": "f03c2fc341b025e0fb58e5e08ad67fb3",
+      "ruby": "{森林|しんりん}は、{二酸化炭素|にさんかたんそ}を{吸収|きゅうしゅう}するのみである。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17854,16 +17854,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "dcbf51584e35c1d041db8feda0129fda",
-      "ruby": "{森林|しんりん}がなくても{洪水|こうずい}は{防|ふせ}げる。",
+      "textMd5": "710a42f0c4fff9145048b62c2548fa1e",
+      "ruby": "{森林|しんりん}がなくても、{大雨|おおあめ}の{洪水|こうずい}は{防|ふせ}げる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "4d1ba62de4f14e74151195fa6698d749",
-      "ruby": "핵심: 마지막 문장 = 주장\n「{暮|く}らしそのものを{守|まも}ることにほかならない」(바로 생활을 지키는 일이다)가 결론입니다. 숲은 이산화탄소를 흡수하고, 강에 가지 말라는 말은 없으며, 숲 없이 막을 수 있다는 것은 반대입니다.",
+      "textMd5": "5e60f060e976db6b4d17e22e6a65d1de",
+      "ruby": "핵심: 마지막 문장 = 주장\n「{暮|く}らしそのものを{守|まも}ることにほかならない」(바로 생활을 지키는 일이다)가 결론입니다. 숲은 이산화탄소 흡수「뿐 아니라」(のみならず) 빗물을 모아 두는 역할도 하고, 강에 가지 말라는 말은 없으며, 숲 없이 막을 수 있다는 것은 반대입니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17878,40 +17878,40 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e9773e49ba81e29e3f287f7b0bd31796",
-      "ruby": "{天気|てんき}にくわしくなった。",
+      "textMd5": "0ec523de1c3a35ae69e078a16806f70b",
+      "ruby": "{天気|てんき}のことばかり、くわしく{書|か}くようになった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8e530555034a44db2bafd64c660eb5bc",
-      "ruby": "{小|ちい}さな{出来事|できごと}や{自分|じぶん}の{気持|きも}ちに{気|き}づくようになった。",
+      "textMd5": "1ff4e92cf1b497fde6d33261fd25dbb7",
+      "ruby": "{身|み}の{回|まわ}りの{小|ちい}さなことや{心|こころ}の{変化|へんか}に{気|き}づいた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f6cbf638a531e1b7719e64553afc6524",
-      "ruby": "{毎朝|まいあさ}{長|なが}い{時間|じかん}{書|か}くようになった。",
+      "textMd5": "f91ea311ec28ba925325f35f3595e800",
+      "ruby": "{毎朝|まいあさ}、{十分|じゅうぶん}より{長|なが}い{時間|じかん}{書|か}くようになった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1fd08cc96c5a9fcd165473e99918a660",
-      "ruby": "{書|か}くことがなくなった。",
+      "textMd5": "155c205296e6924361e5381bdd2dbf68",
+      "ruby": "{書|か}くことが{思|おも}い{浮|う}かばず、やめたくなった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "9c3b88c5174016ae8e5f0cacf4c28ed1",
-      "ruby": "핵심: 「ささいな{出来事|できごと}や{自分|じぶん}の{心|こころ}の{動|うご}きに{目|め}が{向|む}くようになった」\n{目|め}が{向|む}く = 눈길이 가다(알아차리다). 날씨만 쓴 것은 처음 일이고, 쓰는 시간은 10분 그대로이며, 쓸 게 없어졌다는 말은 없습니다.",
+      "textMd5": "83b8eb931b0b7f5b41743ee0b694e38f",
+      "ruby": "핵심: 「ささいな{出来事|できごと}や{自分|じぶん}の{心|こころ}の{動|うご}きに{目|め}が{向|む}くようになった」\n{目|め}が{向|む}く = 눈길이 가다(알아차리다). 날씨만 쓴 것은 처음 시절의 일이고, 쓰는 시간은 10분 그대로이며, 쓸 게 떠오르지 않아 그만두고 싶었다는 말은 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17926,24 +17926,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b1f6ecbb430b8de57e7099b5843470d6",
-      "ruby": "{書|か}こうとすることで、{見|み}えてくるものがある。",
+      "textMd5": "440dbcc62a2718c97307374915f50557",
+      "ruby": "{書|か}こうとして{初|はじ}めて、{気|き}づけることがある。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "162c0b784424ecca4b88327e52a07eae",
-      "ruby": "{日記|にっき}には{天気|てんき}のことを{書|か}くのがいい。",
+      "textMd5": "e5609c586a4bd58306ae1b1528ffe4e3",
+      "ruby": "{日記|にっき}には、{天気|てんき}のことを{書|か}くのがいちばんいい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "eebaaa50de571a3a68d7b27ba229de15",
-      "ruby": "{日記|にっき}は{長|なが}く{書|か}くほどいい。",
+      "textMd5": "760af37146586675dd1612a9fa461e2f",
+      "ruby": "{日記|にっき}は、{時間|じかん}をかけて{長|なが}く{書|か}くほどいい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
