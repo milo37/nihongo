@@ -12128,960 +12128,960 @@
       "target": "QUESTION_TEXT",
       "textMd5": "75ffc8276b70fc4bdd0b402e4b5498f2",
       "ruby": "{父|ちち}は {車|くるま}の 「{工場|こうじょう}」で {働|はたら}いて います。「{工場|こうじょう}」の {読|よ}み{方|かた}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "31a8509b12876e0cd509ed74779343c5",
       "ruby": "ポイント：{工場|こうじょう}＝こうじょう\n「こうじょ」は「じょう」が みじかく、「くじょう」「こうしょう」は {音|おと}が ちがいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "183cee34f07d0cdbffd6fad07149224e",
       "ruby": "핵심: {工場|こうじょう} = こうじょう(공장)\nこうじょ는 「じょう」를 짧게 읽었고, くじょう는 「{工|こう}」를 「く」로, こうしょう는 「{場|ば}」의 탁음을 빠뜨린 것입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "5f3dea651467280bd240c3b8cdb0d0e0",
       "ruby": "{食事|しょくじ}の {前|まえ}に {手|て}を 「{洗|あら}って」 ください。「{洗|あら}って」の {読|よ}み{方|かた}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "e5cd6d86f41c0b30e775e5e3cca10729",
       "ruby": "ポイント：{洗|あら}う＝あらう\n「わらって」は「{笑|わら}って」、「ならって」は「{習|なら}って」、「はらって」は「{払|はら}って」の {読|よ}み{方|かた}です。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "93244148531d275667653e6304f36aff",
       "ruby": "핵심: {洗|あら}う = あらう(씻다)\nわらって는 「{笑|わら}って」(웃다), ならって는 「{習|なら}って」(배우다), はらって는 「{払|はら}って」(지불하다)의 읽기입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "4c232a2169ddf3c7736713eaf124967e",
       "ruby": "ホテルの {人|ひと}は とても 「{親切|しんせつ}」でした。「{親切|しんせつ}」の {読|よ}み{方|かた}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "4f36219d91f381ccab7f878810db086c",
       "ruby": "ポイント：{親切|しんせつ}＝しんせつ\n「しんせち」「しんぜつ」は {音|おと}が ちがい、「おやせつ」は「{親|おや}」を「おや」と {読|よ}んだ まちがいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "2ce70faccbed751be0e743cc7ee565ee",
       "ruby": "핵심: {親切|しんせつ} = しんせつ(친절)\nしんせち는 「つ」를 「ち」로, しんぜつ는 「せ」에 탁음을 붙였고, おやせつ는 「{親|おや}」를 훈독(おや)으로 읽은 것입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "e53ae23da0dfaa2f26fd7ad2102b7c21",
       "ruby": "つぎの {駅|えき}は 「{急行|きゅうこう}」が {止|と}まりません。「{急行|きゅうこう}」の {読|よ}み{方|かた}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "680aabb9a0c937c85e548ee2ef0eb578",
       "ruby": "ポイント：{急行|きゅうこう}＝きゅうこう\n「きゅこう」は「きゅう」が みじかく、「きゅうぎょう」「いそこう」は {読|よ}み{方|かた}が ちがいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "c58ac12da21967329a4777dc8b029d1c",
-      "ruby": "핵심: {急行|きゅうこう} = きゅうこう(급행)\nきゅこう는 「きゅう」를 짧게, きゅうぎょう는 「{行|くだり}」를 「ぎょう」로, いそこう는 「{急|きゅう}」를 훈독(いそぐ)으로 읽은 것입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "핵심: {急行|きゅうこう} = きゅうこう(급행)\nきゅこう는 「きゅう」를 짧게, きゅうぎょう는 「{行|こう}」를 「ぎょう」로, いそこう는 「{急|きゅう}」를 훈독(いそぐ)으로 읽은 것입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "d0fe619a33d5d034ad3d2f4e5a80bc4c",
       "ruby": "この {町|まち}には {大|おお}きな 「{港|みなと}」が あります。「{港|みなと}」の {読|よ}み{方|かた}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "2c1849aa2d21da58fff760b66056bc6e",
       "ruby": "ポイント：{港|みなと}＝みなと\n「みさき」は「{岬|みさき}」、「みやこ」は「{都|と}」の {読|よ}み{方|かた}です。「みなど」は まちがいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "d9a890800ad3b5b4f509e726ace692c2",
       "ruby": "핵심: {港|みなと} = みなと(항구)\nみさき는 「{岬|みさき}」(곶), みやこ는 「{都|と}」(도읍)의 읽기이고, みなど는 「と」에 탁음을 잘못 붙인 것입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "1d942063c80e40e7fd93727b3549d928",
       "ruby": "{日曜日|にちようび}の {朝|あさ}、{家族|かぞく}で 「きょうかい」へ {行|い}きます。{正|ただ}しい {漢字|かんじ}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "5044ddfbd4ec8c877e04fe89baf46939",
-      "ruby": "{教|きょう}{界|かい}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "教界",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "388c0dca42fe73c40e1fc488dc35816e",
-      "ruby": "{教|きょう}{回|かい}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "教回",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "e55fc25e88a411e00031ad5d4a60a860",
-      "ruby": "郊{会|かい}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "郊会",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "13213394472dd93dd46e4106af4985ea",
       "ruby": "{教会|きょうかい}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "36bc58af4b083ff18cae6aab2bd0e183",
-      "ruby": "ポイント：きょうかい＝{教会|きょうかい}\n「{教|きょう}{界|かい}」は おなじ {音|おと}の べつの ことばです。「{回|かい}」は「{会|かい}」と、「郊」は「{教|きょう}」と にて いますが、ちがう {漢字|かんじ}です。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "ポイント：きょうかい＝{教会|きょうかい}\n「{教|きょう}{界|かい}」は おなじ {音|おと}の べつの ことばです。「{回|かい}」は「{会|かい}」と、「{郊|こう}」は「{教|きょう}」と にて いますが、ちがう {漢字|かんじ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "4ae927ec3a6aa8087d0ed2c41ec0e19b",
-      "ruby": "핵심: きょうかい = {教会|きょうかい}(교회)\n{教|きょう}{界|かい}는 「{宗教|しゅうきょう}{界|かい}」처럼 쓰는 같은 소리의 다른 말이고, {教|きょう}{回|かい}은 「{回|かい}」를, 郊{会|かい}는 「{教|きょう}」와 모양이 비슷한 「郊」를 쓴 틀린 표기입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "핵심: きょうかい = {教会|きょうかい}(교회)\n{教|きょう}{界|かい}는 「{宗教|しゅうきょう}{界|かい}」처럼 쓰는 같은 소리의 다른 말이고, {教|きょう}{回|かい}은 「{回|かい}」를, {郊|こう}{会|かい}는 「{教|きょう}」와 모양이 비슷한 「{郊|こう}」를 쓴 틀린 표기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "3cd4372c03954f8f7b4c1551369026b3",
       "ruby": "{京都|きょうと}では {古|ふる}い 「りょかん」に とまりました。{正|ただ}しい {漢字|かんじ}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "96e2c7214320cecb01a9584764d0be20",
-      "ruby": "{族|ぞく}{館|かん}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "族館",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "5eb71b05c1bc72a848ae477a7f7bb330",
-      "ruby": "{旅|たび}{官|かん}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "旅官",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "107b423425c3fee83f0d1383fdbac79d",
       "ruby": "{旅館|りょかん}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "df0b0d9ebf6b8652ae15d04bb5a09702",
-      "ruby": "施{館|かん}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "施館",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "1f10073da0a8395d7f3487765e9f6a42",
-      "ruby": "ポイント：りょかん＝{旅館|りょかん}\n「{族|ぞく}」「施」は「{旅|たび}」と、「{官|かん}」は「{館|かん}」と にて いますが、ちがう {漢字|かんじ}です。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "ポイント：りょかん＝{旅館|りょかん}\n「{族|ぞく}」「{施|し}」は「{旅|たび}」と、「{官|かん}」は「{館|かん}」と にて いますが、ちがう {漢字|かんじ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "4e106d20a3c54208e808a2b0fdeae622",
-      "ruby": "핵심: りょかん = {旅館|りょかん}(여관)\n{族|ぞく}{館|かん}·施{館|かん}은 「{旅|たび}」와 모양이 비슷한 「{族|ぞく}」「施」를, {旅|たび}{官|かん}은 「{館|たて}」 대신 소리가 같은 「{官|かん}」을 쓴 틀린 표기입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "핵심: りょかん = {旅館|りょかん}(여관)\n{族|ぞく}{館|かん}·{施|し}{館|かん}은 「{旅|たび}」와 모양이 비슷한 「{族|ぞく}」「{施|し}」를, {旅|たび}{官|かん}은 「{館|かん}」 대신 소리가 같은 「{官|かん}」을 쓴 틀린 표기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "dad8e498c12f8d6aac8e3fff3e9c3c7a",
       "ruby": "こくばんの {字|じ}を ノートに 「うつしました」。{正|ただ}しい {漢字|かんじ}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "f63cd7c4ccab7d6555f3e19e0289ced6",
-      "ruby": "{移|うつ}しました",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "移しました",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "dfa3959e3150f7a233037699be5b3ab6",
       "ruby": "{写|うつ}しました",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "4ab2aa4fdfcce25c0ad04dc1ba6c3607",
-      "ruby": "{映|うつ}しました",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "映しました",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "401fc470373e985f6a6769ec78fe59e8",
-      "ruby": "{与|くみ}しました",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "与しました",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "299f2ba1f63701cf0599a064aa2866a5",
-      "ruby": "ポイント：{字|じ}を うつす＝{写|うつ}す\n「{移|うつ}す」は ばしょを かえる こと、「{映|うつ}す」は かがみなどに {見|み}せる ことです。「{与|くみ}す」は ありません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "ポイント：{字|じ}を うつす＝{写|うつ}す\n「{移|うつ}す」は ばしょを かえる こと、「{映|うつ}す」は かがみなどに {見|み}せる ことです。「与す」は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "5e466d8a910f937f20250ea220748d41",
-      "ruby": "핵심: (글자를) うつす = {写|うつ}す(베껴 쓰다)\n칠판 글씨를 노트에 베꼈으므로 「{写|うつ}す」입니다. {移|うつ}す는 장소를 옮기다, {映|うつ}す는 비추다라는 다른 말이고, {与|くみ}す는 없는 표기입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "핵심: (글자를) うつす = {写|うつ}す(베껴 쓰다)\n칠판 글씨를 노트에 베꼈으므로 「{写|うつ}す」입니다. {移|うつ}す는 장소를 옮기다, {映|うつ}す는 비추다라는 다른 말이고, 与す는 없는 표기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "44abda9098a42884e43b51ea54e0438e",
       "ruby": "まどから {明|あか}るい 「ひかり」が {入|はい}って きます。{正|ただ}しい {漢字|かんじ}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "f9a03fb30208a8836c44367953fa4785",
-      "ruby": "{先|さき}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "先",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "63b9b59ee9b7e9f2db9518d9f3082e41",
-      "ruby": "{兄|あに}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "兄",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "4af845a4cd9b0c02721a8226c08d20cd",
       "ruby": "{光|ひかり}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "c16655df815cf59b03075baa5999a2bf",
-      "ruby": "{元|もと}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "元",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "4c90cca9c774ba258c481dcf8dd3b565",
       "ruby": "ポイント：ひかり＝{光|ひかり}\n「{先|さき}」「{兄|あに}」「{元|もと}」は {下|した}の {形|かたち}が にて いますが、ちがう {漢字|かんじ}です。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "0692d3b0212fe9b1d672cbd4ab97b66f",
       "ruby": "핵심: ひかり = {光|ひかり}(빛)\n{先|さき}(먼저)·{兄|あに}(형)·{元|もと}(근원)은 아랫부분 모양이 비슷한 다른 한자입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "3ec7119e27c4fe9012a6f9e84b0b27d6",
       "ruby": "この {店|みせ}は 「しなもの」が {多|おお}いです。{正|ただ}しい {漢字|かんじ}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "879e09cdd1c6d1cca71aa0494add45ef",
-      "ruby": "{口|くち}{物|ぶつ}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "口物",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "d2ad24580dcc8ede626bca02db5d35ce",
       "ruby": "{品物|しなもの}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "044ce0ce2ef4d9555f0951b46429e72a",
-      "ruby": "{品|しな}{者|しゃ}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "品者",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "9a7ae6518d73bbd78cac3fdabd1e5e03",
-      "ruby": "{晶|あきら}{物|ぶつ}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "晶物",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "bfc247a840c832c35f524c6a455d723d",
-      "ruby": "ポイント：しなもの＝{品物|しなもの}\n「{口|くち}」「{晶|あきら}」は「{品|しな}」と、「{者|しゃ}」は「{物|もの}」と にて いますが、ちがいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "ポイント：しなもの＝{品物|しなもの}\n「{口|くち}」「{晶|しょう}」は「{品|しな}」と、「{者|しゃ}」は「{物|もの}」と にて いますが、ちがいます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "8bbb1cd74ece36891b3a41eecac55d6c",
-      "ruby": "핵심: しなもの = {品物|しなもの}(물건, 상품)\n{口|くち}{物|ぶつ}은 「{品|しな}」을 「{口|くち}」 하나로, {品|しな}{者|しゃ}는 「{物|もの}」 대신 「{者|もの}」를, {晶|あきら}{物|ぶつ}은 모양이 비슷한 「{晶|あきら}」를 쓴 틀린 표기입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "핵심: しなもの = {品物|しなもの}(물건, 상품)\n{口|くち}{物|ぶつ}은 「{品|しな}」을 「{口|くち}」 하나로, {品|しな}{者|しゃ}는 「{物|もの}」 대신 「{者|しゃ}」를, {晶|しょう}{物|ぶつ}은 모양이 비슷한 「{晶|しょう}」를 쓴 틀린 표기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "349e65240982e87132ef75ff4cc76930",
       "ruby": "わたしは こまかい ことは（　）{気|き}に しません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "df267d064b503eaf2ca452537c53f71f",
       "ruby": "ポイント：ちっとも〜ない（すこしも〜ない）\n「しません」と いっしょに つかうので「ちっとも」です。「きっと」は 「たぶん そうだ」と {思|おも}う とき、「しっかり」「もっと」も いみが ちがいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "294c4956bcdc2446980ccd185ac3fc54",
       "ruby": "めがねを かけると、{字|じ}が（　）{見|み}えます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "e0f072aae8f07c4e55d6225dcfd66577",
       "ruby": "ポイント：はっきり（よく わかる ように）\nめがねで {字|じ}が はっきり {見|み}えます。「すっかり」「ゆっくり」「びっくり」は あいません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "2d0aa6d46b4891e38ec6bb6dd21c83ea",
       "ruby": "핵심: はっきり = 또렷하게\n안경을 쓰면 글자가 또렷하게 보인다는 뜻입니다. すっかり는 완전히, ゆっくり는 천천히, びっくり는 깜짝 놀람이라 「{見|み}えます」를 꾸미기에 맞지 않습니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "5051f28ba23966627f03d18ce79969c2",
       "ruby": "ケーキを {作|つく}るのに（　）して、まっくろに なって しまいました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "54e2708add5793e20e5f25c85b8cfddb",
       "ruby": "핵심: しっぱい({失敗|しっぱい}) = 실패\n케이크가 새까맣게 탔으므로 만드는 데 실패한 것입니다. せいこう(성공)는 반대 뜻이고, けんぶつ(구경)·よやく(예약)는 「{作|つく}るのに」와 이어지지 않습니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "d966138a109e23bbacb81a1e6003c8e9",
       "ruby": "いちばん なかが よかった {友|とも}だちが {引|ひ}っこして しまったので、とても（　）です。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "6666a89770d2b1f37bfeb619300a76bd",
       "ruby": "ポイント：さびしい\n{友|とも}だちが {引|ひ}っこしたので さびしいです。「うれしい」は はんたいの {気|き}もち、「うつくしい」「やさしい」は {気|き}もちでは ありません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "d6ffa0b0210578f03e69f9fec013c99a",
       "ruby": "この {店|みせ}は {品物|しなもの}が {多|おお}くて、なんでも（　）います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "7462b9e6dc8101a27a1abbe441deedec",
       "ruby": "ポイント：そろう（ぜんぶ ある）\n{品物|しなもの}が {多|おお}いので なんでも そろって います。「ふとる」「すべる」「こまる」は あいません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "4acf97cf042654297e1b677a5ab97986",
       "ruby": "{田中|たなか}さんは 「きゅうに」 {立|た}ち{上|あ}がりました。この {文|ぶん}と だいたい {同|おな}じ {意味|いみ}の {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "e90ff085af1c7328f29b752b65e2be3a",
       "ruby": "{田中|たなか}さんは ゆっくり {立|た}ち{上|あ}がりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "61c7043e3d35474d5bc9e6c6cd65f52f",
       "ruby": "{田中|たなか}さんは しずかに {立|た}ち{上|あ}がりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "38de38b03e1748e2930c1514bf314d27",
       "ruby": "{田中|たなか}さんは やっと {立|た}ち{上|あ}がりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "ebcb04dc5be44d900a4771099a82e206",
       "ruby": "{田中|たなか}さんは とつぜん {立|た}ち{上|あ}がりました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "66430eb86b228c036f1b171d5ee8d35e",
       "ruby": "この {本|ほん}は 「やくに たちます」。この {文|ぶん}と だいたい {同|おな}じ {意味|いみ}の {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "be7b55c88baeaf51c6a445a35d7c8143",
       "ruby": "この {本|ほん}は {読|よ}むと ねむく なります。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "4f917020678065b00d82b0d073462748",
       "ruby": "この {本|ほん}は とても {高|たか}いです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "862fcb17e4d019d42fcb4c5a0a400792",
       "ruby": "この {本|ほん}は {前|まえ}に {読|よ}みました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "8221c6a964edbcf683b956b3d320f0c7",
       "ruby": "この {本|ほん}は {使|つか}うと たすかります。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "f3ad0acfe2a4e2a82a91bfb9b49cb27c",
       "ruby": "ポイント：やくに たつ＝{使|つか}うと たすかる\nほかの {文|ぶん}は いみが ちがいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "bdb9a381cea465d766a4ea0d13b71fd1",
       "ruby": "핵심: やくに たつ = 도움이 되다\n이 책은 쓰면 도움이 된다는 뜻이라 「{使|つか}うと たすかります」입니다. 졸리다, 비싸다, 전에 읽었다는 뜻이 다릅니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "6ce6e1a2aa6a75ae84cff27ce3d3454f",
       "ruby": "この {店|みせ}は いつも 「こんで」 います。この {文|ぶん}と だいたい {同|おな}じ {意味|いみ}の {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "31425440a6dca38b994a4e3e7bc2c33e",
       "ruby": "この {店|みせ}は いつも {人|ひと}が {少|すく}ないです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "bdf9b620bb665e7dda50bc14bdf864fc",
       "ruby": "この {店|みせ}は いつも {品物|しなもの}が {安|やす}いです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "ec20d1da9ab59f0fb2ae7f6a306219d9",
       "ruby": "この {店|みせ}は いつも {人|ひと}が {多|おお}いです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "b1bbd40f906b52ea44090729350c44f4",
       "ruby": "この {店|みせ}は いつも {夜|よる} おそいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "a661f73f7643b2c3ff04ca1d21d0ddf2",
       "ruby": "ポイント：こむ＝{人|ひと}が {多|おお}い\n「{人|ひと}が {少|すく}ない」は はんたい、ほかは いみが ちがいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "ca3326c0dd94dcf59947a751c3688031",
       "ruby": "{母|はは}は いつも 「にこにこして」 います。この {文|ぶん}と だいたい {同|おな}じ {意味|いみ}の {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "f7d3f076c7d836d5a978336ee3f92a30",
       "ruby": "{母|はは}は いつも おこって います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "c37ce04f258fac93e98368c42e84c2b9",
       "ruby": "{母|はは}は いつも ないて います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "120a4c18ef1e1c6a0d1f6dad3894c507",
       "ruby": "{母|はは}は いつも わらって います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "a3b159a838f8d5d1ddd812aede8a338f",
       "ruby": "{母|はは}は いつも ねて います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "8509e40ab54e15e6e590ce7e664865c5",
-      "ruby": "わたしは 「おととし」 {日本|にっぽん}へ {来|き}ました。この {文|ぶん}と だいたい {同|おな}じ {意味|いみ}の {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "わたしは 「おととし」 {日本|にほん}へ {来|き}ました。この {文|ぶん}と だいたい {同|おな}じ {意味|いみ}の {文|ぶん}は どれですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "6f5ff71c25050315e1f284a74ea6a84e",
-      "ruby": "わたしは {一|いち}{年|ねん}{前|まえ}に {日本|にっぽん}へ {来|き}ました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "わたしは {一|いち}{年|ねん}{前|まえ}に {日本|にほん}へ {来|き}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "10b049f9bf34b825b21de6a0b18ff232",
-      "ruby": "わたしは {三|さん}{年|ねん}{前|まえ}に {日本|にっぽん}へ {来|き}ました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "わたしは {三|さん}{年|ねん}{前|まえ}に {日本|にほん}へ {来|き}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "57eeebd85ff20334ed2833200d9cb900",
-      "ruby": "わたしは {二|に}{年|ねん}{後|ご}に {日本|にっぽん}へ {来|き}ます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "わたしは {二|に}{年|ねん}{後|ご}に {日本|にほん}へ {来|き}ます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "19ed365fb83920ba2d4d085be9643f2d",
-      "ruby": "わたしは {二|に}{年|ねん}{前|まえ}に {日本|にっぽん}へ {来|き}ました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "わたしは {二|に}{年|ねん}{前|まえ}に {日本|にほん}へ {来|き}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "abd48413661f2af96ac8ff548a098337",
       "ruby": "ポイント：おととし＝{二|に}{年|ねん}{前|まえ}\n{一|いち}{年|ねん}{前|まえ}は「{去年|きょねん}」です。{三|さん}{年|ねん}{前|まえ}、{二|に}{年|ねん}{後|ご}は ちがいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "504c0577de8692004c5da909c4218ac7",
       "ruby": "핵심: おととし = 재작년(2년 전)\n「おととし」는 2년 전입니다. 1년 전은 「{去年|きょねん}」, 3년 전, 2년 뒤는 때가 다릅니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "6a7797cff29df939c26502b1a145b5e7",
       "ruby": "「おどろく」の {使|つか}い{方|かた}が {正|ただ}しい {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "c9b9b34eadc581cd87c850b33aeb3b16",
       "ruby": "テストの {点|てん}が とても よくて、おどろきました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "0d4fbe74933105c6f24dec5f6b03dfdb",
-      "ruby": "かぜを ひいて、きのうは {一|いち}{日|にち}{中|ちゅう} おどろきました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "かぜを ひいて、きのうは {一|いち}{日|にち}{中|じゅう} おどろきました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "d76c9a2f20f820a01543a08a1943cdb9",
       "ruby": "きのう {駅|えき}で となりの {人|ひと}に {道|みち}を おどろきました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "a76f39a40e3f9df67684ed9dd83109f1",
       "ruby": "{毎朝|まいあさ} {公園|こうえん}で {犬|いぬ}と いっしょに おどろきます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "6754eae263e56c88bc4c9415be804f9b",
       "ruby": "ポイント：おどろく（びっくりする）\nかぜの ときは「ねて いました」、{道|みち}は「{聞|き}きました」、{犬|いぬ}とは「さんぽします」と いいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "43b95d44e7d322e91523c7fd351bf219",
       "ruby": "핵심: おどろく = 놀라다\n생각보다 점수가 좋아서 놀랐다는 쓰임이 맞습니다. 감기로 하루 종일 누워 있었다면 「ねて いました」, 길을 물을 때는 「{聞|き}きました」, 공원에서 개와 하는 것은 「さんぽします」입니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "d2915ae417291cae372243a88a904ace",
       "ruby": "「わかす」の {使|つか}い{方|かた}が {正|ただ}しい {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "564bc9a137926dc405ab8279767d5ef8",
       "ruby": "お{茶|ちゃ}を {入|い}れる ために、お{湯|ゆ}を わかしました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "b0181c634775681d965f96ddf9006113",
       "ruby": "{洗|せん}たくした シャツを {外|そと}で わかしました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "416243629e982e62108dc8063c6865d0",
       "ruby": "ポイント：わかす（お{湯|ゆ}を あつく する）\nまどは「しめる」、シャツは「かわかす」、ジュースは「ひやす」を つかいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "a68ec86fe01622510f1a2922ac1effdc",
       "ruby": "「ひどい」の {使|つか}い{方|かた}が {正|ただ}しい {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "312206f6e85cc23ad174fbf24926140f",
       "ruby": "きのうは ひどい {雨|あめ}で、かさが こわれました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "278717187194e225c38b6a3615d3752b",
       "ruby": "{先生|せんせい}は ひどい {人|ひと}で、とても {親切|しんせつ}に {教|おし}えます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "40f4c493173dd9e52b186f64515f933a",
       "ruby": "ひどい {天気|てんき}なので、{公園|こうえん}で あそびましょう。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "7c33a45996c9001e0f09c31b5aa2d03c",
       "ruby": "この へやは ひどくて、とても {気持|きも}ちが いいです。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "d8fe25eb596fb3ec1e12cba070004ad7",
       "ruby": "ポイント：ひどい（とても わるい）\nいい ことには つかいません。{親切|しんせつ}な {先生|せんせい}、あそびたい {天気|てんき}、{気持|きも}ちの いい へやには あいません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "acdec419dd79788bb3a9a05728ac10f6",
       "ruby": "「むかえる」の {使|つか}い{方|かた}が {正|ただ}しい {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "73f3e745e57684a12696b10d1ec86f97",
       "ruby": "{毎朝|まいあさ} {七|なな}{時|じ}に {学校|がっこう}を むかえます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "421f13fb775dbd482e6b62738327c2bf",
       "ruby": "{友|とも}だちに {手紙|てがみ}を むかえました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "a49a8177ac33a0f429796a5c0334d5a6",
       "ruby": "{駅|えき}まで {友|とも}だちを むかえに {行|い}きます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "68f9c3a8d54954355a23eeaa2caeab09",
       "ruby": "ポイント：むかえる（{来|く}る {人|ひと}を {待|ま}って むかえる）\n{学校|がっこう}は「{行|い}く」、{手紙|てがみ}は「{出|だ}す」、バスに おくれない ためには「いそぐ」を つかいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
       "textMd5": "14d752cef846306621d276cb5a27978f",
       "ruby": "핵심: むかえる = 마중하다, 맞이하다\n역까지 친구를 마중하러 간다는 쓰임이 맞습니다. 학교에는 「{行|い}きます」, 편지는 「{出|だ}しました·{送|おく}りました」, 버스는 「いそぎます」가 맞습니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "1455c7723d8da9b6de8e4d24aa6730a2",
       "ruby": "「すてる」の {使|つか}い{方|かた}が {正|ただ}しい {文|ぶん}は どれですか。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "7c692a8f9b40535ef186712aa6175cfb",
       "ruby": "いらない {紙|かみ}は この はこに すてて ください。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "1a148022d5a7de3bea131313eb0aa210",
       "ruby": "ふるい {服|ふく}を {友|とも}だちに すてて あげました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "1076e3e615a6f42125ea92ddafbae92e",
       "ruby": "となりの {人|ひと}に {席|せき}を すてて あげました。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "70e2757527b3bb783686b6e4e5f9dd61",
       "ruby": "さいふを {道|みち}に すてて、こまって います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "9b3258786b7098e8decf45599b3436a5",
       "ruby": "ポイント：すてる（いらない ものを なくす）\n{人|ひと}に あげる ときは「あげる」、{席|せき}は「ゆずる」、さいふは「おとす」を つかいます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "VOCABULARY",
