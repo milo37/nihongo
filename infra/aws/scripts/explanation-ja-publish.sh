@@ -3,15 +3,17 @@
 #   bash scripts/explanation-ja-publish.sh dry-run   # reports only
 #   bash scripts/explanation-ja-publish.sh confirm   # publishes a new version per explained question
 #   bash scripts/explanation-ja-publish.sh dry-run kanji-reading-kana   # okurigana fix, 33 questions (#1403)
-# Sends files/explanation-ja-publish.sh (or files/kanji-reading-kana-publish.sh) to the host (SSM AWS-RunShellScript),
+#   bash scripts/explanation-ja-publish.sh dry-run reading-r3-bias      # reading round 3 options, 89 questions (#1405)
+# Sends files/explanation-ja-publish.sh (or files/<group>-publish.sh) to the host (SSM AWS-RunShellScript),
 # waits (at most 31 minutes), and prints the status and the command's JSON line only.
 set -euo pipefail
 mode="${1:-}"
-case "$mode" in dry-run|confirm) ;; *) echo "usage: $0 dry-run|confirm [kanji-reading-kana]" >&2; exit 2 ;; esac
+case "$mode" in dry-run|confirm) ;; *) echo "usage: $0 dry-run|confirm [kanji-reading-kana|reading-r3-bias]" >&2; exit 2 ;; esac
 case "${2:-}" in
   "") host=files/explanation-ja-publish.sh; label=explanation-ja-publish ;;
   kanji-reading-kana) host=files/kanji-reading-kana-publish.sh; label=kanji-reading-kana-publish ;;
-  *) echo "usage: $0 dry-run|confirm [kanji-reading-kana]" >&2; exit 2 ;;
+  reading-r3-bias) host=files/reading-r3-bias-publish.sh; label=reading-r3-bias-publish ;;
+  *) echo "usage: $0 dry-run|confirm [kanji-reading-kana|reading-r3-bias]" >&2; exit 2 ;;
 esac
 iid="${INSTANCE_ID:-$(terraform output -raw instance_id)}"
 params="$(python3 - "$mode" "$host" <<'PY'

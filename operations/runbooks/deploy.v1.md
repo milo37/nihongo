@@ -158,3 +158,15 @@ bash scripts/explanation-ja-publish.sh confirm kanji-reading-kana   # 33개 새 
 
 - 서버에서 배포된 SHA의 14개 파일(n3 v1, n1 add·add2, n3 add2, n5~n1 kanji, n5~n1 b11)과 묶음 파일, 그리고 #1402 직전 dev(bf7c0445)의 같은 14개(지금 공개된 보기 글로 문제 찾기용)를 받습니다. SSM comment `kanji-reading-kana-publish <mode>`. terraform 변경 없음.
 - 기대: dry run에서 33문항이 새 버전 대상. 33이 아니면 confirm하지 말고 JSON 한 줄을 BE에 보냅니다. confirm 뒤 다시 돌리면 0건입니다.
+
+### C-2. 독해 3차 보기 치우침 정정 89문항 (#1405)
+
+독해 3차가 이미 공개된 환경(STAGING)에서만 씁니다. 같은 명령을 `EXPLANATION_JA_FILE_GROUP=reading-r3-bias`로 돌려, 보기가 정답을 드러내던 독해 3차 89문항에 새 버전(보기·해설만 새 글, 정답 번호·지문·문제 문장 그대로)을 만듭니다. 전제: fb3630df(#1410) 이후 release 배포. 그 전 release면 묶음 파일(`content/translations/reading-r3-bias.v1.json`)이 없어 내려받기에서 멈춥니다. 보통의 문항 세트 공개(부록 B)를 먼저 돌리면 고친 89문항이 새 문항으로 더해지므로, 이 환경에서는 이 단계를 먼저 합니다. 독해 3차가 아직 없는 PROD는 부록 B로 들어갑니다.
+
+```sh
+bash scripts/explanation-ja-publish.sh dry-run reading-r3-bias   # 쓰기 없음
+bash scripts/explanation-ja-publish.sh confirm reading-r3-bias   # 89개 새 버전 → 검수 요청 → 승인 → 공개
+```
+
+- 서버에서 배포된 SHA의 r3 5개 파일(n1~n5 r3)과 묶음 파일, 그리고 #1410 직전 dev(e8fcf3c9)의 같은 5개(지금 공개된 보기 글로 문제 찾기용)를 받습니다. SSM comment `reading-r3-bias-publish <mode>`. terraform 변경 없음.
+- 기대: dry run의 새 버전 대상 = 묶음 파일 항목 중 아직 안 돌린 수(#1410만이면 89, 남은 49문항 PR 뒤에는 e8fcf3c9 대비 누적이라 BE가 알려 준 수). 이미 돌린 문항은 건너뜀으로 나오므로 옛 세트는 늘 e8fcf3c9입니다. 기대 수가 아니면 confirm하지 말고 JSON 한 줄을 BE에 보냅니다. confirm 뒤 다시 돌리면 0건입니다.
