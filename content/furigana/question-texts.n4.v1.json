@@ -12872,8 +12872,8 @@
       "target": "OPTION",
       "textMd5": "f654006b4fa58bd3a929fbf80d513215",
       "ruby": "{白|しろ}い ほうの ケーキ",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -12912,16 +12912,16 @@
       "target": "OPTION",
       "textMd5": "5290349dba5b36e8abbec7cd8b3379d9",
       "ruby": "ケーキを {一|ひと}つ {買|か}って くる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "a8bf5e5fb7f057880992a4bc318af08c",
       "ruby": "{家|いえ}で ケーキを {食|た}べる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -12976,16 +12976,16 @@
       "target": "OPTION",
       "textMd5": "f6a6e98266e1e90c2a664196529ac171",
       "ruby": "{図書館|としょかん}に {本|ほん}を {返|かえ}さなければ ならない {日|ひ}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "189d0e0f702a9f61c3391db00a89b30e",
       "ruby": "{図書館|としょかん}で かりられる {本|ほん}の {名前|なまえ}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13016,8 +13016,8 @@
       "target": "OPTION",
       "textMd5": "63734ed4ad9cc79f632414f01dcf132b",
       "ruby": "こたつを {使|つか}って あたためる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13032,8 +13032,8 @@
       "target": "OPTION",
       "textMd5": "8d71c875a51d89fca6f23b2352f534a0",
       "ruby": "テーブルの {下|した}を あたためる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13072,8 +13072,8 @@
       "target": "OPTION",
       "textMd5": "521189fe7a1cb6e712fe02d173fbb256",
       "ruby": "{部屋|へや}が あたたかく なる ところ",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13176,8 +13176,8 @@
       "target": "OPTION",
       "textMd5": "053c7094640cccfd2306b51dcfda5bc5",
       "ruby": "{書類|しょるい}を {十|じゅう}{五|ご}まい {自分|じぶん}で {書|か}く",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13224,8 +13224,8 @@
       "target": "OPTION",
       "textMd5": "e35e3056894a5f8259488845582807d6",
       "ruby": "あしたの {会議|かいぎ}に {自分|じぶん}も {出|で}る",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13240,8 +13240,8 @@
       "target": "OPTION",
       "textMd5": "ef51524e6db46f358f21b157de64bf84",
       "ruby": "{書類|しょるい}を {自分|じぶん}で {十|じゅう}まい コピーする",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13288,8 +13288,8 @@
       "target": "OPTION",
       "textMd5": "0a54019cf8494515a5a371a8c4ff6d9f",
       "ruby": "{道|みち}が わからなかったから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13568,8 +13568,8 @@
       "target": "OPTION",
       "textMd5": "f62acbec0c87c880b0b450465f6ab2c2",
       "ruby": "{男|おとこ}の お{客|きゃく}さんは みんな {白|しろ}い ネクタイを する",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13584,8 +13584,8 @@
       "target": "OPTION",
       "textMd5": "465b711ccea096e8c4f4d01dd5db11ec",
       "ruby": "お{客|きゃく}さんは プレゼントを {一|ひと}つも わたさない",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13768,8 +13768,8 @@
       "target": "OPTION",
       "textMd5": "c0c93cd06f0717112a7d690a832387a2",
       "ruby": "スケート{場|じょう}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13792,8 +13792,8 @@
       "target": "OPTION",
       "textMd5": "92cad8357a186add343010af7ac4835d",
       "ruby": "{学校|がっこう}の {前|まえ}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13888,8 +13888,8 @@
       "target": "OPTION",
       "textMd5": "237e9d469eb8f44125af964a784aca24",
       "ruby": "その {日|ひ}は {店|みせ}が {休|やす}みで、{電話|でんわ}に だれも {出|で}なかった",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13904,8 +13904,8 @@
       "target": "OPTION",
       "textMd5": "d5a28abcf844721c8f9ef1352bfe97ad",
       "ruby": "{店|みせ}の {人|ひと}が {英語|えいご}で {話|はな}して くれて、{予約|よやく}が できた",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -13936,16 +13936,16 @@
       "target": "OPTION",
       "textMd5": "cba2e802ce3c27ee8c3471705e192fb6",
       "ruby": "コーヒーが {店|みせ}で {買|か}うより {安|やす}いから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "2af083c3e66052596c1c6a8518757595",
       "ruby": "あたたかい {飲|の}み{物|もの}しか {買|か}えないから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
@@ -14064,8 +14064,8 @@
       "target": "OPTION",
       "textMd5": "e29e6c3323c69e11f975ba05f0cf0fd0",
       "ruby": "{野菜|やさい}を {一|ひと}つも {入|い}れないで {作|つく}った",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
     },
     {
       "subject": "READING",
