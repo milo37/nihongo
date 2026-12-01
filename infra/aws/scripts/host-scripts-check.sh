@@ -14,6 +14,8 @@
 #   Japanese explanation file.
 # - kanji-reading-kana-publish.sh (#1403) runs the same command with the okurigana
 #   group: fourteen files at the release SHA and at bf7c0445, and the group file.
+# - reading-r3-bias-publish.sh (#1405) does the same with the reading round 3
+#   group: five files at the release SHA and at e8fcf3c9, and the group file.
 # - daily-push.sh (#1046) passes the URLs and the VAPID keys through the
 #   environment only, the migration URL without its password, and confirms only
 #   with send=true.
@@ -311,3 +313,37 @@ kk confirm
 grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if kk other 2>/dev/null; then echo "kanji-reading-kana-publish accepted an unknown mode" >&2; exit 1; fi
 echo "ok kanji-reading-kana-publish: group file and fourteen files at the release SHA, previous set at bf7c0445, group input, URL by environment, confirm only on confirm"
+
+# 9. reading-r3-bias-publish.sh (#1405): the group file and the five files at the
+# deployed SHA, the same five at e8fcf3c9 as the previous set, the group input,
+# the app URL by environment (never argv), confirm only in confirm mode.
+mkdir -p "$work/rb/opt" "$work/rb/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/rb/run|g" \
+  -e "s|/opt/harumaru|$work/rb/opt|g" files/reading-r3-bias-publish.sh > "$work/rb/run.sh"
+printf '%s\n' "$sha" > "$work/rb/opt/current-release"
+printf 'DATABASE_URL=%s\n' "$app_url" > "$work/rb/run/api.env"
+: > "$work/qs/urls"
+rb() { PATH="$work/qs/path:$PATH" EXPLANATION_JA_MODE="$1" bash "$work/rb/run.sh"; }
+rb_files='n1.r3.v1.json n2.r3.v1.json n3.r3.v1.json n4.r3.v1.json n5.r3.v1.json'
+rb dry-run
+expected_urls="$(printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/translations/reading-r3-bias.v1.json\n' "$sha"
+for f in $rb_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"
+  printf 'https://raw.githubusercontent.com/milo37/nihongo/e8fcf3c96cb75f42416ec07edf9513576de518df/content/question-imports/%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
+  || { echo "r3 fix files not the group file and the five files at the release SHA and e8fcf3c9" >&2; exit 1; }
+rb_dir="$work/rb/opt/content/reading-r3-bias-$sha"
+[[ "$(ls "$rb_dir/set" | sort)" == "$(printf '%s\n' $rb_files | sort)" ]] \
+  && [[ "$(ls "$rb_dir/previous" | sort)" == "$(printf '%s\n' $rb_files | sort)" ]] \
+  || { echo "r3 fix set or previous dir is not exactly the five files" >&2; exit 1; }
+[[ "$(ls "$rb_dir")" == "$(printf 'previous\nreading-r3-bias.v1.json\nset')" ]] \
+  || { echo "r3 fix dir has more than the set, the previous set and the group file" >&2; exit 1; }
+[[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
+grep -q -- "-v $rb_dir:/run/reading-r3-bias:ro" "$work/qs/argv" || { echo "r3 fix dir not mounted read-only" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE_GROUP=reading-r3-bias' "$work/qs/argv" || { echo "r3 fix group not passed" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE=/run/reading-r3-bias/reading-r3-bias.v1.json' "$work/qs/argv" || { echo "r3 fix file not passed" >&2; exit 1; }
+grep -q 'api/dist/content/explanationJaPublishCommand.js' "$work/qs/argv" || { echo "not the explanation command" >&2; exit 1; }
+! grep -qE 'p\$\(id\)w|EXPLANATION_JA_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
+rb confirm
+grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
+if rb other 2>/dev/null; then echo "reading-r3-bias-publish accepted an unknown mode" >&2; exit 1; fi
+echo "ok reading-r3-bias-publish: group file and five files at the release SHA, previous set at e8fcf3c9, group input, URL by environment, confirm only on confirm"
