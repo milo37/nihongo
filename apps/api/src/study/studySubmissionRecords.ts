@@ -9,6 +9,10 @@ import {
   type StudySessionStatus
 } from '../generated/prisma/client.js'
 import { toPassageFurigana } from '../question/passageFurigana.js'
+import {
+  findTextFurigana,
+  toReviewedReadings
+} from '../question/reviewedFurigana.js'
 import { type ExistingStudyOwner } from './studySessionRepository.js'
 
 import {
@@ -112,6 +116,12 @@ export const loadStudyResultRecord = async (
             questionVersionId: true
           }
         })
+  // #1413: readings of the question text, options and explanations.
+  const textFurigana = await findTextFurigana(
+    client,
+    questionVersionIds,
+    options.map(({ id }) => id)
+  )
   const tags =
     questionVersionIds.length === 0
       ? []
@@ -219,6 +229,11 @@ export const loadStudyResultRecord = async (
       correctOptionId: questionVersion.correctOptionId,
       explanationKo: questionVersion.explanationKo,
       explanationJa: questionVersion.explanationJa,
+      readings: toReviewedReadings(
+        questionVersion,
+        optionsByVersionId.get(questionVersion.id) ?? [],
+        textFurigana
+      ),
       ...listeningReview(
         questionVersion.questionType,
         questionVersion.listeningScript,

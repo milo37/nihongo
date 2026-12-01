@@ -6,6 +6,7 @@ import {
 } from '@nihongo/contracts/wrong-note/list-wrong-notes'
 import { listeningScriptSchema } from '@nihongo/contracts/question/listening'
 import { toPublicPracticeQuestion } from '../question/questionMapper.js'
+import { withReviewedReadings } from '../question/reviewedFurigana.js'
 import type {
   HistoricalQuestionSummaryRecord,
   HistoricalReviewedQuestionRecord,
@@ -126,35 +127,38 @@ const toReviewedQuestion = (question: HistoricalReviewedQuestionRecord) => {
     )
   }
 
-  return {
-    ...toPublicPracticeQuestion({
-      id: question.id,
-      questionVersionId: question.questionVersionId,
-      level: question.level,
-      subject: question.subject,
-      questionType: question.questionType,
-      passage: question.passage,
-      passageFurigana: question.passageFurigana,
-      questionText: question.questionText,
-      difficulty: question.difficulty,
-      ...(question.listeningAudio === undefined
+  return withReviewedReadings(
+    {
+      ...toPublicPracticeQuestion({
+        id: question.id,
+        questionVersionId: question.questionVersionId,
+        level: question.level,
+        subject: question.subject,
+        questionType: question.questionType,
+        passage: question.passage,
+        passageFurigana: question.passageFurigana,
+        questionText: question.questionText,
+        difficulty: question.difficulty,
+        ...(question.listeningAudio === undefined
+          ? {}
+          : { listeningAudio: question.listeningAudio }),
+        options: question.options,
+        tags: question.tags
+      }),
+      correctOptionId: question.correctOptionId,
+      explanationKo: question.explanationKo,
+      explanationJa: question.explanationJa,
+      // #1368: a listening question's dialogue, as on the result.
+      ...(question.listeningScript === undefined
         ? {}
-        : { listeningAudio: question.listeningAudio }),
-      options: question.options,
-      tags: question.tags
-    }),
-    correctOptionId: question.correctOptionId,
-    explanationKo: question.explanationKo,
-    explanationJa: question.explanationJa,
-    // #1368: a listening question's dialogue, as on the result.
-    ...(question.listeningScript === undefined
-      ? {}
-      : {
-          listeningScript: question.listeningScript.map((line) => ({
-            ...line
-          }))
-        })
-  }
+        : {
+            listeningScript: question.listeningScript.map((line) => ({
+              ...line
+            }))
+          })
+    },
+    question.readings
+  )
 }
 
 export const toWrongNoteDetail = (
