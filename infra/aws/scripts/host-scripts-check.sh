@@ -8,7 +8,7 @@
 #   $(...) and `...` are never run, and unknown keys are refused;
 # - render-origin-env.sh (PRODUCTION, #40) writes the Cloudflare token literally
 #   and refuses an empty value or one with whitespace.
-# - question-set-publish.sh (JLP-828) fetches the ten files of the deployed SHA
+# - question-set-publish.sh (JLP-828) fetches the fifty-five files of the deployed SHA
 #   and gives the command the api.env URL through the environment only.
 # - explanation-ja-publish.sh (#976) does the same with the ten files plus the
 #   Japanese explanation file.
@@ -211,7 +211,7 @@ for bad in "" "None" "two words"; do
 done
 echo "ok render-origin-env: token written literally, empty or spaced values refused"
 
-# 6. question-set-publish.sh: the ten files of the deployed SHA, the app URL by
+# 6. question-set-publish.sh: the fifty-five files of the deployed SHA, the app URL by
 # environment (never argv), confirm only in confirm mode.
 mkdir -p "$work/qs/path" "$work/qs/opt" "$work/qs/run"
 sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/qs/run|g" \

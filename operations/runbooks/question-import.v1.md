@@ -1,7 +1,7 @@
 # Question import v1 (STAGING and PRODUCTION)
 
 How to put the reviewed question set (2490 questions, 23 tags) on a new
-environment after its first deploy: load the tag list, import the fifty files,
+environment after its first deploy: load the tag list, import the fifty-five files,
 then request review, approve and publish in bulk from the admin question list.
 The same path ran end to end on an empty local database (see "Local
 rehearsal").
@@ -49,7 +49,7 @@ docker compose --profile operator run --rm --no-deps -T \
   as in `first-admin.v1.md`, and read the line with
   `aws ssm get-command-invocation`.
 
-## 2. Import the fifty files (admin, browser)
+## 2. Import the fifty-five files (admin, browser)
 
 As the first admin, open `/admin/questions/import`. For each file, in the
 order of the table above:

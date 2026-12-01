@@ -106,7 +106,7 @@ curl -s -o /dev/null -w '%{http_code}\n' "$(terraform output -raw site_url)/heal
 
 ## 부록 B. 문제 2490 한 번에 공개 (환경을 처음 채울 때, 팀 실행)
 
-관리자 화면으로 하면 호출 216번(15분에 30번 제한, 15분 대기 7번)과 30분마다 재로그인이 필요해 약 105분 이상 걸립니다. 대신 서버 운영 명령 `api/dist/content/questionSetPublishCommand.js`(#837)를 SSM으로 돌립니다. 운영자 로그인은 필요 없습니다.
+관리자 화면으로 하면 호출 230번(15분에 30번 제한, 15분 대기 7번)과 30분마다 재로그인이 필요해 약 105분 이상 걸립니다. 대신 서버 운영 명령 `api/dist/content/questionSetPublishCommand.js`(#837)를 SSM으로 돌립니다. 운영자 로그인은 필요 없습니다.
 
 전제: 그 명령이 들어간 release가 배포됨, 태그 23 적재([question-import.v1.md](question-import.v1.md) 1단계), ACTIVE 관리자가 정확히 1명([first-admin.v1.md](first-admin.v1.md)). 명령은 그 관리자 이름으로 감사 기록을 남깁니다.
 
@@ -124,7 +124,7 @@ bash scripts/question-set-publish.sh confirm   # 가져오기 → 검수 요청 
 ```
 
 - 스크립트는 SSM 상태를 최대 31분(서버 쪽 제한 30분 + 1분) 기다리고, 넘으면 command id를 찍고 실패로 끝납니다. 그때는 같은 id로 `aws ssm get-command-invocation`을 확인합니다.
-- 스크립트는 `files/question-set-publish.sh`를 `AWS-RunShellScript`로 보냅니다(cloud-init이 설치하지 않으므로 terraform 변경 없음). 서버에서 배포된 SHA(`/opt/harumaru/current-release`)의 `content/question-imports/` 50개 파일(`n5~n1.v1`·`.add.v1`·`.add2.v1`, #1081·`.kanji.v1`, #1043·`b1`~`b11`, #1239·`b13`, #1364·`r3`, #1368·`listening`)을 내려받아(이미지에는 `content/`가 없음) 읽기 전용으로 붙이고, 관리자 화면과 같은 앱 로그인(`api.env`의 `DATABASE_URL`, 명령줄이 아닌 환경으로 전달)으로 실행합니다.
+- 스크립트는 `files/question-set-publish.sh`를 `AWS-RunShellScript`로 보냅니다(cloud-init이 설치하지 않으므로 terraform 변경 없음). 서버에서 배포된 SHA(`/opt/harumaru/current-release`)의 `content/question-imports/` 55개 파일(`n5~n1.v1`·`.add.v1`·`.add2.v1`, #1081·`.kanji.v1`, #1043·`b1`~`b11`, #1239·`b13`, #1364·`r3`, #1368·`listening`·`g4`(4차))을 내려받아(이미지에는 `content/`가 없음) 읽기 전용으로 붙이고, 관리자 화면과 같은 앱 로그인(`api.env`의 `DATABASE_URL`, 명령줄이 아닌 환경으로 전달)으로 실행합니다.
 - 출력은 `status …`와 JSON 한 줄뿐입니다(이메일·비밀값·URL 없음). dry run 기대: `"event":"question_set_dry_run"`, 빈 `conflicts`·`issues`. confirm 기대: `"event":"question_set_published"`, 처음이면 `published` 2490. 이미 공개된 문제는 `skippedPublished`로 세고 새 문제만 공개합니다(예: 1948이 공개된 환경이면 N1~N5 R3 225와 청해 178만).
 - 다시 돌려도 안전합니다: 이미 공개된 문제는 `skippedPublished`로 세고, 중간에 끊겼으면 남은 단계부터 이어 갑니다. 내용이 다른 같은 문제가 있으면 `conflicts`로 멈춥니다.
 - `question_set_publish_failed`면 `code`를 보고 고친 뒤 dry run부터 다시 합니다. 확인은 [question-import.v1.md](question-import.v1.md) "Check"와 같습니다(공개본 2490, Tag 23).

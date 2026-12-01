@@ -2,7 +2,7 @@
 # Runs the question set command (#837, api/dist/content/questionSetPublishCommand.js)
 # for the deployed release. Not installed by cloud-init: scripts/question-set-publish.sh
 # sends this file through SSM AWS-RunShellScript with QUESTION_SET_MODE set first.
-# - Fetches the ten files of content/question-imports at the deployed SHA (the
+# - Fetches the fifty-five files of content/question-imports at the deployed SHA (the
 #   image does not carry content/), readable by the container user (uid 1000).
 # - The operator container gets DATABASE_URL without a password (migrate.env);
 #   the command runs on the application login like the admin screen, so the
