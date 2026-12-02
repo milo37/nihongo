@@ -1,0 +1,684 @@
+{
+  "items": [
+    {
+      "clientItemId": "n4-listening-r1-quick-response-01",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "EASY",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "すみません、トイレは どこですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「トイレは どこですか」\n화장실 위치를 묻고 있어 장소를 알려 주는 대답이 맞습니다.",
+        "explanationJa": "ポイント：「トイレは どこですか」\n場所を 聞いて いるので、場所を 教えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、トイレです。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いいえ、ありません。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あそこの かいだんの 横です。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-02",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "EASY",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "いっしょに お昼ご飯を 食べに 行きませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「食べに 行きませんか」\n같이 점심 먹으러 가자는 권유라 「좋아요, 가요」가 맞습니다.",
+        "explanationJa": "ポイント：「食べに 行きませんか」\nさそわれて いるので、「行きましょう」と 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、もう 食べに 行きました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いいですね。行きましょう。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いいえ、お昼ご飯です。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-03",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "この ペン、ちょっと 借りても いい？"
+          }
+        ],
+        "explanationKo": "핵심: 「借りても いい？」\n펜을 빌려도 되느냐는 말이라 「응, 써」가 맞습니다. 「借りたよ」는 내가 빌렸다는 뜻입니다.",
+        "explanationJa": "ポイント：「借りても いい？」\n借りて いいか 聞いて いるので、「どうぞ」と 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うん、借りたよ。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うん、どうぞ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ううん、ペンじゃないよ。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-04",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "あしたの 会議は 何時からですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「何時からですか」\n회의 시작 시간을 묻고 있어 시간을 말하는 대답이 맞습니다. 장소나 어제 이야기가 아닙니다.",
+        "explanationJa": "ポイント：「何時からですか」\n時間を 聞いて いるので、「十時から」です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "十時からです。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "会議室で します。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "きのう ありました。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-05",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "その かばん、すてきですね。どこで 買ったんですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「どこで 買ったんですか」\n어디서 샀는지 묻고 있어 가게를 말합니다. 언제·얼마를 물은 것이 아닙니다.",
+        "explanationJa": "ポイント：「どこで 買ったんですか」\n場所を 聞いて いるので、店を 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "駅の 前の 店です。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "きのう 買いました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "三千円でした。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-06",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "おそく なって、すみません。"
+          }
+        ],
+        "explanationKo": "핵심: 「おそく なって、すみません」\n늦어서 미안하다는 사과라 「괜찮아요」라고 답합니다.",
+        "explanationJa": "ポイント：「おそく なって、すみません」\nあやまって いるので、「だいじょうぶ」と 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "だいじょうぶですよ。わたしも 今 来た ところです。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いいえ、はやく 来ました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "はい、おそく なりませんでした。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-07",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "この 道を まっすぐ 行くと、駅に 着きますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「駅に 着きますか」\n이 길로 역에 가는지 묻고 있어, 길을 고쳐 알려 주는 대답이 맞습니다.",
+        "explanationJa": "ポイント：「駅に 着きますか」\n道を 聞いて いるので、行き方を 教えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、駅から 来ました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "まっすぐ 来て ください。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いいえ、つぎの かどを 右に まがって ください。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-08",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "もう しゅくだい、終わった？"
+          }
+        ],
+        "explanationKo": "핵심: 「もう しゅくだい、終わった？」\n숙제를 끝냈느냐는 질문이라 「아직 절반쯤」이 맞습니다. 「응, 이제 할게」는 앞뒤가 안 맞습니다.",
+        "explanationJa": "ポイント：「もう しゅくだい、終わった？」\n終わったか 聞いて いるので、「まだ 半分」と 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ううん、まだ 半分ぐらい。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うん、これから するよ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "しゅくだいは むずかしくないよ。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-09",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "わたしが 作った ケーキ、どうぞ 食べて みて ください。"
+          }
+        ],
+        "explanationKo": "핵심: 「食べて みて ください」\n만든 케이크를 먹어 보라는 권유라 감사하며 받는 대답이 맞습니다.",
+        "explanationJa": "ポイント：「食べて みて ください」\nすすめられたので、お礼を 言って 食べます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "いいえ、作って ください。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ありがとう ございます。いただきます。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "おいしく 作りましたね。わたしが。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-10",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "あついですね。まどを 開けましょうか。"
+          }
+        ],
+        "explanationKo": "핵심: 「まどを 開けましょうか」\n창문을 열어 줄지 묻는 제안이라 「부탁해요」가 맞습니다.",
+        "explanationJa": "ポイント：「まどを 開けましょうか」\n開けるか 聞いて いるので、「お願いします」と 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、あつく ないです。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "まどが 大きいですね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ええ、お願いします。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-11",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "山田さんは どの 人ですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「どの 人ですか」\n여러 사람 중 누구인지 묻고 있어 안경 쓴 사람이라고 가리켜 주는 대답이 맞습니다.",
+        "explanationJa": "ポイント：「どの 人ですか」\nどの 人か 聞いて いるので、見た目を 言って 教えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "山田さんは 先生です。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "あの めがねを かけて いる 人です。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "はい、山田さんです。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-12",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "かぜを ひいたので、きょうは 早く 帰っても いいですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「早く 帰っても いいですか」\n감기로 일찍 가도 되느냐는 허락 요청이라 「お大事に」와 함께 허락합니다.",
+        "explanationJa": "ポイント：「早く 帰っても いいですか」\n帰って いいか 聞いて いるので、許して 「お大事に」と 言います。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、かぜを ひきましょう。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ええ、お大事に。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "じゃあ、おそく 帰って ください。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-13",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "日曜日は 何を しましたか。"
+          }
+        ],
+        "explanationKo": "핵심: 「何を しましたか」\n일요일에 한 일을 묻고 있어 과거로 답합니다. 앞으로의 일이나 쉬는 날 이야기가 아닙니다.",
+        "explanationJa": "ポイント：「何を しましたか」\nしたことを 聞いて いるので、「えいがを 見ました」です。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "友だちと えいがを 見ました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "日曜日に します。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "日曜日は 休みです。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-14",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "この 漢字の 読み方を 教えて くれませんか。"
+          }
+        ],
+        "explanationKo": "핵심: 「教えて くれませんか」\n읽는 법을 가르쳐 달라는 부탁이라 받아들이며 어느 것인지 묻습니다.",
+        "explanationJa": "ポイント：「教えて くれませんか」\nたのまれたので、どれか 聞きます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、教えて もらいました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いいですよ。どれですか。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "読み方が わかりません。漢字です。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-15",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "この へや、ちょっと さむく ない？"
+          }
+        ],
+        "explanationKo": "핵심: 「ちょっと さむく ない？」\n방이 춥지 않느냐는 말에 동의하며 난방을 켜자는 대답이 맞습니다. 창문을 여는 것은 반대이고, 「ううん、あついね」는 맞지 않습니다.",
+        "explanationJa": "ポイント：「ちょっと さむく ない？」\nさむいと 言って いるので、だんぼうを つけると 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うん、まどを 開けよう。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ううん、あついね。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "そうだね。だんぼうを つけようか。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-16",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "お国は どちらですか。"
+          }
+        ],
+        "explanationKo": "핵심: 「お国は どちらですか」\n어느 나라 사람인지 묻는 정중한 표현이라 나라 이름으로 답합니다. 「どちら」는 방향을 묻는 것이 아닙니다.",
+        "explanationJa": "ポイント：「お国は どちらですか」\n国を 聞いて いるので、国の 名前を 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ベトナムです。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "あちらです。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いいえ、ちがいます。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-17",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "この 電車は 東京駅に 止まりますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「東京駅に 止まりますか」\n이 전철이 도쿄역에 서는지 묻고 있어, 서지 않으니 다음 전철을 타라는 대답이 맞습니다.",
+        "explanationJa": "ポイント：「東京駅に 止まりますか」\n止まるか 聞いて いるので、止まらないと 教えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、東京駅から 来ました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いいえ、つぎの 電車に 乗って ください。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "電車は 止まりました。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-18",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "HARD",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "すみません、もう 少し ゆっくり 話して いただけますか。"
+          }
+        ],
+        "explanationKo": "핵심: 「ゆっくり 話して いただけますか」\n천천히 말해 달라는 부탁이라 사과하고 다시 말하겠다는 대답이 맞습니다.",
+        "explanationJa": "ポイント：「ゆっくり 話して いただけますか」\nたのまれたので、もう 一度 ゆっくり 言います。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、はやく 話します。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ゆっくり 話して ください。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あ、すみません。じゃあ、もう 一度 言いますね。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-19",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "NORMAL",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "M",
+            "text": "つぎの 休みに、どこか 行きたい ところは ある？"
+          }
+        ],
+        "explanationKo": "핵심: 「行きたい ところは ある？」\n가고 싶은 곳이 있느냐는 질문이라 「바다에 가고 싶다」가 맞습니다.",
+        "explanationJa": "ポイント：「行きたい ところは ある？」\n行きたい 場所を 聞いて いるので、「海」と 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うーん、海に 行きたいな。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うん、きのう 行ったよ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "休みは 長かったよ。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-listening-r1-quick-response-20",
+      "content": {
+        "level": "N4",
+        "subject": "LISTENING",
+        "questionType": "QUICK_RESPONSE",
+        "difficulty": "EASY",
+        "questionText": null,
+        "script": [
+          {
+            "speaker": "F",
+            "text": "それでは、また あした。"
+          }
+        ],
+        "explanationKo": "핵심: 「また あした」\n헤어질 때의 인사라 똑같이 「또 내일」로 답합니다.",
+        "explanationJa": "ポイント：「また あした」\nわかれる ときの あいさつなので、同じように 答えます。",
+        "tagNames": ["listening.quick-response"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はい、きのう 会いましたね。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いいえ、あしたです。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "はい、また あした。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    }
+  ]
+}

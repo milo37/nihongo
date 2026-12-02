@@ -31,7 +31,11 @@ export const getDailyQuestionResponseSchema = z
         message: '오늘의 문제는 요청한 급수여야 합니다.'
       })
     }
-    if (value.question.subject === 'READING') {
+    // #1368: never reading or listening.
+    if (
+      value.question.subject === 'READING' ||
+      value.question.subject === 'LISTENING'
+    ) {
       context.addIssue({
         code: 'custom',
         path: ['question', 'subject'],

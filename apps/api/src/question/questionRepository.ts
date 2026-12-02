@@ -1,7 +1,13 @@
+import type { ListeningAudioRef } from '@nihongo/contracts/question/listening'
+import type {
+  QuestionSubject,
+  QuestionType
+} from '@nihongo/contracts/common/enum'
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { PassageAudioRef } from '@nihongo/contracts/question/passage-audio'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import type { MigrationCompatibilityProfile } from '../db/readiness.js'
+import { toPassageFurigana } from './passageFurigana.js'
 
 export interface QuestionTagRecord {
   id: string
@@ -19,20 +25,8 @@ export interface PublishedQuestionSummaryRecord {
   id: string
   questionVersionId: string
   level: 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
-  subject: 'VOCABULARY' | 'GRAMMAR' | 'READING'
-  questionType:
-    | 'KANJI_READING'
-    | 'ORTHOGRAPHY'
-    | 'CONTEXT_VOCABULARY'
-    | 'PARAPHRASE'
-    | 'WORD_USAGE'
-    | 'GRAMMAR_SELECT'
-    | 'SENTENCE_ORDER'
-    | 'TEXT_GRAMMAR'
-    | 'SHORT_READING'
-    | 'MEDIUM_READING'
-    | 'LONG_READING'
-    | 'INFO_RETRIEVAL'
+  subject: QuestionSubject
+  questionType: QuestionType
   difficulty: 'EASY' | 'NORMAL' | 'HARD'
   questionText: string
   tags: readonly QuestionTagRecord[]
@@ -44,6 +38,8 @@ export interface PublishedQuestionDetailRecord extends PublishedQuestionSummaryR
   passageId?: string | null
   passageFurigana?: readonly FuriganaSegment[] | null
   passageAudio?: PassageAudioRef | null
+  /** #1368: listening only; the script is not sent before the answer. */
+  listeningAudio?: ListeningAudioRef | null
   options: readonly QuestionOptionRecord[]
 }
 
@@ -142,7 +138,14 @@ export const createPrismaQuestionRepository = (
               level: true,
               subject: true,
               questionType: true,
-              readingPassage: { select: { text: true } },
+              readingPassage: {
+                select: {
+                  text: true,
+                  furigana: {
+                    select: { origin: true, textMd5: true, segments: true }
+                  }
+                }
+              },
               questionText: true,
               difficulty: true,
               options: {
@@ -180,6 +183,11 @@ export const createPrismaQuestionRepository = (
         subject: version.subject,
         questionType: version.questionType,
         passage: version.readingPassage?.text ?? null,
+        // #1389: the reviewed readings, the same as in a study session.
+        passageFurigana: toPassageFurigana(
+          version.readingPassage?.text ?? null,
+          version.readingPassage?.furigana
+        ),
         questionText: version.questionText,
         difficulty: version.difficulty,
         options: version.options,

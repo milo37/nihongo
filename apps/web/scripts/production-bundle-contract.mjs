@@ -70,7 +70,10 @@ export const bundleCeilings = Object.freeze({
   // the practice home (#767 c9af0ed5): 255,775 measured (god approved;
   // shrinking the first-screen bundle is a post-deploy card).
   // JLP-977, operator approved 2026-11-25 (#1262 every error a toast).
-  initialGzipBytes: 258_000,
+  // #1360 runtime dependency update (19 packages incl. react 19.3; operator
+  // decision 2026-12-01: raise to the measured value). CI on #1414 abaefc45:
+  // 259,294 measured (dev 246,166, +13,128).
+  initialGzipBytes: 260_000,
   // Shared admin re-verification return notice with its retry start (U5 #683).
   // #761 + U4 (#767 c9af0ed5): 813,670 measured.
   // JLP-957, operator approved 2026-11-23: first-screen CSS grows with the
@@ -79,7 +82,11 @@ export const bundleCeilings = Object.freeze({
   // JLP-977, operator approved 2026-11-25.
   initialRawBytes: 840_000,
   javaScriptAssetCount: 88,
-  javaScriptGzipBytes: 470_000,
+  // #1360 runtime dependency update (19 packages incl. react 19.3; operator
+  // decision 2026-12-01: raise to the measured value). CI on #1414 abaefc45:
+  // 470,319 measured (dev 457,115, +13,204).
+  // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
+  javaScriptGzipBytes: 474_000,
   javaScriptRawBytes: 1_429_000,
   largestJavaScriptGzipBytes: 131_000,
   largestJavaScriptRawBytes: 439_000,
@@ -101,7 +108,11 @@ export const bundleCeilings = Object.freeze({
   // #1268: the 8 public HTML pages carry their head tags and page text
   // (523,762 measured); static files the app itself never loads.
   // JLP-977, operator approved 2026-11-25.
-  totalGzipBytes: 528_000,
+  // #1360 runtime dependency update (19 packages incl. react 19.3; operator
+  // decision 2026-12-01: raise to the measured value). CI on #1414 abaefc45:
+  // 540,270 measured (dev 527,036, +13,234).
+  // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
+  totalGzipBytes: 544_000,
   // #761 + U4 (#767 c9af0ed5): 1,482,644 measured (god approved; re-measure after deploy).
   // #1186 CSS unify and the #1182 furigana screen only: +15 KB (operator
   // approved 2026-11-21), then 1,520,000 for C3-C8 (operator approved
@@ -110,7 +121,13 @@ export const bundleCeilings = Object.freeze({
   // the learner build: 1,549,724 measured, -5,634 from dev 8747962e.
   // #1268: +4 HTML files and the page text in the other 4 (1,561,609 measured).
   // JLP-977, operator approved 2026-11-25.
-  totalRawBytes: 1_575_000
+  // #1360 runtime dependency update (19 packages incl. react 19.3; operator
+  // decision 2026-12-01: raise to the measured value). CI on #1414 abaefc45:
+  // 1,605,653 measured (dev 1,561,875, +43,778).
+  // #1408 sticky header and dvh shell on top of #1414: 1,606,389 measured
+  // (+736). Inside the operator cap of 1,610,000 (JLP-1001).
+  // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
+  totalRawBytes: 1_616_000
 })
 
 export const approvedStaticAssetPaths = Object.freeze([

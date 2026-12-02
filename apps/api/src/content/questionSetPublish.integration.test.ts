@@ -21,6 +21,11 @@ import {
 import { contentFingerprint } from '../admin/adminQuestionWorkflowImport.js'
 import { parseTagList, planTagLoad, type TagRow } from './tagList.js'
 import {
+  createListeningAudioLookup,
+  listeningAudioKey
+} from './listeningAudio.js'
+import { loadListeningVersionIdsWithAudio } from '../study/listeningAudioCandidates.js'
+import {
   publishExplanationJa,
   readExplanationJaFile,
   type ExplanationJaFile
@@ -133,9 +138,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     expect(report.imported).toBe(0)
     expect(await contentRowCounts()).toEqual(before)
 
-    // The 18 tags of tags.v2.json are the set's prerequisite.
+    // The 23 tags of tags.v2.json are the set's prerequisite.
     const list = parseTagList(await readFile(tagListFile))
-    expect(list.tags).toHaveLength(18)
+    expect(list.tags).toHaveLength(23)
     // Like the tag list load: claim the seed's unkeyed tags of the same name.
     const plan = planTagLoad(
       list,
@@ -168,7 +173,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       await database.client.tag.count({
         where: { key: { not: null }, labelJa: { not: null } }
       })
-    ).toBe(18)
+    ).toBe(23)
   })
 
   it('plans without writing on a dry run', async () => {
@@ -176,9 +181,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(false)
     expect(report).toMatchObject({
       execute: false,
-      items: 1723,
+      items: 2490,
       pending: {
-        IMPORT: 1723,
+        IMPORT: 2490,
         REVIEW_REQUEST: 0,
         APPROVAL: 0,
         PUBLICATION: 0
@@ -190,7 +195,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       issues: [],
       failures: []
     })
-    expect(report.files).toHaveLength(35)
+    expect(report.files).toHaveLength(55)
     expect(await contentRowCounts()).toEqual(before)
   })
 
@@ -248,7 +253,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       }))
     })
     expect((await run(false)).pending).toEqual({
-      IMPORT: 1673,
+      IMPORT: 2440,
       REVIEW_REQUEST: 30,
       APPROVAL: 10,
       PUBLICATION: 10
@@ -258,10 +263,10 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(true, runId)
     expect(report).toMatchObject({
       execute: true,
-      imported: 1673,
-      reviewRequested: 1703,
-      approved: 1713,
-      published: 1723,
+      imported: 2440,
+      reviewRequested: 2470,
+      approved: 2480,
+      published: 2490,
       skippedPublished: 0,
       failures: []
     })
@@ -278,9 +283,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         ])
       )
     ).toMatchObject({
-      'IMPORT_APPLY:true': 34,
-      'APPROVAL:true': 1713,
-      'PUBLICATION:true': 1723
+      'IMPORT_APPLY:true': 54,
+      'APPROVAL:true': 2480,
+      'PUBLICATION:true': 2490
     })
     const published = await database.client.questionVersion.count({
       where: {
@@ -288,7 +293,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         createdByUserId: adminId
       }
     })
-    expect(published).toBe(1723)
+    expect(published).toBe(2490)
   }, 300_000)
 
   it('skips the published set on a rerun', async () => {
@@ -299,11 +304,77 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       reviewRequested: 0,
       approved: 0,
       published: 0,
-      skippedPublished: 1723,
+      skippedPublished: 2490,
       conflicts: [],
       failures: []
     })
     expect(await contentRowCounts()).toEqual(before)
+  }, 120_000)
+
+  it('finds the audio of the published listening questions by their stored content (#1368)', async () => {
+    const versions = await database.client.questionVersion.findMany({
+      where: { subject: 'LISTENING', level: 'N5', status: 'PUBLISHED' },
+      orderBy: { id: 'asc' },
+      select: {
+        id: true,
+        questionType: true,
+        listeningScript: true,
+        options: { orderBy: { ordinal: 'asc' }, select: { text: true } }
+      }
+    })
+    expect(versions).toHaveLength(20)
+    const voices = { M: 'Takumi', F: 'Kazuha', N: 'Tomoko' }
+    // Keys from the import file content (as the generator makes them), for
+    // every other question: the stored rows must give the same keys.
+    const file = JSON.parse(
+      await readFile(
+        fileURLToPath(
+          new URL(
+            '../../../../content/question-imports/n5.listening.v1.json',
+            import.meta.url
+          )
+        ),
+        'utf8'
+      )
+    ) as {
+      items: {
+        content: {
+          questionType: 'QUICK_RESPONSE'
+          script: { speaker: 'M' | 'F' | 'N'; text: string }[]
+          options: { text: string }[]
+        }
+      }[]
+    }
+    const planned = file.items
+      .filter((_, index) => index % 2 === 0)
+      .map(({ content }) => ({
+        key: listeningAudioKey({
+          questionType: content.questionType,
+          script: content.script,
+          optionTexts: content.options.map(({ text }) => text),
+          engine: 'polly-neural',
+          voices
+        })
+      }))
+    const lookup = createListeningAudioLookup({
+      schemaVersion: 1,
+      engine: 'polly-neural',
+      voices,
+      items: planned.map(({ key }) => ({ key, durationMs: 1000 }))
+    })
+    const kept = await loadListeningVersionIdsWithAudio(
+      database.client,
+      versions.map(({ id }) => id),
+      lookup
+    )
+    expect(kept.size).toBe(planned.length)
+    expect(
+      await loadListeningVersionIdsWithAudio(
+        database.client,
+        versions.map(({ id }) => id),
+        createListeningAudioLookup(null)
+      )
+    ).toEqual(new Set())
   }, 120_000)
 })
 
@@ -687,6 +758,128 @@ describe.sequential(
       expect(await contentRowCounts()).toEqual(counts)
     }, 120_000)
 
+    it('publishes rewritten options and keeps a missing Japanese explanation (#1405)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) =>
+          at > 8 &&
+          item.content.explanationJa == null &&
+          item.content.passage == null
+      )
+      expect(index).toBeGreaterThan(8)
+      const item = all[index]!
+      const distractor = item.content.options.find(
+        (option) => option.clientOptionKey !== item.content.correctOptionKey
+      )!
+      const newer = newerSet(index, (content) => ({
+        ...content,
+        options: content.options.map((option) =>
+          option.clientOptionKey === distractor.clientOptionKey
+            ? { ...option, text: `${option.text}（改）` }
+            : option
+        )
+      }))
+      const items = [
+        {
+          clientItemId: item.clientItemId,
+          explanationJa: null,
+          explanationKo: item.content.explanationKo
+        }
+      ]
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 1,
+        published: 1,
+        conflicts: [],
+        failures: []
+      })
+      const version = await database.client.questionVersion.findUniqueOrThrow({
+        where: {
+          id: (await questionOf(index)).currentPublishedVersionId as string
+        },
+        select: {
+          explanationJa: true,
+          options: { select: { text: true } }
+        }
+      })
+      expect(version.explanationJa).toBeNull()
+      expect(version.options.map(({ text }) => text)).toContain(
+        `${distractor.text}（改）`
+      )
+      const counts = await contentRowCounts()
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 0,
+        skippedPublished: 1,
+        conflicts: []
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
+    it('refuses a null explanation where the set has a Japanese one (#1417)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) => at > 8 && item.content.explanationJa != null
+      )
+      expect(index).toBeGreaterThan(8)
+      const item = all[index]!
+      const counts = await contentRowCounts()
+      expect(
+        await explainWith(
+          [
+            {
+              clientItemId: item.clientItemId,
+              explanationJa: null,
+              explanationKo: item.content.explanationKo
+            }
+          ],
+          files
+        )
+      ).toMatchObject({
+        created: 0,
+        conflicts: [
+          {
+            clientItemId: item.clientItemId,
+            reason: 'PUBLISHED_EXPLANATION_JA_KEPT'
+          }
+        ]
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
+    it('keeps a Japanese explanation published from the explanation file, though the set has none (#1417)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const [, index] = all.flatMap((item, at) =>
+        at > 8 &&
+        item.content.explanationJa == null &&
+        item.content.passage == null
+          ? [at]
+          : []
+      )
+      expect(index).toBeGreaterThan(8)
+      const target = all[index!]!
+      const item = (explanationJa: string | null) => ({
+        clientItemId: target.clientItemId,
+        explanationJa,
+        explanationKo: target.content.explanationKo
+      })
+      expect(
+        await explainWith([item('ポイント：公開された解説です。')], files)
+      ).toMatchObject({ published: 1, conflicts: [], failures: [] })
+      const counts = await contentRowCounts()
+      expect(await explainWith([item(null)], files)).toMatchObject({
+        created: 0,
+        conflicts: [
+          {
+            clientItemId: target.clientItemId,
+            reason: 'PUBLISHED_EXPLANATION_JA_KEPT'
+          }
+        ]
+      })
+      expect(await contentRowCounts()).toEqual(counts)
+      expect((await publishedOf(index!)).explanationJa).toBe(
+        'ポイント：公開された解説です。'
+      )
+    }, 120_000)
+
     // A passage that other questions share changes only all together (#1196).
     const spacedPassage = (shared: boolean): number => {
       const all = files.flatMap((file) => file.items)
@@ -777,6 +970,167 @@ describe.sequential(
         { clientItemId, reason: 'PUBLISHED_CONTENT_CHANGED' }
       ])
       expect(await contentRowCounts()).toEqual(counts)
+    }, 120_000)
+
+    it('takes changed options into the new version and keeps the answer (#1403)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findIndex(
+        (item, at) => at > 8 && item.content.questionType === 'KANJI_READING'
+      )
+      expect(index).toBeGreaterThan(8)
+      const original = setItem(index).content
+      const distractor = original.options.findIndex(
+        ({ clientOptionKey }) => clientOptionKey !== original.correctOptionKey
+      )
+      const newer = newerSet(index, (content) => ({
+        ...content,
+        options: content.options.map((option, at) =>
+          at === distractor ? { ...option, text: `${option.text}ん` } : option
+        )
+      }))
+      const { clientItemId } = setItem(index)
+      const items = [
+        {
+          clientItemId,
+          explanationJa: '新しい選択肢の解説',
+          explanationKo: `${original.explanationKo} (보기 고침)`
+        }
+      ]
+      const before = await questionOf(index)
+      const counts = await contentRowCounts()
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 1,
+        published: 1,
+        pendingTextUpdates: 1,
+        conflicts: [],
+        failures: []
+      })
+      // One new version of this question and nothing else.
+      const afterCounts = await contentRowCounts()
+      expect(afterCounts.versions).toBe(counts.versions + 1)
+      expect(afterCounts.questions).toBe(counts.questions)
+      const after = await questionOf(index)
+      expect(after.currentPublishedVersionId).not.toBe(
+        before.currentPublishedVersionId
+      )
+      const versionOf = (id: string) =>
+        database.client.questionVersion.findUniqueOrThrow({
+          where: { id },
+          select: {
+            questionText: true,
+            explanationJa: true,
+            explanationKo: true,
+            correctOption: { select: { label: true, text: true } },
+            options: { orderBy: { ordinal: 'asc' }, select: { text: true } }
+          }
+        })
+      const old = await versionOf(before.currentPublishedVersionId as string)
+      const published = await versionOf(
+        after.currentPublishedVersionId as string
+      )
+      // Same answer, same answer number, same question text.
+      expect(published.correctOption).toEqual(old.correctOption)
+      expect(published.questionText).toBe(old.questionText)
+      expect(published).toMatchObject({
+        explanationJa: '新しい選択肢の解説',
+        explanationKo: items[0]!.explanationKo
+      })
+      expect(published.options.map(({ text }) => text)).toEqual(
+        newer
+          .flatMap((file) => file.items)
+          [index]!.content.options.map(({ text }) => text)
+      )
+    }, 120_000)
+
+    it('takes changed options over a Korean explanation an earlier file corrected (#1405)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findLastIndex(
+        (item) =>
+          item.content.passage == null &&
+          item.content.questionType !== 'KANJI_READING'
+      )
+      expect(index).toBeGreaterThan(8)
+      const original = setItem(index).content
+      const { clientItemId } = setItem(index)
+      // An earlier explanation file corrected the Korean explanation.
+      const earlierKo = `${original.explanationKo} (이전 파일 고침)`
+      expect(
+        await explainWith(
+          [
+            {
+              clientItemId,
+              explanationJa: '前の解説',
+              explanationKo: earlierKo
+            }
+          ],
+          files
+        )
+      ).toMatchObject({ published: 1, conflicts: [], failures: [] })
+      const distractor = original.options.findIndex(
+        ({ clientOptionKey }) => clientOptionKey !== original.correctOptionKey
+      )
+      const newer = newerSet(index, (content) => ({
+        ...content,
+        options: content.options.map((option, at) =>
+          at === distractor
+            ? { ...option, text: `${option.text}（改）` }
+            : option
+        )
+      }))
+      const fix = {
+        clientItemId,
+        explanationJa: '新しい選択肢の解説',
+        explanationKo: `${original.explanationKo} (보기 고침)`
+      }
+      // Without the earlier Korean the published version looks edited.
+      const counts = await contentRowCounts()
+      expect((await explainWith([fix], newer, files)).conflicts).toEqual([
+        { clientItemId, reason: 'PUBLISHED_CONTENT_CHANGED' }
+      ])
+      expect(await contentRowCounts()).toEqual(counts)
+      // Any other earlier Korean still stops it: only the exact value matches.
+      expect(
+        (
+          await explainWith(
+            [{ ...fix, previousExplanationKo: `${earlierKo} (다른 값)` }],
+            newer,
+            files
+          )
+        ).conflicts
+      ).toEqual([{ clientItemId, reason: 'PUBLISHED_CONTENT_CHANGED' }])
+      expect(await contentRowCounts()).toEqual(counts)
+      const items = [{ ...fix, previousExplanationKo: earlierKo }]
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 1,
+        published: 1,
+        conflicts: [],
+        failures: []
+      })
+      const version = await database.client.questionVersion.findUniqueOrThrow({
+        where: {
+          id: (await questionOf(index)).currentPublishedVersionId as string
+        },
+        select: {
+          explanationJa: true,
+          explanationKo: true,
+          options: { select: { text: true } }
+        }
+      })
+      // The earlier Korean only matched; the new version takes this run's.
+      expect(version).toMatchObject({
+        explanationJa: fix.explanationJa,
+        explanationKo: fix.explanationKo
+      })
+      expect(version.options.map(({ text }) => text)).toContain(
+        `${original.options[distractor]!.text}（改）`
+      )
+      const published = await contentRowCounts()
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 0,
+        skippedPublished: 1,
+        conflicts: []
+      })
+      expect(await contentRowCounts()).toEqual(published)
     }, 120_000)
   }
 )

@@ -19,6 +19,14 @@ const inputSchema = z.object({
 /** Twelve hours: a device that comes online at night gets nothing stale. */
 export const DAILY_PUSH_TTL_SECONDS = 12 * 60 * 60
 
+/**
+ * The Urgency header (RFC 8030 5.3); web-push sends 'normal' when unset.
+ * Apple's web push documentation says to specify 'high' to attempt immediate
+ * delivery. The 08:00 push reached iPhones in the afternoon but not after a
+ * night idle on 'normal' (#1046).
+ */
+export const DAILY_PUSH_URGENCY = 'high'
+
 const write = (
   stream: NodeJS.WriteStream,
   value: Record<string, unknown>
@@ -40,6 +48,7 @@ export const createWebPushSender = (
         {
           vapidDetails,
           TTL: DAILY_PUSH_TTL_SECONDS,
+          urgency: DAILY_PUSH_URGENCY,
           contentEncoding: 'aes128gcm',
           timeout: 10_000
         }

@@ -1,4 +1,5 @@
 import AxeBuilder from '@axe-core/playwright'
+import { expectTextWithoutRuby, rubyName } from './rubyText'
 import { expect, test } from '@playwright/test'
 import { createHash } from 'node:crypto'
 import { getCurrentPrincipalResponseSchema } from '@nihongo/contracts/auth/get-current-principal'
@@ -2400,16 +2401,15 @@ test('learner routes pass KO/JA axe, state, viewport, motion, and forced-colors 
     await expect(selectedArticle).toHaveCount(1)
     await expect(
       selectedArticle.getByRole('heading', {
-        name: item.question.questionText,
-        exact: true
+        name: rubyName(item.question.questionText)
       })
     ).toBeVisible()
     if (!item.question.explanationKo) {
       throw new Error('Accessibility Korean explanation fixture is missing.')
     }
-    await expect(
-      selectedArticle.getByText(item.question.explanationKo, { exact: true })
-    ).toHaveAttribute('lang', 'ko')
+    const explanation = selectedArticle.locator('.explanation-text')
+    await expect(explanation).toHaveAttribute('lang', 'ko')
+    await expectTextWithoutRuby(explanation, item.question.explanationKo)
     // One explanation in the screen language, no language tabs.
     await expect(selectedArticle.getByRole('tablist')).toHaveCount(0)
     // The missing-Japanese notice shows only on the Japanese screen (G).
@@ -2446,8 +2446,7 @@ test('learner routes pass KO/JA axe, state, viewport, motion, and forced-colors 
   )
   await expect(
     selectedArticle.getByRole('heading', {
-      name: targetQuestion.question.questionText,
-      exact: true
+      name: rubyName(targetQuestion.question.questionText)
     })
   ).toBeVisible()
   await flushTransportEvidence(transport)

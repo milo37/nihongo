@@ -79,6 +79,7 @@ import type {
   MockCanonicalGrading
 } from '@mocks/adapters/studySubmissionContractAdapter'
 import { mockSeedData } from '@mocks/data'
+import { withMockGradedFurigana } from '@mocks/data/passageFurigana'
 import { DEMO_ADMIN_ID, DEMO_USER_ID } from '@mocks/data/users'
 import {
   createMockActiveContentState,
@@ -109,6 +110,10 @@ import {
   selectWrongNoteStudyCandidates
 } from '@mocks/adapters/studyCandidateSelection'
 import { calculateStudyResult } from '@mocks/util/study'
+import {
+  mockListeningScript,
+  mockPreviewText
+} from '@mocks/data/questions/listening'
 import {
   createWrongNoteFromIncorrectAnswer,
   updateWrongNoteAfterCorrectReview,
@@ -678,7 +683,7 @@ const toCanonicalReviewedQuestion = (
   }
   const fingerprint = getQuestionVersionFingerprint(question)
 
-  return {
+  return withMockGradedFurigana({
     ...toContractPracticeQuestion(
       toPracticeQuestion(question),
       fingerprint,
@@ -686,8 +691,9 @@ const toCanonicalReviewedQuestion = (
     ),
     correctOptionId: getCanonicalOptionId(question, correctOption.id),
     explanationKo: question.explanationKo,
-    explanationJa: question.explanationJa
-  }
+    explanationJa: question.explanationJa,
+    listeningScript: mockListeningScript(question.id)
+  })
 }
 
 const assertCanonicalProjectionEqual = (
@@ -2608,7 +2614,8 @@ export class MockDatabase {
         ) {
           return []
         }
-        const characters = [...question.questionText]
+        const previewText = mockPreviewText(question)
+        const characters = [...previewText]
         return [
           {
             questionId: getCanonicalQuestionId(question),
@@ -2618,7 +2625,7 @@ export class MockDatabase {
             questionType: question.questionType,
             questionPreview:
               characters.length <= 160
-                ? question.questionText
+                ? previewText
                 : `${characters.slice(0, 157).join('')}...`,
             reviewState: toWrongNoteReviewState(note.status),
             wrongCount: note.wrongCount,
@@ -3094,7 +3101,12 @@ export class MockDatabase {
   private listAuthoritativeTaxonomySources(): MockCanonicalAdminQuestionSource[] {
     return clone(
       mockSeedData.questions
-        .filter((question) => question.status === 'PUBLISHED')
+        // #1368: the admin CMS copy has no listening script, so listening
+        // stays out of it; sessions read the seed directly.
+        .filter(
+          (question) =>
+            question.status === 'PUBLISHED' && question.subject !== 'LISTENING'
+        )
         .map((question) => ({ question }))
     )
   }

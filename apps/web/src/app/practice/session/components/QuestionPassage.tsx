@@ -3,9 +3,14 @@ import { useTranslation } from 'react-i18next'
 import type { ReactElement, RefObject } from 'react'
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { PassageAudioRef } from '@nihongo/contracts/question/passage-audio'
+import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
 import { paragraphRuby } from '@app/practice/session/passageFurigana'
 import { passageParagraphs } from '@app/practice/session/passageParagraphs'
 import { useFurigana } from '@app/practice/session/useFurigana'
+import type { FuriganaScope } from '@app/practice/session/useFurigana'
 import { usePassageClipped } from '@app/practice/session/usePassageClipped'
 import type { QuestionPush } from '@app/practice/session/components/PracticeQuestionCard'
 import { PassageAudioBar } from '@app/practice/session/passageAudio/PassageAudioBar'
@@ -27,7 +32,10 @@ import {
  * (the tail mark is the only red) and one block per source line.
  */
 export const QuestionPassage = ({
+  className,
   furigana,
+  furiganaScope = 'solve',
+  hasOtherFurigana = false,
   isDecorative,
   isSamePassage,
   passage,
@@ -35,7 +43,14 @@ export const QuestionPassage = ({
   passageRef,
   push
 }: {
+  /** #1389: the result and review screens add their own spacing class. */
+  className?: string
   furigana: readonly FuriganaSegment[] | null | undefined
+  /** #1413: graded screens read and set their own furigana value. */
+  furiganaScope?: FuriganaScope
+  /** furi3: the graded question, options or explanation have readings, so
+   * this one switch also turns them on. */
+  hasOtherFurigana?: boolean
   isDecorative: boolean
   /** #986: the question before has this passage; fold it to three lines. */
   isSamePassage: boolean
@@ -46,9 +61,9 @@ export const QuestionPassage = ({
   push: QuestionPush | undefined
 }): ReactElement => {
   const { t } = useTranslation('practice')
-  const isFuriganaOn = useFurigana()
+  const isFuriganaOn = useFurigana(furiganaScope)
   // #1182: [] (no kanji) and null (not reviewed yet) both have no readings.
-  const hasFurigana = Boolean(furigana?.length)
+  const hasFurigana = Boolean(furigana?.length) || hasOtherFurigana
   const textId = useId()
   // #986: folded until opened; the card remounts this per question, so the
   // next same-passage question folds again.
@@ -75,7 +90,11 @@ export const QuestionPassage = ({
       ref={passageRef}
       aria-label={isDecorative ? undefined : t('session.question.passageLabel')}
       role={isDecorative ? 'presentation' : undefined}
-      className="study-push study-passage"
+      className={
+        className
+          ? `study-push study-passage ${className}`
+          : 'study-push study-passage'
+      }
       data-push={push}
       tabIndex={isDecorative ? undefined : 0}
     >
@@ -86,6 +105,7 @@ export const QuestionPassage = ({
         hasFurigana={hasFurigana}
         isFuriganaOn={isFuriganaOn}
         onOpenForAudio={() => setOpened(true)}
+        scope={furiganaScope}
       />
       {hasAudio && audio.isOpen ? (
         <PassageAudioBar
@@ -96,7 +116,7 @@ export const QuestionPassage = ({
           }}
         />
       ) : null}
-      {isFuriganaOn && !hasFurigana ? (
+      {isFuriganaOn && !hasFurigana && furiganaScope === 'solve' ? (
         <p className="study-furigana-none">
           {t('session.question.furiganaNone')}
         </p>
@@ -140,6 +160,80 @@ export const QuestionPassage = ({
             passageRef.current?.focus({ preventScroll: true })
           }}
         />
+      ) : null}
+    </article>
+  )
+}
+
+// #1368: the speaker names are part of the Japanese script (exam style).
+const SPEAKER_NAMES = { M: '男', F: '女', N: 'ナレーション' } as const
+
+/**
+ * #1368: a listening question's audio — the passage head named 「음성」 and
+ * the same play row, without the speed chip or the furigana switch.
+ */
+export const QuestionListening = ({
+  isDecorative,
+  listeningAudio,
+  push,
+  script = null
+}: {
+  isDecorative: boolean
+  listeningAudio: ListeningAudioRef
+  push: QuestionPush | undefined
+  /** After grading: the dialogue, one block per speaker line. */
+  script?: ListeningScript | null
+}): ReactElement => {
+  const { t } = useTranslation('practice')
+  const { addToast } = useToast()
+  const audio = usePassageAudio(
+    isDecorative ? null : listeningAudio,
+    () =>
+      addToast({
+        key: 'passage-audio-failed',
+        title: t('session.question.audio.failedTitle'),
+        description: t('session.question.audio.failedDescription'),
+        variant: 'warning'
+      }),
+    'listening',
+    // v5: graded, the row and the script are open from the start, paused.
+    script !== null
+  )
+  const audioRowId = useId()
+  return (
+    <article
+      aria-label={
+        isDecorative ? undefined : t('session.question.listeningLabel')
+      }
+      role={isDecorative ? 'presentation' : undefined}
+      className="study-push study-passage study-listening"
+      data-push={push}
+    >
+      <PassageHead
+        audio={audio}
+        audioRowId={audioRowId}
+        hasAudio={!isDecorative}
+        hasFurigana={false}
+        isFuriganaOn={false}
+        label="listening"
+        onOpenForAudio={() => undefined}
+      />
+      {!isDecorative && audio.isOpen ? (
+        <PassageAudioBar
+          audio={audio}
+          hasRate={false}
+          id={audioRowId}
+          onSeekEnd={() => undefined}
+        />
+      ) : null}
+      {script ? (
+        <div className="study-passage-text study-listening-script" lang="ja">
+          {script.map((line, index) => (
+            <p key={index}>
+              {SPEAKER_NAMES[line.speaker]}：{line.text}
+            </p>
+          ))}
+        </div>
       ) : null}
     </article>
   )

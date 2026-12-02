@@ -151,6 +151,7 @@ enum QuestionSubject {
   VOCABULARY
   GRAMMAR
   READING
+  LISTENING
 }
 
 enum TagStatus {
@@ -171,6 +172,11 @@ enum QuestionType {
   MEDIUM_READING
   LONG_READING
   INFO_RETRIEVAL
+  QUICK_RESPONSE
+  POINT_COMPREHENSION
+  SUMMARY_COMPREHENSION
+  TASK_COMPREHENSION
+  INTEGRATED_COMPREHENSION
 }
 
 enum QuestionDifficulty {
@@ -569,6 +575,8 @@ model QuestionVersion {
   // resolve_reading_passage(); the trigger sets passageOrder.
   passageId                  String?                @db.Uuid
   passageOrder               Int?                   @db.SmallInt
+  /// #1368: the listening dialogue [{speaker: M|F|N, text}]; listening only.
+  listeningScript            Json?
   questionText               String
   correctOptionId            String                 @default(dbgenerated("'00000000-0000-0000-0000-000000000000'::uuid")) @db.Uuid
   explanationKo              String
@@ -588,7 +596,8 @@ model QuestionVersion {
   retiredAt                  DateTime?              @db.Timestamptz(3)
   question                   Question               @relation("QuestionVersions", fields: [questionId], references: [id], onDelete: Restrict, onUpdate: NoAction)
   readingPassage             ReadingPassage?        @relation(fields: [passageId], references: [id], onDelete: Restrict, onUpdate: NoAction)
-  furigana                   Furigana?
+  /// #1413: question text and the two explanations, one row each.
+  furiganas                  Furigana[]
   createdBy                  User?                  @relation("QuestionVersionCreator", fields: [createdByUserId], references: [id], onDelete: SetNull, onUpdate: NoAction)
   currentForQuestion         Question?              @relation("CurrentPublishedVersion")
   correctOption              QuestionOption         @relation("CorrectQuestionOption", fields: [id, correctOptionId], references: [questionVersionId, id], onDelete: Restrict, onUpdate: NoAction)
@@ -640,6 +649,9 @@ enum FuriganaTarget {
   PASSAGE
   QUESTION_TEXT
   OPTION
+  /// #1413
+  EXPLANATION_JA
+  EXPLANATION_KO
 }
 
 enum FuriganaOrigin {
@@ -648,13 +660,14 @@ enum FuriganaOrigin {
 }
 
 /// Readings for one text (#1182): exactly one of passageId,
-/// questionVersionId or questionOptionId, matching target (DB check).
+/// questionVersionId or questionOptionId, matching target (DB check). A
+/// question version has one row per target (#1413).
 /// Written by the operator load command; the app only reads.
 model Furigana {
   id                String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
   target            FuriganaTarget
   passageId         String?          @unique @db.Uuid
-  questionVersionId String?          @unique @db.Uuid
+  questionVersionId String?          @db.Uuid
   questionOptionId  String?          @unique @db.Uuid
   textMd5           String           @db.VarChar(32)
   segments          Json
@@ -666,6 +679,8 @@ model Furigana {
   readingPassage    ReadingPassage?  @relation(fields: [passageId], references: [id], onDelete: Restrict, onUpdate: NoAction)
   questionVersion   QuestionVersion? @relation(fields: [questionVersionId], references: [id], onDelete: Restrict, onUpdate: NoAction)
   questionOption    QuestionOption?  @relation(fields: [questionOptionId], references: [id], onDelete: Restrict, onUpdate: NoAction)
+
+  @@unique([questionVersionId, target])
 }
 
 model QuestionOption {

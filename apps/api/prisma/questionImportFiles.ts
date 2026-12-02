@@ -12,7 +12,13 @@ import { fileURLToPath } from 'node:url'
 // N3 grammar B5 (60) makes 1143; N4 reading B6 (45 on 30) makes 1188;
 // N5 reading B7 (45 on 30) makes 1233; N1 grammar B8 (60) makes 1293;
 // N4 grammar B9 (60) makes 1353; N5 grammar B10 (60) makes 1413;
-// vocabulary B11 (62 per level, N5 to N1) makes 1723.
+// vocabulary B11 (62 per level, N5 to N1) makes 1723. #1364: N1 reading
+// round two B13 (45 questions on 30 passages) makes 1768; N2 B13 (45 on 30)
+// makes 1813; N3 B13 (45 on 30) makes 1858; N4 B13 (45 on 30) makes
+// 1903; N5 B13 (45 on 30) makes 1948. Reading round three R3 (45 questions
+// on 30 passages per level, N1 to N5) makes 2173. #1368: listening round one
+// (N1 50, N2 50, N3 38, N4 20, N5 20) makes 2351. JLP-1005: grammar and
+// vocabulary round four G4 (N5 38, N4 25, N3 25, N2 31, N1 20) makes 2490.
 export const questionImportDirectory = resolve(
   dirname(fileURLToPath(import.meta.url)),
   '../../../content/question-imports'
@@ -53,5 +59,25 @@ export const questionImportFileNames = [
   'n4.b11.v1.json',
   'n3.b11.v1.json',
   'n2.b11.v1.json',
-  'n1.b11.v1.json'
+  'n1.b11.v1.json',
+  'n1.b13.v1.json',
+  'n2.b13.v1.json',
+  'n3.b13.v1.json',
+  'n4.b13.v1.json',
+  'n5.b13.v1.json',
+  'n1.r3.v1.json',
+  'n2.r3.v1.json',
+  'n3.r3.v1.json',
+  'n4.r3.v1.json',
+  'n5.r3.v1.json',
+  'n1.listening.v1.json',
+  'n2.listening.v1.json',
+  'n3.listening.v1.json',
+  'n4.listening.v1.json',
+  'n5.listening.v1.json',
+  'n5.g4.v1.json',
+  'n4.g4.v1.json',
+  'n3.g4.v1.json',
+  'n2.g4.v1.json',
+  'n1.g4.v1.json'
 ] as const

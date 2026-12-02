@@ -25,13 +25,22 @@ const historicalReviewedQuestionSchema = z
     subject: reviewedQuestionSchema.shape.subject,
     questionType: reviewedQuestionSchema.shape.questionType,
     passage: reviewedQuestionSchema.shape.passage,
+    // #1389: the reviewed readings of the passage, as while solving.
+    passageFurigana: reviewedQuestionSchema.shape.passageFurigana,
     questionText: reviewedQuestionSchema.shape.questionText,
+    // #1413: readings of the question text, options and explanations.
+    questionTextFurigana: reviewedQuestionSchema.shape.questionTextFurigana,
     options: reviewedQuestionSchema.shape.options,
     difficulty: reviewedQuestionSchema.shape.difficulty,
     tags: z.array(historicalWrongNoteQuestionTagSchema).min(1),
     correctOptionId: reviewedQuestionSchema.shape.correctOptionId,
     explanationKo: reviewedQuestionSchema.shape.explanationKo,
-    explanationJa: reviewedQuestionSchema.shape.explanationJa
+    explanationJa: reviewedQuestionSchema.shape.explanationJa,
+    explanationJaFurigana: reviewedQuestionSchema.shape.explanationJaFurigana,
+    explanationKoFurigana: reviewedQuestionSchema.shape.explanationKoFurigana,
+    // #1368: a listening question's audio and dialogue, as on the result.
+    listeningAudio: reviewedQuestionSchema.shape.listeningAudio,
+    listeningScript: reviewedQuestionSchema.shape.listeningScript
   })
   .strict()
   .superRefine((question, context) => {

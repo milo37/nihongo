@@ -1,9 +1,20 @@
 import { act, render, screen } from '@testing-library/react'
+import { userEvent } from '@testing-library/user-event'
+import { ToastProvider } from '@nihongo/browser/common/components/Toast'
+import {
+  resetFuriganaForTest,
+  setFurigana
+} from '@app/practice/session/useFurigana'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { MemoryRouter } from 'react-router'
 import type { StudyResultItemView } from '@app/practice/adapters/studyResultView'
 import { ResultQuestionDetail } from '@app/practice/result/ResultQuestionDetail'
 import { appI18n } from '@nihongo/browser/i18n/config'
+
+beforeEach(() => {
+  localStorage.clear()
+  resetFuriganaForTest()
+})
 
 const option = (id: string, label: number) => ({
   id,
@@ -42,18 +53,20 @@ const renderDetail = (
 ) =>
   render(
     <QueryClientProvider client={new QueryClient()}>
-      <MemoryRouter>
-        <ResultQuestionDetail
-          item={detailItem}
-          ordinal={1}
-          samePassageOrdinal={samePassageOrdinal}
-          canReport={false}
-          isBookmarked={false}
-          bookmarkDisabled={false}
-          isResultSourceUnavailable={false}
-          onToggleBookmark={() => undefined}
-        />
-      </MemoryRouter>
+      <ToastProvider>
+        <MemoryRouter>
+          <ResultQuestionDetail
+            item={detailItem}
+            ordinal={1}
+            samePassageOrdinal={samePassageOrdinal}
+            canReport={false}
+            isBookmarked={false}
+            bookmarkDisabled={false}
+            isResultSourceUnavailable={false}
+            onToggleBookmark={() => undefined}
+          />
+        </MemoryRouter>
+      </ToastProvider>
     </QueryClientProvider>
   )
 
@@ -109,4 +122,82 @@ it('names it in Japanese on a Japanese screen (#986)', async () => {
 it('has no same-passage line on the first question of a passage', () => {
   renderDetail(passageItem, null)
   expect(screen.queryByText(/같은 지문/)).toBeNull()
+})
+
+it('shows the passage readings at first and turns them off (#1389, #1413)', async () => {
+  const user = userEvent.setup()
+  renderDetail({
+    ...passageItem,
+    question: {
+      ...passageItem.question,
+      passageFurigana: [{ start: 0, length: 2, reading: 'きょう' }]
+    }
+  })
+  const toggle = (await screen.findByText('ふりがな')).closest('button')
+  if (!toggle) throw new Error('no ふりがな switch')
+  // #1413: after grading the readings start on.
+  expect(toggle).toHaveAttribute('aria-pressed', 'true')
+  expect(document.querySelector('rt')).toHaveTextContent('きょう')
+  await user.click(toggle)
+  expect(toggle).toHaveAttribute('aria-pressed', 'false')
+  expect(document.querySelector('rt')).toBeNull()
+  // The graded value is its own; the solve screen's value is untouched.
+  expect(localStorage.getItem('harumaru:furigana-graded:v1')).toBe('0')
+  expect(localStorage.getItem('harumaru:furigana:v1')).toBeNull()
+})
+
+it('keeps the graded readings on when the solve screen turned them off (#1413)', async () => {
+  act(() => setFurigana(false))
+  renderDetail({
+    ...passageItem,
+    question: {
+      ...passageItem.question,
+      passageFurigana: [{ start: 0, length: 2, reading: 'きょう' }]
+    }
+  })
+  const toggle = (await screen.findByText('ふりがな')).closest('button')
+  expect(toggle).toHaveAttribute('aria-pressed', 'true')
+  expect(document.querySelector('rt')).toHaveTextContent('きょう')
+})
+
+it('hides the switch and the no-readings line when the screen has no readings (#1413)', async () => {
+  renderDetail(passageItem)
+  expect(await screen.findByRole('heading', { level: 2 })).toBeInTheDocument()
+  expect(screen.queryByText('ふりがな')).toBeNull()
+  expect(document.querySelector('.study-furigana-none')).toBeNull()
+})
+
+it('puts one 「문제」 switch over the question, answer and explanation readings when there is no passage (furi3)', async () => {
+  const user = userEvent.setup()
+  renderDetail({
+    ...item,
+    question: {
+      ...item.question,
+      furigana: {
+        question: [{ start: 0, length: 1, reading: 'ほん' }],
+        options: { a: [{ start: 0, length: 2, reading: 'せんたく' }] },
+        explanationKo: [{ start: 0, length: 2, reading: 'かい' }]
+      }
+    }
+  })
+  expect(await screen.findByText('문제')).toBeInTheDocument()
+  const toggle = screen.getByText('ふりがな').closest('button')
+  if (!toggle) throw new Error('no ふりがな switch')
+  const readings = [...document.querySelectorAll('rt')].map(
+    (rt) => rt.textContent
+  )
+  // On at first: the question, both answers (the same option) and the
+  // explanation.
+  expect(readings).toEqual(['ほん', 'せんたく', 'せんたく', 'かい'])
+  expect(document.querySelector('.study-result-question-copy')).toHaveAttribute(
+    'data-furigana'
+  )
+  await user.click(toggle)
+  expect(document.querySelector('rt')).toBeNull()
+})
+
+it('shows no 「문제」 switch while the question has no readings (furi3)', async () => {
+  renderDetail(item)
+  expect(await screen.findByRole('heading', { level: 2 })).toBeInTheDocument()
+  expect(screen.queryByText('ふりがな')).toBeNull()
 })

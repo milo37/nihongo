@@ -67,6 +67,14 @@ export const toPublicPracticeQuestion = (
         passageAudio:
           question.passageAudio === null ? null : { ...question.passageAudio }
       }),
+  ...(question.listeningAudio === undefined
+    ? {}
+    : {
+        listeningAudio:
+          question.listeningAudio === null
+            ? null
+            : { ...question.listeningAudio }
+      }),
   questionText: question.questionText,
   options: question.options.map(({ id, label, text }) => ({
     id,

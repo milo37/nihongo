@@ -187,6 +187,22 @@ describe('wrong-note contracts', () => {
       getWrongNoteParamsSchema.parse({ questionId: id(1).toUpperCase() })
     ).toEqual({ questionId: id(1) })
     expect(getWrongNoteResponseSchema.parse(detail)).toEqual(detail)
+    // #1413: the readings of the question text, options and explanations.
+    const reading = [{ start: 1, length: 1, reading: 'かわ' }]
+    const withReadings = {
+      ...detail,
+      question: {
+        ...reviewedQuestion,
+        questionTextFurigana: reading,
+        options: reviewedQuestion.options.map((option) => ({
+          ...option,
+          textFurigana: null
+        })),
+        explanationJaFurigana: null,
+        explanationKoFurigana: [{ start: 0, length: 1, reading: 'かわ' }]
+      }
+    }
+    expect(getWrongNoteResponseSchema.parse(withReadings)).toEqual(withReadings)
     expect(
       getWrongNoteResponseSchema.parse({
         ...detail,
@@ -229,6 +245,56 @@ describe('wrong-note contracts', () => {
       }
     ]) {
       expect(getWrongNoteResponseSchema.safeParse(invalid).success).toBe(false)
+    }
+  })
+
+  it('#1368 listening detail carries its audio and dialogue like the result', () => {
+    const listening = {
+      ...reviewedQuestion,
+      subject: 'LISTENING',
+      questionType: 'QUICK_RESPONSE',
+      questionText: '',
+      options: reviewedQuestion.options.slice(0, 3),
+      tags: [{ id: id(21), label: 'N5 청해' }],
+      listeningAudio: { key: 'a'.repeat(64), durationMs: 5200 },
+      listeningScript: [
+        { speaker: 'M', text: 'すみません、駅はどこですか。' },
+        { speaker: 'N', text: '女の人は何と言いますか。' }
+      ]
+    }
+    const detail = {
+      wrongNote: {
+        ...summary,
+        subject: 'LISTENING',
+        questionType: 'QUICK_RESPONSE',
+        // A quick response has no text: the line is its first dialogue line.
+        questionPreview: 'すみません、駅はどこですか。',
+        tags: ['N5 청해'],
+        reviewAvailability: 'AVAILABLE'
+      },
+      question: listening,
+      memo: null,
+      lastWrongQuestionVersionId: listening.questionVersionId,
+      currentReviewQuestionVersionId: listening.questionVersionId
+    }
+    expect(getWrongNoteResponseSchema.parse(detail).question).toMatchObject({
+      listeningAudio: listening.listeningAudio,
+      listeningScript: listening.listeningScript
+    })
+    expect(
+      getWrongNoteResponseSchema.parse({
+        ...detail,
+        question: { ...listening, listeningAudio: null }
+      }).question.listeningAudio
+    ).toBeNull()
+    for (const question of [
+      { ...listening, listeningScript: [] },
+      { ...listening, listeningScript: [{ speaker: 'X', text: 'はい' }] },
+      { ...listening, listeningAudio: { key: 'short', durationMs: 1 } }
+    ]) {
+      expect(
+        getWrongNoteResponseSchema.safeParse({ ...detail, question }).success
+      ).toBe(false)
     }
   })
 

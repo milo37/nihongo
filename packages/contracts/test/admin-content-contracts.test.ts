@@ -96,6 +96,7 @@ const importItem: AdminImportItem = {
     difficulty: 'NORMAL',
     questionText: '빈칸에 알맞은 표현을 고르세요.',
     passage: null,
+    script: null,
     explanationKo: '문법 설명입니다.',
     explanationJa: null,
     tagNames: ['문법'],
@@ -557,7 +558,7 @@ describe('future import and report contracts', () => {
     expect(() =>
       assertListAdminTagsForRequest(
         { limit: 1 },
-        { items: [{ ...tag, subject: 'LISTENING' }] }
+        { items: [{ ...tag, subject: 'SPEAKING' }] }
       )
     ).toThrow()
   })

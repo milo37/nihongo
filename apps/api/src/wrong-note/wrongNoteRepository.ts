@@ -1,5 +1,18 @@
 import type { WrongNoteSummary } from '@nihongo/contracts/wrong-note/list-wrong-notes'
+import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
+import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
+import { listeningReview } from '../question/listeningReview.js'
+import { toPassageFurigana } from '../question/passageFurigana.js'
+import {
+  findTextFurigana,
+  toReviewedReadings,
+  type ReviewedReadings,
+  type TextFuriganaRow
+} from '../question/reviewedFurigana.js'
 
 interface HistoricalQuestionTagRecord {
   readonly id: string
@@ -18,6 +31,8 @@ export interface HistoricalQuestionSummaryRecord {
   readonly level: WrongNoteSummary['level']
   readonly questionText: string
   readonly questionType: WrongNoteSummary['questionType']
+  /** #1368: listening only; the list line of a question without text. */
+  readonly listeningScript?: ListeningScript
   readonly questionVersionId: string
   readonly subject: WrongNoteSummary['subject']
   readonly tags: readonly HistoricalQuestionTagRecord[]
@@ -30,6 +45,10 @@ export interface HistoricalReviewedQuestionRecord extends HistoricalQuestionSumm
   readonly explanationKo: string
   readonly options: readonly HistoricalQuestionOptionRecord[]
   readonly passage: string | null
+  readonly passageFurigana: readonly FuriganaSegment[] | null
+  readonly listeningAudio?: ListeningAudioRef | null
+  /** #1413: readings of the question text, options and explanations. */
+  readonly readings?: ReviewedReadings
 }
 
 export interface WrongNoteReadRecord {
@@ -126,7 +145,13 @@ const detailVersionSelect = {
   level: true,
   subject: true,
   questionType: true,
-  readingPassage: { select: { text: true } },
+  readingPassage: {
+    select: {
+      text: true,
+      furigana: { select: { origin: true, textMd5: true, segments: true } }
+    }
+  },
+  listeningScript: true,
   questionText: true,
   correctOptionId: true,
   explanationKo: true,
@@ -173,7 +198,8 @@ const toDetailRecord = (
       readonly labelJa: string | null
     }
     readonly tagId: string
-  }[]
+  }[],
+  textFurigana: readonly TextFuriganaRow[]
 ): WrongNoteDetailRecord => ({
   id: row.id,
   questionId: row.questionId,
@@ -194,13 +220,23 @@ const toDetailRecord = (
     subject: version.subject,
     questionType: version.questionType,
     passage: version.readingPassage?.text ?? null,
+    passageFurigana: toPassageFurigana(
+      version.readingPassage?.text ?? null,
+      version.readingPassage?.furigana
+    ),
     questionText: version.questionText,
     correctOptionId: version.correctOptionId,
     explanationKo: version.explanationKo,
     explanationJa: version.explanationJa,
     difficulty: version.difficulty,
     options: version.options,
-    tags: toTags(tags)
+    readings: toReviewedReadings(version, version.options, textFurigana),
+    tags: toTags(tags),
+    ...listeningReview(
+      version.questionType,
+      version.listeningScript,
+      version.options
+    )
   }
 })
 
@@ -250,7 +286,13 @@ export const createPrismaWrongNoteRepository = (
             'WrongNote references a missing question projection.'
           )
         }
-        return toDetailRecord(row, question, version, tags)
+        // #1413: readings of the question text, options and explanations.
+        const textFurigana = await findTextFurigana(
+          transaction,
+          [version.id],
+          version.options.map(({ id }) => id)
+        )
+        return toDetailRecord(row, question, version, tags, textFurigana)
       })
     )
 })

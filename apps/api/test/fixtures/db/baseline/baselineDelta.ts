@@ -300,6 +300,42 @@ const FORWARD_SOURCE_REPLACEMENTS: ReadonlyArray<readonly [string, string]> = [
         )
     ) OR expected_fingerprint IS NULL`,
     '    ) OR expected_fingerprint IS NULL'
+  ],
+  // #1368: a quick response question has three options.
+  [
+    '  expected_fingerprint TEXT;\n',
+    '  expected_fingerprint TEXT;\n  expected_option_count INTEGER;\n'
+  ],
+  [
+    '  expected_fingerprint := "question_version_fingerprint"(target_version_id);\n',
+    `  expected_fingerprint := "question_version_fingerprint"(target_version_id);
+  -- #1368: a quick response question has three options; every other type four.
+  expected_option_count := CASE WHEN version_row."questionType" = 'QUICK_RESPONSE'
+    THEN 3 ELSE 4 END;
+`
+  ],
+  [
+    'option_count <> 4 OR normalized_option_count <> 4',
+    `option_count <> expected_option_count
+    OR normalized_option_count <> expected_option_count`
+  ],
+  // #1368: the fingerprint reads the script of a listening version only.
+  [
+    `    ',"questionType":' || to_json(version_row."questionType"::TEXT)::TEXT ||
+`,
+    `    ',"questionType":' || to_json(version_row."questionType"::TEXT)::TEXT ||
+    -- #1368: only a listening version has a script; every other version's
+    -- identity text stays byte for byte what it was.
+    CASE WHEN version_row."listeningScript" IS NULL THEN '' ELSE
+      ',"script":' || (
+        SELECT '[' || string_agg(
+          to_json((line ->> 'speaker') || ':' ||
+            "normalize_duplicate_text"(line ->> 'text'))::TEXT,
+          ',' ORDER BY position) || ']'
+        FROM jsonb_array_elements(version_row."listeningScript")
+          WITH ORDINALITY AS script(line, position))
+    END ||
+`
   ]
 ]
 
@@ -523,6 +559,56 @@ const ADDED_FURIGANA_TYPES = new Set(['FuriganaTarget', 'FuriganaOrigin'])
 const isAddedFurigana = (row: Record<string, unknown>): boolean =>
   row.table === ADDED_FURIGANA_TABLE
 
+/**
+ * #1368: listening. The subject and type labels, the script column with its
+ * check and shape function, the member-only session check, the listening
+ * branch of the content type check, quick response's optional question text
+ * and the fingerprint trigger watching the script. Only these exact
+ * definitions map back.
+ */
+const ADDED_LISTENING_LABELS = new Set([
+  'LISTENING',
+  'QUICK_RESPONSE',
+  'POINT_COMPREHENSION',
+  'SUMMARY_COMPREHENSION',
+  'TASK_COMPREHENSION',
+  'INTEGRATED_COMPREHENSION'
+])
+const ADDED_LISTENING_FUNCTION = 'listening_script_valid'
+const ADDED_LISTENING_CHECKS = new Set([
+  'QuestionVersion_listening_script_check',
+  'StudySession_listening_member_check'
+])
+const isAddedListening = (row: Record<string, unknown>): boolean =>
+  (row.table === 'QuestionVersion' && row.name === 'listeningScript') ||
+  ADDED_LISTENING_CHECKS.has(String(row.name))
+const LISTENING_CONTENT_BRANCH = `ORsubject='LISTENING'::"QuestionSubject"AND"passageId"ISNULLAND"listeningScript"ISNOTNULLAND"questionType"='QUICK_RESPONSE'::"QuestionType"ORlevel=ANYARRAY['N3'::"JlptLevel",'N2'::"JlptLevel",'N1'::"JlptLevel"]AND"questionType"=ANYARRAY['POINT_COMPREHENSION'::"QuestionType",'SUMMARY_COMPREHENSION'::"QuestionType"]ORlevel=ANYARRAY['N2'::"JlptLevel",'N1'::"JlptLevel"]AND"questionType"=ANYARRAY['TASK_COMPREHENSION'::"QuestionType",'INTEGRATED_COMPREHENSION'::"QuestionType"]`
+const LISTENING_NONBLANK_CHECK = `CHECKbtrim"questionText"<>''::textOR"questionType"='QUICK_RESPONSE'::"QuestionType"ANDbtrim"explanationKo"<>''::textAND"explanationJa"ISNULLORbtrim"explanationJa"<>''::text`
+const withoutListeningChecks = (
+  row: Record<string, unknown>
+): Record<string, unknown> => {
+  if (row.table !== 'QuestionVersion') return row
+  const definition = String(row.definition)
+  if (
+    row.name === CONTENT_TYPE_CHECK &&
+    definition.endsWith(LISTENING_CONTENT_BRANCH)
+  ) {
+    return {
+      ...row,
+      definition: definition.slice(0, -LISTENING_CONTENT_BRANCH.length)
+    }
+  }
+  return row.name === NONBLANK_CHECK && definition === LISTENING_NONBLANK_CHECK
+    ? { ...row, definition: PASSAGE_FREE_NONBLANK_CHECK }
+    : row
+}
+const withoutListeningTrigger = (
+  row: Record<string, unknown>
+): Record<string, unknown> =>
+  row.name === FINGERPRINT_TRIGGER && typeof row.definition === 'string'
+    ? { ...row, definition: row.definition.replace('"listeningScript", ', '') }
+    : row
+
 /** #1046: the web push subscription table. */
 const ADDED_PUSH_SUBSCRIPTION_TABLE = 'PushSubscription'
 const isAddedPushSubscription = (row: Record<string, unknown>): boolean =>
@@ -572,7 +658,8 @@ const withBaselineErasureStatus = (
  * count table, the #1085 consent table, the #1090 study goal table, the
  * #1094 stamp ledger, the #1043 rush best table, the #986 reading passage
  * objects, the #1182 furigana table, the #1046 push subscription table,
- * the #702 re-apply function, and the JLP-715 CHECK function search_path.
+ * the #702 re-apply function, the JLP-715 CHECK function search_path and
+ * the #1368 listening objects.
  */
 export const withoutForwardChanges = (
   catalog: SchemaCatalog
@@ -589,9 +676,9 @@ export const withoutForwardChanges = (
       Array.isArray(row.labels)
         ? {
             ...row,
-            labels: row.labels.map((label) =>
-              label === 'OWNED_V1' ? 'PHASE7_V1' : label
-            )
+            labels: row.labels
+              .filter((label) => !ADDED_LISTENING_LABELS.has(String(label)))
+              .map((label) => (label === 'OWNED_V1' ? 'PHASE7_V1' : label))
           }
         : row
     ),
@@ -633,6 +720,7 @@ export const withoutForwardChanges = (
           !isDroppedPassageColumn(row) &&
           !isAddedFurigana(row) &&
           !isAddedPushSubscription(row) &&
+          !isAddedListening(row) &&
           !isRetiredVerification(row)
       )
       .map(withBaselineTargetLevelAcl)
@@ -654,10 +742,12 @@ export const withoutForwardChanges = (
         !isAddedReadingPassage(row) &&
         !isAddedFurigana(row) &&
         !isAddedPushSubscription(row) &&
+        !isAddedListening(row) &&
         !isRetiredVerification(row)
     )
     .map(withBaselineProofBound)
     .map(withBaselineErasureStatus)
+    .map(withoutListeningChecks)
     .map(withBaselinePassageChecks),
   indexes: catalog.indexes.filter(
     (row) =>
@@ -686,6 +776,7 @@ export const withoutForwardChanges = (
         row.name !== ADDED_PASSAGE_GROUP_TRIGGER &&
         !DROPPED_TRIGGERS.has(String(row.name))
     )
+    .map(withoutListeningTrigger)
     .map(withBaselineFingerprintTrigger),
   functions: catalog.functions
     .filter(
@@ -696,6 +787,7 @@ export const withoutForwardChanges = (
         name !== ADDED_PASSAGE_LINK_FUNCTION &&
         name !== ADDED_PASSAGE_GROUP_FUNCTION &&
         name !== ADDED_PASSAGE_RESOLVE_FUNCTION &&
+        name !== ADDED_LISTENING_FUNCTION &&
         name !== RETIRED_VERIFICATION_FUNCTION
     )
     .map((row) =>

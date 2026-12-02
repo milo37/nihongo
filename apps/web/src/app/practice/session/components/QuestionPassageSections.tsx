@@ -1,13 +1,15 @@
 import { useTranslation } from 'react-i18next'
 import type { ReactElement } from 'react'
 import { setFurigana } from '@app/practice/session/useFurigana'
+import type { FuriganaScope } from '@app/practice/session/useFurigana'
 import { PlayIcon } from '@app/practice/session/passageAudio/passageAudioIcons'
 import type { usePassageAudio } from '@app/practice/session/passageAudio/usePassageAudio'
 import { SheetTail } from '@common/components/manuscript/ManuscriptSheet'
 
 /**
  * The passage head row: its name, [듣기] when there is audio, and the
- * furigana switch.
+ * furigana switch. furi3: a graded question without a passage uses the same
+ * row named 「문제」, without audio.
  */
 export const PassageHead = ({
   audio,
@@ -15,22 +17,34 @@ export const PassageHead = ({
   hasAudio,
   hasFurigana,
   isFuriganaOn,
-  onOpenForAudio
+  label = 'passage',
+  onOpenForAudio,
+  scope = 'solve'
 }: {
-  audio: ReturnType<typeof usePassageAudio>
-  audioRowId: string
+  audio?: ReturnType<typeof usePassageAudio>
+  audioRowId?: string
   hasAudio: boolean
   hasFurigana: boolean
   isFuriganaOn: boolean
+  /** #1368: a listening question's head names the audio, with no switch. */
+  label?: 'passage' | 'question' | 'listening'
   /** #986: opens a folded passage before the bar shows. */
-  onOpenForAudio: () => void
+  onOpenForAudio?: () => void
+  /** #1413: graded screens keep their own furigana value. */
+  scope?: FuriganaScope
 }): ReactElement => {
   const { t } = useTranslation('practice')
   return (
     <p className="study-passage-head">
       <SheetTail side="left" />
-      {t('session.question.passageLabel')}
-      {hasAudio ? (
+      {t(
+        label === 'listening'
+          ? 'session.question.listeningLabel'
+          : label === 'question'
+            ? 'session.question.questionLabel'
+            : 'session.question.passageLabel'
+      )}
+      {hasAudio && audio ? (
         <button
           aria-controls={audio.isOpen ? audioRowId : undefined}
           aria-disabled={audio.isWaiting || undefined}
@@ -46,7 +60,7 @@ export const PassageHead = ({
                   if (audio.isWaiting) return
                   // #986: the reading word must be visible, so a folded
                   // passage opens with the bar and stays open after it.
-                  onOpenForAudio()
+                  onOpenForAudio?.()
                   audio.open()
                 }
           }
@@ -61,18 +75,21 @@ export const PassageHead = ({
           </span>
         </button>
       ) : null}
-      <button
-        aria-label={t('session.question.furiganaLabel')}
-        aria-pressed={hasFurigana && isFuriganaOn}
-        className="study-furigana-toggle"
-        disabled={!hasFurigana}
-        type="button"
-        onClick={() => setFurigana(!isFuriganaOn)}
-      >
-        <span aria-hidden="true" className="study-furigana-box" />
-        {/* Only the word is Japanese; the name is read in the UI language. */}
-        <span lang="ja">ふりがな</span>
-      </button>
+      {/* #1413: a screen with no readings has no switch (no control that
+          cannot be used); the head row stays. */}
+      {label === 'listening' || !hasFurigana ? null : (
+        <button
+          aria-label={t('session.question.furiganaLabel')}
+          aria-pressed={isFuriganaOn}
+          className="study-furigana-toggle"
+          type="button"
+          onClick={() => setFurigana(!isFuriganaOn, scope)}
+        >
+          <span aria-hidden="true" className="study-furigana-box" />
+          {/* Only the word is Japanese; the name is read in the UI language. */}
+          <span lang="ja">ふりがな</span>
+        </button>
+      )}
     </p>
   )
 }

@@ -1,4 +1,10 @@
+import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
+import type { GradedFurigana } from '@app/practice/session/passageFurigana'
+import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
 import type {
   JlptLevel,
   PracticeQuestionOption,
@@ -7,6 +13,34 @@ import type {
   QuestionType,
   WrongNoteStatus
 } from '@nihongo/browser/common/types/domain'
+
+// #1413: kept here, not in passageFurigana (solve screen), so the result and
+// wrong-note reads share this chunk instead of splitting out a new file.
+type Readings = readonly FuriganaSegment[] | null | undefined
+
+/**
+ * #1413: the graded readings as the API sends them (result, review and
+ * wrong-note reads), keyed for the screens. Options without readings are left
+ * out; a text without readings stays null.
+ */
+export const toGradedFurigana = (question: {
+  readonly questionTextFurigana?: Readings
+  readonly options: ReadonlyArray<{
+    readonly id: string
+    readonly textFurigana?: Readings
+  }>
+  readonly explanationJaFurigana?: Readings
+  readonly explanationKoFurigana?: Readings
+}): GradedFurigana => ({
+  question: question.questionTextFurigana ?? null,
+  options: Object.fromEntries(
+    question.options.flatMap(({ id, textFurigana }) =>
+      textFurigana?.length ? [[id, textFurigana]] : []
+    )
+  ),
+  explanationJa: question.explanationJaFurigana ?? null,
+  explanationKo: question.explanationKoFurigana ?? null
+})
 
 interface StudyResultQuestionView {
   id: string
@@ -17,6 +51,14 @@ interface StudyResultQuestionView {
   passage: string | null
   /** #986: questions on the same passage share it; absent from older APIs. */
   passageId?: string | null
+  /** #1368: a listening question's dialogue audio. */
+  listeningAudio?: ListeningAudioRef | null
+  /** #1368: the dialogue, after grading. */
+  listeningScript?: ListeningScript | null
+  /** #1389: the reviewed readings, as on the solve screen; null if none. */
+  passageFurigana?: readonly FuriganaSegment[] | null
+  /** #1413: question, option and explanation readings. */
+  furigana?: GradedFurigana
   questionText: string
   options: PracticeQuestionOption[]
   difficulty: QuestionDifficulty
@@ -80,6 +122,10 @@ export const toCanonicalStudyResultView = (
         questionType: item.question.questionType,
         passage: item.question.passage,
         passageId: item.question.passageId ?? null,
+        listeningAudio: item.question.listeningAudio ?? null,
+        listeningScript: item.question.listeningScript ?? null,
+        passageFurigana: item.question.passageFurigana ?? null,
+        furigana: toGradedFurigana(item.question),
         questionText: item.question.questionText,
         options: item.question.options,
         difficulty: item.question.difficulty,

@@ -1,7 +1,7 @@
 # Question import v1 (STAGING and PRODUCTION)
 
-How to put the reviewed question set (1723 questions, 18 tags) on a new
-environment after its first deploy: load the tag list, import the thirty-five files,
+How to put the reviewed question set (2490 questions, 23 tags) on a new
+environment after its first deploy: load the tag list, import the fifty-five files,
 then request review, approve and publish in bulk from the admin question list.
 The same path ran end to end on an empty local database (see "Local
 rehearsal").
@@ -15,10 +15,10 @@ runbook. The API starts without tags; the import refuses unknown tags.
 
 ## Inputs (in the repository)
 
-| What             | File                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Tag list (18)    | `content/taxonomy/tags.v2.json`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| Questions (1723) | `content/question-imports/n5.v1.json`, `n4.v1.json`, `n3.v1.json`, `n2.v1.json`, `n1.v1.json` (50 each, #785), `n5.add.v1.json` … `n1.add.v1.json` (50 each, JLP-816), `n5.add2.v1.json` … `n1.add2.v1.json` (50 each, #1081) and `n5.kanji.v1.json` … `n1.kanji.v1.json` (27/28/28/27/28 kanji reading, #1043) and `n1.b1.v1.json` (45 N1 reading on 30 passages, #1239) and `n2.b2.v1.json` (45 N2 reading on 30 passages, #1239), `n3.b3.v1.json` (45 N3 reading on 30 passages, #1239) `n2.b4.v1.json` (60 N2 grammar, #1239) `n3.b5.v1.json` (60 N3 grammar, #1239) `n4.b6.v1.json` (45 N4 reading on 30 passages, #1239) `n5.b7.v1.json` (45 N5 reading on 30 passages, #1239) `n1.b8.v1.json` (60 N1 grammar, #1239) `n4.b9.v1.json` (60 N4 grammar, 9 on passages, #1239) `n5.b10.v1.json` (60 N5 grammar, #1239) and `n5.b11.v1.json` … `n1.b11.v1.json` (62 vocabulary each, #1239); 100 per file at most |
+| What             | File                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Tag list (23)    | `content/taxonomy/tags.v2.json`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Questions (2490) | `content/question-imports/n5.v1.json`, `n4.v1.json`, `n3.v1.json`, `n2.v1.json`, `n1.v1.json` (50 each, #785), `n5.add.v1.json` … `n1.add.v1.json` (50 each, JLP-816), `n5.add2.v1.json` … `n1.add2.v1.json` (50 each, #1081) and `n5.kanji.v1.json` … `n1.kanji.v1.json` (27/28/28/27/28 kanji reading, #1043) and `n1.b1.v1.json` (45 N1 reading on 30 passages, #1239) and `n2.b2.v1.json` (45 N2 reading on 30 passages, #1239), `n3.b3.v1.json` (45 N3 reading on 30 passages, #1239) `n2.b4.v1.json` (60 N2 grammar, #1239) `n3.b5.v1.json` (60 N3 grammar, #1239) `n4.b6.v1.json` (45 N4 reading on 30 passages, #1239) `n5.b7.v1.json` (45 N5 reading on 30 passages, #1239) `n1.b8.v1.json` (60 N1 grammar, #1239) `n4.b9.v1.json` (60 N4 grammar, 9 on passages, #1239) `n5.b10.v1.json` (60 N5 grammar, #1239) and `n5.b11.v1.json` … `n1.b11.v1.json` (62 vocabulary each, #1239) and `n1.b13.v1.json` (45 N1 reading on 30 passages, #1364) and `n2.b13.v1.json` (45 N2 reading on 30 passages, #1364) and `n3.b13.v1.json` (45 N3 reading on 30 passages, #1364) and `n4.b13.v1.json` (45 N4 reading on 30 passages, #1364) and `n5.b13.v1.json` (45 N5 reading on 30 passages, #1364) and `n1.r3.v1.json` … `n5.r3.v1.json` (45 reading on 30 passages each, round three) and `n1.listening.v1.json` … `n5.listening.v1.json` (50/50/38/20/20 listening, #1368) and `n5.g4.v1.json` … `n1.g4.v1.json` (38/25/25/31/20 grammar and vocabulary, round four); 100 per file at most | ,   |
 
 Use the files of the release that is deployed (`/opt/harumaru/current-release`).
 
@@ -49,7 +49,7 @@ docker compose --profile operator run --rm --no-deps -T \
   as in `first-admin.v1.md`, and read the line with
   `aws ssm get-command-invocation`.
 
-## 2. Import the thirty-five files (admin, browser)
+## 2. Import the fifty-five files (admin, browser)
 
 As the first admin, open `/admin/questions/import`. For each file, in the
 order of the table above:
@@ -86,22 +86,23 @@ batches share one limit: **30 calls per 15 minutes**, per admin and per IP
 
 | Work                                    | Calls   |
 | --------------------------------------- | ------- |
-| Import apply (35 files)                 | 35      |
-| Review request (1723 drafts, 20 a call) | 87      |
-| Approve (18 pages)                      | 18      |
-| Publish (18 pages)                      | 18      |
-| **Total**                               | **158** |
+| Import apply (55 files)                 | 55      |
+| Review request (2490 drafts, 20 a call) | 125     |
+| Approve (25 pages)                      | 25      |
+| Publish (25 pages)                      | 25      |
+| **Total**                               | **230** |
 
-That is six 15-minute windows, about 75 minutes or more:
+That is eight 15-minute windows, about 105 minutes or more:
 
 1. Import apply files 1–30 (30).
-2. Wait 15 minutes. Import apply files 31–35 (5) + review request pages 1–5
-   (5 each, 25).
-3. Wait 15 minutes. Review request pages 6–11 (5 each, 30).
-4. Wait 15 minutes. Review request pages 12–17 (5 each, 30).
-5. Wait 15 minutes. Review request page 18 (2) + approve pages 1–18 (18) +
-   publish pages 1–10 (10).
-6. Wait 15 minutes. Publish pages 11–18 (8).
+2. Wait 15 minutes. Import apply files 31–55 (25) + review request page 1
+   (5).
+3. Wait 15 minutes. Review request pages 2–7 (5 each, 30).
+4. Wait 15 minutes. Review request pages 8–13 (5 each, 30).
+5. Wait 15 minutes. Review request pages 14–19 (5 each, 30).
+6. Wait 15 minutes. Review request pages 20–25 (5 each, 30).
+7. Wait 15 minutes. Approve pages 1–25 (25) + publish pages 1–5 (5).
+8. Wait 15 minutes. Publish pages 6–25 (20).
 
 At the limit the dialog shows **요청이 너무 많습니다** (HTTP 429), and the
 review request marks the batches it did not send as not sent. Wait 15
@@ -111,11 +112,11 @@ with Google again (fresh sign-in).
 
 ## Check
 
-- `/admin/questions` with the filter **공개본 있음** shows 1413.
+- `/admin/questions` with the filter **공개본 있음** shows 2490.
 - A learner account starts an N5 vocabulary session and gets questions.
 - On the host (optional):
   `docker compose exec -T postgres psql -U postgres -d nihongo -c 'SELECT count(*) FROM "Question" WHERE "currentPublishedVersionId" IS NOT NULL'`
-  returns 1413, and `SELECT count(*) FROM "Tag"` returns 18.
+  returns 2490, and `SELECT count(*) FROM "Tag"` returns 23.
 
 ## If something fails
 

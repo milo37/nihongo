@@ -5,6 +5,7 @@ import type {
 import { isoDateTimeSchema } from '@nihongo/contracts/common/date'
 import { getCanonicalQuestionId } from '@mocks/adapters/questionContractAdapter'
 import { createMockWrongNoteQuestionPreview } from '@mocks/adapters/wrongNoteReadContractAdapter'
+import { mockPreviewText } from '@mocks/data/questions/listening'
 import type {
   MockCanonicalDashboardRecord,
   MockCanonicalDashboardSessionRecord,
@@ -13,6 +14,16 @@ import type {
 
 const DAY_MILLISECONDS = 24 * 60 * 60 * 1_000
 const SUBJECTS = ['VOCABULARY', 'GRAMMAR', 'READING'] as const
+type DashboardSubject = (typeof SUBJECTS)[number]
+// The dashboard contract lists these three subjects only (same as the API).
+const isDashboardSubject = (subject: string): subject is DashboardSubject =>
+  (SUBJECTS as readonly string[]).includes(subject)
+const toDashboardSubject = (subject: string): DashboardSubject => {
+  if (!isDashboardSubject(subject)) {
+    throw new MockDashboardIntegrityError(`${subject} is not on the dashboard.`)
+  }
+  return subject
+}
 
 export class MockDashboardIntegrityError extends Error {
   constructor(message: string) {
@@ -81,7 +92,7 @@ const isInActivityRange = (
 const toRecentSession = (record: MockCanonicalDashboardSessionRecord) => ({
   id: record.id,
   level: record.level,
-  subject: record.subject,
+  subject: toDashboardSubject(record.subject),
   mode: record.mode,
   totalCount: record.totalCount,
   correctCount: record.correctCount,
@@ -98,10 +109,10 @@ const toRecentSession = (record: MockCanonicalDashboardSessionRecord) => ({
 const toRepeatedWrongQuestion = (record: MockCanonicalWrongNoteRecord) => ({
   questionId: getCanonicalQuestionId(record.lastWrongQuestion),
   questionPreview: createMockWrongNoteQuestionPreview(
-    record.lastWrongQuestion.questionText
+    mockPreviewText(record.lastWrongQuestion)
   ),
   level: record.lastWrongQuestion.level,
-  subject: record.lastWrongQuestion.subject,
+  subject: toDashboardSubject(record.lastWrongQuestion.subject),
   wrongCount: record.wrongCount,
   status: record.status
 })
@@ -193,6 +204,7 @@ export const toContractDashboardStats = (
     weakestSubject,
     subjectStats,
     recentStudySessions: activitySessions
+      .filter((session) => isDashboardSubject(session.subject))
       .toSorted(
         (left, right) =>
           parseIsoTime(right.submittedAt, 'submittedAt') -
@@ -206,6 +218,7 @@ export const toContractDashboardStats = (
       count: toSafeCount(dailyCountByDate.get(date) ?? 0n, `daily.${date}`)
     })),
     repeatedWrongQuestions: wrongNotes
+      .filter((note) => isDashboardSubject(note.lastWrongQuestion.subject))
       .toSorted(
         (left, right) =>
           right.wrongCount - left.wrongCount ||

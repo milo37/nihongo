@@ -1,3 +1,7 @@
+import {
+  allowsNoQuestionText,
+  questionOptionCount
+} from '@nihongo/contracts/question/listening'
 import { createHash, randomUUID } from 'node:crypto'
 import {
   ADMIN_QUESTION_TAG_LIMIT,
@@ -44,6 +48,7 @@ export const contentFingerprint = (
         passage: content.passage,
         questionText: content.questionText,
         questionType: content.questionType,
+        script: content.script,
         subject: content.subject
       }),
       'utf8'
@@ -105,8 +110,11 @@ export const eligibleImportFingerprints = (
       const passageIsValid =
         item.content.subject === 'READING'
           ? item.content.passage !== null
-          : item.content.questionType === 'TEXT_GRAMMAR' ||
-            item.content.passage === null
+          : item.content.subject === 'LISTENING'
+            ? item.content.passage === null && item.content.script !== null
+            : (item.content.questionType === 'TEXT_GRAMMAR' ||
+                item.content.passage === null) &&
+              item.content.script === null
       return !duplicateOptionKey &&
         !duplicateOptionText &&
         correctKeyMatchCount === 1 &&
@@ -260,8 +268,43 @@ export const collectImportValidation = async (
     const passageIsValid =
       item.content.subject === 'READING'
         ? item.content.passage !== null
-        : item.content.questionType === 'TEXT_GRAMMAR' ||
-          item.content.passage === null
+        : item.content.subject === 'LISTENING'
+          ? item.content.passage === null
+          : item.content.questionType === 'TEXT_GRAMMAR' ||
+            item.content.passage === null
+    // #1368: a listening question has a script; nothing else does.
+    const scriptIsValid =
+      (item.content.subject === 'LISTENING') === (item.content.script !== null)
+    if (!scriptIsValid) {
+      pushIssue(issues, {
+        itemIndex,
+        fieldPath: `${prefix}/content/script`,
+        code: 'INVALID_CONTENT',
+        message: 'script는 청해 문제에만, 청해 문제에는 반드시 있어야 합니다.'
+      })
+    }
+    const optionCountIsValid =
+      item.content.options.length ===
+      questionOptionCount(item.content.questionType)
+    if (!optionCountIsValid) {
+      pushIssue(issues, {
+        itemIndex,
+        fieldPath: `${prefix}/content/options`,
+        code: 'INVALID_CONTENT',
+        message: '보기 수는 즉시응답 3개, 그 밖 4개여야 합니다.'
+      })
+    }
+    const questionTextIsValid =
+      item.content.questionText !== '' ||
+      allowsNoQuestionText(item.content.questionType)
+    if (!questionTextIsValid) {
+      pushIssue(issues, {
+        itemIndex,
+        fieldPath: `${prefix}/content/questionText`,
+        code: 'INVALID_CONTENT',
+        message: '즉시응답 밖의 문제는 질문 글이 필요합니다.'
+      })
+    }
     if (!passageIsValid) {
       pushIssue(issues, {
         itemIndex,
@@ -289,6 +332,9 @@ export const collectImportValidation = async (
       !hasDuplicateOptionText &&
       correctKeyMatchCount === 1 &&
       passageIsValid &&
+      scriptIsValid &&
+      optionCountIsValid &&
+      questionTextIsValid &&
       contentIsValid
     ) {
       eligibleFingerprints[itemIndex] = contentFingerprint(item.content)
@@ -421,15 +467,16 @@ export const createVersionContent = async (
   await transaction.$executeRawUnsafe(
     `INSERT INTO "QuestionVersion" (
        "id", "questionId", "versionNumber", "level", "subject",
-       "questionType", "passageId", "questionText", "correctOptionId",
-       "explanationKo", "explanationJa", "difficulty", "contentFingerprint",
-       "createdByUserId", "createdByActorId", "createdByRoleSnapshot",
-       "createdByLabelSnapshot", "createdAt", "updatedAt"
+       "questionType", "passageId", "listeningScript", "questionText",
+       "correctOptionId", "explanationKo", "explanationJa", "difficulty",
+       "contentFingerprint", "createdByUserId", "createdByActorId",
+       "createdByRoleSnapshot", "createdByLabelSnapshot", "createdAt",
+       "updatedAt"
      ) VALUES (
        $1, $2, 1, $3::"JlptLevel", $4::"QuestionSubject",
        $5::"QuestionType",
        resolve_reading_passage($2::uuid, $3::"JlptLevel",
-         $4::"QuestionSubject", $6::text), $7, $8, $9, $10,
+         $4::"QuestionSubject", $6::text), $14::jsonb, $7, $8, $9, $10,
        $11::"QuestionDifficulty", repeat('0', 64), $12, $12, 'ADMIN',
        'ACTIVE_ADMIN', $13, $13
      )`,
@@ -445,7 +492,9 @@ export const createVersionContent = async (
     input.content.explanationJa,
     input.content.difficulty,
     input.actorId,
-    input.occurredAt
+    input.occurredAt,
+    // #1368: the listening dialogue, null for every other subject.
+    input.content.script === null ? null : JSON.stringify(input.content.script)
   )
   for (const [index, option] of input.content.options.entries()) {
     await transaction.$executeRawUnsafe(
