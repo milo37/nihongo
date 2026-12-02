@@ -102,7 +102,7 @@ const TIME_AFTER = String.raw`ほど|ぐらい|くらい|ごと|だけ|\{(?:前|
  * 後で・後に あと unless a kanji word is before it (三年後に・閉店後に・締め切り後に ご); a number before
  * 人・年・歳・名 にん・ねん・さい・めい (1人 ひとり, 2人 ふたり), 10月 がつ; X月1日 ついたち; 二十歳 はたち; 一通り
  * ひととおり; 洗濯物 もの; 午前中・午後中 ちゅう; 〜する方・〜ている方・以上の方・
- * 初めての方 かた; 一日中 じゅう; grammar terms 辞書形・ます形・「て形」 けい. No rule turns 行った into いった: 会が行った stays おこなった.
+ * 初めての方 かた (not before へ・に: mostly direction there); 二日〜十日 ふつか〜とおか; 一日中 じゅう; grammar terms 辞書形・ます形・「て形」 けい. No rule turns 行った into いった: 会が行った stays おこなった.
  */
 const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [
@@ -118,13 +118,21 @@ const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   ],
   [
     new RegExp(
-      String.raw`${NO_TENS_BEFORE}\{十\|じゅう\}\{分\|ふん\}(?=[にだな]|\{楽)`,
+      String.raw`${NO_TENS_BEFORE}\{十\|じゅう\}\{分\|ふん\}(?=\{楽)`,
       'gu'
     ),
     '{十分|じゅうぶん}'
   ],
   [/\{後\|のち\}(?!ほど)/gu, '{後|あと}'],
   [/(?<!\}り?)\{後\|ご\}(?=[でに])/gu, '{後|あと}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{一\|いち\}\{人\|ひと\}`, 'gu'),
+    '{一人|ひとり}'
+  ],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{二\|に\}\{人\|ひと\}`, 'gu'),
+    '{二人|ふたり}'
+  ],
   [new RegExp(String.raw`${NUMBER_BEFORE}\{人\|ひと\}`, 'gu'), '{人|にん}'],
   [new RegExp(String.raw`${NUMBER_BEFORE}\{年\|とし\}`, 'gu'), '{年|ねん}'],
   [new RegExp(String.raw`${NUMBER_BEFORE}\{歳\|とし\}`, 'gu'), '{歳|さい}'],
@@ -133,6 +141,51 @@ const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/(?<![0-9０-９])2\{人\|にん\}/gu, '{2人|ふたり}'],
   [/(?<=[0-9０-９])\{月\|つき\}/gu, '{月|がつ}'],
   [/(月\|[ぁ-ゖ]+\}[ \u3000]?)1\{日\|にち\}/gu, '$1{1日|ついたち}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{二\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{二日|ふつか}'
+  ],
+  [/(?<![0-9０-９])2\{日\|にち\}/gu, '{2日|ふつか}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{三\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{三日|みっか}'
+  ],
+  [/(?<![0-9０-９])3\{日\|にち\}/gu, '{3日|みっか}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{四\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{四日|よっか}'
+  ],
+  [/(?<![0-9０-９])4\{日\|にち\}/gu, '{4日|よっか}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{五\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{五日|いつか}'
+  ],
+  [/(?<![0-9０-９])5\{日\|にち\}/gu, '{5日|いつか}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{六\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{六日|むいか}'
+  ],
+  [/(?<![0-9０-９])6\{日\|にち\}/gu, '{6日|むいか}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{七\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{七日|なのか}'
+  ],
+  [/(?<![0-9０-９])7\{日\|にち\}/gu, '{7日|なのか}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{八\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{八日|ようか}'
+  ],
+  [/(?<![0-9０-９])8\{日\|にち\}/gu, '{8日|ようか}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{九\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{九日|ここのか}'
+  ],
+  [/(?<![0-9０-９])9\{日\|にち\}/gu, '{9日|ここのか}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{十\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    '{十日|とおか}'
+  ],
+  [/(?<![0-9０-９])10\{日\|にち\}/gu, '{10日|とおか}'],
   [/\{二\|に\}\{十\|じゅう\}\{歳\|さい\}/gu, '{二十歳|はたち}'],
   [/\{一\|いち\}\{通\|とお\}り/gu, '{一|ひと}{通|とお}り'],
   [/(\{洗濯\|せんたく\})\{物\|ぶつ\}/gu, '$1{物|もの}'],
@@ -147,7 +200,7 @@ const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
     '$1{形|けい}'
   ],
   [
-    /(する|される|した|いる|てる|ない|\{以上\|いじょう\}の|ての)\{方\|ほう\}(?=[はものにでと、。])/gu,
+    /(する|される|した|いる|てる|ない|\{以上\|いじょう\}の|ての)\{方\|ほう\}(?=[はものでと、。])/gu,
     '$1{方|かた}'
   ]
 ]
@@ -168,6 +221,7 @@ const NAME_READINGS: ReadonlyMap<string, readonly [string, string]> = new Map([
   ['上下', ['じょうか', '{上下|じょうげ}']],
   ['日前', ['ひくま', '{日|にち}{前|まえ}']],
   ['寛和', ['ひろかず', '{寛和|かんわ}']],
+  // Only 一日中畑 in the texts; a real surname 中畑 would be wrong here.
   ['中畑', ['なかはた', '{中|じゅう}{畑|はたけ}']]
 ])
 
