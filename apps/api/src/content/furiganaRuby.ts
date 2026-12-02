@@ -61,7 +61,8 @@ const AFTER_DIGIT = String.raw`(?<!\{[一二三四五六七八九十百千]\|[�
  * Counter readings the analyzer reads digit by digit, as reviewers corrected
  * them (#1405): 四時 よじ, 九時 くじ, 七時 しちじ, 四人 よにん, 一人 ひとり,
  * 二人 ふたり, X十分 じゅっぷん, 一しゅうかん・一か月・一こ いっ, 十こ じゅっ,
- * 六こ ろっ, 四年 よねん, 何曜日 なんようび, 十七日 じゅうしちにち and 〜の日 ひ.
+ * 六こ ろっ, 四年 よねん, 何曜日 なんようび, 十七日 じゅうしちにち, 〜の日 ひ and
+ * X月 一日・毎月 一日 ついたち.
  */
 const COUNTER_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/\{四\|よん\}(?=\{(?:時|人\|にん|年))/gu, '{四|よ}'],
@@ -84,7 +85,8 @@ const COUNTER_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/\{六\|ろく\}(?=こ)/gu, '{六|ろっ}'],
   [/\{何\|なに\}(?=\{曜)/gu, '{何|なん}'],
   [/(\{十\|じゅう\})\{七\|なな\}(?=\{日\|にち\})/gu, '$1{七|しち}'],
-  [/の\{日\|にち\}/gu, 'の{日|ひ}']
+  [/の\{日\|にち\}/gu, 'の{日|ひ}'],
+  [/(月\|[ぁ-ゖ]+\}[ \u3000]?)\{一\|いち\}\{日\|にち\}/gu, '$1{一日|ついたち}']
 ]
 
 /** Applies the counter readings to a draft ruby string. */
