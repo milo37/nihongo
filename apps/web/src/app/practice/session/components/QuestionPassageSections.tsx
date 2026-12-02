@@ -75,7 +75,8 @@ export const PassageHead = ({
           </span>
         </button>
       ) : null}
-      {label === 'listening' ? null : (
+      {/* #1413: after grading a screen with no readings has no switch. */}
+      {label === 'listening' || (scope === 'graded' && !hasFurigana) ? null : (
         <button
           aria-label={t('session.question.furiganaLabel')}
           aria-pressed={hasFurigana && isFuriganaOn}

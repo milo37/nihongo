@@ -116,7 +116,7 @@ export const QuestionPassage = ({
           }}
         />
       ) : null}
-      {isFuriganaOn && !hasFurigana ? (
+      {isFuriganaOn && !hasFurigana && furiganaScope === 'solve' ? (
         <p className="study-furigana-none">
           {t('session.question.furiganaNone')}
         </p>

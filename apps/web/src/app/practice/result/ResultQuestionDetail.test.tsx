@@ -160,9 +160,11 @@ it('keeps the graded readings on when the solve screen turned them off (#1413)',
   expect(document.querySelector('rt')).toHaveTextContent('きょう')
 })
 
-it('keeps the switch off when the passage has no readings (#1389)', async () => {
+it('hides the switch and the no-readings line when the screen has no readings (#1413)', async () => {
   renderDetail(passageItem)
-  expect((await screen.findByText('ふりがな')).closest('button')).toBeDisabled()
+  expect(await screen.findByRole('heading', { level: 2 })).toBeInTheDocument()
+  expect(screen.queryByText('ふりがな')).toBeNull()
+  expect(document.querySelector('.study-furigana-none')).toBeNull()
 })
 
 it('puts one 「문제」 switch over the question, answer and explanation readings when there is no passage (furi3)', async () => {
