@@ -67,11 +67,17 @@ export const useStartNextSet = (
   }
   const error = createSession.isError ? createSession.error : null
   const sessionCap = error === null ? null : getSessionCap(error)
+  const accountRestricted = error !== null && isAccountRestrictedApiError(error)
+  const noEligibleQuestions =
+    error !== null && isNoEligibleQuestionsApiError(error)
   return {
-    accountRestricted: error !== null && isAccountRestrictedApiError(error),
-    noEligibleQuestions: error !== null && isNoEligibleQuestionsApiError(error),
+    accountRestricted,
+    noEligibleQuestions,
+    // #1001: refusals with their own notice get no connection toast.
     hasCreateError:
       error !== null &&
+      !noEligibleQuestions &&
+      !accountRestricted &&
       !isGuestLimitReachedApiError(error) &&
       !sessionCap &&
       !isAuthTransitionSupersededError(error),

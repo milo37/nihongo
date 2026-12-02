@@ -1,3 +1,4 @@
+import type { PassageFuriganaRow } from '../question/passageFurigana.js'
 import type {
   JlptLevel,
   QuestionSubject,
@@ -65,6 +66,8 @@ export interface DashboardInsightsReviewRecord {
   readonly level: JlptLevel | null
   readonly questionId: string | null
   readonly questionText: string | null
+  /** JLP-1006: REPEATED_CANDIDATE only, the preview's question text readings. */
+  readonly questionTextFurigana?: PassageFuriganaRow | null
   readonly repeatedCount: bigint | null
   readonly status: WrongNoteStatus | null
   readonly subject: QuestionSubject | null
@@ -481,7 +484,8 @@ export const createDashboardInsightsReviewQuery = (
         schedule."nextReviewAt",
         version."level",
         version."subject",
-        version."questionText"
+        version."questionText",
+        version."id" AS "questionVersionId"
       FROM "WrongNote" AS note
       JOIN "ReviewSchedule" AS schedule
         ON schedule."wrongNoteId" = note."id"
@@ -527,6 +531,7 @@ export const createDashboardInsightsReviewQuery = (
         current_notes."level",
         current_notes."subject",
         current_notes."questionText",
+        current_notes."questionVersionId",
         current_notes."wrongCount",
         current_notes."status",
         current_notes."lastWrongAt"
@@ -604,7 +609,8 @@ export const createDashboardInsightsReviewQuery = (
       NULL::integer AS "wrongCount",
       NULL::"WrongNoteStatus" AS "status",
       NULL::timestamptz AS "lastWrongAt",
-      NULL::boolean AS "isDue"
+      NULL::boolean AS "isDue",
+      NULL::jsonb AS "questionTextFurigana"
     FROM queue_counts
 
     UNION ALL
@@ -621,7 +627,8 @@ export const createDashboardInsightsReviewQuery = (
       NULL::integer,
       NULL::"WrongNoteStatus",
       NULL::timestamptz,
-      NULL::boolean
+      NULL::boolean,
+      NULL::jsonb
     FROM due_groups
 
     UNION ALL
@@ -638,8 +645,20 @@ export const createDashboardInsightsReviewQuery = (
       repeated_candidate."wrongCount",
       repeated_candidate."status",
       repeated_candidate."lastWrongAt",
-      false
+      false,
+      CASE
+        WHEN furigana."id" IS NULL THEN NULL::jsonb
+        ELSE jsonb_build_object(
+          'origin', furigana."origin",
+          'textMd5', furigana."textMd5",
+          'segments', furigana."segments"
+        )
+      END
     FROM repeated_candidate
+    -- JLP-1006: at most one row per version and target (unique index).
+    LEFT JOIN "Furigana" AS furigana
+      ON furigana."questionVersionId" = repeated_candidate."questionVersionId"
+      AND furigana."target" = 'QUESTION_TEXT'::"FuriganaTarget"
 
     UNION ALL
 
@@ -655,7 +674,8 @@ export const createDashboardInsightsReviewQuery = (
       NULL::integer,
       NULL::"WrongNoteStatus",
       NULL::timestamptz,
-      NULL::boolean
+      NULL::boolean,
+      NULL::jsonb
     FROM actionable_counts
 
     ORDER BY "kind", "level", "subject", "questionId"

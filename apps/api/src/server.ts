@@ -25,6 +25,10 @@ import {
   createDailyQuestionService,
   createPrismaDailyQuestionRepository
 } from './question/dailyQuestion.js'
+import {
+  createPrismaQuestionSubjectsRepository,
+  createQuestionSubjectsService
+} from './question/questionSubjects.js'
 import { createApplicationRateLimiter } from './middleware/applicationRateLimiter.js'
 import { createPrismaStudySessionRepository } from './study/studySessionRepository.js'
 import { createStudySessionService } from './study/studySessionService.js'
@@ -157,6 +161,10 @@ const guestPrincipalService = createGuestPrincipalService({
 const principalService = ssoAuthentication.principalService
 const dailyQuestionReader = createDailyQuestionService(
   createPrismaDailyQuestionRepository(database.client)
+)
+const questionSubjectsReader = createQuestionSubjectsService(
+  createPrismaQuestionSubjectsRepository(database.client),
+  { listeningAvailable: Boolean(environment.LISTENING_AUDIO_BUCKET) }
 )
 const studySessionService = createStudySessionService(
   createPrismaStudySessionRepository(database.client),
@@ -324,6 +332,7 @@ const app = createApiApp({
     wrongNoteService
   },
   dailyQuestionReader,
+  questionSubjectsReader,
   questionReadSecurity: {
     environment,
     rateLimiter: applicationRateLimiter

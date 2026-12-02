@@ -529,6 +529,10 @@ describe('PracticePage setup', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent(
       "지금 조건으로는 '랜덤'에서 풀 수 있는 문제가 없어요."
     )
+    // #1001: the notice says why; no "check your internet" toast with it.
+    expect(
+      screen.queryByText('학습을 시작하지 못했어요', { exact: false })
+    ).toBeNull()
     expect(requested).toMatchObject({
       level: 'N2',
       subject: 'VOCABULARY',
