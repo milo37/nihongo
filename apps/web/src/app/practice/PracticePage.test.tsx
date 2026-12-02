@@ -169,7 +169,9 @@ describe('PracticePage setup', () => {
     expect(
       await screen.findByRole('button', { name: 'N3 청해 5문제 시작' })
     ).toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: /^청해 .*회원 전용$/ })).toBeNull()
+    expect(
+      screen.queryByRole('button', { name: /^청해 .*회원 전용$/ })
+    ).toBeNull()
   })
 
   it('독해 10을 고르고 어휘에 갔다 독해로 돌아오면 기본 5로 돌아온다 (#1244)', async () => {
