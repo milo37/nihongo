@@ -8,7 +8,7 @@ import { GuestDailyLimitCard } from '@app/practice/components/GuestDailyLimitCar
 import { GuestUrlLockedNotice } from '@app/practice/components/GuestSetupNotices'
 import { ResumablePractice } from '@app/practice/components/ResumablePractice'
 import { usePracticeSetupController } from '@app/practice/hooks/usePracticeSetupController'
-import { levels, modes } from '@app/practice/practiceSetupOptions'
+import { levels, modes, subjects } from '@app/practice/practiceSetupOptions'
 import { useAuth } from '@nihongo/browser/provider/ProtectedRouteProvider'
 import { RushEntry } from '@app/practice/rush/RushEntry'
 
@@ -74,10 +74,11 @@ export const PracticePage = (): ReactElement => {
         count={count}
         mode={mode}
         levels={levels}
-        subjects={setup.subjects}
+        subjects={subjects}
         modes={modes}
         isReady={setup.isReady}
         isGuest={setup.isGuest}
+        isListeningUpcoming={setup.isListeningUpcoming}
         listeningLoginHref={listeningLoginHref}
         isCreating={setup.isCreatingSession}
         isGuestDailyLimitReached={setup.isGuestDailyLimitReached}

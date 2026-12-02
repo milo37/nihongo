@@ -3,11 +3,11 @@ import { useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import type { ReactElement } from 'react'
 import type { StudyMode } from '@nihongo/browser/common/types/domain'
+import { getButtonClassName } from '@nihongo/browser/common/components/Button'
 import {
-  Button,
-  getButtonClassName
-} from '@nihongo/browser/common/components/Button'
-import { useErrorToast } from '@nihongo/browser/common/components/Toast'
+  useErrorToast,
+  useToast
+} from '@nihongo/browser/common/components/Toast'
 import { AccountRestrictedNotice } from '@common/components/AccountRestrictedNotice'
 import { resolveUiLocale } from '@nihongo/browser/i18n/types'
 import { formatDateTime } from '@nihongo/browser/libs/localeFormatters'
@@ -34,6 +34,38 @@ export const PracticeSetupFeedback = ({
   const { t, i18n } = useTranslation('practice')
   const { t: navigationT } = useTranslation('navigation')
   useErrorToast(hasCreateError ? t('setup.createError') : null, 'set-create')
+  // JLP-1001: nothing to solve is the result of a press, not a box on the
+  // screen: an info toast like an empty review (#1292), with [랜덤으로 바꾸기]
+  // when another mode would have questions.
+  const { addToast } = useToast()
+  const selectRandomRef = useRef(onSelectRandom)
+  useEffect(() => {
+    selectRandomRef.current = onSelectRandom
+  }, [onSelectRandom])
+  const isEmptyShown = noEligibleQuestions && !sessionCap && !accountRestricted
+  useEffect(() => {
+    if (!isEmptyShown) return
+    addToast({
+      key: 'set-create',
+      variant: 'info',
+      ...(mode === 'DAILY_REVIEW'
+        ? { title: t('setup.modes.DAILY_REVIEW.empty') }
+        : {
+            title: t('setup.noEligibleTitle', {
+              mode: t(`setup.modes.${mode}.label`)
+            }),
+            description: t('setup.noEligibleDescription')
+          }),
+      ...(mode === 'RANDOM'
+        ? {}
+        : {
+            action: {
+              label: t('setup.selectRandom'),
+              onClick: () => selectRandomRef.current()
+            }
+          })
+    })
+  }, [isEmptyShown, mode, addToast, t])
   const capKind = sessionCap?.kind
   const capTitle = useRef<HTMLParagraphElement>(null)
   // It appears right after a start press, so focus moves to it (design #1031).
@@ -75,35 +107,6 @@ export const PracticeSetupFeedback = ({
         </div>
       ) : accountRestricted ? (
         <AccountRestrictedNotice />
-      ) : noEligibleQuestions ? (
-        <div className="practice-alert" role="alert">
-          {mode === 'DAILY_REVIEW' ? (
-            <p className="practice-alert-title">
-              {t('setup.modes.DAILY_REVIEW.empty')}
-            </p>
-          ) : (
-            <>
-              <p className="practice-alert-title">
-                {t('setup.noEligibleTitle', {
-                  mode: t(`setup.modes.${mode}.label`)
-                })}
-              </p>
-              <p className="practice-alert-body">
-                {t('setup.noEligibleDescription')}
-              </p>
-            </>
-          )}
-          {mode !== 'RANDOM' ? (
-            <Button
-              className="practice-alert-action"
-              size="sm"
-              variant="secondary"
-              onClick={onSelectRandom}
-            >
-              {t('setup.selectRandom')}
-            </Button>
-          ) : null}
-        </div>
       ) : null}
     </>
   )

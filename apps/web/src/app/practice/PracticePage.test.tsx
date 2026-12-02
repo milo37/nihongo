@@ -174,7 +174,7 @@ describe('PracticePage setup', () => {
     ).toBeNull()
   })
 
-  it('청해 문항이 없으면 게스트에게 청해 칸이 없고, 청해 주소는 기본 과목으로 연다 (JLP-1001)', async () => {
+  it('청해 문항이 없으면 게스트에게도 청해 칸은 「공개 예정」이고, 눌러도 아무 일 없다 (JLP-1001)', async () => {
     mockServer.use(
       http.get('*/api/v1/question-subjects', () =>
         HttpResponse.json({ subjects: ['VOCABULARY', 'GRAMMAR', 'READING'] })
@@ -186,21 +186,32 @@ describe('PracticePage setup', () => {
         name: `N5 문자·어휘 ${GUEST_SESSION_QUESTION_LIMIT}문제 시작`
       })
     ).toBeInTheDocument()
-    await waitFor(() =>
-      expect(
-        screen.queryByRole('button', { name: /^청해 .*회원 전용$/ })
-      ).toBeNull()
-    )
+    const upcoming = await screen.findByRole('button', {
+      name: /^청해 .*공개 예정$/u
+    })
+    expect(upcoming).toHaveAttribute('aria-disabled', 'true')
+    expect(
+      screen.queryByRole('button', { name: /^청해 .*회원 전용$/u })
+    ).toBeNull()
+    // 2×2 stays: three choices plus the upcoming cell.
     expect(
       screen.getAllByRole('radio', { name: /문자·어휘|문법|독해/u })
     ).toHaveLength(3)
+    await userEvent.setup().click(upcoming)
+    expect(screen.queryByRole('dialog')).toBeNull()
+    expect(screen.queryByRole('status')).toBeNull()
   })
 
-  it('청해 문항이 없으면 회원의 청해 주소도 기본 과목으로 연다 (JLP-1001)', async () => {
+  it('청해 문항이 없으면 회원의 청해 주소도 기본 과목으로 열고 청해 칸은 「공개 예정」이다 (JLP-1001)', async () => {
+    let created = false
     mockServer.use(
       http.get('*/api/v1/question-subjects', () =>
         HttpResponse.json({ subjects: ['VOCABULARY', 'GRAMMAR', 'READING'] })
-      )
+      ),
+      http.post('*/api/v1/study-sessions', () => {
+        created = true
+        return HttpResponse.json({}, { status: 500 })
+      })
     )
     mockDatabase.loginAs('USER')
     renderPractice('?level=N3&subject=LISTENING')
@@ -209,14 +220,19 @@ describe('PracticePage setup', () => {
       expect(
         screen.getByRole('button', { name: 'N3 문자·어휘 10문제 시작' })
       ).toBeInTheDocument()
-      expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
+      expect(
+        screen.getByRole('button', { name: /^청해 .*공개 예정$/u })
+      ).toBeInTheDocument()
     })
-    expect(
-      screen.getAllByRole('radio', { name: /문자·어휘|문법|독해/u })
-    ).toHaveLength(3)
+    expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
+    await userEvent
+      .setup()
+      .click(screen.getByRole('button', { name: /^청해 .*공개 예정$/u }))
+    expect(screen.queryByRole('dialog')).toBeNull()
+    expect(created).toBe(false)
   })
 
-  it('과목 목록을 못 받으면 청해 칸을 숨긴다 (JLP-1001)', async () => {
+  it('과목 목록을 못 받으면 청해 칸을 「공개 예정」으로 둔다 (JLP-1001)', async () => {
     mockServer.use(
       http.get('*/api/v1/question-subjects', () =>
         HttpResponse.json(
@@ -237,6 +253,9 @@ describe('PracticePage setup', () => {
         screen.getByRole('button', { name: 'N3 문자·어휘 10문제 시작' })
       ).toBeInTheDocument()
     )
+    expect(
+      screen.getByRole('button', { name: /^청해 .*공개 예정$/u })
+    ).toBeInTheDocument()
     expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
   })
 
@@ -592,9 +611,13 @@ describe('PracticePage setup', () => {
     })
     await waitFor(() => expect(start).toBeEnabled())
     await user.click(start)
-    expect(await screen.findByRole('alert')).toHaveTextContent(
-      "지금 조건으로는 '랜덤'에서 풀 수 있는 문제가 없어요."
-    )
+    // JLP-1001: an info toast, not a box on the screen.
+    expect(
+      await screen.findByText(
+        "지금 조건으로는 '랜덤'에서 풀 수 있는 문제가 없어요."
+      )
+    ).toBeInTheDocument()
+    expect(screen.queryByRole('alert')).toBeNull()
     expect(requested).toMatchObject({
       level: 'N2',
       subject: 'VOCABULARY',

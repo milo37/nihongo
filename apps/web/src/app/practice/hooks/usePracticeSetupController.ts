@@ -15,8 +15,7 @@ import {
   getInitialLevel,
   getInitialSubject,
   getRequestedMode,
-  levels,
-  subjects
+  levels
 } from '@app/practice/practiceSetupOptions'
 import {
   readLastPracticeChoice,
@@ -77,22 +76,20 @@ export const usePracticeSetupController = (
       ? getInitialLevel(urlLevel, defaultLevel)
       : null
   const isGuest = isReady && role === 'GUEST'
-  // JLP-1001: listening shows only once the server says it has questions
-  // (and audio). Loading or failed: hidden, so it never shows and vanishes.
+  // JLP-1001: listening opens only once the server says it has questions
+  // (and audio); until then its cell says 「공개 예정」. Loading or failed
+  // counts as not yet, so a tap never starts a set that cannot run.
   const questionSubjects = useQuery(questionSubjectsQueries.list())
-  const isListeningHidden =
+  const isListeningUpcoming =
     !questionSubjects.data?.subjects.includes('LISTENING')
-  const shownSubjects = isListeningHidden
-    ? subjects.filter((value) => value !== 'LISTENING')
-    : subjects
   // #1368 v7: listening is for members; a guest's link to it opens the default.
-  // So does anyone's while listening is hidden.
+  // So does anyone's while listening is upcoming.
   const urlSubject = getInitialSubject(
     searchParams.get('subject'),
     defaultSubject
   )
   const subject =
-    (isGuest || isListeningHidden) && urlSubject === 'LISTENING'
+    (isGuest || isListeningUpcoming) && urlSubject === 'LISTENING'
       ? defaultSubject
       : urlSubject
   const requestedMode = getRequestedMode(searchParams.get('mode'))
@@ -268,6 +265,6 @@ export const usePracticeSetupController = (
     sessionCap,
     setCancelSessionId,
     subject,
-    subjects: shownSubjects
+    isListeningUpcoming
   }
 }
