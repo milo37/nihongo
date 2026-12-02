@@ -1072,11 +1072,15 @@ const scanRouteLocales = async (
           !url.searchParams.has('mode') &&
           url.hash === ''
       )
-      await expect(page.locator('main .auth-notice[role="status"]')).toHaveText(
-        locale === 'ko'
-          ? '로그인 방법이 Google로 바뀌었어요. Google 계정으로 계속해 주세요.'
-          : 'ログイン方法がGoogleに変わりました。Googleアカウントで続けてください。'
-      )
+      // JLP-1001: the sign-in outcome is a toast, not a line in the card.
+      await expect(
+        page.locator('.ui-toast', {
+          hasText:
+            locale === 'ko'
+              ? '로그인 방법이 Google로 바뀌었어요. Google 계정으로 계속해 주세요.'
+              : 'ログイン方法がGoogleに変わりました。Googleアカウントで続けてください。'
+        })
+      ).toBeVisible()
       await expect(
         page.locator('main button[data-provider="google"]')
       ).toBeVisible()

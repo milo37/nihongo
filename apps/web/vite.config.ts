@@ -24,7 +24,9 @@ const smallFirstScreenModules = [
   '/apps/web/src/app/operations/operationsContent.ts',
   '/packages/browser/src/app/login/authFlowErrors.ts',
   '/packages/browser/src/libs/socialAuthNavigation.ts',
-  '/apps/web/src/app/practice/draft/studyDraftPrincipalScope.ts'
+  '/apps/web/src/app/practice/draft/studyDraftPrincipalScope.ts',
+  // JLP-1001: the sign-in card made the toast its own file; it loads first.
+  '/packages/browser/src/common/components/Toast.tsx'
 ]
 const firstScreenSmallChunk = {
   build: {
