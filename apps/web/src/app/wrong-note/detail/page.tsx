@@ -6,8 +6,8 @@ import type { ReactElement } from 'react'
 import { isNotFoundApiError } from '@libs/apiError'
 import { TargetedReviewAction } from '@app/wrong-note/detail/TargetedReviewAction'
 import { WrongNoteDetailContent } from '@app/wrong-note/detail/WrongNoteDetailContent'
-import { Button } from '@nihongo/browser/common/components/Button'
 import { ErrorState } from '@nihongo/browser/common/components/ErrorState'
+import { useRetryToast } from '@nihongo/browser/common/components/Toast'
 import { LoadingState } from '@nihongo/browser/common/components/LoadingState'
 import { getStudyDraftPrincipalScope } from '@app/practice/draft/studyDraftPrincipalScope'
 import { useGetWrongNote } from '@app/wrong-note/hooks/useGetWrongNote'
@@ -37,6 +37,15 @@ export const WrongNoteDetailPage = (): ReactElement => {
     shouldRestoreRetryFocusRef.current = true
     void wrongNoteQuery.refetch()
   }
+  // JLP-1001: a refresh that failed while the content is still shown is a
+  // toast that stays, with the retry in it (like result and bookmark, #1262).
+  useRetryToast(
+    wrongNoteQuery.isError && wrongNoteQuery.data
+      ? t('detail.states.stale')
+      : null,
+    'wrong-note-stale',
+    retryDetail
+  )
 
   useEffect(() => {
     if (
@@ -125,20 +134,6 @@ export const WrongNoteDetailPage = (): ReactElement => {
           />
         }
       />
-
-      {wrongNoteQuery.isError ? (
-        <ErrorState
-          className="wrong-note-block"
-          density="inline"
-          title={t('detail.states.stale')}
-          description={t('detail.states.loadErrorDescription')}
-          action={
-            <Button size="sm" onClick={retryDetail}>
-              {t('detail.states.retry')}
-            </Button>
-          }
-        />
-      ) : null}
     </section>
   )
 }

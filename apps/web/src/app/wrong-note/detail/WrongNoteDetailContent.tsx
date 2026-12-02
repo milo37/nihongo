@@ -172,9 +172,10 @@ export const WrongNoteDetailContent = ({
           <span aria-hidden="true">– </span>
           <span>{t('detail.noAnswer')}</span>
         </p>
-      ) : previousAnswer.status !== 'selected' &&
-        // JLP-1001: offline is the shared connection toast.
-        previousAnswer.status !== 'paused' ? (
+      ) : previousAnswer.status === 'unavailable' ||
+        // JLP-1001: a failed read is a retry toast and offline is the shared
+        // connection toast, so only these two stay as lines.
+        previousAnswer.status === 'loading' ? (
         <p className="review-notice" role="status">
           {t(`detail.previousAnswer.${previousAnswer.status}`)}
         </p>
