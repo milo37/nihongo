@@ -10,7 +10,10 @@ import type {
 } from '@nihongo/browser/common/types/domain'
 import { mockPassageAudio } from '@mocks/data/passageAudio'
 import { mockListeningAudio } from '@mocks/data/questions/listening'
-import { mockPassageFurigana } from '@mocks/data/passageFurigana'
+import {
+  mockPassageFurigana,
+  mockTextFurigana
+} from '@mocks/data/passageFurigana'
 
 const QUESTION_CONTRACT_IDENTITY = '__contractIdentity' as const
 
@@ -158,6 +161,10 @@ export const toContractQuestionSummary = (
     identity
   )
   const characters = [...detail.questionText]
+  const questionTextPreview =
+    characters.length <= 160
+      ? detail.questionText
+      : `${characters.slice(0, 157).join('')}...`
 
   return {
     id: detail.id,
@@ -166,10 +173,12 @@ export const toContractQuestionSummary = (
     subject: detail.subject,
     questionType: detail.questionType,
     difficulty: detail.difficulty,
-    questionTextPreview:
-      characters.length <= 160
-        ? detail.questionText
-        : `${characters.slice(0, 157).join('')}...`,
+    questionTextPreview,
+    // JLP-1006: none for listening, as on the server.
+    questionTextPreviewFurigana:
+      detail.subject === 'LISTENING'
+        ? null
+        : mockTextFurigana(questionTextPreview),
     tags: detail.tags
   }
 }

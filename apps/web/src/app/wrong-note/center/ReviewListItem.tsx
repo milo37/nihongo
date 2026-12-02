@@ -4,12 +4,16 @@ import { Link } from 'react-router'
 import type { ReactElement } from 'react'
 import type { ReviewListItem as ReviewListEntry } from '@nihongo/contracts/wrong-note/list-review-list'
 import { Icon } from '@nihongo/browser/common/components/Icon'
+import { JaText } from '@common/components/JaText'
+import { textRuby } from '@app/practice/session/passageFurigana'
 
 type ReviewListItemProps = {
   item: ReviewListEntry
   formatDate: (value: string) => string
   /** Phone reviewed column: month/day only, e.g. 11/10. */
   formatShortDate: (value: string) => string
+  /** The graded ふりがな setting (JLP-1006). */
+  isFuriganaOn: boolean
   linkRef: (node: HTMLAnchorElement | null) => void
   returnTo: string
 }
@@ -19,12 +23,18 @@ export const ReviewListItem = ({
   item,
   formatDate,
   formatShortDate,
+  isFuriganaOn,
   linkRef,
   returnTo
 }: ReviewListItemProps): ReactElement => {
   const { t } = useTranslation('wrongNote')
   const { t: commonT } = useTranslation('common')
   const toReview = item.reviewState === 'TO_REVIEW'
+  const ruby = textRuby(
+    item.questionPreview,
+    item.questionPreviewFurigana,
+    isFuriganaOn
+  )
   const reviewedMeta = t('card.reviewedMeta', {
     date: formatDate(item.lastReviewedAt ?? item.lastWrongAt)
   })
@@ -42,8 +52,16 @@ export const ReviewListItem = ({
           </span>
           {commonT(`taxonomy.subjects.${item.subject}`)}
         </span>
-        <span className="wrong-note-item-title" lang="ja">
-          {item.questionPreview}
+        <span
+          className="wrong-note-item-title"
+          data-furigana={ruby ? true : undefined}
+          lang="ja"
+        >
+          {ruby ? (
+            <JaText ruby={ruby} rubyUnit text={item.questionPreview} />
+          ) : (
+            item.questionPreview
+          )}
         </span>
         {toReview ? (
           <span className="wrong-note-item-wrong">

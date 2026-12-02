@@ -8,10 +8,14 @@ import type { UiLocale } from '@nihongo/browser/i18n/types'
 import { formatDateTime } from '@nihongo/browser/libs/localeFormatters'
 import { StudyListRow } from '@common/components/StudyList'
 import { getTagLabelInLocale } from '@common/libs/tagLabel'
+import { JaText } from '@common/components/JaText'
+import { textRuby } from '@app/practice/session/passageFurigana'
 
 type BookmarkListItemProps = {
   bookmark: BookmarkSummary
   isDeleting: boolean
+  /** The graded ふりがな setting (JLP-1006). */
+  isFuriganaOn: boolean
   isRemoveDisabled: boolean
   locale: UiLocale
   onRemove: (event: MouseEvent<HTMLButtonElement>) => void
@@ -22,6 +26,7 @@ type BookmarkListItemProps = {
 export const BookmarkListItem = ({
   bookmark,
   isDeleting,
+  isFuriganaOn,
   isRemoveDisabled,
   locale,
   onRemove,
@@ -43,6 +48,11 @@ export const BookmarkListItem = ({
     questionTypeLabel,
     ...tagLabels.filter((label) => label !== questionTypeLabel)
   ].slice(0, 2)
+  const ruby = textRuby(
+    question.questionTextPreview,
+    question.questionTextPreviewFurigana,
+    isFuriganaOn
+  )
   // Shown on hover and keyboard focus; Esc hides it (WCAG 1.4.13).
   const [isTipOpen, setIsTipOpen] = useState(false)
   useEffect(() => {
@@ -61,7 +71,14 @@ export const BookmarkListItem = ({
           <span className="bookmark-topics">{topics.join(' · ')}</span>
         </>
       }
-      text={question.questionTextPreview}
+      text={
+        ruby ? (
+          <JaText ruby={ruby} text={question.questionTextPreview} />
+        ) : (
+          question.questionTextPreview
+        )
+      }
+      hasFurigana={Boolean(ruby)}
       sub={
         <time dateTime={bookmark.createdAt}>
           {t('savedOn', {

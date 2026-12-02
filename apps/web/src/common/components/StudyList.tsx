@@ -30,6 +30,8 @@ type StudyListRowProps = {
   meta: ReactNode
   /** Japanese question text, cut after two lines. */
   text: ReactNode
+  /** The text carries readings (JLP-1006): ruby line spacing. */
+  hasFurigana?: boolean
   sub?: ReactNode
   /** Status chip, or an icon button when the row is not a link. */
   end?: ReactNode
@@ -43,6 +45,7 @@ type StudyListRowProps = {
 export const StudyListRow = ({
   meta,
   text,
+  hasFurigana = false,
   sub,
   end,
   to,
@@ -53,7 +56,11 @@ export const StudyListRow = ({
     <>
       <div className="study-list-body">
         <p className="study-list-meta">{meta}</p>
-        <p className="study-list-text" lang="ja">
+        <p
+          className="study-list-text"
+          data-furigana={hasFurigana || undefined}
+          lang="ja"
+        >
           {text}
         </p>
         {sub ? <p className="study-list-sub">{sub}</p> : null}

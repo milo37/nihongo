@@ -86,4 +86,9 @@
       font-size: 17px;
     }
   }
+  /* JLP-1006: readings open the two lines to the result screen's 1.9. */
+  .study-list-text[data-furigana] {
+    --tw-leading: 1.9;
+    line-height: 1.9;
+  }
 }

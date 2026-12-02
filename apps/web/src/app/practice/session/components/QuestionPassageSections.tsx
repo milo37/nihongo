@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import type { ReactElement } from 'react'
-import { setFurigana } from '@app/practice/session/useFurigana'
+import { FuriganaSwitch } from '@app/practice/session/components/FuriganaSwitch'
 import type { FuriganaScope } from '@app/practice/session/useFurigana'
 import { PlayIcon } from '@app/practice/session/passageAudio/passageAudioIcons'
 import type { usePassageAudio } from '@app/practice/session/passageAudio/usePassageAudio'
@@ -78,17 +78,7 @@ export const PassageHead = ({
       {/* #1413: a screen with no readings has no switch (no control that
           cannot be used); the head row stays. */}
       {label === 'listening' || !hasFurigana ? null : (
-        <button
-          aria-label={t('session.question.furiganaLabel')}
-          aria-pressed={isFuriganaOn}
-          className="study-furigana-toggle"
-          type="button"
-          onClick={() => setFurigana(!isFuriganaOn, scope)}
-        >
-          <span aria-hidden="true" className="study-furigana-box" />
-          {/* Only the word is Japanese; the name is read in the UI language. */}
-          <span lang="ja">ふりがな</span>
-        </button>
+        <FuriganaSwitch isOn={isFuriganaOn} scope={scope} />
       )}
     </p>
   )

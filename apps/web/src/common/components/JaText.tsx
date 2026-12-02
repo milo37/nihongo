@@ -15,14 +15,23 @@ export type JaRuby = {
   readonly reading: string
 }
 
-const Held = ({ children, text }: { children: ReactNode; text: string }) => (
+const Held = ({
+  children,
+  oneLine = false,
+  text
+}: {
+  children: ReactNode
+  /** JLP-1006: a one-line cut row; Chrome breaks at a <wbr> even under nowrap. */
+  oneLine?: boolean
+  text: string
+}) => (
   <>
     {/* Inline stated outright so name computation that cannot read the
         stylesheet (jsdom) does not split the words with spaces. */}
     <span className="ja-held" style={INLINE}>
       {children}
     </span>
-    {ENDS_PHRASE.test(text) ? <wbr style={INLINE} /> : null}
+    {!oneLine && ENDS_PHRASE.test(text) ? <wbr style={INLINE} /> : null}
   </>
 )
 
@@ -80,20 +89,32 @@ const withRuby = (
   from: number,
   to: number,
   ruby: readonly JaRuby[],
-  mark: JaMark | undefined
+  mark: JaMark | undefined,
+  unit = false
 ): ReactNode[] => {
   const nodes: ReactNode[] = []
   let at = from
   for (const group of ruby) {
     if (group.from < from || group.to > to) continue
     if (group.from > at) nodes.push(...marked(text, at, group.from, mark))
-    nodes.push(
+    const word = (
       <ruby key={group.from}>
         {marked(text, group.from, group.to, mark)}
         {/* #1413: the reading is for the eye; left out of the accessible
             name so a screen reader reads 川, not 川かわ. */}
         <rt aria-hidden="true">{group.reading}</rt>
       </ruby>
+    )
+    // JLP-1006: on a one-line cut row a read word shows whole or goes
+    // into the … whole, so no reading is left beside the ….
+    nodes.push(
+      unit ? (
+        <span key={group.from} className="ja-ruby-unit">
+          {word}
+        </span>
+      ) : (
+        word
+      )
     )
     at = group.to
   }
@@ -104,24 +125,26 @@ const withRuby = (
 const JaRubyText = ({
   mark,
   ruby,
+  rubyUnit,
   text
 }: {
   mark: JaMark | undefined
   ruby: readonly JaRuby[]
+  rubyUnit: boolean
   text: string
 }): ReactElement => {
   const nodes: ReactNode[] = []
   let at = 0
   for (const [from, to] of heldRanges(text, ruby)) {
-    nodes.push(...withRuby(text, at, from, ruby, mark))
+    nodes.push(...withRuby(text, at, from, ruby, mark, rubyUnit))
     nodes.push(
-      <Held key={`held-${from}`} text={text.slice(from, to)}>
-        {withRuby(text, from, to, ruby, mark)}
+      <Held key={`held-${from}`} oneLine={rubyUnit} text={text.slice(from, to)}>
+        {withRuby(text, from, to, ruby, mark, rubyUnit)}
       </Held>
     )
     at = to
   }
-  nodes.push(...withRuby(text, at, text.length, ruby, mark))
+  nodes.push(...withRuby(text, at, text.length, ruby, mark, rubyUnit))
   return <>{nodes}</>
 }
 
@@ -129,19 +152,22 @@ const JaRubyText = ({
  * Japanese text whose brackets and 。/、 stay with their neighbours on line
  * breaks (JLP-865). Renders inside the element that carries jaTextProps.
  * With `ruby` (#1182) the readings sit over their groups; with `mark`
- * (#1183) the word being read aloud gets its own span.
+ * (#1183) the word being read aloud gets its own span. `rubyUnit`
+ * (JLP-1006) holds each read word in one box for a one-line cut row.
  */
 export const JaText = ({
   mark,
   ruby,
+  rubyUnit = false,
   text
 }: {
   mark?: JaMark | undefined
   ruby?: readonly JaRuby[] | undefined
+  rubyUnit?: boolean
   text: string
 }): ReactElement =>
   ruby?.length || mark ? (
-    <JaRubyText mark={mark} ruby={ruby ?? []} text={text} />
+    <JaRubyText mark={mark} ruby={ruby ?? []} rubyUnit={rubyUnit} text={text} />
   ) : (
     <>
       {jaLineSegments(text).map((segment, index) =>

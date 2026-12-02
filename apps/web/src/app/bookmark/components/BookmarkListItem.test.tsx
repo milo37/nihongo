@@ -21,12 +21,16 @@ const bookmark = {
   }
 } as unknown as Bookmark
 
-const renderItem = (locale: 'ko' | 'ja') =>
+const renderItem = (
+  locale: 'ko' | 'ja',
+  { item = bookmark, isFuriganaOn = false } = {}
+) =>
   render(
     <ul>
       <BookmarkListItem
-        bookmark={bookmark}
+        bookmark={item}
         isDeleting={false}
+        isFuriganaOn={isFuriganaOn}
         isRemoveDisabled={false}
         locale={locale}
         onRemove={() => undefined}
@@ -50,4 +54,40 @@ it('shows the Korean tag name on a Korean screen (#976)', () => {
   renderItem('ko')
   expect(screen.getByText(/경어/u)).toBeVisible()
   expect(screen.queryByText(/助詞/u)).toBeNull()
+})
+
+describe('list readings (JLP-1006)', () => {
+  // 本 and 上 read, counted in code points.
+  const withReadings = {
+    ...bookmark,
+    question: {
+      ...bookmark.question,
+      questionTextPreviewFurigana: [
+        { start: 0, length: 1, reading: 'ほん' },
+        { start: 8, length: 1, reading: 'うえ' }
+      ]
+    }
+  } as unknown as Bookmark
+
+  it('puts the readings over the words when ふりがな is on', () => {
+    const { container } = renderItem('ko', {
+      item: withReadings,
+      isFuriganaOn: true
+    })
+    const text = container.querySelector('.study-list-text')
+    expect(text).toHaveAttribute('data-furigana', 'true')
+    expect(
+      [...container.querySelectorAll('ruby')].map((ruby) => ruby.textContent)
+    ).toEqual(['本ほん', '上うえ'])
+    // The readings are for the eye; the text reads as written.
+    expect(text?.querySelector('rt')).toHaveAttribute('aria-hidden', 'true')
+  })
+
+  it('shows the plain text when ふりがな is off', () => {
+    const { container } = renderItem('ko', { item: withReadings })
+    expect(container.querySelector('ruby')).toBeNull()
+    expect(container.querySelector('.study-list-text')).not.toHaveAttribute(
+      'data-furigana'
+    )
+  })
 })

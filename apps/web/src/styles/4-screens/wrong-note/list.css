@@ -212,4 +212,17 @@
   .wrong-note-empty > h2 {
     text-wrap: pretty;
   }
+  /* JLP-1006: the result screen's ふりがな over the list, on the right. */
+  .wrong-note-furigana {
+    display: flex;
+    margin-top: 0.5rem;
+  }
+  .wrong-note-furigana + .wrong-note-list {
+    margin-top: 0.25rem;
+  }
+  /* Readings open the line to the result screen's 1.9; the 52px row and
+     its one-line cut stay. */
+  .wrong-note-item-title[data-furigana] {
+    line-height: 1.9;
+  }
 }

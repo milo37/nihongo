@@ -79,7 +79,10 @@ import type {
   MockCanonicalGrading
 } from '@mocks/adapters/studySubmissionContractAdapter'
 import { mockSeedData } from '@mocks/data'
-import { withMockGradedFurigana } from '@mocks/data/passageFurigana'
+import {
+  mockTextFurigana,
+  withMockGradedFurigana
+} from '@mocks/data/passageFurigana'
 import { DEMO_ADMIN_ID, DEMO_USER_ID } from '@mocks/data/users'
 import {
   createMockActiveContentState,
@@ -2616,6 +2619,10 @@ export class MockDatabase {
         }
         const previewText = mockPreviewText(question)
         const characters = [...previewText]
+        const questionPreview =
+          characters.length <= 160
+            ? previewText
+            : `${characters.slice(0, 157).join('')}...`
         return [
           {
             questionId: getCanonicalQuestionId(question),
@@ -2623,10 +2630,12 @@ export class MockDatabase {
             level: question.level,
             subject: question.subject,
             questionType: question.questionType,
-            questionPreview:
-              characters.length <= 160
-                ? previewText
-                : `${characters.slice(0, 157).join('')}...`,
+            questionPreview,
+            // JLP-1006: none for listening, as on the server.
+            questionPreviewFurigana:
+              question.subject === 'LISTENING'
+                ? null
+                : mockTextFurigana(questionPreview),
             reviewState: toWrongNoteReviewState(note.status),
             wrongCount: note.wrongCount,
             lastWrongAt: note.lastWrongAt,
