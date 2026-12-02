@@ -68,29 +68,3 @@ export const textRuby = (
   isOn && segments?.length
     ? paragraphRuby({ start: 0, text }, segments)
     : undefined
-
-type Readings = readonly FuriganaSegment[] | null | undefined
-
-/**
- * #1413: the graded readings as the API sends them (result, review and
- * wrong-note reads), keyed for the screens. Options without readings are left
- * out; a text without readings stays null.
- */
-export const toGradedFurigana = (question: {
-  readonly questionTextFurigana?: Readings
-  readonly options: ReadonlyArray<{
-    readonly id: string
-    readonly textFurigana?: Readings
-  }>
-  readonly explanationJaFurigana?: Readings
-  readonly explanationKoFurigana?: Readings
-}): GradedFurigana => ({
-  question: question.questionTextFurigana ?? null,
-  options: Object.fromEntries(
-    question.options.flatMap(({ id, textFurigana }) =>
-      textFurigana?.length ? [[id, textFurigana]] : []
-    )
-  ),
-  explanationJa: question.explanationJaFurigana ?? null,
-  explanationKo: question.explanationKoFurigana ?? null
-})

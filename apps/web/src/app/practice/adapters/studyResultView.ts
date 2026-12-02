@@ -1,6 +1,5 @@
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
-import { toGradedFurigana } from '@app/practice/session/passageFurigana'
 import type { GradedFurigana } from '@app/practice/session/passageFurigana'
 import type {
   ListeningAudioRef,
@@ -14,6 +13,34 @@ import type {
   QuestionType,
   WrongNoteStatus
 } from '@nihongo/browser/common/types/domain'
+
+// #1413: kept here, not in passageFurigana (solve screen), so the result and
+// wrong-note reads share this chunk instead of splitting out a new file.
+type Readings = readonly FuriganaSegment[] | null | undefined
+
+/**
+ * #1413: the graded readings as the API sends them (result, review and
+ * wrong-note reads), keyed for the screens. Options without readings are left
+ * out; a text without readings stays null.
+ */
+export const toGradedFurigana = (question: {
+  readonly questionTextFurigana?: Readings
+  readonly options: ReadonlyArray<{
+    readonly id: string
+    readonly textFurigana?: Readings
+  }>
+  readonly explanationJaFurigana?: Readings
+  readonly explanationKoFurigana?: Readings
+}): GradedFurigana => ({
+  question: question.questionTextFurigana ?? null,
+  options: Object.fromEntries(
+    question.options.flatMap(({ id, textFurigana }) =>
+      textFurigana?.length ? [[id, textFurigana]] : []
+    )
+  ),
+  explanationJa: question.explanationJaFurigana ?? null,
+  explanationKo: question.explanationKoFurigana ?? null
+})
 
 interface StudyResultQuestionView {
   id: string

@@ -1,6 +1,5 @@
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { GetWrongNoteResponse } from '@nihongo/contracts/wrong-note/get-wrong-note'
-import { toGradedFurigana } from '@app/practice/session/passageFurigana'
 import type { GradedFurigana } from '@app/practice/session/passageFurigana'
 import type {
   ListeningAudioRef,
@@ -77,7 +76,18 @@ export const toCanonicalWrongNoteDetailView = (
     listeningAudio: response.question.listeningAudio ?? null,
     listeningScript: response.question.listeningScript ?? null,
     passageFurigana: response.question.passageFurigana ?? null,
-    furigana: toGradedFurigana(response.question),
+    // #1413: toGradedFurigana (studyResultView) written out. Importing it
+    // makes this chunk load the result adapters and splits a new file.
+    furigana: {
+      question: response.question.questionTextFurigana ?? null,
+      options: Object.fromEntries(
+        response.question.options.flatMap(({ id, textFurigana }) =>
+          textFurigana?.length ? [[id, textFurigana]] : []
+        )
+      ),
+      explanationJa: response.question.explanationJaFurigana ?? null,
+      explanationKo: response.question.explanationKoFurigana ?? null
+    },
     questionText: response.question.questionText,
     options: response.question.options.map((option) => ({
       ...option,
