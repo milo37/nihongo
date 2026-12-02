@@ -89,6 +89,8 @@ const COUNTER_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/(月\|[ぁ-ゖ]+\}[ \u3000]?)\{一\|いち\}\{日\|にち\}/gu, '$1{一日|ついたち}']
 ]
 
+// 第三日・第3日 stay さんにち: an ordinal, not a count of days.
+const NOT_ORDINAL = String.raw`(?<!\{第\|だい\})`
 // A number just before: an Arabic digit, or a kanji digit with its reading.
 const NUMBER_BEFORE = String.raw`(?<=[0-9０-９]|\{[一二三四五六七八九十百千]\|[ぁ-ゖ]+\})`
 // No kanji digit before 十 (二十分 is handled above).
@@ -142,50 +144,104 @@ const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/(?<=[0-9０-９])\{月\|つき\}/gu, '{月|がつ}'],
   [/(月\|[ぁ-ゖ]+\}[ \u3000]?)1\{日\|にち\}/gu, '$1{1日|ついたち}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{二\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{二\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{二日|ふつか}'
   ],
-  [/(?<![0-9０-９])2\{日\|にち\}/gu, '{2日|ふつか}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{三\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])2\{日\|にち\}`, 'gu'),
+    '{2日|ふつか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{三\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{三日|みっか}'
   ],
-  [/(?<![0-9０-９])3\{日\|にち\}/gu, '{3日|みっか}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{四\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])3\{日\|にち\}`, 'gu'),
+    '{3日|みっか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{四\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{四日|よっか}'
   ],
-  [/(?<![0-9０-９])4\{日\|にち\}/gu, '{4日|よっか}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{五\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])4\{日\|にち\}`, 'gu'),
+    '{4日|よっか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{五\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{五日|いつか}'
   ],
-  [/(?<![0-9０-９])5\{日\|にち\}/gu, '{5日|いつか}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{六\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])5\{日\|にち\}`, 'gu'),
+    '{5日|いつか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{六\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{六日|むいか}'
   ],
-  [/(?<![0-9０-９])6\{日\|にち\}/gu, '{6日|むいか}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{七\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])6\{日\|にち\}`, 'gu'),
+    '{6日|むいか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{七\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{七日|なのか}'
   ],
-  [/(?<![0-9０-９])7\{日\|にち\}/gu, '{7日|なのか}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{八\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])7\{日\|にち\}`, 'gu'),
+    '{7日|なのか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{八\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{八日|ようか}'
   ],
-  [/(?<![0-9０-９])8\{日\|にち\}/gu, '{8日|ようか}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{九\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])8\{日\|にち\}`, 'gu'),
+    '{8日|ようか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{九\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{九日|ここのか}'
   ],
-  [/(?<![0-9０-９])9\{日\|にち\}/gu, '{9日|ここのか}'],
   [
-    new RegExp(String.raw`${AFTER_DIGIT}\{十\|[ぁ-ゖ]+\}\{日\|にち\}`, 'gu'),
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])9\{日\|にち\}`, 'gu'),
+    '{9日|ここのか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{十\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
     '{十日|とおか}'
   ],
-  [/(?<![0-9０-９])10\{日\|にち\}/gu, '{10日|とおか}'],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])10\{日\|にち\}`, 'gu'),
+    '{10日|とおか}'
+  ],
   [/\{二\|に\}\{十\|じゅう\}\{歳\|さい\}/gu, '{二十歳|はたち}'],
   [/\{一\|いち\}\{通\|とお\}り/gu, '{一|ひと}{通|とお}り'],
   [/(\{洗濯\|せんたく\})\{物\|ぶつ\}/gu, '$1{物|もの}'],
