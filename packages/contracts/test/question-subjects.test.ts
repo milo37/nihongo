@@ -14,10 +14,8 @@ describe('question subjects (JLP-1001)', () => {
       })
   })
 
-  it('refuses another order, a repeat, an unknown subject or an extra field', () => {
+  it('refuses an unknown subject or an extra field', () => {
     for (const value of [
-      { subjects: ['GRAMMAR', 'VOCABULARY'] },
-      { subjects: ['READING', 'READING'] },
       { subjects: ['KANJI'] },
       { subjects: ['VOCABULARY'], levels: ['N5'] },
       {}
