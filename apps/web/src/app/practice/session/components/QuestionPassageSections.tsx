@@ -75,13 +75,13 @@ export const PassageHead = ({
           </span>
         </button>
       ) : null}
-      {/* #1413: after grading a screen with no readings has no switch. */}
-      {label === 'listening' || (scope === 'graded' && !hasFurigana) ? null : (
+      {/* #1413: a screen with no readings has no switch (no control that
+          cannot be used); the head row stays. */}
+      {label === 'listening' || !hasFurigana ? null : (
         <button
           aria-label={t('session.question.furiganaLabel')}
-          aria-pressed={hasFurigana && isFuriganaOn}
+          aria-pressed={isFuriganaOn}
           className="study-furigana-toggle"
-          disabled={!hasFurigana}
           type="button"
           onClick={() => setFurigana(!isFuriganaOn, scope)}
         >

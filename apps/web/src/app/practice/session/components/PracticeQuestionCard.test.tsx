@@ -92,14 +92,14 @@ describe('passage furigana switch (#1182)', () => {
   })
 
   it.each([[null], [[]], [undefined]])(
-    'is disabled with no readings (%j), quiet while off',
+    'has no switch with no readings (%j), quiet while off (#1413)',
     async (furigana) => {
       render(card(furigana))
-      const toggle = await screen.findByRole('button', {
-        name: '후리가나 보기'
-      })
-      expect(toggle).toBeDisabled()
-      expect(toggle).toHaveAttribute('aria-pressed', 'false')
+      // The passage head row stays; only the switch is gone.
+      expect(await screen.findByText('지문')).toBeInTheDocument()
+      expect(
+        screen.queryByRole('button', { name: '후리가나 보기' })
+      ).not.toBeInTheDocument()
       expect(
         screen.queryByText('이 지문은 아직 후리가나가 없어요.')
       ).not.toBeInTheDocument()
