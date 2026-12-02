@@ -4,6 +4,10 @@ import { hashPassword } from 'better-auth/crypto'
 import { Client } from 'pg'
 import { createPrismaAccountRestrictionReader } from '../account/accountRestriction.js'
 import { createApiApp } from '../app/createApp.js'
+import {
+  createPrismaQuestionSubjectsRepository,
+  createQuestionSubjectsService
+} from '../question/questionSubjects.js'
 import { ADMIN_FRESH_WINDOW_SQL } from '../auth/adminFreshWindow.js'
 import { createSsoAuthentication } from '../auth/createSsoAuthentication.js'
 import { createGuestPrincipalService } from '../auth/guestPrincipalService.js'
@@ -1592,6 +1596,12 @@ const createSsoBrowserApiFixture = async (
             }
           }
         : {}),
+      questionSubjectsReader: createQuestionSubjectsService(
+        createPrismaQuestionSubjectsRepository(database.client),
+        // #1444: browser runs have no listening audio bucket, like an
+        // environment without LISTENING_AUDIO_BUCKET.
+        { listeningAvailable: false }
+      ),
       learning: {
         bookmarkService,
         dashboardInsightsService,
