@@ -1,3 +1,4 @@
+import { toPreviewFurigana } from '../question/reviewedFurigana.js'
 import type {
   DashboardRecentStudySession,
   DashboardRepeatedWrongQuestion,
@@ -164,9 +165,15 @@ const toRepeatedWrongQuestion = (
       'Repeated WrongNote count is outside the safe integer range.'
     )
   }
+  const questionPreview = createWrongNoteQuestionPreview(record.questionText)
   return {
     questionId: record.questionId,
-    questionPreview: createWrongNoteQuestionPreview(record.questionText),
+    questionPreview,
+    questionPreviewFurigana: toPreviewFurigana(
+      record.questionText,
+      questionPreview,
+      record.questionTextFurigana
+    ),
     level: record.level,
     subject: record.subject,
     wrongCount: record.wrongCount,
