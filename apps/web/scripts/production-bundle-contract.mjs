@@ -85,7 +85,8 @@ export const bundleCeilings = Object.freeze({
   // #1360 runtime dependency update (19 packages incl. react 19.3; operator
   // decision 2026-12-01: raise to the measured value). CI on #1414 abaefc45:
   // 470,319 measured (dev 457,115, +13,204).
-  javaScriptGzipBytes: 471_000,
+  // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
+  javaScriptGzipBytes: 473_000,
   javaScriptRawBytes: 1_429_000,
   largestJavaScriptGzipBytes: 131_000,
   largestJavaScriptRawBytes: 439_000,
@@ -110,7 +111,8 @@ export const bundleCeilings = Object.freeze({
   // #1360 runtime dependency update (19 packages incl. react 19.3; operator
   // decision 2026-12-01: raise to the measured value). CI on #1414 abaefc45:
   // 540,270 measured (dev 527,036, +13,234).
-  totalGzipBytes: 541_000,
+  // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
+  totalGzipBytes: 543_000,
   // #761 + U4 (#767 c9af0ed5): 1,482,644 measured (god approved; re-measure after deploy).
   // #1186 CSS unify and the #1182 furigana screen only: +15 KB (operator
   // approved 2026-11-21), then 1,520,000 for C3-C8 (operator approved
@@ -124,7 +126,8 @@ export const bundleCeilings = Object.freeze({
   // 1,605,653 measured (dev 1,561,875, +43,778).
   // #1408 sticky header and dvh shell on top of #1414: 1,606,389 measured
   // (+736). Inside the operator cap of 1,610,000 (JLP-1001).
-  totalRawBytes: 1_607_000
+  // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
+  totalRawBytes: 1_613_000
 })
 
 export const approvedStaticAssetPaths = Object.freeze([
