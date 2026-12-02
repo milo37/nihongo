@@ -95,7 +95,11 @@ export const WrongNoteDetailContent = ({
   const { t: commonT } = useTranslation('common')
   const { t: practiceT } = useTranslation('practice')
   const passageRef = useRef<HTMLElement>(null)
-  const furigana = useGradedFurigana(data.question.furigana)
+  const furigana = useGradedFurigana(
+    data.question.furigana,
+    data.question.options.map((option) => option.id),
+    data.question.explanationJa
+  )
   const readings = data.question.furigana
   return (
     <>

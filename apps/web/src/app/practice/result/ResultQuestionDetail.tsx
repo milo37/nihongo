@@ -55,7 +55,13 @@ export const ResultQuestionDetail = ({
   const formattedOrdinal = formatNumber(ordinal, locale)
   const status = getResultStatus(item)
   const passageRef = useRef<HTMLElement>(null)
-  const furigana = useGradedFurigana(item.question.furigana)
+  const furigana = useGradedFurigana(
+    item.question.furigana,
+    readsOptionsAloud(item.question.questionType)
+      ? []
+      : [item.selectedOptionId, item.correctOptionId],
+    item.explanationJa
+  )
   const readings = item.question.furigana
   // One language per screen: a Japanese screen shows only tags with a
   // Japanese name, and none from the Korean-only legacy result (no summaries).

@@ -49,7 +49,13 @@ export const ReviewCompletion = ({
     context?.questionId === item.question.id ? context.returnTo : '/wrong-notes'
   const heading = useRef<HTMLHeadingElement>(null)
   const passageRef = useRef<HTMLElement>(null)
-  const furigana = useGradedFurigana(item.question.furigana)
+  const furigana = useGradedFurigana(
+    item.question.furigana,
+    readsOptionsAloud(item.question.questionType)
+      ? []
+      : [item.selectedOptionId, item.correctOptionId],
+    item.explanationJa
+  )
   const readings = item.question.furigana
   useEffect(() => {
     heading.current?.focus()

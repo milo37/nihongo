@@ -1,4 +1,5 @@
 import {
+  hasGradedFurigana,
   paragraphRuby,
   toGradedFurigana
 } from '@app/practice/session/passageFurigana'
@@ -87,5 +88,22 @@ describe('toGradedFurigana (#1413)', () => {
       explanationJa: null,
       explanationKo: null
     })
+  })
+})
+
+describe('hasGradedFurigana (QA #1433)', () => {
+  const hon = [{ start: 2, length: 1, reading: 'ほん' }]
+  const furigana = {
+    question: null,
+    options: { o3: hon },
+    explanationJa: hon,
+    explanationKo: null
+  }
+
+  it('ignores readings on an option or explanation the screen hides', () => {
+    // Result: only my answer and the correct answer; a Korean explanation.
+    expect(hasGradedFurigana(furigana, ['o1', 'o2'], false)).toBe(false)
+    expect(hasGradedFurigana(furigana, [null, 'o3'], false)).toBe(true)
+    expect(hasGradedFurigana(furigana, [], true)).toBe(true)
   })
 })

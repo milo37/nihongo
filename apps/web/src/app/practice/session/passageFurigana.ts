@@ -40,14 +40,20 @@ export type GradedFurigana = {
   readonly explanationKo?: readonly FuriganaSegment[] | null
 }
 
+/**
+ * QA #1433: only readings on texts the screen shows count: the question, the
+ * options it lists and the explanation in the screen's language.
+ */
 export const hasGradedFurigana = (
-  furigana: GradedFurigana | undefined
+  furigana: GradedFurigana | undefined,
+  optionIds: readonly (string | null)[],
+  isJaExplanation: boolean
 ): boolean =>
   Boolean(
     furigana?.question?.length ||
-    furigana?.explanationJa?.length ||
-    furigana?.explanationKo?.length ||
-    Object.values(furigana?.options ?? {}).some((list) => list.length > 0)
+    (isJaExplanation ? furigana?.explanationJa : furigana?.explanationKo)
+      ?.length ||
+    optionIds.some((id) => id && furigana?.options?.[id]?.length)
   )
 
 /**
