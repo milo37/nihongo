@@ -4,6 +4,7 @@ import { jlptLevelSchema } from '../common/enum.js'
 import { createApiFailureSchema } from '../common/error.js'
 import { opaqueIdSchema } from '../common/id.js'
 import {
+  questionPreviewFuriganaSchema,
   wrongNoteQuestionPreviewSchema,
   wrongNoteTagLabelSchema
 } from '../wrong-note/list-wrong-notes.js'
@@ -391,6 +392,7 @@ const repeatedWrongRecommendationSchema = z
         subject: dashboardSubjectSchema,
         questionId: opaqueIdSchema,
         questionPreview: wrongNoteQuestionPreviewSchema,
+        questionPreviewFurigana: questionPreviewFuriganaSchema,
         wrongCount: safeCountSchema.min(2),
         lastWrongAt: isoDateTimeSchema
       })

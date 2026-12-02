@@ -3,6 +3,7 @@ import {
   listeningAudioRefSchema,
   questionOptionCount
 } from './listening.js'
+import { furiganaSegmentSchema } from './furigana-segment.js'
 import { z } from 'zod'
 import {
   jlptLevelSchema,
@@ -70,21 +71,10 @@ export const publicQuestionTagSchema = z
   })
   .strict()
 
-/**
- * #1182: one ruby group over the passage. start and length count code points
- * (Array.from) of the passage exactly as sent, line breaks included. The API
- * sends groups in order, inside the passage and without a space or line
- * break (apps/api passageFurigana.ts); the web bundle skips that check.
- */
-export const furiganaSegmentSchema = z
-  .object({
-    start: z.number().int().min(0),
-    length: z.number().int().min(1),
-    reading: z.string().regex(/^[ぁ-ゖー]+$/u)
-  })
-  .strict()
-
-export type FuriganaSegment = z.infer<typeof furiganaSegmentSchema>
+export {
+  furiganaSegmentSchema,
+  type FuriganaSegment
+} from './furigana-segment.js'
 
 export const publicPracticeQuestionSchema = z
   .object({
