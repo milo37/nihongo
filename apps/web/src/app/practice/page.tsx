@@ -8,6 +8,7 @@ import { GuestDailyLimitCard } from '@app/practice/components/GuestDailyLimitCar
 import { GuestUrlLockedNotice } from '@app/practice/components/GuestSetupNotices'
 import { ResumablePractice } from '@app/practice/components/ResumablePractice'
 import { usePracticeSetupController } from '@app/practice/hooks/usePracticeSetupController'
+import { useStartAboveToasts } from '@app/practice/hooks/useStartAboveToasts'
 import { levels, modes, subjects } from '@app/practice/practiceSetupOptions'
 import { useAuth } from '@nihongo/browser/provider/ProtectedRouteProvider'
 import { RushEntry } from '@app/practice/rush/RushEntry'
@@ -31,7 +32,15 @@ export const PracticePage = (): ReactElement => {
   const { t: homeT } = useTranslation('home')
   const resumableHeadingRef = useRef<HTMLHeadingElement>(null)
   const setupHeadingRef = useRef<HTMLHeadingElement>(null)
+  const pageRef = useRef<HTMLElement>(null)
   const setup = usePracticeSetupController(resumableHeadingRef)
+  useStartAboveToasts(
+    pageRef,
+    setup.accountRestricted ||
+      setup.hasCreateError ||
+      setup.noEligibleQuestions ||
+      Boolean(setup.sessionCap)
+  )
   const { role, user } = useAuth()
   const { count, level, mode, resumableSessions, subject } = setup
   const subjectLabel = homeT(subjectLabelKeys[subject])
@@ -44,7 +53,7 @@ export const PracticePage = (): ReactElement => {
     : homeT('approved.loading')
 
   return (
-    <section className="practice-setup-page">
+    <section ref={pageRef} className="practice-setup-page">
       <div className="practice-setup-heading">
         <h1
           ref={setupHeadingRef}

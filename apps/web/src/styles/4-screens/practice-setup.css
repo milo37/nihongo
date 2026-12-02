@@ -25,6 +25,12 @@ section.practice-guest-limit,
 }
 /* B4 learn screen (HANDOFF §4, §6, §9). */
 
+/* JLP-1001: room to scroll the start button above a start refusal toast
+   (useStartAboveToasts; #1262 --toast-stack-height). */
+.practice-setup-page {
+  padding-bottom: var(--toast-stack-height, 0px);
+}
+
 /* No card: the page sits on the paper-white canvas. */
 .practice-setup-page .practice-selection {
   padding: 0;
