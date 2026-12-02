@@ -12,6 +12,11 @@ import {
   getQuestionVersionFingerprint,
   toStableMockUuid
 } from '@mocks/adapters/questionContractAdapter'
+import {
+  mockListeningAudio,
+  mockListeningScript,
+  mockPreviewText
+} from '@mocks/data/questions/listening'
 import type { MockCanonicalWrongNoteRecord } from '@mocks/repository/mockDatabase'
 
 const QUESTION_PREVIEW_MAX_LENGTH = 160
@@ -76,7 +81,7 @@ export const toContractWrongNoteSummary = (
   subject: record.lastWrongQuestion.subject,
   questionType: record.lastWrongQuestion.questionType,
   questionPreview: createMockWrongNoteQuestionPreview(
-    record.lastWrongQuestion.questionText
+    mockPreviewText(record.lastWrongQuestion)
   ),
   wrongCount: record.wrongCount,
   correctStreak: record.correctStreak,
@@ -137,7 +142,9 @@ const toContractReviewedQuestion = (record: MockCanonicalWrongNoteRecord) => {
     tags: toHistoricalTags(record),
     correctOptionId: toContractOptionId(correctOption.id),
     explanationKo: record.lastWrongQuestion.explanationKo,
-    explanationJa: record.lastWrongQuestion.explanationJa
+    explanationJa: record.lastWrongQuestion.explanationJa,
+    listeningAudio: mockListeningAudio(record.lastWrongQuestion.id),
+    listeningScript: mockListeningScript(record.lastWrongQuestion.id)
   }
 }
 

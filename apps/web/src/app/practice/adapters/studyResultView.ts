@@ -2,6 +2,10 @@ import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
 import type { GradedFurigana } from '@app/practice/session/passageFurigana'
 import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
+import type {
   JlptLevel,
   PracticeQuestionOption,
   QuestionDifficulty,
@@ -19,6 +23,10 @@ interface StudyResultQuestionView {
   passage: string | null
   /** #986: questions on the same passage share it; absent from older APIs. */
   passageId?: string | null
+  /** #1368: a listening question's dialogue audio. */
+  listeningAudio?: ListeningAudioRef | null
+  /** #1368: the dialogue, after grading. */
+  listeningScript?: ListeningScript | null
   /** #1389: the reviewed readings, as on the solve screen; null if none. */
   passageFurigana?: readonly FuriganaSegment[] | null
   /** furi3: question, option and explanation readings (not sent yet). */
@@ -86,6 +94,8 @@ export const toCanonicalStudyResultView = (
         questionType: item.question.questionType,
         passage: item.question.passage,
         passageId: item.question.passageId ?? null,
+        listeningAudio: item.question.listeningAudio ?? null,
+        listeningScript: item.question.listeningScript ?? null,
         passageFurigana: item.question.passageFurigana ?? null,
         questionText: item.question.questionText,
         options: item.question.options,

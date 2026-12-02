@@ -3,6 +3,10 @@ import { useTranslation } from 'react-i18next'
 import type { ReactElement, RefObject } from 'react'
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { PassageAudioRef } from '@nihongo/contracts/question/passage-audio'
+import type {
+  ListeningAudioRef,
+  ListeningScript
+} from '@nihongo/contracts/question/listening'
 import { paragraphRuby } from '@app/practice/session/passageFurigana'
 import { passageParagraphs } from '@app/practice/session/passageParagraphs'
 import { useFurigana } from '@app/practice/session/useFurigana'
@@ -151,6 +155,80 @@ export const QuestionPassage = ({
             passageRef.current?.focus({ preventScroll: true })
           }}
         />
+      ) : null}
+    </article>
+  )
+}
+
+// #1368: the speaker names are part of the Japanese script (exam style).
+const SPEAKER_NAMES = { M: '男', F: '女', N: 'ナレーション' } as const
+
+/**
+ * #1368: a listening question's audio — the passage head named 「음성」 and
+ * the same play row, without the speed chip or the furigana switch.
+ */
+export const QuestionListening = ({
+  isDecorative,
+  listeningAudio,
+  push,
+  script = null
+}: {
+  isDecorative: boolean
+  listeningAudio: ListeningAudioRef
+  push: QuestionPush | undefined
+  /** After grading: the dialogue, one block per speaker line. */
+  script?: ListeningScript | null
+}): ReactElement => {
+  const { t } = useTranslation('practice')
+  const { addToast } = useToast()
+  const audio = usePassageAudio(
+    isDecorative ? null : listeningAudio,
+    () =>
+      addToast({
+        key: 'passage-audio-failed',
+        title: t('session.question.audio.failedTitle'),
+        description: t('session.question.audio.failedDescription'),
+        variant: 'warning'
+      }),
+    'listening',
+    // v5: graded, the row and the script are open from the start, paused.
+    script !== null
+  )
+  const audioRowId = useId()
+  return (
+    <article
+      aria-label={
+        isDecorative ? undefined : t('session.question.listeningLabel')
+      }
+      role={isDecorative ? 'presentation' : undefined}
+      className="study-push study-passage study-listening"
+      data-push={push}
+    >
+      <PassageHead
+        audio={audio}
+        audioRowId={audioRowId}
+        hasAudio={!isDecorative}
+        hasFurigana={false}
+        isFuriganaOn={false}
+        label="listening"
+        onOpenForAudio={() => undefined}
+      />
+      {!isDecorative && audio.isOpen ? (
+        <PassageAudioBar
+          audio={audio}
+          hasRate={false}
+          id={audioRowId}
+          onSeekEnd={() => undefined}
+        />
+      ) : null}
+      {script ? (
+        <div className="study-passage-text study-listening-script" lang="ja">
+          {script.map((line, index) => (
+            <p key={index}>
+              {SPEAKER_NAMES[line.speaker]}：{line.text}
+            </p>
+          ))}
+        </div>
       ) : null}
     </article>
   )

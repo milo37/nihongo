@@ -5,6 +5,7 @@ import type {
 import { isoDateTimeSchema } from '@nihongo/contracts/common/date'
 import { getCanonicalQuestionId } from '@mocks/adapters/questionContractAdapter'
 import { createMockWrongNoteQuestionPreview } from '@mocks/adapters/wrongNoteReadContractAdapter'
+import { mockPreviewText } from '@mocks/data/questions/listening'
 import type {
   MockCanonicalDashboardRecord,
   MockCanonicalDashboardSessionRecord,
@@ -108,7 +109,7 @@ const toRecentSession = (record: MockCanonicalDashboardSessionRecord) => ({
 const toRepeatedWrongQuestion = (record: MockCanonicalWrongNoteRecord) => ({
   questionId: getCanonicalQuestionId(record.lastWrongQuestion),
   questionPreview: createMockWrongNoteQuestionPreview(
-    record.lastWrongQuestion.questionText
+    mockPreviewText(record.lastWrongQuestion)
   ),
   level: record.lastWrongQuestion.level,
   subject: toDashboardSubject(record.lastWrongQuestion.subject),

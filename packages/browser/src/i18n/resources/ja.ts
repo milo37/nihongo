@@ -42,7 +42,8 @@ export const jaCoreResources = {
       subjects: {
         VOCABULARY: '文字・語彙',
         GRAMMAR: '文法',
-        READING: '読解'
+        READING: '読解',
+        LISTENING: '聴解'
       },
       studyModes: {
         RANDOM: 'ランダム',
@@ -63,7 +64,12 @@ export const jaCoreResources = {
         SHORT_READING: '短文読解',
         MEDIUM_READING: '中文読解',
         LONG_READING: '長文読解',
-        INFO_RETRIEVAL: '情報検索'
+        INFO_RETRIEVAL: '情報検索',
+        TASK_COMPREHENSION: '課題理解',
+        POINT_COMPREHENSION: 'ポイント理解',
+        SUMMARY_COMPREHENSION: '概要理解',
+        QUICK_RESPONSE: '即時応答',
+        INTEGRATED_COMPREHENSION: '統合理解'
       }
     },
     pagination: {
@@ -757,6 +763,8 @@ export const jaCoreResources = {
       },
       question: {
         passageLabel: '文章',
+        listeningLabel: '音声',
+        listeningPrompt: 'よく聞いて、正しい答えを選んでください。',
         questionLabel: '問題',
         furiganaLabel: 'ふりがなを表示',
         furiganaNone: 'この文章にはまだふりがながありません。',

@@ -114,3 +114,60 @@ describe('passage furigana switch (#1182)', () => {
     ).toBeInTheDocument()
   })
 })
+
+describe('listening question (#1368)', () => {
+  const listening = (
+    questionType: StudyQuestionView['questionType'],
+    questionText: string
+  ): StudyQuestionView => ({
+    ...question(null),
+    subject: 'LISTENING',
+    questionType,
+    passage: null,
+    questionText,
+    listeningAudio: { key: 'a'.repeat(64), durationMs: 9000 },
+    options: ['a', 'b', 'c'].map((id, index) => ({
+      id,
+      label: (['1', '2', '3'] as const)[index]!,
+      text: (['1', '2', '3'] as const)[index]!
+    }))
+  })
+  const renderListening = (view: StudyQuestionView) =>
+    render(
+      <I18nProvider>
+        <ToastProvider>
+          <PracticeQuestionCard
+            actions={null}
+            headingRef={createRef()}
+            isOptionsDisabled={false}
+            onSelectOption={() => undefined}
+            question={view}
+            questionNumber={1}
+            saveStatus={null}
+            selectedOptionId={undefined}
+          />
+        </ToastProvider>
+      </I18nProvider>
+    )
+
+  beforeEach(() => writeUiLocalePreference('ko'))
+
+  it('shows the audio head with [듣기] and no furigana switch', async () => {
+    renderListening(listening('POINT_COMPREHENSION', '何をしますか。'))
+    expect(
+      await screen.findByRole('article', { name: '음성' })
+    ).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: '듣기' })).toBeInTheDocument()
+    expect(screen.queryByText('ふりがな')).toBeNull()
+  })
+
+  it('says what to do when a quick response has no question text, with bare numbers', async () => {
+    const { container } = renderListening(listening('QUICK_RESPONSE', ''))
+    expect(
+      await screen.findByText('잘 듣고 알맞은 대답을 고르세요.')
+    ).toBeInTheDocument()
+    expect(container.querySelector('.study-answer-numbers')).not.toBeNull()
+    expect(container.querySelector('.study-option-text')).toBeNull()
+    expect(screen.getAllByRole('radio')).toHaveLength(3)
+  })
+})

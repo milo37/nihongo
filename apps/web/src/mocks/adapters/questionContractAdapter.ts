@@ -9,6 +9,7 @@ import type {
   QuestionRecord
 } from '@nihongo/browser/common/types/domain'
 import { mockPassageAudio } from '@mocks/data/passageAudio'
+import { mockListeningAudio } from '@mocks/data/questions/listening'
 import { mockPassageFurigana } from '@mocks/data/passageFurigana'
 
 const QUESTION_CONTRACT_IDENTITY = '__contractIdentity' as const
@@ -128,6 +129,7 @@ export const toContractPracticeQuestion = (
   passage: question.passage,
   passageFurigana: mockPassageFurigana(question.passage),
   passageAudio: mockPassageAudio(question.passage),
+  listeningAudio: mockListeningAudio(question.id),
   questionText: question.questionText,
   options: question.options.map(({ id, label, text }) => ({
     id:
