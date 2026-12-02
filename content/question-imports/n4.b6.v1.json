@@ -81,15 +81,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "自転車が こわれて しまったから"
+            "text": "前の 自転車が こわれて しまったから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "バスより 早く 駅に 着くから"
+            "text": "雨の 日は バスより 早く 着くから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "気持ちが よくて、一日 元気に すごせるから"
+            "text": "朝 歩くと 一日 元気で いられるから"
           },
           {
             "clientOptionKey": "option-4",
@@ -180,11 +180,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "店が 小さいので、本が 見つけにくい"
+            "text": "店が 小さくて、本も 多くないので、行かない"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "インターネットより 安いので、いい"
+            "text": "インターネットより 安いので、よく 行く"
           },
           {
             "clientOptionKey": "option-3",
@@ -192,7 +192,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "おじいさんと 話せるので、この 店で 買いたい"
+            "text": "おじいさんと 話せるから、ここで 買いたい"
           }
         ],
         "correctOptionKey": "option-4"
@@ -287,11 +287,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "店の 人に 写真を とって もらった"
+            "text": "店の 人が 写真を とった"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "好きな 髪型の 写真を 見せた"
+            "text": "髪の 形を 写真で 伝えた"
           }
         ],
         "correctOptionKey": "option-4"
@@ -547,15 +547,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "あした 帰る ときに、受付で 受け取る"
+            "text": "あしたの 帰りに 受付で もらう"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あした 駅で 受け取る"
+            "text": "あした 駅の 前で 受け取る"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "コーヒーを 飲みに 行った ときに 受け取る"
+            "text": "コーヒーの ときに 受け取る"
           }
         ],
         "correctOptionKey": "option-2"
@@ -683,11 +683,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "会社の 友だちが いっしょに 習おうと 言って くれたから"
+            "text": "友だちに さそわれたから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "仕事で テニスが 必要に なったから"
+            "text": "仕事で テニスが いるから"
           }
         ],
         "correctOptionKey": "option-3"
@@ -735,25 +735,25 @@
         "difficulty": "NORMAL",
         "questionText": "どうして 散歩を 短く しましたか。",
         "passage": "うちの 犬の ポチは 今年 十二歳に なりました。人間なら もう おじいさんです。前は 毎日 一時間ぐらい 散歩して いましたが、今は すぐ つかれて しまうので、三十分ぐらいに して います。そのかわり、朝と 夕方の 二回 行く ことに しました。",
-        "explanationKo": "핵심: 「今は すぐ つかれて しまうので」\n포치가 나이가 들어 금방 지치기 때문입니다. 시간·비·의사 이야기는 없습니다.",
-        "explanationJa": "ポイント：「今は すぐ つかれて しまうので」\nポチが 年を とって、すぐ つかれるからです。時間や 雨、医者の 話は ありません。",
+        "explanationKo": "핵심: 「今は すぐ つかれて しまうので」\n포치가 나이가 들어 금방 지치기 때문입니다. 전에 한 시간 걸었던 것은 이유가 아니고, 비·의사 이야기는 없습니다.",
+        "explanationJa": "ポイント：「今は すぐ つかれて しまうので」\nポチが 年を とって、すぐ つかれるからです。前に 一時間 散歩して いた ことは 理由では なく、雨や 医者の 話は ありません。",
         "tagNames": ["reading.reason-purpose"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "散歩の 時間が なく なったから"
+            "text": "前は 一時間 散歩して いたから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ポチが すぐ つかれて しまうから"
+            "text": "年を とって つかれやすいから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "雨の 日が 多いから"
+            "text": "このごろ 雨の 日が 多いから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "医者に 短く するように 言われたから"
+            "text": "医者に 短くしてと 言われたから"
           }
         ],
         "correctOptionKey": "option-2"
@@ -811,7 +811,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "夜 十一時まで あいて いる"
+            "text": "夜 おそくまで あいて いる"
           },
           {
             "clientOptionKey": "option-3",
@@ -844,15 +844,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "八百屋さんで 働く"
+            "text": "八百屋さんで 働く ことに した"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ときどき 八百屋さんで 野菜を 買う"
+            "text": "たまに 八百屋さんで 買い物を する"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "夜 おそく スーパーへ 行く"
+            "text": "夜 十一時まで スーパーで 買う"
           }
         ],
         "correctOptionKey": "option-3"
@@ -873,7 +873,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "字幕が あると、日本語を 聞かなく なるから"
+            "text": "字ばかり 読んで、聞かなく なるから"
           },
           {
             "clientOptionKey": "option-2",

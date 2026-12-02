@@ -1088,6 +1088,17 @@ describe.sequential(
         { clientItemId, reason: 'PUBLISHED_CONTENT_CHANGED' }
       ])
       expect(await contentRowCounts()).toEqual(counts)
+      // Any other earlier Korean still stops it: only the exact value matches.
+      expect(
+        (
+          await explainWith(
+            [{ ...fix, previousExplanationKo: `${earlierKo} (다른 값)` }],
+            newer,
+            files
+          )
+        ).conflicts
+      ).toEqual([{ clientItemId, reason: 'PUBLISHED_CONTENT_CHANGED' }])
+      expect(await contentRowCounts()).toEqual(counts)
       const items = [{ ...fix, previousExplanationKo: earlierKo }]
       expect(await explainWith(items, newer, files)).toMatchObject({
         created: 1,

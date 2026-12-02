@@ -1566,7 +1566,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あさから よるまで ずっと 雨"
+            "text": "あさから ごごまで はれ、よるは 雨"
           },
           {
             "clientOptionKey": "option-2",
@@ -1574,7 +1574,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あさから ごごまで 雨で、よるは はれ"
+            "text": "ゆうがたまで 雨、よるは はれ"
           },
           {
             "clientOptionKey": "option-4",

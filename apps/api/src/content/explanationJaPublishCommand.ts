@@ -15,6 +15,7 @@ import {
   EXPLANATION_JA_SET_FILE_NAMES,
   KANJI_READING_KANA_FILE_NAMES,
   OPTION_BIAS_P1_FILE_NAMES,
+  OPTION_BIAS_P2_FILE_NAMES,
   READING_R3_FILE_NAMES,
   QuestionSetInputError,
   readQuestionSet
@@ -27,13 +28,14 @@ const inputSchema = z.object({
   // Which files the run reads: the Japanese explanations (#976, default),
   // the 14 files of the kanji reading kana fix (#1403) or the five reading
   // round 3 files of the option bias fix (#1405), or the 26 files of the
-  // first option bias fix (#1405).
+  // first and the 28 files of the second option bias fix (#1405).
   EXPLANATION_JA_FILE_GROUP: z
     .enum([
       'explanation-ja',
       'kanji-reading-kana',
       'reading-r3-bias',
-      'option-bias-p1'
+      'option-bias-p1',
+      'option-bias-p2'
     ])
     .default('explanation-ja'),
   EXPLANATION_JA_CONFIRM: z.literal('PUBLISH_EXPLANATION_JA').optional()
@@ -49,7 +51,8 @@ const FIX_FILE_NAMES: Readonly<
   'explanation-ja': undefined,
   'kanji-reading-kana': KANJI_READING_KANA_FILE_NAMES,
   'reading-r3-bias': READING_R3_FILE_NAMES,
-  'option-bias-p1': OPTION_BIAS_P1_FILE_NAMES
+  'option-bias-p1': OPTION_BIAS_P1_FILE_NAMES,
+  'option-bias-p2': OPTION_BIAS_P2_FILE_NAMES
 }
 
 const write = (

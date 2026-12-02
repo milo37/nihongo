@@ -48,7 +48,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あさって、ミンさんのアルバイト先に届けられる"
+            "text": "あさって、ミンさんの働く店にとどく"
           },
           {
             "clientOptionKey": "option-2",
@@ -118,15 +118,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "レポートを紙で出す"
+            "text": "レポートを紙で先生に出す"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "木曜日までに、事務室で聞く"
+            "text": "金曜日より前に事務室で聞く"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "山本先生にメールで聞く"
+            "text": "山本先生にメールで聞いておく"
           }
         ],
         "correctOptionKey": "option-3"
@@ -151,11 +151,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "焼く時間が長すぎたから"
+            "text": "焼く時間が長すぎてしまったから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "生地を休ませる時間を、本より短くしたから"
+            "text": "休ませる時間を半分にしたから"
           },
           {
             "clientOptionKey": "option-4",
@@ -188,11 +188,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "新しい料理の本を買う"
+            "text": "新しい料理の本を買ってくる"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "時間を守って、もう一度パンを作る"
+            "text": "時間を守ってまた焼いてみる"
           }
         ],
         "correctOptionKey": "option-4"
@@ -213,19 +213,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "前の日までに、店に電話をする"
+            "text": "前の日までに、店に電話をかけておく"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "一か月後に、店に行く"
+            "text": "一か月たったら、店に受け取りに行く"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "引換券を持って行き、店でかけ心地を確かめてもらう"
+            "text": "引換券を出して、めがねを合わせてもらう"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "古いめがねを持って行く"
+            "text": "古いめがねを店に持って行って見せる"
           }
         ],
         "correctOptionKey": "option-3"
@@ -246,7 +246,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "大阪に荷物を送ること"
+            "text": "大阪の森さんに荷物を送ること"
           },
           {
             "clientOptionKey": "option-2",
@@ -254,7 +254,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "自分あての荷物を、代わりに受け取ること"
+            "text": "留守の間に届く荷物を受け取ること"
           },
           {
             "clientOptionKey": "option-4",

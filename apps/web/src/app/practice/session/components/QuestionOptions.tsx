@@ -3,6 +3,7 @@ import type { ReactElement } from 'react'
 import { RadioGroup } from '@nihongo/browser/common/components/RadioGroup'
 import type { StudyQuestionView } from '@app/practice/adapters/studySessionView'
 import { JaText } from '@common/components/JaText'
+import { readsOptionsAloud } from '@nihongo/contracts/question/listening'
 import { jaTextProps } from '@common/libs/jaSpacing'
 
 /** The answer choices: a radio group whose labels carry the option number. */
@@ -18,12 +19,18 @@ export const QuestionOptions = ({
   onSelectOption: (optionId: string) => void
 }): ReactElement => {
   const { t } = useTranslation('practice')
+  // #1368: the audio reads these options; until the result they are numbers.
+  const isNumbersOnly = readsOptionsAloud(question.questionType)
   return (
     <RadioGroup
       // Whole option is the target: radio hidden, number circle filled when
       // chosen (direction §6-3). session.css hides the radio with !important
       // to beat its unlayered input rule.
-      className="study-answer-options"
+      className={
+        isNumbersOnly
+          ? 'study-answer-options study-answer-numbers'
+          : 'study-answer-options'
+      }
       disabled={isOptionsDisabled}
       name={`question-${question.id}`}
       legend={t('session.question.answerLegend')}
@@ -35,10 +42,14 @@ export const QuestionOptions = ({
             <span aria-hidden="true" className="study-option-number">
               {option.label}
             </span>
-            <span className="study-option-text" {...jaTextProps(option.text)}>
-              <span className="sr-only">{option.label}. </span>
-              <JaText text={option.text} />
-            </span>
+            {isNumbersOnly ? (
+              <span className="sr-only">{option.label}</span>
+            ) : (
+              <span className="study-option-text" {...jaTextProps(option.text)}>
+                <span className="sr-only">{option.label}. </span>
+                <JaText text={option.text} />
+              </span>
+            )}
           </span>
         )
       }))}

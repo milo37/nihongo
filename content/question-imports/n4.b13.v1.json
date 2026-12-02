@@ -48,19 +48,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "病院の 前の 道を 右に まがって、二つ目の たてもの"
+            "text": "病院の 前から 右へ 行った 二つ目の たてもの"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "駅の 北口を 出て すぐの たてもの"
+            "text": "駅の 北口を 出て 五分ぐらいの たてもの"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "病院の となりの 白い たてもの"
+            "text": "病院の 前の 道の となりの 白い たてもの"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "病院の 前の 道を 左に まがって、二つ目の たてもの"
+            "text": "病院の 前の 道を 左に まがって 二つ目の 家"
           }
         ],
         "correctOptionKey": "option-1"
@@ -108,8 +108,8 @@
         "difficulty": "NORMAL",
         "questionText": "この 人が 富士山の 写真を とれなかったのは どうしてですか。",
         "passage": "きのう、新幹線の 窓から 初めて 富士山を 見ました。写真では 何回も 見た ことが ありましたが、本当の 富士山は 思って いたより ずっと 大きくて、とても きれいでした。でも、すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした。来年の 夏は、友だちと 富士山に のぼって みたいです。",
-        "explanationKo": "핵심: 「すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした」\n카메라가 없었다거나 구름, 촬영 금지 이야기는 없습니다.",
-        "explanationJa": "ポイント：「すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした」\nカメラが なかった、雲で 見えなかった、禁止だった という 話は ありません。",
+        "explanationKo": "핵심: 「すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした」\n카메라가 없었다거나 구름 이야기는 없고, 사진으로 여러 번 본 것은 사진을 못 찍은 이유가 아닙니다.",
+        "explanationJa": "ポイント：「すぐに トンネルに 入って しまったので、写真を とる ことが できませんでした」\nカメラが なかった、雲で 見えなかった という 話は ありません。写真で 何回も 見た ことは、とれなかった 理由では ありません。",
         "tagNames": ["reading.detail"],
         "options": [
           {
@@ -122,11 +122,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "電車が すぐに トンネルに 入ったから"
+            "text": "電車が トンネルに 入ったから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "写真を とるのが 禁止だったから"
+            "text": "何回も 見た ことが あったから"
           }
         ],
         "correctOptionKey": "option-3"
@@ -147,11 +147,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "友だちと 富士山に のぼりたい"
+            "text": "夏に 友だちと 山に のぼる"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "もう 一度 新幹線で 富士山を 見たい"
+            "text": "新幹線で また 富士山を 見たい"
           },
           {
             "clientOptionKey": "option-3",
@@ -159,7 +159,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "家族と 富士山の 近くに 住みたい"
+            "text": "家族と 富士山の 近くに 行く"
           }
         ],
         "correctOptionKey": "option-1"
@@ -213,19 +213,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "お母さんに 花を とどけて くれた"
+            "text": "お母さんの 誕生日に 花を とどけて くれた"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "お母さんの 好きな 色の 花を えらんで くれた"
+            "text": "お母さんが すきな 色の 花を 見つけて くれた"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "花の 写真を とって くれた"
+            "text": "お母さんの 好きな 花の 写真を とって くれた"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "花を 安く して くれた"
+            "text": "母の 誕生日だから 花を 安く して くれた"
           }
         ],
         "correctOptionKey": "option-2"
@@ -246,19 +246,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ホテルの 部屋を そうじする 仕事"
+            "text": "ホテルで 部屋を きれいに する 仕事"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ホテルの 受付の 仕事"
+            "text": "ホテルの 受付で あいさつする 仕事"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "駅を そうじする 仕事"
+            "text": "駅の 近くの 道を そうじする 仕事"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "ホテルの レストランの 仕事"
+            "text": "ホテルの レストランで はたらく 仕事"
           }
         ],
         "correctOptionKey": "option-1"
@@ -452,11 +452,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "祖父が もう ボールを 買って いたから"
+            "text": "祖父が 先に 買って いたから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "母が 本の ほうが いいと 言ったから"
+            "text": "母が 本が いいと 言ったから"
           }
         ],
         "correctOptionKey": "option-3"
@@ -547,7 +547,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "日本語の 発音を よく する ため"
+            "text": "日本語を きれいに 発音する ため"
           },
           {
             "clientOptionKey": "option-3",
@@ -580,11 +580,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "新しい 歌を 十曲 覚えた"
+            "text": "新しい 歌を 十曲 歌えるように なった"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "歌詞を 見ないで 歌えるように なった"
+            "text": "歌詞なしで 歌えるように なった"
           },
           {
             "clientOptionKey": "option-4",
@@ -683,11 +683,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "大きな 声で おこった ことを あやまった"
+            "text": "大きな 声を 出した ことを あやまった"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "何も 言わなかった"
+            "text": "妹の 絵を 見て 何も 言わなかった"
           }
         ],
         "correctOptionKey": "option-3"
@@ -741,19 +741,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "店の 人が お金を かして くれた"
+            "text": "レジの 人が お金を 少し かして くれた"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "買い物を やめて 家に 帰った"
+            "text": "買い物を やめて 一人で 家に 帰った"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "友だちが さいふを 持って きて くれた"
+            "text": "友だちが 家から さいふを 持って きて くれた"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "友だちの お母さんが はらって くれた"
+            "text": "うしろの 人が かわりに はらって くれた"
           }
         ],
         "correctOptionKey": "option-4"
@@ -774,7 +774,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "友だちの お母さんに お金を 返しに 行った"
+            "text": "お母さんに お金を 返しに 行った"
           },
           {
             "clientOptionKey": "option-2",

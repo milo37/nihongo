@@ -6,7 +6,10 @@ import type { StudyQuestionView } from '@app/practice/adapters/studySessionView'
 import { usePracticeNumberFormat } from '@app/practice/hooks/usePracticeNumberFormat'
 import { usePassageOutOfView } from '@app/practice/session/usePassageOutOfView'
 import { QuestionOptions } from '@app/practice/session/components/QuestionOptions'
-import { QuestionPassage } from '@app/practice/session/components/QuestionPassage'
+import {
+  QuestionListening,
+  QuestionPassage
+} from '@app/practice/session/components/QuestionPassage'
 import { JaText } from '@common/components/JaText'
 import { jaTextProps } from '@common/libs/jaSpacing'
 
@@ -60,12 +63,19 @@ export const PracticeQuestionCard = ({
           ordinal: formatCount(questionNumber)
         })}{' '}
       </span>
-      <span
-        className="study-question-text"
-        {...jaTextProps(question.questionText)}
-      >
-        <JaText text={question.questionText} />
-      </span>
+      {question.questionText ? (
+        <span
+          className="study-question-text"
+          {...jaTextProps(question.questionText)}
+        >
+          <JaText text={question.questionText} />
+        </span>
+      ) : (
+        // #1368: a quick response question is all audio; say what to do.
+        <span className="study-question-text">
+          {t('session.question.listeningPrompt')}
+        </span>
+      )}
     </>
   )
 
@@ -81,7 +91,21 @@ export const PracticeQuestionCard = ({
   }
 
   return (
-    <div className={question.passage ? 'study-question-grid' : undefined}>
+    <div
+      className={
+        question.passage || question.listeningAudio
+          ? 'study-question-grid'
+          : undefined
+      }
+    >
+      {question.listeningAudio ? (
+        <QuestionListening
+          key={question.id}
+          isDecorative={isDecorative}
+          listeningAudio={question.listeningAudio}
+          push={push}
+        />
+      ) : null}
       {question.passage ? (
         <QuestionPassage
           key={question.id}

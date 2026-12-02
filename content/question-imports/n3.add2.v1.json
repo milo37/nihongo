@@ -1339,11 +1339,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "金曜日に届いたメール"
+            "text": "届いたメール"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "何も持っていかなくていい"
+            "text": "何もいらない"
           },
           {
             "clientOptionKey": "option-4",
@@ -1438,7 +1438,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "友人に借りた小説がおもしろかったこと"
+            "text": "友人の本で読書が楽しくなったこと"
           },
           {
             "clientOptionKey": "option-3",

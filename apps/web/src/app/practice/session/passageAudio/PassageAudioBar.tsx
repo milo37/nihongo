@@ -22,10 +22,13 @@ import {
  */
 export const PassageAudioBar = ({
   audio,
+  hasRate = true,
   id,
   onSeekEnd
 }: {
   audio: PassageAudio
+  /** #1368: listening has no speed choice (operator). */
+  hasRate?: boolean
   id: string
   /** After a drag or key move, so the passage can show the reading word. */
   onSeekEnd: () => void
@@ -113,14 +116,16 @@ export const PassageAudioBar = ({
           {formatAudioTime(timeMs)} / {formatAudioTime(durationMs)}
         </span>
       </div>
-      <button
-        aria-label={t('session.question.audio.speed', { rate: audio.rate })}
-        className="study-audio-chip"
-        type="button"
-        onClick={audio.cycleRate}
-      >
-        <span>{audio.rate}×</span>
-      </button>
+      {hasRate ? (
+        <button
+          aria-label={t('session.question.audio.speed', { rate: audio.rate })}
+          className="study-audio-chip"
+          type="button"
+          onClick={audio.cycleRate}
+        >
+          <span>{audio.rate}×</span>
+        </button>
+      ) : null}
       <button
         aria-label={t('session.question.audio.restart')}
         className="study-audio-chip study-audio-restart"

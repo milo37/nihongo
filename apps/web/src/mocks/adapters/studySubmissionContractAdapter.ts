@@ -14,6 +14,8 @@ import type {
   MockCanonicalSubmissionOperations,
   MockStudySessionSnapshotRecord
 } from '@mocks/repository/mockDatabase'
+import { withMockGradedFurigana } from '@mocks/data/passageFurigana'
+import { mockListeningScript } from '@mocks/data/questions/listening'
 import { toPracticeQuestion } from '@mocks/util/question'
 
 const STUDY_SUBMISSION_CANONICAL_PREFIX = 'submit-v1:'
@@ -208,12 +210,13 @@ const gradeMockCanonicalStudySubmission = (
       questionVersionId: publicQuestion.questionVersionId,
       resultItem: {
         sessionQuestionId: studySessionQuestionId,
-        question: {
+        question: withMockGradedFurigana({
           ...publicQuestion,
           correctOptionId,
           explanationKo: question.explanationKo,
-          explanationJa: question.explanationJa
-        },
+          explanationJa: question.explanationJa,
+          listeningScript: mockListeningScript(question.id)
+        }),
         selectedOptionId: answer.selectedOptionId,
         isCorrect
       },

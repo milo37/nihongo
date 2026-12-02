@@ -176,7 +176,12 @@ export const jaAdminResources = {
       SHORT_READING: '短文読解',
       MEDIUM_READING: '中文読解',
       LONG_READING: '長文読解',
-      INFO_RETRIEVAL: '情報検索'
+      INFO_RETRIEVAL: '情報検索',
+      TASK_COMPREHENSION: '課題理解',
+      POINT_COMPREHENSION: 'ポイント理解',
+      SUMMARY_COMPREHENSION: '概要理解',
+      QUICK_RESPONSE: '即時応答',
+      INTEGRATED_COMPREHENSION: '統合理解'
     },
     difficulties: {
       EASY: 'やさしい',

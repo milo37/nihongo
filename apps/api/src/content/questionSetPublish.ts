@@ -100,6 +100,42 @@ export const OPTION_BIAS_P1_FILE_NAMES = [
 ] as const
 
 /**
+ * The 28 files of the second option bias fix (#1405): the 115 questions of
+ * N1 to N5 whose options still gave the answer away after the first fix.
+ * Their published questions get a new version with the rewritten options.
+ */
+export const OPTION_BIAS_P2_FILE_NAMES = [
+  'n1.add.v1.json',
+  'n1.b1.v1.json',
+  'n1.b11.v1.json',
+  'n1.b13.v1.json',
+  'n2.v1.json',
+  'n2.add.v1.json',
+  'n2.add2.v1.json',
+  'n2.b2.v1.json',
+  'n2.b11.v1.json',
+  'n2.b13.v1.json',
+  'n3.v1.json',
+  'n3.add.v1.json',
+  'n3.add2.v1.json',
+  'n3.b3.v1.json',
+  'n3.b11.v1.json',
+  'n3.b13.v1.json',
+  'n4.v1.json',
+  'n4.add.v1.json',
+  'n4.add2.v1.json',
+  'n4.b6.v1.json',
+  'n4.b11.v1.json',
+  'n4.b13.v1.json',
+  'n5.v1.json',
+  'n5.add.v1.json',
+  'n5.add2.v1.json',
+  'n5.b7.v1.json',
+  'n5.b11.v1.json',
+  'n5.b13.v1.json'
+] as const
+
+/**
  * The files the Japanese explanation file points into: the 888 questions
  * published without a Japanese explanation (#976, #1243: the 500 above plus
  * the add2 and kanji files) and B1 to B8 of #1239, whose explanations the

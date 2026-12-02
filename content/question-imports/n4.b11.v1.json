@@ -1269,15 +1269,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "兄は 私に 本当の ことを 言いました。"
+            "text": "兄は 私に 本当に あった ことを 言いました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "兄は 私に 何も 言いませんでした。"
+            "text": "兄は 私に 何も 話して くれませんでした。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "兄は 私に 大きな 声で 話しました。"
+            "text": "兄は 私に 大きな 声で 何回も 話しました。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1302,19 +1302,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "先生は よく 分かるように 気を つけて 説明して くれました。"
+            "text": "先生は 分かりやすく しっかり 説明して くれました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "先生は 早く 短く 説明して くれました。"
+            "text": "先生は いつもより 早く 短く 説明して くれました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "先生は 大きな 声で 説明して くれました。"
+            "text": "先生は とても 大きな 声で 何回も 説明して くれました。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "先生は 少しだけ 説明して くれました。"
+            "text": "先生は 少しだけ 早口で 説明を して くれました。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1599,19 +1599,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "毎日 会う 友だちに 会いました。"
+            "text": "毎日 学校で よく 会う 友だちに 会いました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "初めて 友だちに 会いました。"
+            "text": "今日 初めて 会う クラスの 友だちに 会いました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "長い 間 会って いなかった 友だちに 会いました。"
+            "text": "しばらく 会わなかった 友だちに 会いました。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "きのうも 会った 友だちに 会いました。"
+            "text": "きのうも いっしょに いた 友だちに 会いました。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1636,11 +1636,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "今朝 早く 起きました。"
+            "text": "今朝 いつもより ずっと 早く 起きました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ゆうべ 早く 寝ました。"
+            "text": "ゆうべ いつもより 早く 寝ました。"
           },
           {
             "clientOptionKey": "option-4",
