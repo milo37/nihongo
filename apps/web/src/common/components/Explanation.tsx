@@ -11,9 +11,12 @@ type ExplanationProps = {
   readonly rubyKo?: readonly JaRuby[] | undefined
 }
 
-const hasJapaneseExplanation = (
-  value: string | null | undefined
-): value is string => typeof value === 'string' && value.trim().length > 0
+/** Whether a screen in this language shows the Japanese explanation. */
+export const showsJapaneseExplanation = (
+  language: string | undefined,
+  explanationJa: string | null | undefined
+): explanationJa is string =>
+  language === 'ja' && Boolean(explanationJa?.trim())
 
 // Operator, 2026-11-22: one explanation in the screen's language, no tabs.
 // A Japanese screen without a Japanese explanation shows the Korean one and
@@ -26,7 +29,7 @@ export const Explanation = ({
 }: ExplanationProps): ReactElement => {
   const { t, i18n } = useTranslation('common')
   const isJapaneseScreen = i18n.resolvedLanguage === 'ja'
-  const showJa = isJapaneseScreen && hasJapaneseExplanation(explanationJa)
+  const showJa = showsJapaneseExplanation(i18n.resolvedLanguage, explanationJa)
   const text = (showJa ? explanationJa : null) ?? explanationKo
   const ruby = showJa ? rubyJa : rubyKo
   return (

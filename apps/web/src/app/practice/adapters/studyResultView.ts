@@ -14,6 +14,34 @@ import type {
   WrongNoteStatus
 } from '@nihongo/browser/common/types/domain'
 
+// #1413: kept here, not in passageFurigana (solve screen), so the result and
+// wrong-note reads share this chunk instead of splitting out a new file.
+type Readings = readonly FuriganaSegment[] | null | undefined
+
+/**
+ * #1413: the graded readings as the API sends them (result, review and
+ * wrong-note reads), keyed for the screens. Options without readings are left
+ * out; a text without readings stays null.
+ */
+export const toGradedFurigana = (question: {
+  readonly questionTextFurigana?: Readings
+  readonly options: ReadonlyArray<{
+    readonly id: string
+    readonly textFurigana?: Readings
+  }>
+  readonly explanationJaFurigana?: Readings
+  readonly explanationKoFurigana?: Readings
+}): GradedFurigana => ({
+  question: question.questionTextFurigana ?? null,
+  options: Object.fromEntries(
+    question.options.flatMap(({ id, textFurigana }) =>
+      textFurigana?.length ? [[id, textFurigana]] : []
+    )
+  ),
+  explanationJa: question.explanationJaFurigana ?? null,
+  explanationKo: question.explanationKoFurigana ?? null
+})
+
 interface StudyResultQuestionView {
   id: string
   questionVersionId: string | null
@@ -29,7 +57,7 @@ interface StudyResultQuestionView {
   listeningScript?: ListeningScript | null
   /** #1389: the reviewed readings, as on the solve screen; null if none. */
   passageFurigana?: readonly FuriganaSegment[] | null
-  /** furi3: question, option and explanation readings (not sent yet). */
+  /** #1413: question, option and explanation readings. */
   furigana?: GradedFurigana
   questionText: string
   options: PracticeQuestionOption[]
@@ -97,6 +125,7 @@ export const toCanonicalStudyResultView = (
         listeningAudio: item.question.listeningAudio ?? null,
         listeningScript: item.question.listeningScript ?? null,
         passageFurigana: item.question.passageFurigana ?? null,
+        furigana: toGradedFurigana(item.question),
         questionText: item.question.questionText,
         options: item.question.options,
         difficulty: item.question.difficulty,

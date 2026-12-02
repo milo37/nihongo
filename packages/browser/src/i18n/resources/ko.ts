@@ -729,7 +729,7 @@ export const koCoreResources = {
         listeningLabel: '음성',
         listeningPrompt: '잘 듣고 알맞은 대답을 고르세요.',
         questionLabel: '문제',
-        furiganaLabel: '후리가나 보기',
+        furiganaLabel: 'ふりがな 보기',
         furiganaNone: '이 지문은 아직 후리가나가 없어요.',
         samePassage: '앞 문제와 같은 지문',
         openPassage: '지문 펼치기',

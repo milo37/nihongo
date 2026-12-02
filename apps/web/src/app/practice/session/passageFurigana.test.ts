@@ -1,4 +1,7 @@
-import { paragraphRuby } from '@app/practice/session/passageFurigana'
+import {
+  hasGradedFurigana,
+  paragraphRuby
+} from '@app/practice/session/passageFurigana'
 import { passageParagraphs } from '@app/practice/session/passageParagraphs'
 
 const rubyOf = (
@@ -51,5 +54,22 @@ describe('paragraphRuby (#1182)', () => {
         { start: 4, length: 1, reading: 'そら' }
       ])
     ).toEqual([['雨|あめ'], ['空|そら']])
+  })
+})
+
+describe('hasGradedFurigana (QA #1433)', () => {
+  const hon = [{ start: 2, length: 1, reading: 'ほん' }]
+  const furigana = {
+    question: null,
+    options: { o3: hon },
+    explanationJa: hon,
+    explanationKo: null
+  }
+
+  it('ignores readings on an option or explanation the screen hides', () => {
+    // Result: only my answer and the correct answer; a Korean explanation.
+    expect(hasGradedFurigana(furigana, ['o1', 'o2'], false)).toBe(false)
+    expect(hasGradedFurigana(furigana, [null, 'o3'], false)).toBe(true)
+    expect(hasGradedFurigana(furigana, [], true)).toBe(true)
   })
 })

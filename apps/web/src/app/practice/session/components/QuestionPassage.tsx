@@ -10,6 +10,7 @@ import type {
 import { paragraphRuby } from '@app/practice/session/passageFurigana'
 import { passageParagraphs } from '@app/practice/session/passageParagraphs'
 import { useFurigana } from '@app/practice/session/useFurigana'
+import type { FuriganaScope } from '@app/practice/session/useFurigana'
 import { usePassageClipped } from '@app/practice/session/usePassageClipped'
 import type { QuestionPush } from '@app/practice/session/components/PracticeQuestionCard'
 import { PassageAudioBar } from '@app/practice/session/passageAudio/PassageAudioBar'
@@ -33,6 +34,7 @@ import {
 export const QuestionPassage = ({
   className,
   furigana,
+  furiganaScope = 'solve',
   hasOtherFurigana = false,
   isDecorative,
   isSamePassage,
@@ -44,6 +46,8 @@ export const QuestionPassage = ({
   /** #1389: the result and review screens add their own spacing class. */
   className?: string
   furigana: readonly FuriganaSegment[] | null | undefined
+  /** #1413: graded screens read and set their own furigana value. */
+  furiganaScope?: FuriganaScope
   /** furi3: the graded question, options or explanation have readings, so
    * this one switch also turns them on. */
   hasOtherFurigana?: boolean
@@ -57,7 +61,7 @@ export const QuestionPassage = ({
   push: QuestionPush | undefined
 }): ReactElement => {
   const { t } = useTranslation('practice')
-  const isFuriganaOn = useFurigana()
+  const isFuriganaOn = useFurigana(furiganaScope)
   // #1182: [] (no kanji) and null (not reviewed yet) both have no readings.
   const hasFurigana = Boolean(furigana?.length) || hasOtherFurigana
   const textId = useId()
@@ -101,6 +105,7 @@ export const QuestionPassage = ({
         hasFurigana={hasFurigana}
         isFuriganaOn={isFuriganaOn}
         onOpenForAudio={() => setOpened(true)}
+        scope={furiganaScope}
       />
       {hasAudio && audio.isOpen ? (
         <PassageAudioBar
@@ -111,7 +116,7 @@ export const QuestionPassage = ({
           }}
         />
       ) : null}
-      {isFuriganaOn && !hasFurigana ? (
+      {isFuriganaOn && !hasFurigana && furiganaScope === 'solve' ? (
         <p className="study-furigana-none">
           {t('session.question.furiganaNone')}
         </p>

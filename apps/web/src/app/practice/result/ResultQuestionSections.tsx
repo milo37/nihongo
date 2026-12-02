@@ -85,7 +85,11 @@ export const ResultAnswerComparison = ({
   const correctOption = item.question.options.find(
     (option) => option.id === item.correctOptionId
   )
-  const furigana = useGradedFurigana(item.question.furigana)
+  const furigana = useGradedFurigana(
+    item.question.furigana,
+    [item.selectedOptionId, item.correctOptionId],
+    item.explanationJa
+  )
   return (
     <dl
       className="study-result-answer-comparison"
