@@ -37,7 +37,7 @@ export interface WrongNoteDetailView {
     listeningScript?: ListeningScript | null
     /** #1389: the reviewed readings, as on the solve screen; null if none. */
     passageFurigana?: readonly FuriganaSegment[] | null
-    /** furi3: question, option and explanation readings (not sent yet). */
+    /** #1413: question, option and explanation readings. */
     furigana?: GradedFurigana
     questionText: string
     options: Array<PracticeQuestionOption & { isCorrect: boolean }>
@@ -76,6 +76,18 @@ export const toCanonicalWrongNoteDetailView = (
     listeningAudio: response.question.listeningAudio ?? null,
     listeningScript: response.question.listeningScript ?? null,
     passageFurigana: response.question.passageFurigana ?? null,
+    // #1413: toGradedFurigana (studyResultView) written out. Importing it
+    // makes this chunk load the result adapters and splits a new file.
+    furigana: {
+      question: response.question.questionTextFurigana ?? null,
+      options: Object.fromEntries(
+        response.question.options.flatMap(({ id, textFurigana }) =>
+          textFurigana?.length ? [[id, textFurigana]] : []
+        )
+      ),
+      explanationJa: response.question.explanationJaFurigana ?? null,
+      explanationKo: response.question.explanationKoFurigana ?? null
+    },
     questionText: response.question.questionText,
     options: response.question.options.map((option) => ({
       ...option,

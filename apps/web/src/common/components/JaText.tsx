@@ -90,7 +90,9 @@ const withRuby = (
     nodes.push(
       <ruby key={group.from}>
         {marked(text, group.from, group.to, mark)}
-        <rt>{group.reading}</rt>
+        {/* #1413: the reading is for the eye; left out of the accessible
+            name so a screen reader reads 川, not 川かわ. */}
+        <rt aria-hidden="true">{group.reading}</rt>
       </ruby>
     )
     at = group.to

@@ -95,7 +95,11 @@ export const WrongNoteDetailContent = ({
   const { t: commonT } = useTranslation('common')
   const { t: practiceT } = useTranslation('practice')
   const passageRef = useRef<HTMLElement>(null)
-  const furigana = useGradedFurigana(data.question.furigana)
+  const furigana = useGradedFurigana(
+    data.question.furigana,
+    data.question.options.map((option) => option.id),
+    data.question.explanationJa
+  )
   const readings = data.question.furigana
   return (
     <>
@@ -114,6 +118,7 @@ export const WrongNoteDetailContent = ({
           key={data.question.id}
           className="review-passage"
           furigana={data.question.passageFurigana}
+          furiganaScope="graded"
           hasOtherFurigana={furigana.hasOther}
           isDecorative={false}
           isSamePassage={false}
@@ -131,6 +136,7 @@ export const WrongNoteDetailContent = ({
             hasFurigana
             isFuriganaOn={furigana.isFuriganaOn}
             label="question"
+            scope="graded"
           />
         </div>
       ) : null}
