@@ -87,7 +87,6 @@ export const bundleCeilings = Object.freeze({
   // 470,319 measured (dev 457,115, +13,204).
   // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
   // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
-  // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
   // #1409 listening in the subject picker on top of #1433: operator approved 2026-12-02 (JLP-1010).
   javaScriptGzipBytes: 475_000,
   javaScriptRawBytes: 1_429_000,
@@ -116,7 +115,6 @@ export const bundleCeilings = Object.freeze({
   // 540,270 measured (dev 527,036, +13,234).
   // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
   // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
-  // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
   // #1409 listening in the subject picker on top of #1433: operator approved 2026-12-02 (JLP-1010).
   totalGzipBytes: 545_000,
   // #761 + U4 (#767 c9af0ed5): 1,482,644 measured (god approved; re-measure after deploy).
@@ -133,7 +131,6 @@ export const bundleCeilings = Object.freeze({
   // #1408 sticky header and dvh shell on top of #1414: 1,606,389 measured
   // (+736). Inside the operator cap of 1,610,000 (JLP-1001).
   // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
-  // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
   // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
   // #1409 listening in the subject picker on top of #1433: operator approved 2026-12-02 (JLP-1010).
   totalRawBytes: 1_620_000
