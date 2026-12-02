@@ -81,7 +81,11 @@ export const SubjectChoice = ({
             key={value}
             ref={lockedRef}
             type="button"
-            className="choice-option is-locked"
+            className={
+              isListeningUpcoming
+                ? 'choice-option is-locked is-upcoming'
+                : 'choice-option is-locked'
+            }
             aria-disabled="true"
             disabled={disabled}
             onClick={isListeningUpcoming ? undefined : () => setGateOpen(true)}

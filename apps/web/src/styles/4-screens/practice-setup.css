@@ -137,6 +137,10 @@ section.practice-guest-limit,
   text-align: start;
   cursor: not-allowed;
 }
+/* JLP-1001: 「공개 예정」 does nothing on a tap, so no tap flash either. */
+.choice-option.is-upcoming {
+  -webkit-tap-highlight-color: transparent;
+}
 .choice-option.is-locked:focus-visible {
   outline: var(--focus-width) solid rgb(var(--focus-color));
   outline-offset: var(--focus-offset);
