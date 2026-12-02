@@ -185,9 +185,11 @@ const expectExactCodes = (
 
 describe('Admin command contracts', () => {
   it('create/version/PATCH full content를 strict semantic input으로 닫는다', () => {
-    expect(createAdminQuestionRequestSchema.parse(createContent)).toEqual(
-      createContent
-    )
+    // #1368: a version without a script parses with script null.
+    expect(createAdminQuestionRequestSchema.parse(createContent)).toEqual({
+      ...createContent,
+      script: null
+    })
     expect(
       createAdminQuestionRequestSchema.safeParse({
         ...createContent,

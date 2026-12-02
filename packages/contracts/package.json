@@ -119,6 +119,14 @@
       "types": "./dist/question/get-daily-question.d.ts",
       "import": "./dist/question/get-daily-question.js"
     },
+    "./question/question-subjects": {
+      "types": "./dist/question/question-subjects.d.ts",
+      "import": "./dist/question/question-subjects.js"
+    },
+    "./question/listening": {
+      "types": "./dist/question/listening.d.ts",
+      "import": "./dist/question/listening.js"
+    },
     "./question/passage-audio": {
       "types": "./dist/question/passage-audio.d.ts",
       "import": "./dist/question/passage-audio.js"
@@ -287,7 +295,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "zod": "4.6.6"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "typescript": "5.9.3",

@@ -6,7 +6,7 @@
 가볍게 들어와 몇 문제 풀고, 틀린 문제는 오답노트로 다시 보는 흐름에 집중했습니다.
 문제와 해설은 모두 직접 만들었고, 실제 JLPT 기출이나 시판 교재 문항은 쓰지 않습니다.
 
-- 서비스 주소: https://harumaru.app (2026년 11월 공개 예정)
+- 서비스 주소: https://harumaru.app
 
 ## 주요 기능
 
@@ -16,6 +16,7 @@
 | 비회원 체험           | 로그인 없이 하루 3번, 5문제씩 풀 수 있습니다. 로그인하면 마지막 결과를 계정으로 옮깁니다.                                   |
 | 오답노트              | 틀린 문제가 자동으로 모이고, 다시 풀어 맞히면 '복습한 문제'로 옮겨집니다. 문제별 메모를 남길 수 있습니다.                   |
 | 책갈피·오늘의 한 문제 | 다시 볼 문제를 저장하고, 첫 화면에서 하루 한 문제를 바로 풀 수 있습니다.                                                    |
+| 아침 알림             | 목표 화면에서 켜면 매일 아침 8시(한국 시간)에 학습 알림이 옵니다(웹 푸시).                                                  |
 | 관리자                | 문제 작성 → 검수 요청 → 승인 → 공개 단계, JSON 일괄 가져오기, 문제 신고 처리, 회원 관리를 제공합니다.                       |
 | 화면                  | 한국어·일본어 UI, 휴대폰·PC 대응, 키보드 조작과 화면 읽기 프로그램을 고려했습니다.                                          |
 
@@ -23,14 +24,14 @@
 
 ## 기술 스택
 
-| 구분      | 사용 기술                                                                                                    |
-| --------- | ------------------------------------------------------------------------------------------------------------ |
-| Web       | React 19, TypeScript, Vite, React Router, TanStack Query, Zustand, Tailwind CSS 4, React Hook Form, Zod, MSW |
-| API       | Node.js 22, Hono, Prisma 7, PostgreSQL 18, Better Auth(Google OAuth)                                         |
-| 공유 코드 | `packages/contracts`(요청·응답 계약, Zod), `packages/domain`(도메인 규칙)                                    |
-| 테스트    | Vitest, Playwright(실제 브라우저·접근성 검사), API·DB 통합 테스트                                            |
-| 인프라    | AWS(CloudFront·WAF, EC2, S3, ECR, SSM, CloudWatch, Budgets), Terraform, Docker Compose, Caddy                |
-| CI/CD     | GitHub Actions, GitHub OIDC(고정 액세스 키 없음), gitleaks 비밀값 검사, Dependabot                           |
+| 구분      | 사용 기술                                                                                                                              |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Web       | React 19, TypeScript, Vite, React Router, TanStack Query, Zustand, 화면별 CSS(관리자 화면은 Tailwind CSS 4), React Hook Form, Zod, MSW |
+| API       | Node.js 22, Hono, Prisma 7, PostgreSQL 18, Better Auth(Google OAuth)                                                                   |
+| 공유 코드 | `packages/contracts`(요청·응답 계약, Zod), `packages/domain`(도메인 규칙)                                                              |
+| 테스트    | Vitest, Playwright(실제 브라우저·접근성 검사), API·DB 통합 테스트                                                                      |
+| 인프라    | AWS(CloudFront·WAF, EC2, S3, ECR, SSM, EventBridge Scheduler, CloudWatch, Budgets), Terraform, Docker Compose, Caddy                   |
+| CI/CD     | GitHub Actions, GitHub OIDC(고정 액세스 키 없음), gitleaks 비밀값 검사, Dependabot                                                     |
 
 ## 구조
 
@@ -41,6 +42,7 @@
                                        └─ PostgreSQL 18 ──▶ S3 백업
 
 GitHub Actions ─▶ ECR (이미지) ─▶ SSM Run Command로 배포
+EventBridge Scheduler ─▶ SSM Run Command (아침 알림, 정리 작업)
 비밀값: SSM Parameter Store / 경보: CloudWatch·Budgets
 ```
 

@@ -543,19 +543,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "この ペンは よく つかれます。"
+            "text": "この あたらしい ペンは よく つかれます。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "きょうは たくさん あるいて、つかれました。"
+            "text": "たくさん あるいたので、つかれました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ドアを つかれて ください。"
+            "text": "さむいので、ドアを つかれて ください。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "でんしゃが えきに つかれました。"
+            "text": "けさ、でんしゃが えきに つかれました。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -580,15 +580,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "まっすぐ ごはんを たべましょう。"
+            "text": "みんなで まっすぐ ごはんを たべましょう。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "へやが まっすぐ ひろいです。"
+            "text": "この へやは まっすぐ ひろいです。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "まっすぐ うたを うたいます。"
+            "text": "まいにち まっすぐ うたを うたいます。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -609,19 +609,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "日よう日の こうえんは こどもが おおくて にぎやかです。"
+            "text": "日よう日の こうえんは にぎやかです。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この みずは にぎやかです。"
+            "text": "この コップの みずは にぎやかです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "にぎやかに ねて ください。"
+            "text": "よるは にぎやかに ねて ください。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "テストは にぎやかでした。"
+            "text": "きのうの テストは にぎやかでした。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -642,11 +642,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あめが おぼえて います。"
+            "text": "そとでは あめが おぼえて います。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "おなかが おぼえました。"
+            "text": "ごはんの まえに おなかが おぼえました。"
           },
           {
             "clientOptionKey": "option-3",
@@ -654,7 +654,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "みずを おぼえて のみます。"
+            "text": "つめたい みずを おぼえて のみます。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1533,7 +1533,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "かんたんで、たのしかった"
+            "text": "かんたんで、とても たのしかった"
           },
           {
             "clientOptionKey": "option-2",
@@ -1545,7 +1545,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "むずかしかったが、たのしかった"
+            "text": "たいへんだったが、おもしろかった"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1566,7 +1566,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "てんぷらを つくりたい"
+            "text": "てんぷらを つくって みたい"
           },
           {
             "clientOptionKey": "option-2",
@@ -1578,7 +1578,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "マリアさんに すしを おしえたい"
+            "text": "マリアさんに すしを おしえる"
           }
         ],
         "correctOptionKey": "option-1"

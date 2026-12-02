@@ -11,6 +11,7 @@ import type {
   QuestionSubject,
   QuestionType
 } from '@nihongo/browser/common/types/domain'
+import type { ListeningAudioRef } from '@nihongo/contracts/question/listening'
 import { isSamePassage } from '@app/practice/samePassage'
 
 export interface StudyQuestionView {
@@ -30,6 +31,8 @@ export interface StudyQuestionView {
   passageFurigana?: readonly FuriganaSegment[] | null
   /** #1183: the read-aloud file; null or absent when there is none. */
   passageAudio?: PassageAudioRef | null
+  /** #1368: a listening question's dialogue audio. */
+  listeningAudio?: ListeningAudioRef | null
   questionText: string
   options: PracticeQuestionOption[]
   difficulty: QuestionDifficulty
@@ -94,6 +97,7 @@ export const toCanonicalStudySessionView = (
       passageId: question.passageId ?? null,
       passageFurigana: question.passageFurigana ?? null,
       passageAudio: question.passageAudio ?? null,
+      listeningAudio: question.listeningAudio ?? null,
       questionText: question.questionText,
       options: question.options,
       difficulty: question.difficulty,

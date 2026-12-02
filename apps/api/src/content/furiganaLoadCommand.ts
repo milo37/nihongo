@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import type { Client } from 'pg'
 import { z } from 'zod'
 import {
   createOperatorDatabaseClient,
@@ -16,6 +17,18 @@ import {
   type FuriganaPassageRow
 } from './furiganaLoad.js'
 import { parseFuriganaPassageList } from './furiganaPassageList.js'
+import {
+  isFuriganaTextList,
+  parseFuriganaTextList,
+  type FuriganaTextList
+} from './furiganaTextList.js'
+import {
+  FURIGANA_TEXT_ROWS_SQL,
+  applyFuriganaTextLoad,
+  countFuriganaTextSteps,
+  planFuriganaTextLoad,
+  type FuriganaTextRow
+} from './furiganaTextLoad.js'
 
 const inputSchema = z.object({
   FURIGANA_LIST_FILE: z.string().min(1),
@@ -30,9 +43,40 @@ const write = (
 }
 
 /**
+ * #1413: the plan and the apply step of one level's text list (question
+ * text, options, explanations).
+ */
+const loadTexts = async (database: Client, list: FuriganaTextList) => {
+  const rows = await database.query<FuriganaTextRow>(FURIGANA_TEXT_ROWS_SQL, [
+    list.level
+  ])
+  const plan = planFuriganaTextLoad(list, rows.rows)
+  return {
+    summary: {
+      level: list.level,
+      textCount: list.texts.length,
+      reviewed: plan.reviewed,
+      missingText: plan.missingText,
+      created: countFuriganaTextSteps(plan, 'create'),
+      updated: countFuriganaTextSteps(plan, 'update'),
+      deleted: countFuriganaTextSteps(plan, 'delete'),
+      unchanged: plan.unchanged
+    },
+    apply: () =>
+      applyFuriganaTextLoad(
+        async (sql, values) =>
+          (await database.query(sql, [...values])).rowCount ?? 0,
+        plan
+      )
+  }
+}
+
+/**
  * #1182: loads the reviewed passage furigana of FURIGANA_LIST_FILE into
  * "Furigana" in one transaction. Without FURIGANA_LOAD_CONFIRM it only
  * reports what would change. Prints one JSON line as the audit record.
+ * #1413: a question text list (question-texts.<level>.v1.json) loads the
+ * same way, one level per run.
  */
 export const runFuriganaLoadCommand = async (
   source: NodeJS.ProcessEnv
@@ -41,7 +85,12 @@ export const runFuriganaLoadCommand = async (
     const input = inputSchema.parse(source)
     const execute = input.FURIGANA_LOAD_CONFIRM !== undefined
     const bytes = await readFile(input.FURIGANA_LIST_FILE)
-    const list = parseFuriganaPassageList(bytes)
+    const texts = isFuriganaTextList(
+      JSON.parse(Buffer.from(bytes).toString('utf8'))
+    )
+      ? parseFuriganaTextList(bytes)
+      : null
+    const list = texts === null ? parseFuriganaPassageList(bytes) : null
     // STAGING rehearses the PRODUCTION load, like the rush words (#1043).
     const { client, environment } = createOperatorDatabaseClient(source, {
       allowStaging: true
@@ -58,20 +107,36 @@ export const runFuriganaLoadCommand = async (
         await database.query(
           'LOCK TABLE "Furigana" IN SHARE ROW EXCLUSIVE MODE'
         )
-        const rows = await database.query<FuriganaPassageRow>(
-          FURIGANA_PASSAGE_ROWS_SQL
-        )
-        const plan = planFuriganaLoad(list, rows.rows)
-        const summary = {
-          environment,
-          fileSha256: createHash('sha256').update(bytes).digest('hex'),
-          passageCount: list.passages.length,
-          reviewed: plan.reviewed,
-          missingPassage: plan.missingPassage,
-          created: countFuriganaSteps(plan, 'create'),
-          updated: countFuriganaSteps(plan, 'update'),
-          deleted: countFuriganaSteps(plan, 'delete'),
-          unchanged: plan.unchanged
+        const fileSha256 = createHash('sha256').update(bytes).digest('hex')
+        let summary: Record<string, unknown>
+        let apply: () => Promise<void>
+        if (texts !== null) {
+          const load = await loadTexts(database, texts)
+          summary = { environment, fileSha256, ...load.summary }
+          apply = load.apply
+        } else {
+          const passages = list ?? parseFuriganaPassageList(bytes)
+          const rows = await database.query<FuriganaPassageRow>(
+            FURIGANA_PASSAGE_ROWS_SQL
+          )
+          const plan = planFuriganaLoad(passages, rows.rows)
+          summary = {
+            environment,
+            fileSha256,
+            passageCount: passages.passages.length,
+            reviewed: plan.reviewed,
+            missingPassage: plan.missingPassage,
+            created: countFuriganaSteps(plan, 'create'),
+            updated: countFuriganaSteps(plan, 'update'),
+            deleted: countFuriganaSteps(plan, 'delete'),
+            unchanged: plan.unchanged
+          }
+          apply = () =>
+            applyFuriganaLoad(
+              async (sql, values) =>
+                (await database.query(sql, [...values])).rowCount ?? 0,
+              plan
+            )
         }
         if (!execute) {
           return {
@@ -79,11 +144,7 @@ export const runFuriganaLoadCommand = async (
             value: { event: 'furigana_list_dry_run', ...summary }
           }
         }
-        await applyFuriganaLoad(
-          async (sql, values) =>
-            (await database.query(sql, [...values])).rowCount ?? 0,
-          plan
-        )
+        await apply()
         await database.query('SET LOCAL ROLE nihongo_migration')
         return {
           commit: true,

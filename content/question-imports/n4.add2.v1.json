@@ -273,7 +273,7 @@
         "difficulty": "EASY",
         "questionText": "毎日 ピアノを 練習して、だんだん（　）なりました。",
         "passage": null,
-        "explanationKo": "핵심: 연습해서 → じょうずに なる(능숙해지다)\n매일 연습한 결과라 「じょうず」입니다. へた(서툴다)·きらい(싫다)는 연습의 결과와 반대이고, ふべん(불편)은 피아노 실력과 관계없습니다.",
+        "explanationKo": "핵심: 연습해서 → じょうずに なる(능숙해지다)\n매일 연습한 결과라 「じょうず」입니다. へた(서툴다)·きらい(싫다)는 연습의 결과와 반대이고, ざんねん(유감)은 피아노 실력과 관계없습니다.",
         "explanationJa": null,
         "tagNames": ["vocab.adjective"],
         "options": [
@@ -291,7 +291,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "ふべんに"
+            "text": "ざんねんに"
           }
         ],
         "correctOptionKey": "option-1"
@@ -547,15 +547,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "分からない ことを 先生に 集めました。"
+            "text": "授業で 分からない ことを 先生に 集めました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "毎朝 七時に 家を 集めます。"
+            "text": "毎朝 七時に 家を 集めて、会社へ 行きます。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "かばんに 本を 集めて 学校へ 行きます。"
+            "text": "毎朝 かばんに 本を 集めて 学校へ 行きます。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -576,19 +576,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "きのうは 一日中 なるべく 雨が 降りました。"
+            "text": "きのうは 東京では 一日中 なるべく 雨が 降りました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "体に 悪いので、あまい 物は なるべく 食べないように して います。"
+            "text": "あまい 物は なるべく 食べないように して います。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この 本は なるべく おもしろかったです。"
+            "text": "先週 読んだ この 本は なるべく おもしろかったです。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "駅まで なるべく 十分 かかります。"
+            "text": "家から 駅まで 歩くと なるべく 十分 かかります。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -642,11 +642,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "電気が すべって、部屋が 暗く なりました。"
+            "text": "急に 電気が すべって、部屋が 暗く なりました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "熱が すべって、元気に なりました。"
+            "text": "薬を 飲んだら 熱が すべって、元気に なりました。"
           },
           {
             "clientOptionKey": "option-3",
@@ -654,7 +654,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "手紙を ポストに すべりました。"
+            "text": "書いた 手紙を 駅前の ポストに すべりました。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1368,15 +1368,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "寝る 前は 時間が ないから"
+            "text": "寝る 前は いつも 時間が ないから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "子どもの ころに 書いた 日記が 短かったから"
+            "text": "子どもの 日記が 短かったから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "毎日 続ける ことが 大切だと 思うから"
+            "text": "短くても 毎日 書く ほうが いいから"
           },
           {
             "clientOptionKey": "option-4",
@@ -1434,15 +1434,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅で 切符を 買う こと"
+            "text": "駅で 切符の 買い方を 聞く こと"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "電話で 日本語を 話す こと"
+            "text": "電話で 日本語を 使う こと"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "一人で 出かける こと"
+            "text": "一人で 遠くへ 出かける こと"
           },
           {
             "clientOptionKey": "option-4",
@@ -1467,15 +1467,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "スーパーより 安いから"
+            "text": "家の 近くの 八百屋は 安いから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "店の 人が 食べ方を 教えて くれるから"
+            "text": "おいしい 食べ方が 聞けるから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "駅が 家から 遠いから"
+            "text": "駅が 家から とても 遠いから"
           },
           {
             "clientOptionKey": "option-4",
@@ -1500,7 +1500,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "毎日 七時ごろ"
+            "text": "ほかの 日の 七時ごろ"
           },
           {
             "clientOptionKey": "option-2",
@@ -1508,11 +1508,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "土曜日と 日曜日"
+            "text": "土曜日と 日曜日の 午後"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "金曜日の 仕事が 終わった あと"
+            "text": "金曜日の 四時より あと"
           }
         ],
         "correctOptionKey": "option-4"

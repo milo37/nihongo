@@ -19,8 +19,12 @@ export { FoxSprite } from '@app/practice/result/maru/FoxSprite'
 const subjectLabelKeys = {
   VOCABULARY: 'approved.vocabulary',
   GRAMMAR: 'subjects.grammar.label',
-  READING: 'subjects.reading.label'
+  READING: 'subjects.reading.label',
+  LISTENING: 'subjects.listening.label'
 } as const
+
+// #1368 v7: a guest who signs in from the listening cell comes back to it.
+const listeningLoginHref = `/login?redirect=${encodeURIComponent('/practice?subject=LISTENING')}`
 
 export const PracticePage = (): ReactElement => {
   const { t } = useTranslation('practice')
@@ -74,6 +78,7 @@ export const PracticePage = (): ReactElement => {
         modes={modes}
         isReady={setup.isReady}
         isGuest={setup.isGuest}
+        listeningLoginHref={listeningLoginHref}
         isCreating={setup.isCreatingSession}
         isGuestDailyLimitReached={setup.isGuestDailyLimitReached}
         guestAllowance={setup.guestAllowance}

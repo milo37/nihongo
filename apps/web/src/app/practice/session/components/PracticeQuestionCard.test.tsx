@@ -63,7 +63,7 @@ describe('passage furigana switch (#1182)', () => {
 
   it('is off at first and turns the readings on and off', async () => {
     const { container } = render(card(READINGS))
-    const toggle = await screen.findByRole('button', { name: '후리가나 보기' })
+    const toggle = await screen.findByRole('button', { name: 'ふりがな 보기' })
     expect(toggle).toHaveAttribute('aria-pressed', 'false')
     expect(container.querySelector('rt')).toBeNull()
     // The name is read in the UI language; only the word is Japanese.
@@ -86,20 +86,20 @@ describe('passage furigana switch (#1182)', () => {
     localStorage.setItem('harumaru:furigana:v1', '1')
     const { container } = render(card(READINGS))
     expect(
-      await screen.findByRole('button', { name: '후리가나 보기' })
+      await screen.findByRole('button', { name: 'ふりがな 보기' })
     ).toHaveAttribute('aria-pressed', 'true')
     expect(container.querySelectorAll('rt')).toHaveLength(2)
   })
 
   it.each([[null], [[]], [undefined]])(
-    'is disabled with no readings (%j), quiet while off',
+    'has no switch with no readings (%j), quiet while off (#1413)',
     async (furigana) => {
       render(card(furigana))
-      const toggle = await screen.findByRole('button', {
-        name: '후리가나 보기'
-      })
-      expect(toggle).toBeDisabled()
-      expect(toggle).toHaveAttribute('aria-pressed', 'false')
+      // The passage head row stays; only the switch is gone.
+      expect(await screen.findByText('지문')).toBeInTheDocument()
+      expect(
+        screen.queryByRole('button', { name: 'ふりがな 보기' })
+      ).not.toBeInTheDocument()
       expect(
         screen.queryByText('이 지문은 아직 후리가나가 없어요.')
       ).not.toBeInTheDocument()
@@ -112,5 +112,62 @@ describe('passage furigana switch (#1182)', () => {
     expect(
       await screen.findByText('이 지문은 아직 후리가나가 없어요.')
     ).toBeInTheDocument()
+  })
+})
+
+describe('listening question (#1368)', () => {
+  const listening = (
+    questionType: StudyQuestionView['questionType'],
+    questionText: string
+  ): StudyQuestionView => ({
+    ...question(null),
+    subject: 'LISTENING',
+    questionType,
+    passage: null,
+    questionText,
+    listeningAudio: { key: 'a'.repeat(64), durationMs: 9000 },
+    options: ['a', 'b', 'c'].map((id, index) => ({
+      id,
+      label: (['1', '2', '3'] as const)[index]!,
+      text: (['1', '2', '3'] as const)[index]!
+    }))
+  })
+  const renderListening = (view: StudyQuestionView) =>
+    render(
+      <I18nProvider>
+        <ToastProvider>
+          <PracticeQuestionCard
+            actions={null}
+            headingRef={createRef()}
+            isOptionsDisabled={false}
+            onSelectOption={() => undefined}
+            question={view}
+            questionNumber={1}
+            saveStatus={null}
+            selectedOptionId={undefined}
+          />
+        </ToastProvider>
+      </I18nProvider>
+    )
+
+  beforeEach(() => writeUiLocalePreference('ko'))
+
+  it('shows the audio head with [듣기] and no furigana switch', async () => {
+    renderListening(listening('POINT_COMPREHENSION', '何をしますか。'))
+    expect(
+      await screen.findByRole('article', { name: '음성' })
+    ).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: '듣기' })).toBeInTheDocument()
+    expect(screen.queryByText('ふりがな')).toBeNull()
+  })
+
+  it('says what to do when a quick response has no question text, with bare numbers', async () => {
+    const { container } = renderListening(listening('QUICK_RESPONSE', ''))
+    expect(
+      await screen.findByText('잘 듣고 알맞은 대답을 고르세요.')
+    ).toBeInTheDocument()
+    expect(container.querySelector('.study-answer-numbers')).not.toBeNull()
+    expect(container.querySelector('.study-option-text')).toBeNull()
+    expect(screen.getAllByRole('radio')).toHaveLength(3)
   })
 })

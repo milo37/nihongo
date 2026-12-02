@@ -1,3 +1,4 @@
+import { listeningReview } from '../question/listeningReview.js'
 import { randomUUID } from 'node:crypto'
 import { applyWrongNoteReview } from '@nihongo/domain/review/apply-wrong-note-review'
 
@@ -7,6 +8,11 @@ import {
   type PrismaClient,
   type StudySessionStatus
 } from '../generated/prisma/client.js'
+import { toPassageFurigana } from '../question/passageFurigana.js'
+import {
+  findTextFurigana,
+  toReviewedReadings
+} from '../question/reviewedFurigana.js'
 import { type ExistingStudyOwner } from './studySessionRepository.js'
 
 import {
@@ -24,7 +30,6 @@ import {
   type AtomicSession
 } from './studySubmissionModel.js'
 import { toWrongNoteState } from './studySubmissionLocks.js'
-import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 export const loadStudyResultRecord = async (
   client: Prisma.TransactionClient | PrismaClient,
@@ -82,7 +87,15 @@ export const loadStudyResultRecord = async (
             level: true,
             subject: true,
             questionType: true,
-            readingPassage: { select: { text: true } },
+            readingPassage: {
+              select: {
+                text: true,
+                furigana: {
+                  select: { origin: true, textMd5: true, segments: true }
+                }
+              }
+            },
+            listeningScript: true,
             questionText: true,
             difficulty: true,
             correctOptionId: true,
@@ -103,6 +116,12 @@ export const loadStudyResultRecord = async (
             questionVersionId: true
           }
         })
+  // #1413: readings of the question text, options and explanations.
+  const textFurigana = await findTextFurigana(
+    client,
+    questionVersionIds,
+    options.map(({ id }) => id)
+  )
   const tags =
     questionVersionIds.length === 0
       ? []
@@ -190,20 +209,36 @@ export const loadStudyResultRecord = async (
         'Submitted StudySession has an incomplete result projection.'
       )
     }
+    const passage = questionVersion.readingPassage?.text ?? null
     const question: ReviewedQuestionRecord = {
       id: item.questionId,
       questionVersionId: questionVersion.id,
       level: questionVersion.level,
-      subject: servedSubject(questionVersion.subject),
-      questionType: servedQuestionType(questionVersion.questionType),
-      passage: questionVersion.readingPassage?.text ?? null,
+      subject: questionVersion.subject,
+      questionType: questionVersion.questionType,
+      passage,
+      // #1389: the same reviewed readings as while solving, for the review.
+      passageFurigana: toPassageFurigana(
+        passage,
+        questionVersion.readingPassage?.furigana
+      ),
       questionText: questionVersion.questionText,
       difficulty: questionVersion.difficulty,
       options: optionsByVersionId.get(questionVersion.id) ?? [],
       tags: tagsByVersionId.get(questionVersion.id) ?? [],
       correctOptionId: questionVersion.correctOptionId,
       explanationKo: questionVersion.explanationKo,
-      explanationJa: questionVersion.explanationJa
+      explanationJa: questionVersion.explanationJa,
+      readings: toReviewedReadings(
+        questionVersion,
+        optionsByVersionId.get(questionVersion.id) ?? [],
+        textFurigana
+      ),
+      ...listeningReview(
+        questionVersion.questionType,
+        questionVersion.listeningScript,
+        optionsByVersionId.get(questionVersion.id) ?? []
+      )
     }
 
     return {
@@ -221,7 +256,7 @@ export const loadStudyResultRecord = async (
   return {
     id: session.id,
     level: session.level,
-    subject: servedSubject(session.subject),
+    subject: session.subject,
     mode: session.mode,
     submittedAt: session.submittedAt,
     ...result,

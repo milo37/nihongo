@@ -9,8 +9,8 @@
         "difficulty": "NORMAL",
         "questionText": "医師は患者に、早めの受診を「促した」。「促した」の読み方として最もよいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 促す = うながす(재촉하다, 촉구하다)\nそくした는 「促」의 음독 「そく」를 붙인 것, うなかした는 탁음을 빠뜨린 것, うながいた는 활용을 잘못한 것입니다.",
-        "explanationJa": "ポイント：促す＝うながす\n「そくした」は「促」の音「そく」を使ったもの、「うなかした」はにごる音がなく、「うながいた」は形がまちがっています。",
+        "explanationKo": "핵심: 促す = うながす(재촉하다, 촉구하다)\nそくした는 「促」의 음독 「そく」를 붙인 것, うなかした는 탁음을 빠뜨린 것, もよおした는 「催した」(열었다, 개최했다)의 읽기입니다.",
+        "explanationJa": "ポイント：促す＝うながす\n「そくした」は「促」の音「そく」を使ったもの、「うなかした」はにごる音がなく、「もよおした」は「催した」の読み方です。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -27,7 +27,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "うながいた"
+            "text": "もよおした"
           }
         ],
         "correctOptionKey": "option-1"
@@ -42,8 +42,8 @@
         "difficulty": "NORMAL",
         "questionText": "この公園は、地域の住民の「憩い」の場になっている。「憩い」の読み方として最もよいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 憩い = いこい(휴식)\nけいい는 「憩」의 음독 「けい」를 붙인 것, いこえ는 없는 읽기, やすらい는 「安らい」의 읽기입니다.",
-        "explanationJa": "ポイント：憩い＝いこい\n「けいい」は「憩」の音「けい」を使ったもの、「いこえ」という読み方はなく、「やすらい」は「安らい」の読み方です。",
+        "explanationKo": "핵심: 憩い = いこい(휴식)\nけいい는 「憩」의 음독 「けい」를 붙인 것, いごい는 탁음을 잘못 붙인 것, やすらい는 「安らい」의 읽기입니다.",
+        "explanationJa": "ポイント：憩い＝いこい\n「けいい」は「憩」の音「けい」を使ったもの、「いごい」はにごる音がまちがい、「やすらい」は「安らい」の読み方です。",
         "tagNames": ["vocab.basic-noun"],
         "options": [
           {
@@ -52,7 +52,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "いこえ"
+            "text": "いごい"
           },
           {
             "clientOptionKey": "option-3",
@@ -372,8 +372,8 @@
         "difficulty": "NORMAL",
         "questionText": "学生時代は、アルバイトで学費を「稼いだ」。「稼いだ」の読み方として最もよいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 稼ぐ = かせぐ(벌다)\nかぜいだ는 탁음을 잘못 붙인 것, かせった는 활용을 잘못한 것, かすいだ는 없는 읽기입니다.",
-        "explanationJa": "ポイント：稼ぐ＝かせぐ\n「かぜいだ」はにごる音がまちがい、「かせった」は形がまちがい、「かすいだ」という読み方はありません。",
+        "explanationKo": "핵심: 稼ぐ = かせぐ(벌다)\nかぜいだ는 탁음을 잘못 붙인 것, かいだ는 「嗅いだ」(냄새를 맡았다)의 읽기, かすいだ는 없는 읽기입니다.",
+        "explanationJa": "ポイント：稼ぐ＝かせぐ\n「かぜいだ」はにごる音がまちがい、「かいだ」は「嗅いだ」の読み方、「かすいだ」という読み方はありません。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -382,7 +382,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "かせった"
+            "text": "かいだ"
           },
           {
             "clientOptionKey": "option-3",
@@ -1296,8 +1296,8 @@
         "difficulty": "HARD",
         "questionText": "予算をめぐって、会議は「紛糾した」。「紛糾した」に意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 紛糾する ≒ もめてまとまらない(분규, 옥신각신하다)\n静かに進んだ는 반대이고, 나머지는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：紛糾する＝もめてまとまらない\n「静かに進んだ」は反対で、ほかは意味がちがいます。",
+        "explanationKo": "핵심: 紛糾する ≒ もめてまとまらない(분규, 옥신각신하다)\n静かに予定どおり進んだ는 반대이고, 나머지는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：紛糾する＝もめてまとまらない\n「静かに予定どおり進んだ」は反対で、ほかは意味がちがいます。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -1310,11 +1310,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "静かに進んだ"
+            "text": "静かに予定どおり進んだ"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "延期された"
+            "text": "別の日に延期されてしまった"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1339,15 +1339,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "時間のかかる"
+            "text": "何をするにも時間のかかる"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "冷たくそっけない"
+            "text": "相手に冷たくそっけない"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "大げさな"
+            "text": "いつも大げさで派手な"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1362,17 +1362,17 @@
         "difficulty": "HARD",
         "questionText": "社長が交代し、その計画は「白紙に戻った」。「白紙に戻った」に意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 白紙に戻る ≒ 아무것도 정해지지 않은 상태가 되다(백지화)\n予定どおり進んだ는 반대이고, 나머지는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：白紙に戻る＝何も決まっていない状態になる\n「予定どおり進んだ」は反対で、ほかは意味がちがいます。",
+        "explanationKo": "핵심: 白紙に戻る ≒ 아무것도 정해지지 않은 상태가 되다(백지화)\n予定どおり順調に進んでいった는 반대이고, 나머지는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：白紙に戻る＝何も決まっていない状態になる\n「予定どおり順調に進んでいった」は反対で、ほかは意味がちがいます。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "予定どおり進んだ"
+            "text": "予定どおり順調に進んでいった"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "規模が小さくなった"
+            "text": "計画の規模が少し小さくなった"
           },
           {
             "clientOptionKey": "option-3",
@@ -1380,7 +1380,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "別の部署に移った"
+            "text": "別の部署が担当することになった"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1527,7 +1527,7 @@
         "difficulty": "HARD",
         "questionText": "今回の小さなミスは「不問に付す」ことにした。「不問に付す」に意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 不問に付す ≒ 문제 삼지 않다(불문에 부치다)\n詳しく調べる·公表する는 반대 방향이고, あとで話し合う는 뜻이 다릅니다.",
+        "explanationKo": "핵심: 不問に付す ≒ 문제 삼지 않다(불문에 부치다)\n原因を詳しく調べる·みんなに広く公表する는 반대 방향이고, あとでもう一度話し合う는 뜻이 다릅니다.",
         "explanationJa": "ポイント：不問に付す＝取り上げて問題にしない\nほかは意味がちがいます。",
         "tagNames": ["vocab.verb"],
         "options": [
@@ -1537,15 +1537,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "詳しく調べる"
+            "text": "原因を詳しく調べる"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あとで話し合う"
+            "text": "あとでもう一度話し合う"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "みんなに公表する"
+            "text": "みんなに広く公表する"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1626,13 +1626,13 @@
         "difficulty": "HARD",
         "questionText": "警察は事故の現場を「つぶさに」調べた。「つぶさに」に意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: つぶさに ≒ 細かいところまで詳しく(자세히)\n急いで簡単に는 반대이고, 나머지는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：つぶさに＝細かいところまで詳しく\n「急いで簡単に」は反対で、ほかは意味がちがいます。",
+        "explanationKo": "핵심: つぶさに ≒ 細かいところまで詳しく(자세히)\n急いで簡単に済ませて는 반대이고, 나머지는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：つぶさに＝細かいところまで詳しく\n「急いで簡単に済ませて」は反対で、ほかは意味がちがいます。",
         "tagNames": ["vocab.adverb-phrase"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "急いで簡単に"
+            "text": "急いで簡単に済ませて"
           },
           {
             "clientOptionKey": "option-2",
@@ -1640,11 +1640,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "何度もくり返し"
+            "text": "同じ所を何度もくり返し"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "人に頼んで"
+            "text": "ほかの専門家に頼んで"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1665,11 +1665,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "彼は窓から外を目論んでいた。"
+            "text": "彼は一日中、窓から外をぼんやり目論んでいた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この料理は塩を目論みすぎた。"
+            "text": "母が作ったこの料理は、塩を目論みすぎた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1677,7 +1677,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "毎朝、公園を目論んでいる。"
+            "text": "父は毎朝、犬を連れて公園を目論んでいる。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1698,15 +1698,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅の一環に、新しいビルが建った。"
+            "text": "去年、駅の一環に新しい商業ビルが建った。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼は一環して計画に反対している。"
+            "text": "彼は最初から一環して計画に反対している。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この本は一環で読み終わった。"
+            "text": "面白かったので、この本は一環で読み終わった。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1731,11 +1731,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "頑なな雨が一日中降り続いた。"
+            "text": "昨日は、頑なな雨が一日中降り続いた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼女は頑なに笑って手を振った。"
+            "text": "駅で彼女は頑なに笑って手を振った。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1764,7 +1764,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "三日かけて山の頂上まで踏襲した。"
+            "text": "三日かけて、ようやく山の頂上まで踏襲した。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1776,7 +1776,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "雨の日は家で踏襲している。"
+            "text": "雨の日は、一日中家で静かに踏襲している。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1797,7 +1797,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "さしずめ走ったので、息が切れた。"
+            "text": "駅まで坂道をさしずめ走ったので、息が切れた。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1805,11 +1805,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "彼はさしずめ遅刻したことがない。"
+            "text": "まじめな彼は、さしずめ遅刻したことがない。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この店はさしずめ値段が高すぎる。"
+            "text": "駅前にあるこの店は、さしずめ値段が高すぎる。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1830,11 +1830,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "彼は毎朝、見合わせて家を出る。"
+            "text": "彼は毎朝、七時過ぎに見合わせて家を出る。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "弟は見合わせるほど背が伸びた。"
+            "text": "弟はこの一年で、見合わせるほど背が伸びた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1842,7 +1842,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "雨が見合わせて降ってきた。"
+            "text": "夕方になって、雨が見合わせて降ってきた。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1863,11 +1863,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "気兼ねがよくて、すぐ眠れた。"
+            "text": "昨夜は気兼ねがよくて、すぐ眠れた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "旅行の気兼ねを立てた。"
+            "text": "家族で夏の旅行の気兼ねを立てた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1900,15 +1900,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼は抜本的に背が高い。"
+            "text": "バスケット部の彼は、抜本的に背が高い。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "抜本的な雨で川があふれた。"
+            "text": "昨夜からの抜本的な雨で、近くの川があふれた。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この料理は抜本的においしい。"
+            "text": "駅前の店のこの料理は、抜本的においしい。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1929,11 +1929,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "倒れそうな棚を手で差し支えた。"
+            "text": "地震で倒れそうな棚を、両手で差し支えた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼はいつも差し支えて大きな声で話す。"
+            "text": "彼は朝からいつも差し支えて大きな声で話す。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1941,7 +1941,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "庭に花を差し支えた。"
+            "text": "春になったので、庭に花の苗を差し支えた。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1962,15 +1962,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "彼はうってつけ遅刻してくる。"
+            "text": "彼は朝の会議に、うってつけ遅刻してくる。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "うってつけ雨が降ってきた。"
+            "text": "公園に着いたら、うってつけ雨が降ってきた。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この料理はうってつけ辛い。"
+            "text": "母の作るこの料理は、うってつけ辛い。"
           },
           {
             "clientOptionKey": "option-4",
@@ -2007,7 +2007,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "彼は拍車して走り出した。"
+            "text": "合図を聞くと、彼は拍車して走り出した。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -2032,15 +2032,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "彼は名残が強くて、すぐ怒る。"
+            "text": "うちの兄は昔から名残が強くて、すぐに怒る。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "名残を立てて、旅行に出かけた。"
+            "text": "しっかり名残を立ててから、旅行に出かけた。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この料理は名残がうすい。"
+            "text": "母が作るこの料理は、いつも名残がうすい。"
           }
         ],
         "correctOptionKey": "option-1"

@@ -8,13 +8,16 @@ import { createOperatorDatabaseClient } from '../db/operatorDatabase.js'
 import { ApplicationError } from '../errors/applicationError.js'
 import {
   publishQuestionSet,
+  QUESTION_SET_FILE_GROUPS,
+  QUESTION_SET_FILE_NAMES,
   QuestionSetInputError,
   readQuestionSet
 } from './questionSetPublish.js'
 
 const inputSchema = z.object({
   QUESTION_SET_DIR: z.string().min(1),
-  QUESTION_SET_CONFIRM: z.literal('PUBLISH_QUESTION_SET').optional()
+  QUESTION_SET_CONFIRM: z.literal('PUBLISH_QUESTION_SET').optional(),
+  QUESTION_SET_FILE_GROUP: z.enum(['without-listening']).optional()
 })
 
 const write = (
@@ -25,9 +28,10 @@ const write = (
 }
 
 /**
- * Publishes the fixed 1948 question set from QUESTION_SET_DIR as the one ACTIVE
+ * Publishes the fixed 2490 question set from QUESTION_SET_DIR as the one ACTIVE
  * ADMIN, without a login (JLP-828). Without QUESTION_SET_CONFIRM it only
- * plans. The target is checked like the tag list load; the commands run on the
+ * plans. QUESTION_SET_FILE_GROUP=without-listening reads the set without the
+ * five listening files instead (JLP-1001). The target is checked like the tag list load; the commands run on the
  * application login like the admin screen. Prints one JSON line with no email,
  * secret or database URL.
  */
@@ -38,7 +42,12 @@ export const runQuestionSetPublishCommand = async (
   try {
     const input = inputSchema.parse(source)
     const execute = input.QUESTION_SET_CONFIRM !== undefined
-    const files = await readQuestionSet(input.QUESTION_SET_DIR)
+    const files = await readQuestionSet(
+      input.QUESTION_SET_DIR,
+      input.QUESTION_SET_FILE_GROUP === undefined
+        ? QUESTION_SET_FILE_NAMES
+        : QUESTION_SET_FILE_GROUPS[input.QUESTION_SET_FILE_GROUP]
+    )
     // Validates the deployment and database target only; the operator
     // client itself is never connected.
     const { environment } = createOperatorDatabaseClient(source, {

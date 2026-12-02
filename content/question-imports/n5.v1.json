@@ -580,11 +580,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "でんわを わたって、ともだちと はなします。"
+            "text": "でんわを わたって、あねと はなします。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ごはんを わたって、ねます。"
+            "text": "よる ごはんを わたって、すぐ ねます。"
           },
           {
             "clientOptionKey": "option-4",
@@ -609,11 +609,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "この カレーは しずかです。"
+            "text": "この みせの カレーは とても しずかです。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "かれは せが しずかです。"
+            "text": "かれは おとうとより せが しずかです。"
           },
           {
             "clientOptionKey": "option-3",
@@ -621,7 +621,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "きょうは てんきが しずかです。"
+            "text": "きょうは あさから てんきが しずかです。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -642,7 +642,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "いま ちょうど 12時です。"
+            "text": "いまの じかんは ちょうど 12時です。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1368,11 +1368,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅の 東口を 出て すぐ 右"
+            "text": "東口から 出て すぐ 右"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "駅の 東口の 中"
+            "text": "駅の 東口の 中に ある"
           },
           {
             "clientOptionKey": "option-3",
@@ -1566,7 +1566,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ひとりで ともだちの うちへ あそびに いきます。"
+            "text": "ともだちの うちへ あそびに いきます。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1574,11 +1574,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ともだちと かんこくの りょうりを つくります。"
+            "text": "ともだちと 国の りょうりを つくります。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "大学で えいがを べんきょうします。"
+            "text": "大学で 日本の えいがを べんきょうします。"
           }
         ],
         "correctOptionKey": "option-3"

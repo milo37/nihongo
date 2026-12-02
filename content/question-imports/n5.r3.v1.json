@@ -1,0 +1,1489 @@
+{
+  "items": [
+    {
+      "clientItemId": "n5-r3-reading-01",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "ケンさんは なん時に はるさんの うちへ いきますか。",
+        "passage": "ケンさんへ\n土よう日の ごご、わたしの うちで ゲームを しませんか。リンさんも 来ます。2時に きて ください。わたしの うちは 駅から あるいて 10分です。のみものは うちに あります。おかしを すこし もって きて ください。\nはる",
+        "explanationKo": "핵심: 「2時に きて ください」\n10은 역에서 걸어서 10분이라는 시간입니다.",
+        "explanationJa": "ポイント：「2時に きて ください」\n10は 駅から あるいて 10分の ことです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "2時"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "4時"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "10時"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "12時"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-02",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "ケンさんは 何を もって いきますか。",
+        "passage": "ケンさんへ\n土よう日の ごご、わたしの うちで ゲームを しませんか。リンさんも 来ます。2時に きて ください。わたしの うちは 駅から あるいて 10分です。のみものは うちに あります。おかしを すこし もって きて ください。\nはる",
+        "explanationKo": "핵심: 「おかしを すこし もって きて ください」\n음료는 하루 씨 집에 있습니다.",
+        "explanationJa": "ポイント：「おかしを すこし もって きて ください」\nのみものは はるさんの うちに あります。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "のみもの"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ゲーム"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "おかし"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ひるごはん"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-03",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "くつは どうして くろく なりましたか。",
+        "passage": "きのう、あたらしい 白い くつを かいました。けさ、その くつで 学校へ いきました。でも、ごごから 雨が ふって、どろが ついて、くつが くろく なりました。うちに かえって、母と いっしょに くつを あらいました。いまは また 白く なりました。",
+        "explanationKo": "핵심: 「ごごから 雨が ふって、どろが ついて、くつが くろく なりました」\n어머니와 씻어서 다시 하얘졌습니다.",
+        "explanationJa": "ポイント：「ごごから 雨が ふって、どろが ついて、くつが くろく なりました」\n母と あらって、また 白く なりました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "雨が ふったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "くつが ふるいから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "母が あらったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "くつを かったから"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-04",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "いま、くつは どう なって いますか。",
+        "passage": "きのう、あたらしい 白い くつを かいました。けさ、その くつで 学校へ いきました。でも、ごごから 雨が ふって、どろが ついて、くつが くろく なりました。うちに かえって、母と いっしょに くつを あらいました。いまは また 白く なりました。",
+        "explanationKo": "핵심: 「いまは また 白く なりました」\n어머니와 함께 씻었습니다.",
+        "explanationJa": "ポイント：「いまは また 白く なりました」\n母と いっしょに あらいました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "まだ くろい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "すてて しまった"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "どろが ついて いる"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "また 白く なった"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-05",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人は あしたの あさ、何を しますか。",
+        "passage": "あしたは 日本語の テストです。きょうは よる 11時まで べんきょうしました。でも、あまり おそくまで べんきょうすると、あさ おきられません。それで、きょうは もう ねます。あしたの あさ、すこし はやく おきて、もう いちど かんじを 見ます。",
+        "explanationKo": "핵심: 「あしたの あさ、すこし はやく おきて、もう いちど かんじを 見ます」\n밤 11시까지는 오늘 공부한 시간입니다.",
+        "explanationJa": "ポイント：「あしたの あさ、すこし はやく おきて、もう いちど かんじを 見ます」\nよる 11時までは きょうの ことです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "よる 11時まで べんきょうする"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "がっこうの テストを やすむ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ともだちと べんきょうする"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "はやく おきて、かんじを 見る"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-06",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "やまもと先生の じゅぎょうで 何を しますか。",
+        "passage": "わたしの 日本語の 先生は、やまもと先生です。先生は いつも げんきで、よく わらいます。じゅぎょうでは、日本の うたを いっしょに うたったり、日本の あそびを したり します。わたしは 先生の じゅぎょうが 大すきです。らいねんも 先生に ならいたいです。",
+        "explanationKo": "핵심: 「日本の うたを いっしょに うたったり、日本の あそびを したり します」\n요리·시험·영화는 나오지 않습니다.",
+        "explanationJa": "ポイント：「日本の うたを いっしょに うたったり、日本の あそびを したり します」\nりょうり、テスト、えいがの はなしは ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "日本の りょうりを みんなで つくる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "まいにち 日本語の テストを する"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "うたや あそびを みんなで する"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "日本の えいがを いっしょに 見る"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-07",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "ふたりは すなばで 何を つくりましたか。",
+        "passage": "日よう日、いもうとと こうえんへ いきました。いもうとは 4さいです。こうえんの すなばで、いっしょに 大きい 山を つくりました。山の 中に トンネルも つくりました。かえる まえに、手を きれいに あらいました。",
+        "explanationKo": "핵심: 「大きい 山を つくりました」「トンネルも つくりました」\n집·케이크·차는 나오지 않습니다.",
+        "explanationJa": "ポイント：「大きい 山を つくりました」「トンネルも つくりました」\nいえ、ケーキ、くるまは ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "大きい いえ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "すなの ケーキ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "山と トンネル"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "くるまと みち"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-08",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "かえる まえに 何を しましたか。",
+        "passage": "日よう日、いもうとと こうえんへ いきました。いもうとは 4さいです。こうえんの すなばで、いっしょに 大きい 山を つくりました。山の 中に トンネルも つくりました。かえる まえに、手を きれいに あらいました。",
+        "explanationKo": "핵심: 「かえる まえに、手を きれいに あらいました」\n여동생과 놀았지만 같이 잤다는 말은 없고, 주스·사진도 나오지 않습니다.",
+        "explanationJa": "ポイント：「かえる まえに、手を きれいに あらいました」\nいもうとと あそびましたが、いっしょに ねた はなしは ありません。ジュース、しゃしんの はなしも ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "手を あらった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いもうとと ねた"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ジュースを のんだ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "しゃしんを とった"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-09",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "キムさんは ペンを どこに おきましたか。",
+        "passage": "やまださんへ\nきのうは ペンを かして くれて、ありがとう ございました。とても たすかりました。ペンは やまださんの つくえの 上に おきました。あおい ペンです。それから、おれいに チョコレートを ひとつ おいて おきました。どうぞ たべて ください。\nキム",
+        "explanationKo": "핵심: 「ペンは やまださんの つくえの 上に おきました」\n초콜릿도 같이 두었습니다.",
+        "explanationJa": "ポイント：「ペンは やまださんの つくえの 上に おきました」\nチョコレートも いっしょに おきました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "キムさんの つくえの 上"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "やまださんの かばんの 中"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "きょうしつの まどの ちかく"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "やまださんの つくえの 上"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-10",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "いちばん おもしろかったのは 何ですか。",
+        "passage": "先週、かぞくで すいぞくかんへ いきました。大きい さかなや ペンギンを 見ました。いちばん おもしろかったのは イルカの ショーです。イルカは たかく とんで、水が わたしたちの ほうへ きました。ふくが すこし ぬれましたが、たのしかったです。",
+        "explanationKo": "핵심: 「いちばん おもしろかったのは イルカの ショーです」\n펭귄과 큰 물고기도 봤지만 가장 재미있던 것은 돌고래 쇼입니다.",
+        "explanationJa": "ポイント：「いちばん おもしろかったのは イルカの ショーです」\nペンギンや さかなも 見ましたが、いちばんは イルカの ショーです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "さかなや ペンギン"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "大きい さかな"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "イルカの ショー"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "レストラン"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-11",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "ふくは どうして ぬれましたか。",
+        "passage": "先週、かぞくで すいぞくかんへ いきました。大きい さかなや ペンギンを 見ました。いちばん おもしろかったのは イルカの ショーです。イルカは たかく とんで、水が わたしたちの ほうへ きました。ふくが すこし ぬれましたが、たのしかったです。",
+        "explanationKo": "핵심: 「イルカは たかく とんで、水が わたしたちの ほうへ きました」\n비 이야기는 없고, 펭귄은 보기만 했습니다.",
+        "explanationJa": "ポイント：「イルカは たかく とんで、水が わたしたちの ほうへ きました」\n雨の はなしは ありません。ペンギンは 見ただけです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "イルカが とんで 水が きたから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "雨が たくさん ふったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ペンギンが 水に 入ったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "水を のんで こぼしたから"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-12",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "まいにち どこで あそびましたか。",
+        "passage": "なつやすみに、いなかの おばあさんの うちへ いきました。うちの まえに 川が あって、まいにち おとうとと 川で あそびました。おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました。",
+        "explanationKo": "핵심: 「うちの まえに 川が あって、まいにち おとうとと 川で あそびました」\n밭은 할머니가 채소를 기르는 곳입니다.",
+        "explanationJa": "ポイント：「うちの まえに 川が あって、まいにち おとうとと 川で あそびました」\nはたけは おばあさんの やさいの ところです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "おばあさんの はたけ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うちの ちかくの うみ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "えきまえの こうえん"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "うちの まえの 川"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-13",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "おばあさんは まいあさ 何を しましたか。",
+        "passage": "なつやすみに、いなかの おばあさんの うちへ いきました。うちの まえに 川が あって、まいにち おとうとと 川で あそびました。おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました。",
+        "explanationKo": "핵심: 「おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました」\n낚시·쇼핑은 나오지 않고 채소를 팔았다는 말도 없습니다. 강에서 논 것은 이 사람과 남동생입니다.",
+        "explanationJa": "ポイント：「おばあさんは まいあさ、はたけの やさいで ごはんを つくって くれました」\nさかなつり、かいもの、やさいを うる はなしは ありません。川で あそんだのは この 人と おとうとです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "川で さかなを つった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "やさいで りょうりを した"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "まちへ かいものに いった"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "はたけの やさいを うった"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-14",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "きのうは どんな かたちの くもを 見ましたか。",
+        "passage": "わたしは そらを 見るのが すきです。とくに、しろい くもを 見るのが すきです。くもは いろいろな かたちに なります。きのうは いぬの かたちの くもを 見ました。きょうは さかなの かたちでした。しゃしんを とって、ともだちに 見せます。",
+        "explanationKo": "핵심: 「きのうは いぬの かたちの くもを 見ました」\n물고기 모양은 오늘입니다.",
+        "explanationJa": "ポイント：「きのうは いぬの かたちの くもを 見ました」\nさかなの かたちは きょうです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "さかなの かたち"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ねこの かたち"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "とりの かたち"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "いぬの かたち"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-15",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "山の 上で ほしが たくさん 見えたのは どうしてですか。",
+        "passage": "きのうの よる、父と 山の 上へ いきました。まちは あかるくて、ほしが あまり 見えませんが、山の 上は くらくて、ほしが たくさん 見えました。父が ほしの なまえを おしえて くれました。とても さむかったですが、1時間ぐらい 見て いました。また いきたいです。",
+        "explanationKo": "핵심: 「山の 上は くらくて、ほしが たくさん 見えました」\n마을은 밝아서 별이 잘 안 보입니다.",
+        "explanationJa": "ポイント：「山の 上は くらくて、ほしが たくさん 見えました」\nまちは あかるくて、ほしが あまり 見えません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "山の 上は さむいから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "父と いったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "山の 上は くらいから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "まちが くらいから"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-16",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "うんどうかいの 日は、どこへ いきますか。",
+        "passage": "ほいくえんの みなさんへ\n10月20日（火）は うんどうかいです。あさ 9時に こうえんに 来て ください。ほいくえんでは ありません。おべんとうと のみものを もって きて ください。雨の 日は、つぎの 日の 21日（水）に します。\nひまわり ほいくえん",
+        "explanationKo": "핵심: 「あさ 9時に こうえんに 来て ください。ほいくえんでは ありません」\n어린이집이 아니라 공원으로 갑니다.",
+        "explanationJa": "ポイント：「あさ 9時に こうえんに 来て ください。ほいくえんでは ありません」\nほいくえんでは なく、こうえんです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ほいくえん"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "学校"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "こうえん"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "えきまえ"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-17",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "20日が 雨の とき、うんどうかいは いつに なりますか。",
+        "passage": "ほいくえんの みなさんへ\n10月20日（火）は うんどうかいです。あさ 9時に こうえんに 来て ください。ほいくえんでは ありません。おべんとうと のみものを もって きて ください。雨の 日は、つぎの 日の 21日（水）に します。\nひまわり ほいくえん",
+        "explanationKo": "핵심: 「雨の 日は、つぎの 日の 21日（水）に します」\n비가 오면 다음 날 21일로 미룹니다.",
+        "explanationJa": "ポイント：「雨の 日は、つぎの 日の 21日（水）に します」\n雨なら つぎの 日の 21日に します。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "20日（火）"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "22日（木）"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "21日（水）"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "やめに なる"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-18",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "まいあさ、にわの 木に 何が きますか。",
+        "passage": "わたしの うちの にわに、ちいさい 木が あります。まいあさ、その 木に とりが 2わ きます。きいろい とりです。とりは 木の 上で げんきに なきます。わたしは あさごはんの とき、まどから とりを 見ます。とりを 見ると、あさから げんきに なります。",
+        "explanationKo": "핵심: 「その 木に とりが 2わ きます。きいろい とりです」\n노란 새 두 마리입니다.",
+        "explanationJa": "ポイント：「その 木に とりが 2わ きます。きいろい とりです」\nきいろい とりが 2わです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "しろい とりが 2わ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "きいろい とりが 1わ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "くろい ねこが 2ひき"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "きいろい とりが 2わ"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-19",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人の 国では、どうですか。",
+        "passage": "日本に 来て、はじめて 日本の おふろに 入りました。おゆが とても あつくて、びっくりしました。わたしの 国では、シャワーだけです。でも、10分ぐらい 入って いると、からだが あたたかく なって、よく ねる ことが できました。",
+        "explanationKo": "핵심: 「わたしの 国では、シャワーだけです」\n뜨거운 목욕은 일본 이야기입니다.",
+        "explanationJa": "ポイント：「わたしの 国では、シャワーだけです」\nあつい おふろは 日本の はなしです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "おふろだけ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "おふろと シャワー"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "シャワーだけ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "あつい おふろ"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-20",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "EASY",
+        "questionText": "うちの かぎは どこに ありますか。",
+        "passage": "ゆうたへ\nきょうは しごとで おそく なります。かえるのは よる 8時ごろです。うちの かぎは ポストの 中に あります。ポストの ばんごうは 1234です。かえったら、まどを あけて ください。れいぞうこに ジュースが あります。\n母",
+        "explanationKo": "핵심: 「うちの かぎは ポストの 中に あります」\n냉장고에는 주스가 있습니다.",
+        "explanationJa": "ポイント：「うちの かぎは ポストの 中に あります」\nれいぞうこには ジュースが あります。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ポストの 中"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "れいぞうこの 中"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "まどの ちかく"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "母の かばんの 中"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-21",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "ゆうたさんは うちに かえったら、何を しますか。",
+        "passage": "ゆうたへ\nきょうは しごとで おそく なります。かえるのは よる 8時ごろです。うちの かぎは ポストの 中に あります。ポストの ばんごうは 1234です。かえったら、まどを あけて ください。れいぞうこに ジュースが あります。\n母",
+        "explanationKo": "핵심: 「かえったら、まどを あけて ください」\n저녁·전화 이야기는 없고, 밤 8시쯤 돌아오는 것은 어머니입니다.",
+        "explanationJa": "ポイント：「かえったら、まどを あけて ください」\nばんごはん、でんわの はなしは ありません。よる 8時ごろ かえるのは 母です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ごはんを つくる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "まどを あける"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "母に でんわを する"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "よる 8時に かえる"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-22",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "さいしょは どうでしたか。",
+        "passage": "ふゆやすみに、はじめて スキーを しました。さいしょは なんかいも ころんで、たのしく ありませんでした。でも、スキーの 先生が ゆっくり おしえて くれました。ごごには、ひとりで 下まで すべる ことが できました。とても うれしかったです。",
+        "explanationKo": "핵심: 「さいしょは なんかいも ころんで、たのしく ありませんでした」\n혼자 내려온 것과 선생님이 천천히 가르쳐 준 것은 그 뒤의 일입니다.",
+        "explanationJa": "ポイント：「さいしょは なんかいも ころんで、たのしく ありませんでした」\nひとりで すべったのも、先生が ゆっくり おしえて くれたのも、その あとの ことです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ひとりで 上手に 下まで すべった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "とても うれしくて たのしかった"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "よく ころんで、つまらなかった"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "先生が おしえて、すぐ すべれた"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-23",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "ごごに ひとりで すべる ことが できたのは どうしてですか。",
+        "passage": "ふゆやすみに、はじめて スキーを しました。さいしょは なんかいも ころんで、たのしく ありませんでした。でも、スキーの 先生が ゆっくり おしえて くれました。ごごには、ひとりで 下まで すべる ことが できました。とても うれしかったです。",
+        "explanationKo": "핵심: 「スキーの 先生が ゆっくり おしえて くれました」\n새 스키·친구·눈 이야기는 없습니다.",
+        "explanationJa": "ポイント：「スキーの 先生が ゆっくり おしえて くれました」\nあたらしい スキー、ともだち、雪の はなしは ありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "あたらしい スキーを かったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ともだちと いっしょだったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "その 日は 雪が すくなかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "先生が ゆっくり おしえて くれたから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-24",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この 人は どんな れんしゅうを しましたか。",
+        "passage": "日本に 来て、はじめて はしで ごはんを たべました。さいしょは むずかしくて、ごはんが よく おちました。それで、まいにち はしで まめを はこぶ れんしゅうを しました。いまは はしで なんでも たべられます。日本の ともだちも 「じょうずですね」と いいます。",
+        "explanationKo": "핵심: 「まいにち はしで まめを はこぶ れんしゅうを しました」\n요리·말하기는 나오지 않고, 일본 친구는 「じょうずですね」라고 말했을 뿐입니다.",
+        "explanationJa": "ポイント：「まいにち はしで まめを はこぶ れんしゅうを しました」\nりょうり、はなす はなしは なく、日本の ともだちは 「じょうずですね」と いっただけです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "日本の ごはんを つくる れんしゅう"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "日本語で 先生と はなす れんしゅう"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "まめを つかった はしの れんしゅう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ともだちと はしで たべる れんしゅう"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-25",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "わたしと おとうとは 父に 何を かいましたか。",
+        "passage": "きのうは 父の たんじょうびでした。かぞくで やきにくの みせへ いきました。父は やきにくが 大すきです。わたしと おとうとは おかねを すこし あつめて、父に ネクタイを かいました。父は とても よろこんで、「あしたから まいにち つかうよ」と いいました。",
+        "explanationKo": "핵심: 「父に ネクタイを かいました」\n야키니쿠는 가족이 먹으러 간 가게입니다.",
+        "explanationJa": "ポイント：「父に ネクタイを かいました」\nやきにくは かぞくで いった みせです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "やきにく"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ネクタイ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ケーキ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "とけい"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-26",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "うたう 人が ちいさく 見えたのは どうしてですか。",
+        "passage": "先月、ともだちと はじめて コンサートに いきました。大きい ホールで、人が たくさん いました。わたしたちの せきは うしろでしたから、うたう 人は ちいさく 見えました。でも、おとは とても 大きくて、きれいでした。かえりに、ホールの みせで CDを かいました。",
+        "explanationKo": "핵심: 「わたしたちの せきは うしろでしたから、うたう 人は ちいさく 見えました」\n사람은 많았습니다.",
+        "explanationJa": "ポイント：「わたしたちの せきは うしろでしたから、うたう 人は ちいさく 見えました」\n人は たくさん いました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ホールが くらかったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "人が すくなかったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "せきが うしろだったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "めがねを わすれたから"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-27",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "SHORT_READING",
+        "difficulty": "NORMAL",
+        "questionText": "かえりに 何を しましたか。",
+        "passage": "先月、ともだちと はじめて コンサートに いきました。大きい ホールで、人が たくさん いました。わたしたちの せきは うしろでしたから、うたう 人は ちいさく 見えました。でも、おとは とても 大きくて、きれいでした。かえりに、ホールの みせで CDを かいました。",
+        "explanationKo": "핵심: 「かえりに、ホールの みせで CDを かいました」\n가수를 만났다·친구 집·식당은 나오지 않습니다.",
+        "explanationJa": "ポイント：「かえりに、ホールの みせで CDを かいました」\nうたう 人に あう、ともだちの うち、レストランの はなしは ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うたう 人に ホールで あった"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ホールの みせで CDを かった"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ともだちの うちへ いった"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "レストランで ごはんを たべた"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-28",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "チーズバーガーの セットを かいます。いくらですか。",
+        "passage": "ハンバーガーの みせ「スマイル」\n・ハンバーガー　300円\n・チーズバーガー　350円\n・ポテト　200円\n・のみもの　150円\n※セット（ハンバーガーか チーズバーガーと、ポテトと のみもの）は、ぜんぶで 100円 やすく なります。\n※あさ 10時から よる 9時まで",
+        "explanationKo": "핵심: 「ぜんぶで 100円 やすく なります」\n350 + 200 + 150 = 700엔에서 100엔 빼서 600엔입니다. 700엔은 할인을 빼먹은 것, 550엔은 햄버거 세트입니다.",
+        "explanationJa": "ポイント：「ぜんぶで 100円 やすく なります」\n350＋200＋150＝700円から 100円 やすく なって 600円です。700円は やすく ならない とき、550円は ハンバーガーの セットです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "550円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "600円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "650円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "700円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-29",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "EASY",
+        "questionText": "みせは なん時に おわりますか。",
+        "passage": "ハンバーガーの みせ「スマイル」\n・ハンバーガー　300円\n・チーズバーガー　350円\n・ポテト　200円\n・のみもの　150円\n※セット（ハンバーガーか チーズバーガーと、ポテトと のみもの）は、ぜんぶで 100円 やすく なります。\n※あさ 10時から よる 9時まで",
+        "explanationKo": "핵심: 「あさ 10時から よる 9時まで」\n아침 10시는 여는 시간입니다.",
+        "explanationJa": "ポイント：「あさ 10時から よる 9時まで」\nあさ 10時は はじまる 時間です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "あさ 10時"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "よる 10時"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ごご 9時半"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "よる 9時"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-30",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "セールの とき、ノートを 2さつと えんぴつを 2本 かいます。いくらですか。",
+        "passage": "ぶんぼうぐの みせ「えんぴつ」　セール\n・ノート　1さつ 120円 → 100円\n・えんぴつ　1本 80円 → 50円\n・けしゴム　1こ 100円（セールでは ありません）\n・セールは 4月1日（水）から 4月7日（火）まで です。\n※1000円 いじょう かうと、ペンを 1本 もらえます。",
+        "explanationKo": "핵심: 「ノート　1さつ 120円 → 100円」「えんぴつ　1本 80円 → 50円」\n100 × 2 + 50 × 2 = 300엔입니다. 400엔은 세일 전 값입니다.",
+        "explanationJa": "ポイント：「ノート　1さつ 120円 → 100円」「えんぴつ　1本 80円 → 50円」\n100×2＋50×2＝300円です。400円は セールの まえの ねだんです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "200円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "300円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "340円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "400円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-31",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "セールに ついて ただしい ものは どれですか。",
+        "passage": "ぶんぼうぐの みせ「えんぴつ」　セール\n・ノート　1さつ 120円 → 100円\n・えんぴつ　1本 80円 → 50円\n・けしゴム　1こ 100円（セールでは ありません）\n・セールは 4月1日（水）から 4月7日（火）まで です。\n※1000円 いじょう かうと、ペンを 1本 もらえます。",
+        "explanationKo": "핵심: 「けしゴム　1こ 100円（セールでは ありません）」\n펜은 1,000엔 이상 사면 받고, 세일은 1일부터입니다.",
+        "explanationJa": "ポイント：「けしゴム　1こ 100円（セールでは ありません）」\nペンは 1000円 いじょうで もらえ、セールは 1日からです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "けしゴムは やすく ならない"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ぜんぶの ものが やすく なる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "だれでも ペンが もらえる"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "セールは 4月7日から はじまる"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-32",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "ごご 4時に、りんごジュースの Mを 1つ たのみます。いくらですか。",
+        "passage": "ジュースの みせ「フルーツ」\n・りんごジュース　S 200円／M 300円\n・オレンジジュース　S 250円／M 350円\n・バナナジュース　M 400円（Sは ありません）\n※ごご 3時から 5時までは、Mを たのむと Sの ねだんに なります。\n※月よう日は やすみです。",
+        "explanationKo": "핵심: 「ごご 3時から 5時までは、Mを たのむと Sの ねだんに なります」\n오후 4시라 M을 S 가격 200엔에 삽니다.",
+        "explanationJa": "ポイント：「ごご 3時から 5時までは、Mを たのむと Sの ねだんに なります」\nごご 4時なので、Mが Sの ねだんの 200円に なります。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "200円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "250円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "300円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "350円"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-33",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "この みせに ついて ただしい ものは どれですか。",
+        "passage": "ジュースの みせ「フルーツ」\n・りんごジュース　S 200円／M 300円\n・オレンジジュース　S 250円／M 350円\n・バナナジュース　M 400円（Sは ありません）\n※ごご 3時から 5時までは、Mを たのむと Sの ねだんに なります。\n※月よう日は やすみです。",
+        "explanationKo": "핵심: 「バナナジュース　M 400円（Sは ありません）」\n월요일은 쉬고, 오렌지 주스는 S·M 둘 다 있으며, 할인은 3시부터 5시까지입니다.",
+        "explanationJa": "ポイント：「バナナジュース　M 400円（Sは ありません）」\n月よう日は やすみ、オレンジは Sも Mも あり、やすく なるのは 3時から 5時までです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "バナナジュースは Mしか ない"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "月よう日も あいて いる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "オレンジジュースは Sしか ない"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ごご 5時から やすく なる"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-34",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "この きょうしつに 入れる 人は だれですか。",
+        "passage": "こどもの おりがみ きょうしつ\n・日：まいしゅう 水よう日\n・時間：ごご 4時～5時\n・ばしょ：みどり こうみんかん 2かい\n・おかね：1かい 100円（かみの おかねです）\n・6さいから 12さいまで\n※はじめての 人は、おうちの 人と いっしょに 来て ください。",
+        "explanationKo": "핵심: 「6さいから 12さいまで」\n8세는 들어갈 수 있습니다.",
+        "explanationJa": "ポイント：「6さいから 12さいまで」\n8さいは 入れます。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "8さいの こども"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "4さいの こども"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "15さいの 中学生"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "おとなだけ"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-35",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "はじめて 行く ときは、どう しますか。",
+        "passage": "こどもの おりがみ きょうしつ\n・日：まいしゅう 水よう日\n・時間：ごご 4時～5時\n・ばしょ：みどり こうみんかん 2かい\n・おかね：1かい 100円（かみの おかねです）\n・6さいから 12さいまで\n※はじめての 人は、おうちの 人と いっしょに 来て ください。",
+        "explanationKo": "핵심: 「はじめての 人は、おうちの 人と いっしょに 来て ください」\n종이 값 100엔을 내고, 수요일입니다.",
+        "explanationJa": "ポイント：「はじめての 人は、おうちの 人と いっしょに 来て ください」\nかみの おかね 100円を はらい、水よう日です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "かみを もって 行く"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "おうちの 人と 行く"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "月よう日に 行く"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "500円 はらう"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-36",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "ふくを 2まいと 本を 2さつ かいます。いくらですか。",
+        "passage": "あおば 小学校　バザー\n・日：11月8日（日）　あさ 10時～ごご 2時\n・ばしょ：小学校の たいいくかん\n・ふく　1まい 100円\n・本　1さつ 50円\n・おもちゃ　1こ 200円\n※かいものの ふくろを もって きて ください。\n※くるまで 来ないで ください。",
+        "explanationKo": "핵심: 「ふく　1まい 100円」「本　1さつ 50円」\n100 × 2 + 50 × 2 = 300엔입니다. 400엔은 책도 100엔으로 계산한 것입니다.",
+        "explanationJa": "ポイント：「ふく　1まい 100円」「本　1さつ 50円」\n100×2＋50×2＝300円です。400円は 本も 100円で 計算した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "200円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "300円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "400円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "600円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-37",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "バザーに 行く とき、何を もって 行きますか。",
+        "passage": "あおば 小学校　バザー\n・日：11月8日（日）　あさ 10時～ごご 2時\n・ばしょ：小学校の たいいくかん\n・ふく　1まい 100円\n・本　1さつ 50円\n・おもちゃ　1こ 200円\n※かいものの ふくろを もって きて ください。\n※くるまで 来ないで ください。",
+        "explanationKo": "핵심: 「かいものの ふくろを もって きて ください」\n차로는 오지 말라고 했고, 체육관에서 신을 신발 이야기는 없습니다.",
+        "explanationJa": "ポイント：「かいものの ふくろを もって きて ください」\nくるまで 来ないで ください と あります。たいいくかんの くつの はなしは ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "かう ものを 入れる ふくろ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いらない ふるい ふく"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "たいいくかんで はく くつ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ひるごはんの おべんとう"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-38",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "土よう日に、ドーナツを 2こ かって、うちで たべます。いくらですか。",
+        "passage": "ドーナツの みせ「まるまる」\n・ドーナツ　1こ 150円\n・6こ　800円\n・コーヒー　250円\n・こうちゃ　250円\n※みせの 中で たべる ときは、のみものを 1つ たのんで ください。\n※土よう日と 日よう日は、ドーナツが 1こ 120円です。",
+        "explanationKo": "핵심: 「土よう日と 日よう日は、ドーナツが 1こ 120円です」\n120 × 2 = 240엔입니다. 집에서 먹으니 음료는 필요 없습니다. 300엔은 평일 가격, 490엔은 음료까지 더한 것입니다.",
+        "explanationJa": "ポイント：「土よう日と 日よう日は、ドーナツが 1こ 120円です」\n120×2＝240円です。うちで たべるので のみものは いりません。300円は ふつうの 日の ねだん、490円は のみものも 足した ものです。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "240円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "300円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "490円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "550円"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-39",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "みせの 中で たべる ときは、どう しますか。",
+        "passage": "ドーナツの みせ「まるまる」\n・ドーナツ　1こ 150円\n・6こ　800円\n・コーヒー　250円\n・こうちゃ　250円\n※みせの 中で たべる ときは、のみものを 1つ たのんで ください。\n※土よう日と 日よう日は、ドーナツが 1こ 120円です。",
+        "explanationKo": "핵심: 「みせの 中で たべる ときは、のみものを 1つ たのんで ください」\n6개·토요일은 조건이 아니고, 가게 안에서 먹을 때는 도넛만 사지 말고 음료를 하나 시켜야 합니다.",
+        "explanationJa": "ポイント：「みせの 中で たべる ときは、のみものを 1つ たのんで ください」\n6こ、土よう日は じょうけんでは ありません。みせの 中で たべる ときは、ドーナツだけで なく のみものを 1つ たのみます。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ドーナツを 6こ かう"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "のみものを かう"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "土よう日に 来る"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ドーナツだけ かう"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-40",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "たこやきを 12こ かいたいです。いちばん やすいのは どれですか。",
+        "passage": "たこやき「たこまる」\n・6こ　400円\n・8こ　500円\n・12こ　700円\n※ソースか しょうゆを えらんで ください。\n※あさ 11時から よる 8時まで。火よう日は やすみです。",
+        "explanationKo": "핵심: 「12こ　700円」\n12개 한 번에 사면 700엔이 가장 쌉니다. 6개 두 번이면 800엔입니다.",
+        "explanationJa": "ポイント：「12こ　700円」\n12こを 1つ かうと 700円で いちばん やすいです。6こを 2つだと 800円です。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "700円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "800円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "1000円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "1200円"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-41",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "はなたばが ほしい とき、どう しますか。",
+        "passage": "はなや「さくら」\n・きょうの はな：ピンクの バラ　1本 200円\n・はなたば（小）　1000円\n・はなたば（大）　2000円\n※はなたばは 1日 まえに でんわで たのんで ください。\n※うちまで もって いきます（500円）。",
+        "explanationKo": "핵심: 「はなたばは 1日 まえに でんわで たのんで ください」\n바로 살 수 있다는 말은 없습니다.",
+        "explanationJa": "ポイント：「はなたばは 1日 まえに でんわで たのんで ください」\nすぐ かえる という はなしは ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "その 日に みせで かう"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ピンクの バラを かう"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "インターネットで たのむ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "まえの 日に でんわする"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-42",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "この きょうしつに ついて ただしい ものは どれですか。",
+        "passage": "こどもの ピアノ きょうしつ\n・月よう日と 木よう日　ごご 4時～7時（1人 30分）\n・1かげつ（4かい）　5000円\n・はじめての 1かいは 0円です。\n・ピアノが うちに ない 人も だいじょうぶです。\nでんわ：03-1234-0000（もり）",
+        "explanationKo": "핵심: 「はじめての 1かいは 0円です」\n한 번은 30분, 피아노가 없어도 되고, 월·목요일입니다.",
+        "explanationJa": "ポイント：「はじめての 1かいは 0円です」\n1かいは 30分、ピアノが なくても よく、月よう日と 木よう日です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "1かいの じゅぎょうは 1時間です"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うちに ピアノが ない 人は 入れない"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "まいしゅう 火よう日に じゅぎょうが ある"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "さいしょの 1かいは おかねが いらない"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-43",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "ハーモニカを つかうのは なん時間目ですか。",
+        "passage": "1年2くみ　あしたの じかんわり\n1時間目　こくご\n2時間目　さんすう\n3時間目　たいいく（たいいくかん）\n4時間目　おんがく\n※3時間目の まえに、たいいくの ふくに きがえて ください。\n※おんがくの じかんは、ハーモニカを もって きて ください。",
+        "explanationKo": "핵심: 「おんがくの じかんは、ハーモニカを もって きて ください」\n음악은 4교시입니다.",
+        "explanationJa": "ポイント：「おんがくの じかんは、ハーモニカを もって きて ください」\nおんがくは 4時間目です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "3時間目"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "2時間目"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "1時間目"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "4時間目"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-44",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "HARD",
+        "questionText": "小さい いもを 2本 かいます。いくらですか。",
+        "passage": "やきいも　あります\n・小さい いも　1本 200円\n・大きい いも　1本 350円\n・2本 かうと、50円 やすく なります。\n※ごご 3時から よる 7時まで、駅の まえに います。\n※雨の 日は 来ません。",
+        "explanationKo": "핵심: 「2本 かうと、50円 やすく なります」\n200 × 2 = 400엔에서 50엔 빼서 350엔입니다.",
+        "explanationJa": "ポイント：「2本 かうと、50円 やすく なります」\n200×2＝400円から 50円 やすく なって 350円です。",
+        "tagNames": ["reading.condition-match"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "300円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "350円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "400円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "450円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r3-reading-45",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "INFO_RETRIEVAL",
+        "difficulty": "NORMAL",
+        "questionText": "この こうえんで して いい ことは どれですか。",
+        "passage": "ひがし こうえんの きまり\n・ボールあそびは、ひろばの 右がわで して ください。\n・じてんしゃは、こうえんの 中で のらないで ください。\n・いぬと さんぽを する ときは、ひもを つけて ください。\n・よる 9時から あさ 6時までは、こうえんに 入れません。\nひがし しやくしょ",
+        "explanationKo": "핵심: 「ボールあそびは、ひろばの 右がわで して ください」\n자전거 타기·목줄 없는 산책·밤 9시 이후 출입은 안 됩니다.",
+        "explanationJa": "ポイント：「ボールあそびは、ひろばの 右がわで して ください」\nじてんしゃ、ひもなしの さんぽ、よる 9時からは だめです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "こうえんの 中で じてんしゃに のる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ひろばの 右で ボールで あそぶ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ひもを つけずに いぬと さんぽする"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "よる 10時に こうえんで あそぶ"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    }
+  ]
+}

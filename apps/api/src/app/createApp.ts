@@ -28,8 +28,12 @@ import {
 import { createHealthRoutes } from '../routes/health.js'
 import { createClientErrorRoutes } from '../routes/clientErrors.js'
 import { createWebPushRoutes } from '../routes/webPush.js'
+import { createListeningAudioRoutes } from '../routes/listeningAudio.js'
+import type { ListeningAudioLookup } from '../content/listeningAudio.js'
+import type { ListeningAudioStore } from '../content/listeningAudioStore.js'
 import type { PushSubscriptionStore } from '../notification/pushSubscriptionStore.js'
 import { createDailyQuestionRoutes } from '../routes/dailyQuestion.js'
+import { createQuestionSubjectsRoutes } from '../routes/questionSubjects.js'
 import { AuthGatewayError, type AuthGateway } from '../auth/authGateway.js'
 import type { ApiEnvironment } from '../config/env.js'
 import type { GuestPrincipalService } from '../auth/guestPrincipalService.js'
@@ -37,6 +41,7 @@ import type { PrincipalService } from '../auth/principalService.js'
 import { createWriteSecurity } from '../middleware/writeSecurity.js'
 import { createPrincipalRoutes } from '../routes/principal.js'
 import type { DailyQuestionReader } from '../question/dailyQuestion.js'
+import type { QuestionSubjectsReader } from '../question/questionSubjects.js'
 import type { ApplicationRateLimiter } from '../middleware/applicationRateLimiter.js'
 import type { StudySessionService } from '../study/studySessionService.js'
 import { createStudySessionRoutes } from '../routes/studySessions.js'
@@ -154,6 +159,8 @@ interface CreateApiAppDependencies {
   logger: StructuredLogger
   /** Today's question (JLP-815); mounted with questionReadSecurity. */
   dailyQuestionReader?: DailyQuestionReader
+  /** The subjects to offer on the subject picker (JLP-1001). */
+  questionSubjectsReader?: QuestionSubjectsReader
   releaseId?: string
   webAssetsDirectory?: string
   adminAssetsDirectory?: string
@@ -163,6 +170,11 @@ interface CreateApiAppDependencies {
   }
   /** #1046: the daily web push subscriptions; mounted with questionReadSecurity. */
   webPushStore?: PushSubscriptionStore
+  /** #1368: the private listening mp3s; member-only, mounted with questionReadSecurity. */
+  listeningAudio?: {
+    readonly lookup: ListeningAudioLookup
+    readonly store: ListeningAudioStore
+  }
   auth?: {
     environment: ApiEnvironment
     gateway: AuthGateway
@@ -454,8 +466,10 @@ export const createApiApp = ({
   logger,
   learning,
   dailyQuestionReader,
+  questionSubjectsReader,
   questionReadSecurity,
   webPushStore,
+  listeningAudio,
   questionReports,
   userReports,
   releaseId = '0000000000000000000000000000000000000000',
@@ -809,6 +823,18 @@ export const createApiApp = ({
           })
         )
       }
+      if (listeningAudio) {
+        app.route(
+          '/api/v1/listening-audio',
+          createListeningAudioRoutes({
+            environment: auth.environment,
+            lookup: listeningAudio.lookup,
+            principalService: auth.principalService,
+            rateLimiter: questionReadSecurity.rateLimiter,
+            store: listeningAudio.store
+          })
+        )
+      }
     }
     app.route(
       '/api/v1',
@@ -1040,6 +1066,13 @@ export const createApiApp = ({
         environment: questionReadSecurity.environment,
         rateLimiter: questionReadSecurity.rateLimiter
       })
+    )
+  }
+
+  if (questionSubjectsReader) {
+    app.route(
+      '/api/v1/question-subjects',
+      createQuestionSubjectsRoutes({ questionSubjectsReader })
     )
   }
 

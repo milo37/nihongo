@@ -1,3 +1,4 @@
+import type { QuestionSubject } from '@nihongo/contracts/common/enum'
 import { createHash, randomInt, randomUUID } from 'node:crypto'
 import { createResultRetrySessionResponseSchema } from '@nihongo/contracts/study/create-result-retry-session'
 import type { VersionedStudySessionPayload } from '@nihongo/contracts/study/study-session'
@@ -58,7 +59,7 @@ interface RetrySourceRow {
   id: string
   level: 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
   status: 'IN_PROGRESS' | 'SUBMITTED' | 'CANCELLED' | 'EXPIRED'
-  subject: 'VOCABULARY' | 'GRAMMAR' | 'READING'
+  subject: QuestionSubject
   userId: string | null
 }
 

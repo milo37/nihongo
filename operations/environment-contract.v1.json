@@ -55,6 +55,7 @@
     "VITE_API_BASE_URL",
     "VITE_RELEASE_ID",
     "WEB_PUSH_PUBLIC_KEY",
+    "LISTENING_AUDIO_BUCKET",
     "WEB_PUSH_SUBJECT"
   ],
   "secretVariableNames": [
@@ -90,6 +91,7 @@
         "CSP_MODE",
         "GOOGLE_CLIENT_ID",
         "WEB_PUSH_PUBLIC_KEY",
+        "LISTENING_AUDIO_BUCKET",
         "WEB_PUSH_SUBJECT"
       ],
       "secret": [

@@ -339,7 +339,7 @@
         "difficulty": "NORMAL",
         "questionText": "その映画の評価は、見た人によって大きく（　）。（　）に入ることばはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 評価が分かれる = 평가가 갈리다\n사람마다 평가가 다르다는 뜻이므로 「分かれる」입니다. 「離れる」는 거리가 멀어지다, 「外れる」는 빠지다·빗나가다, 「崩れる」는 무너지다라 평가에 쓰지 않습니다.",
+        "explanationKo": "핵심: 評価が分かれる = 평가가 갈리다\n사람마다 평가가 다르다는 뜻이므로 「分かれる」입니다. 「離れる」는 거리가 멀어지다, 「間違える」는 틀리다, 「崩れる」는 무너지다라 「評価が大きく〜」에 맞지 않습니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -349,7 +349,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "外れる"
+            "text": "間違える"
           },
           {
             "clientOptionKey": "option-3",
@@ -514,11 +514,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "会議の前に資料を一人で読んだ。"
+            "text": "会議の前に資料を一人で静かに読んだ。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "会議の前に資料を最初から最後までざっと読んだ。"
+            "text": "会議の前に資料を全体にざっと読んだ。"
           },
           {
             "clientOptionKey": "option-4",
@@ -543,15 +543,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅までは歩いて十分の手間だ。"
+            "text": "ここから駅までは、歩いて十分ほどの手間だ。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "食事の前に、手間をきれいに洗う。"
+            "text": "食事の前に、石けんで手間をきれいに洗う。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "彼は手間が広くて、知り合いが多い。"
+            "text": "営業の彼は手間が広くて、知り合いが多い。"
           },
           {
             "clientOptionKey": "option-4",
@@ -609,15 +609,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "忙しくても、せめて週に一度は家族に電話したい。"
+            "text": "忙しくても、せめて週に一度は電話したい。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "調べてみると、せめて彼が犯人だった。"
+            "text": "警察が調べてみると、せめて彼が犯人だった。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この本は思ったよりせめて面白かった。"
+            "text": "借りたこの本は思ったよりせめて面白かった。"
           },
           {
             "clientOptionKey": "option-4",
@@ -642,7 +642,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅前に新しいパン屋が打ち明けた。"
+            "text": "先月、駅前に新しいパン屋が打ち明けた。"
           },
           {
             "clientOptionKey": "option-2",
@@ -654,7 +654,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "箱を打ち明けて、中身を確かめた。"
+            "text": "届いた箱を打ち明けて、中身を確かめた。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1335,19 +1335,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "修理代が思ったより高かったから"
+            "text": "修理代が、新しい物の半分もかかったから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "直してくれた店主の様子を思い出すから"
+            "text": "直してくれた人の手つきがよみがえるから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "新しい扇風機を買うお金がないから"
+            "text": "新しい扇風機を買うお金が、今はないから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "古い扇風機のほうが性能がよいから"
+            "text": "新しい製品より、古い扇風機の性能がよいから"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1372,7 +1372,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "物を直して使うことで、物との向き合い方が変わる。"
+            "text": "修理して使い続けると、物への気持ちが変わってくる。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1380,7 +1380,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "修理は手間がかかるので、人には勧められない。"
+            "text": "修理は手間がかかるので、人にはあまり勧められない。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1401,19 +1401,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "料理の味がよくなかったから"
+            "text": "料理の味が、あまりよくなかったから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "店の人の態度が悪かったから"
+            "text": "店の人との会話が楽しくなかったから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "料理の値段が高すぎたから"
+            "text": "料理の値段が、少し高すぎたから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "店の場所や席の広さに不満を持つ人がいたから"
+            "text": "立地や席の狭さが不評だったから"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1467,7 +1467,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "混雑を避けて、自分に合った時間に働けるようにするため"
+            "text": "混む時間を避け、各自が都合のよい時間に働くため"
           },
           {
             "clientOptionKey": "option-2",
@@ -1475,11 +1475,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "社員の一日の勤務時間を短くするため"
+            "text": "社員の一日の勤務時間を、8時間より短くするため"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "社員にアンケートに答えてもらうため"
+            "text": "アンケートで、社員の希望する時刻を集めるため"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1500,7 +1500,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "出勤時刻は、一か月ごとに変えることができる。"
+            "text": "出勤時刻は、月単位で選び直すことができる。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1512,7 +1512,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "試行期間が終われば、必ず正式に実施される。"
+            "text": "試行期間が終わると、そのまま正式に実施される。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1533,7 +1533,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "子どもの生徒に追い越されるなど、上達の遅さに落ち込んだから"
+            "text": "小学生に先を越され、上達しない自分に落ち込んだから"
           },
           {
             "clientOptionKey": "option-2",
@@ -1566,7 +1566,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "大人は、毎日決まった時間練習することがいちばん大切だ。"
+            "text": "大人は、毎日決まった時間練習することが大切だ。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1574,7 +1574,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "大人の学びは、結果を急がず、学ぶ過程を楽しめるところによさがある。"
+            "text": "大人は、上達を急がずに学ぶこと自体を楽しめる。"
           },
           {
             "clientOptionKey": "option-4",

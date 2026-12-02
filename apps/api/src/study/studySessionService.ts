@@ -1,4 +1,5 @@
 import {
+  LISTENING_SESSION_QUESTION_LIMIT,
   READING_SESSION_QUESTION_LIMIT,
   type ParsedCreateStudySessionV2Body
 } from '@nihongo/contracts/study/create-study-session'
@@ -106,6 +107,14 @@ export const createStudySessionService = (
   logger?: Pick<StructuredLogger, 'warn'>
 ): StudySessionService => ({
   create: async (input, owner) => {
+    // #1368: listening is for members; a guest is asked to sign in.
+    if (input.subject === 'LISTENING' && owner.kind !== 'USER') {
+      throw new ApplicationError({
+        code: 'AUTHENTICATION_REQUIRED',
+        message: '청해는 회원이 되면 들을 수 있습니다.',
+        retryable: false
+      })
+    }
     // Guests only try short random sessions (#737).
     if (input.mode !== 'RANDOM' && owner.kind !== 'USER') {
       throw new ApplicationError({
@@ -136,6 +145,21 @@ export const createStudySessionService = (
         message: `독해는 ${READING_SESSION_QUESTION_LIMIT}문제까지 고를 수 있습니다.`,
         fieldErrors: {
           count: [`${READING_SESSION_QUESTION_LIMIT} 이하여야 합니다.`]
+        },
+        retryable: false
+      })
+    }
+    // #1368: a random listening set is five questions at most.
+    if (
+      input.mode === 'RANDOM' &&
+      input.subject === 'LISTENING' &&
+      input.count > LISTENING_SESSION_QUESTION_LIMIT
+    ) {
+      throw new ApplicationError({
+        code: 'VALIDATION_ERROR',
+        message: `청해는 ${LISTENING_SESSION_QUESTION_LIMIT}문제까지 고를 수 있습니다.`,
+        fieldErrors: {
+          count: [`${LISTENING_SESSION_QUESTION_LIMIT} 이하여야 합니다.`]
         },
         retryable: false
       })

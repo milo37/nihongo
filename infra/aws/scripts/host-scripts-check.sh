@@ -8,10 +8,18 @@
 #   $(...) and `...` are never run, and unknown keys are refused;
 # - render-origin-env.sh (PRODUCTION, #40) writes the Cloudflare token literally
 #   and refuses an empty value or one with whitespace.
-# - question-set-publish.sh (JLP-828) fetches the ten files of the deployed SHA
+# - question-set-publish.sh (JLP-828) fetches the fifty-five files (fifty without listening, JLP-1001) of the deployed SHA
 #   and gives the command the api.env URL through the environment only.
 # - explanation-ja-publish.sh (#976) does the same with the ten files plus the
 #   Japanese explanation file.
+# - kanji-reading-kana-publish.sh (#1403) runs the same command with the okurigana
+#   group: fourteen files at the release SHA and at bf7c0445, and the group file.
+# - reading-r3-bias-publish.sh (#1405) does the same with the reading round 3
+#   group: five files at the release SHA and at e8fcf3c9, and the group file.
+# - option-bias-p1-publish.sh (#1405) does the same with the first option bias
+#   group: twenty-six files at the release SHA and at 07742b93, and the group file.
+# - furigana-load.sh (#1413) fetches one of the six content/furigana lists at the
+#   release SHA, mounts it read-only and loads only in load mode.
 # - daily-push.sh (#1046) passes the URLs and the VAPID keys through the
 #   environment only, the migration URL without its password, and confirms only
 #   with send=true.
@@ -19,6 +27,8 @@ set -euo pipefail
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT
 mkdir -p "$work/bin" "$work/run" "$work/etc" "$work/opt"
+# - option-bias-p2-publish.sh (#1436) does the same with the second group: twenty-eight
+#   files at the release SHA and at 0a0bf6dc, and the group file.
 
 copy() {
   sed -e "s|/run/harumaru|$work/run|g" -e "s|/var/lib/harumaru|$work/var|g" -e "s|/etc/harumaru|$work/etc|g" \
@@ -207,7 +217,7 @@ for bad in "" "None" "two words"; do
 done
 echo "ok render-origin-env: token written literally, empty or spaced values refused"
 
-# 6. question-set-publish.sh: the ten files of the deployed SHA, the app URL by
+# 6. question-set-publish.sh: the fifty-five files of the deployed SHA, the app URL by
 # environment (never argv), confirm only in confirm mode.
 mkdir -p "$work/qs/path" "$work/qs/opt" "$work/qs/run"
 sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/qs/run|g" \
@@ -230,18 +240,32 @@ qs dry-run
 ej_previous_files='n5.v1.json n4.v1.json n3.v1.json n2.v1.json n1.v1.json n5.add.v1.json n4.add.v1.json n3.add.v1.json n2.add.v1.json n1.add.v1.json'
 ej_added_files='n5.add2.v1.json n4.add2.v1.json n3.add2.v1.json n2.add2.v1.json n1.add2.v1.json n5.kanji.v1.json n4.kanji.v1.json n3.kanji.v1.json n2.kanji.v1.json n1.kanji.v1.json n1.b1.v1.json n2.b2.v1.json n3.b3.v1.json n2.b4.v1.json n3.b5.v1.json n4.b6.v1.json n5.b7.v1.json n1.b8.v1.json'
 ej_files="$ej_previous_files $ej_added_files"
-qs_files="$ej_files n4.b9.v1.json n5.b10.v1.json n5.b11.v1.json n4.b11.v1.json n3.b11.v1.json n2.b11.v1.json n1.b11.v1.json n1.b13.v1.json n2.b13.v1.json n3.b13.v1.json n4.b13.v1.json n5.b13.v1.json"
+qs_files="$ej_files n4.b9.v1.json n5.b10.v1.json n5.b11.v1.json n4.b11.v1.json n3.b11.v1.json n2.b11.v1.json n1.b11.v1.json n1.b13.v1.json n2.b13.v1.json n3.b13.v1.json n4.b13.v1.json n5.b13.v1.json n1.r3.v1.json n2.r3.v1.json n3.r3.v1.json n4.r3.v1.json n5.r3.v1.json n1.listening.v1.json n2.listening.v1.json n3.listening.v1.json n4.listening.v1.json n5.listening.v1.json n5.g4.v1.json n4.g4.v1.json n3.g4.v1.json n2.g4.v1.json n1.g4.v1.json"
 expected_urls="$(for f in $qs_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"; done)"
 [[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
-  || { echo "question set files not the forty names at the release SHA, in order" >&2; exit 1; }
+  || { echo "question set files not the fifty-five names at the release SHA, in order" >&2; exit 1; }
 [[ "$(ls "$work/qs/opt/content/question-set-$sha" | sort)" == "$(printf '%s\n' $qs_files | sort)" ]] \
-  || { echo "question set dir is not exactly the forty files" >&2; exit 1; }
+  || { echo "question set dir is not exactly the fifty-five files" >&2; exit 1; }
 [[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
 ! grep -qE 'p\$\(id\)w|QUESTION_SET_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
 qs confirm
 grep -q -- '-e QUESTION_SET_CONFIRM=PUBLISH_QUESTION_SET' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if qs other 2>/dev/null; then echo "question-set-publish accepted an unknown mode" >&2; exit 1; fi
-echo "ok question-set-publish: forty files at the release SHA, URL by environment, confirm only on confirm"
+! grep -q QUESTION_SET_FILE_GROUP "$work/qs/argv" || { echo "whole set passed a file group" >&2; exit 1; }
+# Without listening (JLP-1001): the fifty other files, in a directory of their own, and the group.
+rm -f "$work/qs/urls"
+PATH="$work/qs/path:$PATH" QUESTION_SET_MODE=dry-run QUESTION_SET_GROUP=without-listening bash "$work/qs/run.sh"
+qs_no_listening="$(for f in $qs_files; do [[ "$f" == *.listening.v1.json ]] || printf '%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$(for f in $qs_no_listening; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"; done)" ]] \
+  || { echo "without-listening did not fetch the fifty other files in order" >&2; exit 1; }
+[[ "$(ls "$work/qs/opt/content/question-set-$sha-without-listening" | sort)" == "$(printf '%s\n' $qs_no_listening | sort)" ]] \
+  || { echo "without-listening dir is not exactly the fifty files" >&2; exit 1; }
+grep -q -- '-e QUESTION_SET_FILE_GROUP=without-listening' "$work/qs/argv" || { echo "without-listening group not passed" >&2; exit 1; }
+! grep -q QUESTION_SET_CONFIRM "$work/qs/argv" || { echo "without-listening dry run has the confirm" >&2; exit 1; }
+if PATH="$work/qs/path:$PATH" QUESTION_SET_MODE=dry-run QUESTION_SET_GROUP=other bash "$work/qs/run.sh" 2>/dev/null; then
+  echo "question-set-publish accepted an unknown group" >&2; exit 1
+fi
+echo "ok question-set-publish: fifty-five files at the release SHA, URL by environment, confirm only on confirm, fifty without listening"
 
 # 7. explanation-ja-publish.sh: the twenty-eight set files and the explanation file of the
 # deployed SHA, the first ten files before #936 as the previous set, the app URL by environment (never argv), confirm only in confirm mode.
@@ -275,3 +299,168 @@ ej confirm
 grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if ej other 2>/dev/null; then echo "explanation-ja-publish accepted an unknown mode" >&2; exit 1; fi
 echo "ok explanation-ja-publish: set and explanation files at the release SHA, previous set before #936, URL by environment, confirm only on confirm"
+
+# 8. kanji-reading-kana-publish.sh (#1403): the group file and the fourteen files at the
+# deployed SHA, the same fourteen at bf7c0445 as the previous set, the group input,
+# the app URL by environment (never argv), confirm only in confirm mode.
+mkdir -p "$work/kk/opt" "$work/kk/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/kk/run|g" \
+  -e "s|/opt/harumaru|$work/kk/opt|g" files/kanji-reading-kana-publish.sh > "$work/kk/run.sh"
+printf '%s\n' "$sha" > "$work/kk/opt/current-release"
+printf 'DATABASE_URL=%s\n' "$app_url" > "$work/kk/run/api.env"
+: > "$work/qs/urls"
+kk() { PATH="$work/qs/path:$PATH" EXPLANATION_JA_MODE="$1" bash "$work/kk/run.sh"; }
+kk_files='n3.v1.json n1.add.v1.json n1.add2.v1.json n3.add2.v1.json n5.kanji.v1.json n4.kanji.v1.json n3.kanji.v1.json n2.kanji.v1.json n1.kanji.v1.json n5.b11.v1.json n4.b11.v1.json n3.b11.v1.json n2.b11.v1.json n1.b11.v1.json'
+kk dry-run
+expected_urls="$(printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/translations/kanji-reading-kana.v1.json\n' "$sha"
+for f in $kk_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"
+  printf 'https://raw.githubusercontent.com/milo37/nihongo/bf7c0445a19879b2a7a861dbbf44607d5d0a72a0/content/question-imports/%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
+  || { echo "kana fix files not the group file and the fourteen files at the release SHA and bf7c0445" >&2; exit 1; }
+kk_dir="$work/kk/opt/content/kanji-reading-kana-$sha"
+[[ "$(ls "$kk_dir/set" | sort)" == "$(printf '%s\n' $kk_files | sort)" ]] \
+  && [[ "$(ls "$kk_dir/previous" | sort)" == "$(printf '%s\n' $kk_files | sort)" ]] \
+  || { echo "kana fix set or previous dir is not exactly the fourteen files" >&2; exit 1; }
+[[ "$(ls "$kk_dir")" == "$(printf 'kanji-reading-kana.v1.json\nprevious\nset')" ]] \
+  || { echo "kana fix dir has more than the set, the previous set and the group file" >&2; exit 1; }
+[[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
+grep -q -- "-v $kk_dir:/run/kanji-reading-kana:ro" "$work/qs/argv" || { echo "kana fix dir not mounted read-only" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE_GROUP=kanji-reading-kana' "$work/qs/argv" || { echo "kana fix group not passed" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE=/run/kanji-reading-kana/kanji-reading-kana.v1.json' "$work/qs/argv" || { echo "kana fix file not passed" >&2; exit 1; }
+grep -q 'api/dist/content/explanationJaPublishCommand.js' "$work/qs/argv" || { echo "not the explanation command" >&2; exit 1; }
+! grep -qE 'p\$\(id\)w|EXPLANATION_JA_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
+kk confirm
+grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
+if kk other 2>/dev/null; then echo "kanji-reading-kana-publish accepted an unknown mode" >&2; exit 1; fi
+echo "ok kanji-reading-kana-publish: group file and fourteen files at the release SHA, previous set at bf7c0445, group input, URL by environment, confirm only on confirm"
+
+# 9. reading-r3-bias-publish.sh (#1405): the group file and the five files at the
+# deployed SHA, the same five at e8fcf3c9 as the previous set, the group input,
+# the app URL by environment (never argv), confirm only in confirm mode.
+mkdir -p "$work/rb/opt" "$work/rb/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/rb/run|g" \
+  -e "s|/opt/harumaru|$work/rb/opt|g" files/reading-r3-bias-publish.sh > "$work/rb/run.sh"
+printf '%s\n' "$sha" > "$work/rb/opt/current-release"
+printf 'DATABASE_URL=%s\n' "$app_url" > "$work/rb/run/api.env"
+: > "$work/qs/urls"
+rb() { PATH="$work/qs/path:$PATH" EXPLANATION_JA_MODE="$1" bash "$work/rb/run.sh"; }
+rb_files='n1.r3.v1.json n2.r3.v1.json n3.r3.v1.json n4.r3.v1.json n5.r3.v1.json'
+rb dry-run
+expected_urls="$(printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/translations/reading-r3-bias.v1.json\n' "$sha"
+for f in $rb_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"
+  printf 'https://raw.githubusercontent.com/milo37/nihongo/e8fcf3c96cb75f42416ec07edf9513576de518df/content/question-imports/%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
+  || { echo "r3 fix files not the group file and the five files at the release SHA and e8fcf3c9" >&2; exit 1; }
+rb_dir="$work/rb/opt/content/reading-r3-bias-$sha"
+[[ "$(ls "$rb_dir/set" | sort)" == "$(printf '%s\n' $rb_files | sort)" ]] \
+  && [[ "$(ls "$rb_dir/previous" | sort)" == "$(printf '%s\n' $rb_files | sort)" ]] \
+  || { echo "r3 fix set or previous dir is not exactly the five files" >&2; exit 1; }
+[[ "$(ls "$rb_dir")" == "$(printf 'previous\nreading-r3-bias.v1.json\nset')" ]] \
+  || { echo "r3 fix dir has more than the set, the previous set and the group file" >&2; exit 1; }
+[[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
+grep -q -- "-v $rb_dir:/run/reading-r3-bias:ro" "$work/qs/argv" || { echo "r3 fix dir not mounted read-only" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE_GROUP=reading-r3-bias' "$work/qs/argv" || { echo "r3 fix group not passed" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE=/run/reading-r3-bias/reading-r3-bias.v1.json' "$work/qs/argv" || { echo "r3 fix file not passed" >&2; exit 1; }
+grep -q 'api/dist/content/explanationJaPublishCommand.js' "$work/qs/argv" || { echo "not the explanation command" >&2; exit 1; }
+! grep -qE 'p\$\(id\)w|EXPLANATION_JA_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
+rb confirm
+grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
+if rb other 2>/dev/null; then echo "reading-r3-bias-publish accepted an unknown mode" >&2; exit 1; fi
+echo "ok reading-r3-bias-publish: group file and five files at the release SHA, previous set at e8fcf3c9, group input, URL by environment, confirm only on confirm"
+
+# 10. option-bias-p1-publish.sh (#1405, #1417): the group file and the twenty-six files at the
+# deployed SHA, the same twenty-six at 07742b93 as the previous set, the group input,
+# the app URL by environment (never argv), confirm only in confirm mode.
+mkdir -p "$work/ob/opt" "$work/ob/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/ob/run|g" \
+  -e "s|/opt/harumaru|$work/ob/opt|g" files/option-bias-p1-publish.sh > "$work/ob/run.sh"
+printf '%s\n' "$sha" > "$work/ob/opt/current-release"
+printf 'DATABASE_URL=%s\n' "$app_url" > "$work/ob/run/api.env"
+: > "$work/qs/urls"
+ob() { PATH="$work/qs/path:$PATH" EXPLANATION_JA_MODE="$1" bash "$work/ob/run.sh"; }
+ob_files='n1.v1.json n1.add.v1.json n1.add2.v1.json n1.b1.v1.json n1.b11.v1.json n1.b13.v1.json n2.v1.json n2.add.v1.json n2.add2.v1.json n2.b2.v1.json n2.b11.v1.json n2.b13.v1.json n3.v1.json n3.add.v1.json n3.add2.v1.json n3.b3.v1.json n3.b11.v1.json n3.b13.v1.json n4.v1.json n4.add.v1.json n4.add2.v1.json n4.b11.v1.json n5.v1.json n5.add.v1.json n5.add2.v1.json n5.b11.v1.json'
+ob dry-run
+expected_urls="$(printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/translations/option-bias-p1.v1.json\n' "$sha"
+for f in $ob_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"
+  printf 'https://raw.githubusercontent.com/milo37/nihongo/07742b93948b14c74bfd7976d04466a22edd7059/content/question-imports/%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
+  || { echo "p1 fix files not the group file and the twenty-six files at the release SHA and 07742b93" >&2; exit 1; }
+ob_dir="$work/ob/opt/content/option-bias-p1-$sha"
+[[ "$(ls "$ob_dir/set" | sort)" == "$(printf '%s\n' $ob_files | sort)" ]] \
+  && [[ "$(ls "$ob_dir/previous" | sort)" == "$(printf '%s\n' $ob_files | sort)" ]] \
+  || { echo "p1 fix set or previous dir is not exactly the twenty-six files" >&2; exit 1; }
+[[ "$(ls "$ob_dir")" == "$(printf 'option-bias-p1.v1.json\nprevious\nset')" ]] \
+  || { echo "p1 fix dir has more than the set, the previous set and the group file" >&2; exit 1; }
+[[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
+grep -q -- "-v $ob_dir:/run/option-bias-p1:ro" "$work/qs/argv" || { echo "p1 fix dir not mounted read-only" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE_GROUP=option-bias-p1' "$work/qs/argv" || { echo "p1 fix group not passed" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE=/run/option-bias-p1/option-bias-p1.v1.json' "$work/qs/argv" || { echo "p1 fix file not passed" >&2; exit 1; }
+grep -q 'api/dist/content/explanationJaPublishCommand.js' "$work/qs/argv" || { echo "not the explanation command" >&2; exit 1; }
+! grep -qE 'p\$\(id\)w|EXPLANATION_JA_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
+ob confirm
+grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
+if ob other 2>/dev/null; then echo "option-bias-p1-publish accepted an unknown mode" >&2; exit 1; fi
+echo "ok option-bias-p1-publish: group file and twenty-six files at the release SHA, previous set at 07742b93, group input, URL by environment, confirm only on confirm"
+
+# 10b. option-bias-p2-publish.sh (#1405, #1436): the group file and the twenty-eight files at the
+# deployed SHA, the same twenty-eight at 0a0bf6dc as the previous set, the group input,
+# the app URL by environment (never argv), confirm only in confirm mode.
+mkdir -p "$work/ob2/opt" "$work/ob2/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/ob2/run|g" \
+  -e "s|/opt/harumaru|$work/ob2/opt|g" files/option-bias-p2-publish.sh > "$work/ob2/run.sh"
+printf '%s\n' "$sha" > "$work/ob2/opt/current-release"
+printf 'DATABASE_URL=%s\n' "$app_url" > "$work/ob2/run/api.env"
+: > "$work/qs/urls"
+ob2() { PATH="$work/qs/path:$PATH" EXPLANATION_JA_MODE="$1" bash "$work/ob2/run.sh"; }
+ob2_files='n1.add.v1.json n1.b1.v1.json n1.b11.v1.json n1.b13.v1.json n2.v1.json n2.add.v1.json n2.add2.v1.json n2.b2.v1.json n2.b11.v1.json n2.b13.v1.json n3.v1.json n3.add.v1.json n3.add2.v1.json n3.b3.v1.json n3.b11.v1.json n3.b13.v1.json n4.v1.json n4.add.v1.json n4.add2.v1.json n4.b6.v1.json n4.b11.v1.json n4.b13.v1.json n5.v1.json n5.add.v1.json n5.add2.v1.json n5.b7.v1.json n5.b11.v1.json n5.b13.v1.json'
+ob2 dry-run
+expected_urls="$(printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/translations/option-bias-p2.v1.json\n' "$sha"
+for f in $ob2_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"
+  printf 'https://raw.githubusercontent.com/milo37/nihongo/0a0bf6dca47105a1c7ada4cfd402afe107373fa0/content/question-imports/%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
+  || { echo "p2 fix files not the group file and the twenty-eight files at the release SHA and 0a0bf6dc" >&2; exit 1; }
+ob2_dir="$work/ob2/opt/content/option-bias-p2-$sha"
+[[ "$(ls "$ob2_dir/set" | sort)" == "$(printf '%s\n' $ob2_files | sort)" ]] \
+  && [[ "$(ls "$ob2_dir/previous" | sort)" == "$(printf '%s\n' $ob2_files | sort)" ]] \
+  || { echo "p2 fix set or previous dir is not exactly the twenty-eight files" >&2; exit 1; }
+[[ "$(ls "$ob2_dir")" == "$(printf 'option-bias-p2.v1.json\nprevious\nset')" ]] \
+  || { echo "p2 fix dir has more than the set, the previous set and the group file" >&2; exit 1; }
+[[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
+grep -q -- "-v $ob2_dir:/run/option-bias-p2:ro" "$work/qs/argv" || { echo "p2 fix dir not mounted read-only" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE_GROUP=option-bias-p2' "$work/qs/argv" || { echo "p2 fix group not passed" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE=/run/option-bias-p2/option-bias-p2.v1.json' "$work/qs/argv" || { echo "p2 fix file not passed" >&2; exit 1; }
+grep -q 'api/dist/content/explanationJaPublishCommand.js' "$work/qs/argv" || { echo "not the explanation command" >&2; exit 1; }
+! grep -qE 'p\$\(id\)w|EXPLANATION_JA_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
+ob2 confirm
+grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
+if ob2 other 2>/dev/null; then echo "option-bias-p2-publish accepted an unknown mode" >&2; exit 1; fi
+echo "ok option-bias-p2-publish: group file and twenty-eight files at the release SHA, previous set at 0a0bf6dc, group input, URL by environment, confirm only on confirm"
+
+# 11. furigana-load.sh (#1413): one allowed list at the deployed SHA, mounted
+# read-only, no URL on argv, the confirm only in load mode, anything else refused.
+mkdir -p "$work/fl/opt" "$work/fl/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/fl/run|g" \
+  -e "s|/opt/harumaru|$work/fl/opt|g" files/furigana-load.sh > "$work/fl/run.sh"
+printf '%s\n' "$sha" > "$work/fl/opt/current-release"
+fl() { PATH="$work/qs/path:$PATH" FURIGANA_MODE="$1" FURIGANA_FILE="$2" bash "$work/fl/run.sh"; }
+fl_dir="$work/fl/opt/content/furigana-$sha"
+for f in reading-passages.v1.json question-texts.n5.v1.json question-texts.n1.v1.json; do
+  : > "$work/qs/urls"
+  fl dry-run "$f"
+  [[ "$(cat "$work/qs/urls")" == "https://raw.githubusercontent.com/milo37/nihongo/$sha/content/furigana/$f" ]] \
+    || { echo "furigana list not fetched at the release SHA" >&2; exit 1; }
+  grep -q -- "-v $fl_dir:/run/furigana:ro" "$work/qs/argv" || { echo "furigana dir not mounted read-only" >&2; exit 1; }
+  grep -q -- "-e FURIGANA_LIST_FILE=/run/furigana/$f" "$work/qs/argv" || { echo "furigana list not passed" >&2; exit 1; }
+  grep -q 'capability api/dist/content/furiganaLoadCommand.js' "$work/qs/argv" || { echo "not the furigana load command" >&2; exit 1; }
+  ! grep -qE 'FURIGANA_LOAD_CONFIRM|DATABASE_URL|postgresql://' "$work/qs/argv" || { echo "dry run argv has the confirm or a URL" >&2; exit 1; }
+done
+fl load question-texts.n4.v1.json
+grep -q -- '-e FURIGANA_LOAD_CONFIRM=LOAD_FURIGANA' "$work/qs/argv" || { echo "load mode without the confirm" >&2; exit 1; }
+: > "$work/qs/urls"
+if fl load question-texts.n6.v1.json 2>/dev/null; then echo "furigana-load accepted an unknown list" >&2; exit 1; fi
+if fl load ../question-imports/n5.v1.json 2>/dev/null; then echo "furigana-load accepted a path" >&2; exit 1; fi
+if fl confirm reading-passages.v1.json 2>/dev/null; then echo "furigana-load accepted an unknown mode" >&2; exit 1; fi
+[[ ! -s "$work/qs/urls" ]] || { echo "furigana-load fetched before refusing" >&2; exit 1; }
+[[ "$(ls "$fl_dir" | sort)" == "$(printf '%s\n' question-texts.n1.v1.json question-texts.n4.v1.json question-texts.n5.v1.json reading-passages.v1.json)" ]] \
+  || { echo "furigana dir has more than the fetched lists" >&2; exit 1; }
+echo "ok furigana-load: one allowed list at the release SHA, read-only mount, no URL on argv, confirm only on load"

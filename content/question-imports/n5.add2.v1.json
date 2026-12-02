@@ -543,15 +543,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "のどが かわいたので、みずを あびました。"
+            "text": "のどが かわいたので、つめたい みずを あびました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "へやで ほんを あびて います。"
+            "text": "日よう日は いつも へやで ほんを あびて います。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "さむいので、コートを あびて 出かけます。"
+            "text": "きょうは さむいので、コートを あびて 出かけます。"
           },
           {
             "clientOptionKey": "option-4",
@@ -576,11 +576,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "この ケーキは せまくて おいしいです。"
+            "text": "えきの まえの みせの ケーキは せまくて おいしいです。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "あにの せは とても せまいです。"
+            "text": "わたしの あには おとうとより せが せまいです。"
           },
           {
             "clientOptionKey": "option-3",
@@ -588,7 +588,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "きょうは しごとが せまくて つかれました。"
+            "text": "きょうは しごとが せまくて とても つかれました。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -613,15 +613,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この アイスクリームは とても すずしいです。"
+            "text": "この みせの アイスクリームは とても すずしいです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あの せんせいは とても すずしいです。"
+            "text": "あの えいごの せんせいは とても すずしいです。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "きのう みた えいがは すずしかったです。"
+            "text": "きのう ともだちと みた えいがは すずしかったです。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1566,7 +1566,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あさから よるまで ずっと 雨"
+            "text": "あさから ごごまで はれ、よるは 雨"
           },
           {
             "clientOptionKey": "option-2",
@@ -1574,7 +1574,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あさから ごごまで 雨で、よるは はれ"
+            "text": "ゆうがたまで 雨、よるは はれ"
           },
           {
             "clientOptionKey": "option-4",

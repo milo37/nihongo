@@ -95,7 +95,9 @@ export const collectImportedPassages = (
   const itemSchema = z.object({
     content: z.object({
       level: z.enum(LEVELS),
-      subject: z.enum(SUBJECTS),
+      // #1368: a listening item has a script, not a passage; its readings
+      // come later with their own list.
+      subject: z.enum([...SUBJECTS, 'LISTENING']),
       passage: z.string().nullable().optional()
     })
   })
@@ -104,7 +106,7 @@ export const collectImportedPassages = (
   const passages: ImportedPassage[] = []
   for (const file of files) {
     for (const { content } of fileSchema.parse(file).items) {
-      if (content.passage == null) continue
+      if (content.subject === 'LISTENING' || content.passage == null) continue
       const key = keyOf({ ...content, textMd5: md5(content.passage) })
       if (seen.has(key)) continue
       seen.add(key)

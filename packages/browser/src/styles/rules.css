@@ -117,10 +117,14 @@
 
 /* JLP-491: approved shared shell, semantic controls and learning composition. */
 
+/* JLP-1012: an iOS home screen app counts the status bar in 100svh/100vh
+   (874 on a 812 tall view), so the shell ran 62px past the screen and the
+   page scrolled. 100dvh is the visible height; 100vh is only the fallback. */
 .app-shell {
   display: flex;
   flex-direction: column;
-  min-height: 100svh;
+  min-height: 100vh;
+  min-height: 100dvh;
   --shell-gutter: 20px;
 }
 
@@ -1729,8 +1733,6 @@
 }
 .review-passage {
   margin: 24px 0;
-  line-height: 1.85;
-  white-space: pre-line;
 }
 .review-options {
   display: grid;
@@ -1917,9 +1919,6 @@
 }
 .study-result-passage {
   margin-top: 24px;
-  line-height: 1.8;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
 }
 .study-result-answer-comparison {
   display: grid;
@@ -1954,7 +1953,8 @@
   display: flex;
   flex: 1 1 auto;
   flex-direction: column;
-  min-height: 100svh;
+  min-height: 100vh;
+  min-height: 100dvh;
   min-width: 0;
 }
 .app-shell-body > main {
@@ -2160,7 +2160,10 @@
 @media (max-width: 639.98px) {
   .app-shell:not(.app-shell-focus) .app-shell-body {
     min-height: calc(
-      100svh - var(--mobile-navigation-height) - env(safe-area-inset-bottom)
+      100vh - var(--mobile-navigation-height) - env(safe-area-inset-bottom)
+    );
+    min-height: calc(
+      100dvh - var(--mobile-navigation-height) - env(safe-area-inset-bottom)
     );
   }
 }
@@ -2316,7 +2319,8 @@ html:lang(ja) .auth-consent {
 }
 .auth-route-fallback {
   padding: 60px 20px;
-  min-height: 100svh;
+  min-height: 100vh;
+  min-height: 100dvh;
   background: rgb(var(--color-canvas));
 }
 .auth-fallback-action {
@@ -2453,4 +2457,19 @@ html:lang(ja) .auth-consent {
   .study-inline-save {
     min-height: 68px;
   }
+}
+/* furi3: with readings over the question, answers and option boxes, the
+   lines open to the passage's ruby spacing (17px text on 32px lines) so a
+   reading does not touch the line above or the box edge. */
+:is(
+  .study-result-question-copy,
+  .review-question,
+  .study-result-answer-comparison,
+  .review-answer-comparison,
+  .review-options
+)[data-furigana] {
+  line-height: 1.9;
+}
+.review-options[data-furigana] li {
+  padding-block: 1em;
 }

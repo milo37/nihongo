@@ -11,7 +11,13 @@ import {
 import {
   EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES,
   EXPLANATION_JA_SET_FILE_NAMES,
+  KANJI_READING_KANA_FILE_NAMES,
+  OPTION_BIAS_P1_FILE_NAMES,
+  OPTION_BIAS_P2_FILE_NAMES,
+  QUESTION_SET_FILE_GROUPS,
   QUESTION_SET_FILE_NAMES,
+  QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES,
+  READING_R3_FILE_NAMES,
   readQuestionSet
 } from './questionSetPublish.js'
 
@@ -46,7 +52,7 @@ afterEach(async () => {
 })
 
 describe('question set files (JLP-828)', () => {
-  it('names the same 40 files as the question import source', () => {
+  it('names the same 55 files as the question import source', () => {
     expect(QUESTION_SET_FILE_NAMES).toEqual(questionImportFileNames)
   })
 
@@ -60,15 +66,70 @@ describe('question set files (JLP-828)', () => {
     expect(hostScriptFileLists('explanation-ja-publish.sh')[0]).toEqual([
       ...EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES
     ])
+    expect(hostScriptFileLists('kanji-reading-kana-publish.sh')).toEqual([
+      [...KANJI_READING_KANA_FILE_NAMES]
+    ])
+    expect(hostScriptFileLists('reading-r3-bias-publish.sh')).toEqual([
+      [...READING_R3_FILE_NAMES]
+    ])
+    expect(hostScriptFileLists('option-bias-p1-publish.sh')).toEqual([
+      [...OPTION_BIAS_P1_FILE_NAMES]
+    ])
+    expect(hostScriptFileLists('option-bias-p2-publish.sh')).toEqual([
+      [...OPTION_BIAS_P2_FILE_NAMES]
+    ])
   })
 
-  it('reads the 1948 questions with a SHA-256 per file', async () => {
+  it('reads the 2490 questions with a SHA-256 per file', async () => {
     const files = await readQuestionSet(await copySet())
     expect(files.map(({ name }) => name)).toEqual(QUESTION_SET_FILE_NAMES)
     expect(files.reduce((total, file) => total + file.items.length, 0)).toBe(
-      1948
+      2490
     )
     for (const file of files) expect(file.sha256).toMatch(/^[0-9a-f]{64}$/u)
+  })
+
+  it('reads the set without the five listening files (JLP-1001)', async () => {
+    expect(QUESTION_SET_FILE_GROUPS['without-listening']).toBe(
+      QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+    )
+    expect(QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES).toEqual(
+      QUESTION_SET_FILE_NAMES.filter(
+        (name) =>
+          ![
+            'n1.listening.v1.json',
+            'n2.listening.v1.json',
+            'n3.listening.v1.json',
+            'n4.listening.v1.json',
+            'n5.listening.v1.json'
+          ].includes(name)
+      )
+    )
+    expect(QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES).toHaveLength(50)
+    const files = await readQuestionSet(
+      await copySet(QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES),
+      QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+    )
+    expect(files.map(({ name }) => name)).toEqual(
+      QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+    )
+    expect(files.reduce((total, file) => total + file.items.length, 0)).toBe(
+      2312
+    )
+    for (const file of files)
+      for (const item of file.items)
+        expect(item.content.subject).not.toBe('LISTENING')
+    // A directory still holding the listening files is refused, and so is
+    // the whole set read without them.
+    await expect(
+      readQuestionSet(
+        await copySet(),
+        QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+      )
+    ).rejects.toMatchObject({ code: 'QUESTION_SET_FILES_INVALID' })
+    await expect(
+      readQuestionSet(await copySet(QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES))
+    ).rejects.toMatchObject({ code: 'QUESTION_SET_FILES_INVALID' })
   })
 
   it('reads the 28 files of the Japanese explanation set (#1081, #1243, #1239)', async () => {
@@ -90,7 +151,7 @@ describe('question set files (JLP-828)', () => {
     expect(previous.reduce((total, file) => total + file.items.length, 0)).toBe(
       500
     )
-    await expect(readQuestionSet(await copySet())).resolves.toHaveLength(40)
+    await expect(readQuestionSet(await copySet())).resolves.toHaveLength(55)
     await expect(
       readQuestionSet(await copySet(), EXPLANATION_JA_SET_FILE_NAMES)
     ).rejects.toMatchObject({ code: 'QUESTION_SET_FILES_INVALID' })

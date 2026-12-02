@@ -15,7 +15,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "せまいですが、あかるい へや"
+            "text": "せまいけれど あかるい へや"
           },
           {
             "clientOptionKey": "option-2",
@@ -23,7 +23,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "せまくて、くらい へや"
+            "text": "せまいですが、くらい へや"
           },
           {
             "clientOptionKey": "option-4",
@@ -75,21 +75,21 @@
         "difficulty": "EASY",
         "questionText": "きのう、わたしは なにを しましたか。",
         "passage": "きのうは あさから よるまで 雨でした。わたしは どこにも いかないで、うちで カレーを つくりました。にくが なかったので、やさいだけの カレーです。ばんごはんに 母と いっしょに たべました。とても おいしかったです。",
-        "explanationKo": "핵심: 「どこにも いかないで、うちで カレーを つくりました」\n집에서 채소만 넣은 카레를 만들었습니다. 어디에도 나가지 않았으므로 레스토랑·슈퍼·밖에서 놀기는 모두 맞지 않습니다.",
-        "explanationJa": "ポイント：「どこにも いかないで、うちで カレーを つくりました」\nうちで やさいだけの カレーを つくりました。どこにも いって いないので、レストラン・スーパー・そとで あそぶ は ちがいます。",
+        "explanationKo": "핵심: 「どこにも いかないで、うちで カレーを つくりました」\n집에서 채소만 넣은 카레를 만들었습니다. 고기가 없어서 사러 간 것이 아니라 고기 없이 만들었고, 어디에도 나가지 않았으므로 밖에서 놀기도 맞지 않습니다.",
+        "explanationJa": "ポイント：「どこにも いかないで、うちで カレーを つくりました」\nうちで やさいだけの カレーを つくりました。にくを かいに いかないで、にくの ない カレーに しました。どこにも いって いないので、そとで あそぶ も ちがいます。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "母と レストランで カレーを たべた"
+            "text": "母と うちで にくの カレーを たべた"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "スーパーへ にくを かいに いった"
+            "text": "にくが なかったので かいに いった"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "うちで やさいの カレーを つくった"
+            "text": "にくの ない カレーを つくった"
           },
           {
             "clientOptionKey": "option-4",
@@ -151,7 +151,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "レストランで はたらいて いる"
+            "text": "レストランの しごとを して いる"
           },
           {
             "clientOptionKey": "option-3",
@@ -159,7 +159,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "日本語を おしえて いる"
+            "text": "日本語学校で おしえて いる"
           }
         ],
         "correctOptionKey": "option-2"
@@ -547,11 +547,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "あした 2時に かいぎに 出る"
+            "text": "あしたの 2時から かいぎに 出る"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "4時までに さとうさんに でんわする"
+            "text": "4時までに さとうさんへ でんわする"
           },
           {
             "clientOptionKey": "option-4",
@@ -679,7 +679,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ともだちが とった しゃしん"
+            "text": "ともだちの しゃしん"
           },
           {
             "clientOptionKey": "option-3",
@@ -687,7 +687,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "山の 上から 見た まち"
+            "text": "山から 見た まち"
           }
         ],
         "correctOptionKey": "option-4"
@@ -708,7 +708,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "103の 中川さんに わたす"
+            "text": "となりの 人に わたす"
           },
           {
             "clientOptionKey": "option-2",
@@ -741,11 +741,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "15どぐらいで、あたたかい"
+            "text": "15どぐらいで、さむくない"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "2どぐらいで、さむい"
+            "text": "2どぐらいで、とても さむい"
           },
           {
             "clientOptionKey": "option-3",
@@ -807,7 +807,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "「わたしの 休みの 日」の ぶんを 5つ"
+            "text": "じぶんの 休みの 日の ぶんを 5つ"
           },
           {
             "clientOptionKey": "option-2",
@@ -819,7 +819,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "じしょの ことばを 5つ"
+            "text": "じしょで しらべた ことばを 5つ"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1244,7 +1244,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ごはんは お金を はらわないで もう 1ぱい たべられる"
+            "text": "ごはんは 2はいめも お金が いらない"
           },
           {
             "clientOptionKey": "option-4",
@@ -1372,7 +1372,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "木よう日の ごごは うけつけを して いない"
+            "text": "その 日の ごごは うけつけが ない"
           },
           {
             "clientOptionKey": "option-3",
@@ -1471,11 +1471,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "4月28日に みなみ駅へ いく"
+            "text": "4月28日の あさ みなみ駅へ いく"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "4月28日までに 山口さんに メールを する"
+            "text": "28日までに メールで 山口さんに 言う"
           },
           {
             "clientOptionKey": "option-4",

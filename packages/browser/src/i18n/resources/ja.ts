@@ -42,7 +42,8 @@ export const jaCoreResources = {
       subjects: {
         VOCABULARY: '文字・語彙',
         GRAMMAR: '文法',
-        READING: '読解'
+        READING: '読解',
+        LISTENING: '聴解'
       },
       studyModes: {
         RANDOM: 'ランダム',
@@ -63,7 +64,12 @@ export const jaCoreResources = {
         SHORT_READING: '短文読解',
         MEDIUM_READING: '中文読解',
         LONG_READING: '長文読解',
-        INFO_RETRIEVAL: '情報検索'
+        INFO_RETRIEVAL: '情報検索',
+        TASK_COMPREHENSION: '課題理解',
+        POINT_COMPREHENSION: 'ポイント理解',
+        SUMMARY_COMPREHENSION: '概要理解',
+        QUICK_RESPONSE: '即時応答',
+        INTEGRATED_COMPREHENSION: '統合理解'
       }
     },
     pagination: {
@@ -380,6 +386,10 @@ export const jaCoreResources = {
       reading: {
         label: '読解',
         description: '文章・案内文を読んで答える'
+      },
+      listening: {
+        label: '聴解',
+        description: '会話・説明を聞いて答える'
       }
     }
   },
@@ -619,6 +629,16 @@ export const jaCoreResources = {
           empty: '復習する問題がありません。ほかの方法で解いてみてください。'
         }
       },
+      listeningGate: {
+        only: 'のみ',
+        badge: '会員',
+        title: '会員になると聞けます',
+        description:
+          '聴解は会員向けです。読解・文法はこれまでどおり登録なしで解けます。',
+        signUp: '登録して聞く',
+        login: 'ログイン',
+        toReading: '読解を解きに行く'
+      },
       dailyLimit: {
         title: '今日の{{total}}回をすべて解きました',
         description:
@@ -757,6 +777,9 @@ export const jaCoreResources = {
       },
       question: {
         passageLabel: '文章',
+        listeningLabel: '音声',
+        listeningPrompt: 'よく聞いて、正しい答えを選んでください。',
+        questionLabel: '問題',
         furiganaLabel: 'ふりがなを表示',
         furiganaNone: 'この文章にはまだふりがながありません。',
         samePassage: '前の問題と同じ文章',

@@ -636,13 +636,13 @@
         "difficulty": "NORMAL",
         "questionText": "用事があったので、誘いを「断った」。「断った」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 断った = ことわった(거절했다)\n「断る」는 「ことわる」이고, 「た」 앞에서는 「ことわっ」이 됩니다. ことわた는 촉음(っ)을 빠뜨린 것, だんった는 「断」을 음독 「だん」으로 읽은 것, たちった는 「断」의 다른 훈독 「たつ」를 쓴 것입니다.",
+        "explanationKo": "핵심: 断った = ことわった(거절했다)\n「断る」는 「ことわる」이고, 「た」 앞에서는 「ことわっ」이 됩니다. こだわった는 「拘った」(고집했다)의 읽기, だんった는 「断」을 음독 「だん」으로 읽은 것, たちった는 「断」의 다른 훈독 「たつ」를 잘못 쓴 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ことわた"
+            "text": "こだわった"
           },
           {
             "clientOptionKey": "option-2",
@@ -669,7 +669,7 @@
         "difficulty": "NORMAL",
         "questionText": "家族が私を「支えて」くれた。「支えて」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 支えて = ささえて(받쳐)\n「支える」는 「ささえる」입니다. さざえて는 탁음을 잘못 붙인 것, しえて는 「支」를 음독 「し」로 읽은 것, ささいて는 없는 읽기입니다.",
+        "explanationKo": "핵심: 支えて = ささえて(받쳐)\n「支える」는 「ささえる」입니다. さざえて는 탁음을 잘못 붙인 것, しえて는 「支」를 음독 「し」로 읽은 것, かかえて는 「抱えて」(안고)의 읽기입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -687,7 +687,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "ささいて"
+            "text": "かかえて"
           }
         ],
         "correctOptionKey": "option-2"
@@ -702,7 +702,7 @@
         "difficulty": "NORMAL",
         "questionText": "弟はテストを机の中に「隠して」いた。「隠して」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 隠して = かくして(숨겨)\n「隠す」는 「かくす」이고, 「て」 앞에서는 「かくし」가 됩니다. かこして는 없는 읽기, かくじて는 탁음을 잘못 붙인 것, いんして는 「隠」을 음독 「いん」으로 읽은 것입니다.",
+        "explanationKo": "핵심: 隠して = かくして(숨겨)\n「隠す」는 「かくす」이고, 「て」 앞에서는 「かくし」가 됩니다. かこして는 없는 읽기, かえして는 「返して」(돌려주고)의 읽기, いんして는 「隠」을 음독 「いん」으로 읽은 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -712,7 +712,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "かくじて"
+            "text": "かえして"
           },
           {
             "clientOptionKey": "option-3",
@@ -735,7 +735,7 @@
         "difficulty": "NORMAL",
         "questionText": "約束の時間はちゃんと「守って」ください。「守って」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 守って = まもって(지켜)\n「守る」는 「まもる」이고, 「て」 앞에서는 「まもっ」이 됩니다. まもて는 촉음(っ)을 빠뜨린 것, しゅって는 「守」를 음독 「しゅ」로 읽은 것, まるって는 없는 읽기입니다.",
+        "explanationKo": "핵심: 守って = まもって(지켜)\n「守る」는 「まもる」이고, 「て」 앞에서는 「まもっ」이 됩니다. もって는 「持って」(들고)의 읽기, しゅって는 「守」를 음독 「しゅ」로 읽은 것, まるって는 없는 읽기입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -745,7 +745,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "まもて"
+            "text": "もって"
           },
           {
             "clientOptionKey": "option-3",
@@ -768,13 +768,13 @@
         "difficulty": "NORMAL",
         "questionText": "試合に勝てるように「祈って」いる。「祈って」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 祈って = いのって(빌고)\n「祈る」는 「いのる」이고, 「て」 앞에서는 「いのっ」이 됩니다. いのて는 촉음(っ)을 빠뜨린 것, いのりて는 명사형 「祈り」에 「て」를 붙인 것, きって는 「祈」를 음독 「き」로 읽은 것입니다.",
+        "explanationKo": "핵심: 祈って = いのって(빌고)\n「祈る」는 「いのる」이고, 「て」 앞에서는 「いのっ」이 됩니다. いわって는 「祝って」(축하하고), のって는 「乗って」(타고)의 읽기, きって는 「祈」를 음독 「き」로 읽은 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "いのて"
+            "text": "いわって"
           },
           {
             "clientOptionKey": "option-2",
@@ -782,7 +782,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "いのりて"
+            "text": "のって"
           },
           {
             "clientOptionKey": "option-4",

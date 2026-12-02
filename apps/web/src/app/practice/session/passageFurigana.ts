@@ -10,7 +10,7 @@ import type { JaRuby } from '@common/components/JaText'
  * so a bad group loses its reading instead of breaking the text.
  */
 export const paragraphRuby = (
-  paragraph: PassageParagraph,
+  paragraph: Pick<PassageParagraph, 'start' | 'text'>,
   segments: readonly FuriganaSegment[]
 ): readonly JaRuby[] => {
   const points = Array.from(paragraph.text)
@@ -27,3 +27,44 @@ export const paragraphRuby = (
   }
   return ruby
 }
+
+/**
+ * furi3: readings of a graded question beyond its passage, one list per
+ * text; options by option id. A text the content team has not reviewed has
+ * none, and then the switch turns on the passage alone.
+ */
+export type GradedFurigana = {
+  readonly question?: readonly FuriganaSegment[] | null
+  readonly options?: Readonly<Record<string, readonly FuriganaSegment[]>>
+  readonly explanationJa?: readonly FuriganaSegment[] | null
+  readonly explanationKo?: readonly FuriganaSegment[] | null
+}
+
+/**
+ * QA #1433: only readings on texts the screen shows count: the question, the
+ * options it lists and the explanation in the screen's language.
+ */
+export const hasGradedFurigana = (
+  furigana: GradedFurigana | undefined,
+  optionIds: readonly (string | null)[],
+  isJaExplanation: boolean
+): boolean =>
+  Boolean(
+    furigana?.question?.length ||
+    (isJaExplanation ? furigana?.explanationJa : furigana?.explanationKo)
+      ?.length ||
+    optionIds.some((id) => id && furigana?.options?.[id]?.length)
+  )
+
+/**
+ * furi3: the readings over a whole text (question, option, explanation),
+ * counted from its start; undefined when the switch is off or there are none.
+ */
+export const textRuby = (
+  text: string,
+  segments: readonly FuriganaSegment[] | null | undefined,
+  isOn: boolean
+): readonly JaRuby[] | undefined =>
+  isOn && segments?.length
+    ? paragraphRuby({ start: 0, text }, segments)
+    : undefined

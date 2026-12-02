@@ -24,6 +24,7 @@ import type {
   RequestLedgerContractEntry
 } from './request-ledger'
 import { moveQuestionAndSettle } from './questionPush'
+import { rubyName } from './rubyText'
 
 import process from 'node:process'
 import { expect, test } from '@playwright/test'
@@ -1540,8 +1541,7 @@ test('USER completes one setup-to-dashboard journey with an exact mutation ledge
   await expect(
     page.getByRole('heading', {
       level: 1,
-      name: incorrect.question.questionText,
-      exact: true
+      name: rubyName(incorrect.question.questionText)
     })
   ).toBeVisible()
 

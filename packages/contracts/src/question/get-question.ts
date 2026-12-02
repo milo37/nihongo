@@ -1,3 +1,8 @@
+import {
+  allowsNoQuestionText,
+  listeningAudioRefSchema,
+  questionOptionCount
+} from './listening.js'
 import { z } from 'zod'
 import {
   jlptLevelSchema,
@@ -47,7 +52,8 @@ export const comparePublicQuestionTags = (
   return compareUnicodeScalarValues(left.id, right.id)
 }
 
-const publicQuestionOptionSchema = z
+// #1413: the result extends it with the option's readings.
+export const publicQuestionOptionSchema = z
   .object({
     id: opaqueIdSchema,
     label: z.enum(['1', '2', '3', '4']),
@@ -95,13 +101,40 @@ export const publicPracticeQuestionSchema = z
     // #1183: read-aloud audio made for this passage and these readings; null
     // when there is none, so the listen button stays hidden.
     passageAudio: passageAudioRefSchema.nullable().optional(),
-    questionText: nonBlankTextSchema,
-    options: z.array(publicQuestionOptionSchema).length(4),
+    // #1368: a listening question's dialogue audio, served to members at
+    // LISTENING_AUDIO_PATH_PREFIX + key + '.mp3'; null when not made yet.
+    // The script itself comes only with the result, after the answer.
+    listeningAudio: listeningAudioRefSchema.nullable().optional(),
+    // #1368: a quick response question has no question text ('').
+    questionText: z.string().trim(),
+    // #1368: three options for a quick response question, four otherwise.
+    // In a study session, an option the audio reads aloud (quick response,
+    // summary) has its label as text until the result.
+    options: z.array(publicQuestionOptionSchema).min(3).max(4),
     difficulty: questionDifficultySchema,
     tags: z.array(publicQuestionTagSchema).min(1)
   })
   .strict()
   .superRefine((question, context) => {
+    if (
+      question.questionText.length === 0 &&
+      !allowsNoQuestionText(question.questionType)
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['questionText'],
+        message: 'questionText가 필요합니다.'
+      })
+    }
+    if (
+      question.options.length !== questionOptionCount(question.questionType)
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['options'],
+        message: '보기 수는 즉시응답 3개, 그 밖 4개여야 합니다.'
+      })
+    }
     if (
       question.subject === 'READING' &&
       (question.passage === null || question.passage.trim().length === 0)

@@ -19,6 +19,9 @@
     "src/content/furiganaGenerateCommand.ts",
     "src/content/passageAudioGenerateCommand.ts",
     "src/content/passageAudioPolly.ts",
-    "src/content/passageAudioStore.ts"
+    "src/content/passageAudioStore.ts",
+    "src/content/listeningAudioGenerateCommand.ts",
+    "src/content/listeningAudioGeneratorStore.ts",
+    "src/content/listeningAudioPolly.ts"
   ]
 }

@@ -1,5 +1,11 @@
 import { randomUUID } from 'node:crypto'
 import { getDashboardInsightsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-insights'
+import { getDashboardStatsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-stats'
+import { getWrongNoteResponseSchema } from '@nihongo/contracts/wrong-note/get-wrong-note'
+import {
+  listReviewListQuerySchema,
+  listReviewListResponseSchema
+} from '@nihongo/contracts/wrong-note/list-review-list'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import { issueOwnedSession } from '../auth/ownedSessionAuthority.js'
 import { parseApiEnvironment } from '../config/env.js'
@@ -8,6 +14,7 @@ import {
   createRoleDatabaseRuntime
 } from '../db/database.js'
 import { assertSafeTestDatabase } from '../db/databaseTargetGuard.js'
+import { Prisma } from '../generated/prisma/client.js'
 import { createPrismaStudyDraftRepository } from '../study/studyDraftRepository.js'
 import {
   createPrismaStudySessionRepository,
@@ -16,7 +23,15 @@ import {
 import { createPrismaStudySubmissionRepository } from '../study/studySubmissionRepository.js'
 import { createStudySubmissionService } from '../study/studySubmissionService.js'
 import { createPrismaDashboardInsightsRepository } from './dashboardInsightsRepository.js'
+import { createPrismaDashboardRepository } from './dashboardRepository.js'
+import { createDashboardService } from './dashboardService.js'
 import { createDashboardInsightsService } from './dashboardInsightsService.js'
+import { createPrismaWrongNoteRepository } from '../wrong-note/wrongNoteRepository.js'
+import { createWrongNoteService } from '../wrong-note/wrongNoteService.js'
+import {
+  createPrismaWrongNoteReviewListRepository,
+  createWrongNoteReviewListService
+} from '../wrong-note/wrongNoteReviewList.js'
 import {
   createPrismaStudyGoalRepository,
   createStudyGoalService
@@ -54,6 +69,15 @@ const submissionRepository = createPrismaStudySubmissionRepository(
 )
 const insightsService = createDashboardInsightsService(
   createPrismaDashboardInsightsRepository(database.client)
+)
+const wrongNoteService = createWrongNoteService(
+  createPrismaWrongNoteRepository(database.client)
+)
+const reviewListService = createWrongNoteReviewListService(
+  createPrismaWrongNoteReviewListRepository(database.client)
+)
+const statsService = createDashboardService(
+  createPrismaDashboardRepository(database.client)
 )
 
 interface SubmittedFixture {
@@ -469,6 +493,180 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
           where: { id: repeatedQuestionId },
           data: original
         })
+      })
+    }
+  })
+
+  it('#1368 listening questions, sets and wrong notes stay off the dashboard; the wrong note detail brings the dialogue', async () => {
+    const before = await insightsService.getDashboardInsights({
+      sessionToken: ownerSessionToken,
+      userId: ownerUserId
+    })
+    const answered = await adminDatabase.client.studySessionQuestion.findMany({
+      where: { studySession: { userId: ownerUserId } },
+      select: { questionId: true }
+    })
+    const unanswered = await adminDatabase.client.question.findFirstOrThrow({
+      where: {
+        lifecycleStatus: 'ACTIVE',
+        id: { notIn: answered.map(({ questionId }) => questionId) },
+        currentPublishedVersion: {
+          is: { level: 'N5', subject: 'GRAMMAR', status: 'PUBLISHED' }
+        }
+      },
+      orderBy: { id: 'asc' },
+      select: { currentPublishedVersionId: true }
+    })
+    const repeated = await adminDatabase.client.question.findUniqueOrThrow({
+      where: { id: repeatedQuestionId },
+      select: { currentPublishedVersionId: true }
+    })
+    const listeningSessions = await adminDatabase.client.studySession.findMany({
+      where: {
+        userId: ownerUserId,
+        questions: { some: { questionId: repeatedQuestionId } }
+      },
+      select: { id: true, subject: true }
+    })
+    expect(listeningSessions.length).toBeGreaterThan(0)
+    const versionIds = [
+      unanswered.currentPublishedVersionId!,
+      repeated.currentPublishedVersionId!
+    ]
+    const originals = await adminDatabase.client.questionVersion.findMany({
+      where: { id: { in: versionIds } },
+      select: {
+        id: true,
+        subject: true,
+        questionType: true,
+        questionText: true
+      }
+    })
+    // Turn rows into listening ones in place, as if the listening import had
+    // published them and the member had studied a listening set through the
+    // API (triggers off, checks still on; N5 listening is QUICK_RESPONSE).
+    const asReplica = async (
+      change: (transaction: Prisma.TransactionClient) => Promise<unknown>
+    ) =>
+      await adminDatabase.client.$transaction(async (transaction) => {
+        await transaction.$executeRawUnsafe(
+          'SET LOCAL session_replication_role = replica'
+        )
+        await change(transaction)
+      })
+    const toListening = async (ids: readonly string[]) =>
+      await asReplica((transaction) =>
+        transaction.questionVersion.updateMany({
+          where: { id: { in: [...ids] } },
+          data: {
+            subject: 'LISTENING',
+            questionType: 'QUICK_RESPONSE',
+            // A quick response question has no question text.
+            questionText: '',
+            listeningScript: [{ speaker: 'N', text: '聴解のテストです。' }]
+          }
+        })
+      )
+    const readDashboard = async () => {
+      const insights = getDashboardInsightsResponseSchema.parse(
+        await insightsService.getDashboardInsights({
+          sessionToken: ownerSessionToken,
+          userId: ownerUserId
+        })
+      )
+      const stats = getDashboardStatsResponseSchema.parse(
+        await statsService.getDashboardStats(ownerUserId, {})
+      )
+      expect(JSON.stringify(insights)).not.toContain('LISTENING')
+      expect(JSON.stringify(stats)).not.toContain('LISTENING')
+      // The subject totals and the daily counts are the same sessions.
+      expect(
+        stats.dailyStudyCountLast7Days.reduce(
+          (total, { count }) => total + count,
+          0
+        )
+      ).toBe(stats.totalAnsweredCount)
+      return { insights, stats }
+    }
+
+    const plainDetail = getWrongNoteResponseSchema.parse(
+      await wrongNoteService.getWrongNote(ownerUserId, repeatedQuestionId)
+    )
+    expect(plainDetail.question).not.toHaveProperty('listeningScript')
+    expect(plainDetail.question).not.toHaveProperty('listeningAudio')
+
+    try {
+      await toListening([unanswered.currentPublishedVersionId!])
+      const published = await readDashboard()
+      expect(published.insights.stats).toEqual(before.stats)
+
+      await toListening([repeated.currentPublishedVersionId!])
+      await asReplica((transaction) =>
+        transaction.studySession.updateMany({
+          where: { id: { in: listeningSessions.map(({ id }) => id) } },
+          data: { subject: 'LISTENING' }
+        })
+      )
+      await readDashboard()
+
+      // #1368 v5: the wrong note detail of that question brings its dialogue
+      // and audio slot, with the options as text, like the result.
+      const detail = getWrongNoteResponseSchema.parse(
+        await wrongNoteService.getWrongNote(ownerUserId, repeatedQuestionId)
+      )
+      expect(detail.question.subject).toBe('LISTENING')
+      // No question text: the list line is the first dialogue line.
+      expect(detail.wrongNote.questionPreview).toBe('聴解のテストです。')
+      // The review list line of the same note, in whichever state it is.
+      const reviewItems = []
+      for (const state of ['TO_REVIEW', 'REVIEWED'] as const) {
+        const page = listReviewListResponseSchema.parse(
+          await reviewListService.listReviewList(
+            ownerUserId,
+            listReviewListQuerySchema.parse({ state, pageSize: 100 })
+          )
+        )
+        reviewItems.push(...page.items)
+      }
+      expect(
+        reviewItems.find(({ questionId }) => questionId === repeatedQuestionId)
+      ).toMatchObject({
+        subject: 'LISTENING',
+        questionPreview: '聴解のテストです。'
+      })
+      expect(detail.question.listeningScript).toEqual([
+        { speaker: 'N', text: '聴解のテストです。' }
+      ])
+      // No audio list in this release yet, so the slot is there and null.
+      expect(detail.question).toHaveProperty('listeningAudio', null)
+      expect(detail.question.options.map(({ text }) => text)).toEqual(
+        (
+          await adminDatabase.client.questionOption.findMany({
+            where: { questionVersionId: repeated.currentPublishedVersionId! },
+            orderBy: { ordinal: 'asc' },
+            select: { text: true }
+          })
+        ).map(({ text }) => text)
+      )
+    } finally {
+      await asReplica(async (transaction) => {
+        for (const original of originals) {
+          await transaction.questionVersion.update({
+            where: { id: original.id },
+            data: {
+              subject: original.subject,
+              questionType: original.questionType,
+              questionText: original.questionText,
+              listeningScript: Prisma.DbNull
+            }
+          })
+        }
+        for (const session of listeningSessions) {
+          await transaction.studySession.update({
+            where: { id: session.id },
+            data: { subject: session.subject }
+          })
+        }
       })
     }
   })

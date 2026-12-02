@@ -108,8 +108,8 @@
         "difficulty": "NORMAL",
         "questionText": "雨の中を歩いたので、くつが「汚れた」。「汚れた」の読み方として正しいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 汚れる = よごれる(더러워지다)\nおごれた는 없는 읽기, よごえた는 「れ」를 잘못 쓴 것, きたなれた는 「汚い(きたない)」에서 잘못 가져온 것입니다.",
-        "explanationJa": "ポイント：汚れる＝よごれる\n「おごれた」「よごえた」という読み方はなく、「きたなれた」は「汚い」の読み方をまちがえて使ったものです。",
+        "explanationKo": "핵심: 汚れる = よごれる(더러워지다)\nおごれた는 없는 읽기, こぼれた는 「零れた」(넘쳐흘렀다)의 읽기, きたなれた는 「汚い(きたない)」에서 잘못 가져온 것입니다.",
+        "explanationJa": "ポイント：汚れる＝よごれる\n「おごれた」という読み方はなく、「こぼれた」は「零れた」の読み方、「きたなれた」は「汚い」の読み方をまちがえて使ったものです。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -122,7 +122,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "よごえた"
+            "text": "こぼれた"
           },
           {
             "clientOptionKey": "option-4",
@@ -141,8 +141,8 @@
         "difficulty": "NORMAL",
         "questionText": "昨日の試合はうちのチームが「勝った」。「勝った」の読み方として正しいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 勝つ = かつ(이기다)\nまけた는 반대말 「負けた」(졌다)의 읽기, しょうった는 「勝」의 음독 「しょう」를 붙인 것, がった는 탁음을 잘못 붙인 것입니다.",
-        "explanationJa": "ポイント：勝つ＝かつ\n「まけた」は反対の「負けた」の読み方、「しょうった」は「勝」の音「しょう」を使ったもの、「がった」はにごる音がまちがいです。",
+        "explanationKo": "핵심: 勝つ = かつ(이기다)\nまった는 「待った」(기다렸다)의 읽기, しょうった는 「勝」의 음독 「しょう」를 붙인 것, がった는 탁음을 잘못 붙인 것입니다.",
+        "explanationJa": "ポイント：勝つ＝かつ\n「まった」は「待った」の読み方、「しょうった」は「勝」の音「しょう」を使ったもの、「がった」はにごる音がまちがいです。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -151,7 +151,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "まけた"
+            "text": "まった"
           },
           {
             "clientOptionKey": "option-3",
@@ -174,8 +174,8 @@
         "difficulty": "NORMAL",
         "questionText": "このボタンを「押して」ください。「押して」の読み方として正しいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 押す = おす(누르다)\nひいて는 반대말 「引いて」(당겨서)의 읽기, おうして는 「押」의 음독 「おう」를 붙인 것, おさして는 없는 읽기입니다.",
-        "explanationJa": "ポイント：押す＝おす\n「ひいて」は反対の「引いて」の読み方、「おうして」は「押」の音「おう」を使ったもの、「おさして」という読み方はありません。",
+        "explanationKo": "핵심: 押す = おす(누르다)\nさして는 「指して」(가리켜)의 읽기, おうして는 「押」의 음독 「おう」를 붙인 것, おさして는 없는 읽기입니다.",
+        "explanationJa": "ポイント：押す＝おす\n「さして」は「指して」の読み方、「おうして」は「押」の音「おう」を使ったもの、「おさして」という読み方はありません。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -184,7 +184,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ひいて"
+            "text": "さして"
           },
           {
             "clientOptionKey": "option-3",
@@ -372,8 +372,8 @@
         "difficulty": "NORMAL",
         "questionText": "野菜を「細かく」切ってください。「細かく」の読み方として正しいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 細かい = こまかい(잘다, 자세하다)\nほそかく는 「細い(ほそい)」와 섞은 것, さいかく는 「細」의 음독 「さい」를 붙인 것, こまがく는 탁음을 잘못 붙인 것입니다.",
-        "explanationJa": "ポイント：細かい＝こまかい\n「ほそかく」は「細い」とまぜたもの、「さいかく」は「細」の音「さい」を使ったもの、「こまがく」はにごる音がまちがいです。",
+        "explanationKo": "핵심: 細かい = こまかい(잘다, 자세하다)\nほそかく는 「細い(ほそい)」와 섞은 것, さいかく는 「細」의 음독 「さい」를 붙인 것, こかく는 「ま」를 빠뜨린 것입니다.",
+        "explanationJa": "ポイント：細かい＝こまかい\n「ほそかく」は「細い」とまぜたもの、「さいかく」は「細」の音「さい」を使ったもの、「こかく」は「ま」がありません。",
         "tagNames": ["vocab.adjective"],
         "options": [
           {
@@ -390,7 +390,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "こまがく"
+            "text": "こかく"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1263,17 +1263,17 @@
         "difficulty": "NORMAL",
         "questionText": "駅前に新しい店が「次々に」できた。意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 次々に ≒ あとからあとから(잇따라)\n가게가 하나씩 잇따라 생겼다는 뜻입니다. たまに는 가끔, 急に는 갑자기, やっと는 겨우·드디어입니다.",
-        "explanationJa": "ポイント：次々に＝あとからあとから\n店が一つずつ続けてできたという意味です。「たまに」「急に」「やっと」は意味がちがいます。",
+        "explanationKo": "핵심: 次々に ≒ あとからあとから(잇따라)\n가게가 하나씩 잇따라 생겼다는 뜻입니다. ときどき少しずつ는 가끔 조금씩, 急にいっぺんに는 갑자기 한꺼번에, やっとのことで는 겨우라는 뜻입니다.",
+        "explanationJa": "ポイント：次々に＝あとからあとから\n店が一つずつ続けてできたという意味です。「ときどき少しずつ」「急にいっぺんに」「やっとのことで」は意味がちがいます。",
         "tagNames": ["vocab.adverb-phrase"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "たまに"
+            "text": "ときどき少しずつ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "急に"
+            "text": "急にいっぺんに"
           },
           {
             "clientOptionKey": "option-3",
@@ -1281,7 +1281,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "やっと"
+            "text": "やっとのことで"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1296,13 +1296,13 @@
         "difficulty": "NORMAL",
         "questionText": "彼はいつも「あいまいな」返事をする。意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: あいまいな ≒ はっきりしない(애매한)\n분명하지 않은 대답이라는 뜻입니다. 元気な·短い·ていねいな는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：あいまいな＝はっきりしない\n意味がはっきりわからない返事です。「元気な」「短い」「ていねいな」は意味がちがいます。",
+        "explanationKo": "핵심: あいまいな ≒ はっきりしない(애매한)\n분명하지 않은 대답이라는 뜻입니다. 元気いっぱいな·とても短い·ていねいな는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：あいまいな＝はっきりしない\n意味がはっきりわからない返事です。「元気いっぱいな」「とても短い」「ていねいな」は意味がちがいます。",
         "tagNames": ["vocab.adjective"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "元気な"
+            "text": "元気いっぱいな"
           },
           {
             "clientOptionKey": "option-2",
@@ -1310,7 +1310,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "短い"
+            "text": "とても短い"
           },
           {
             "clientOptionKey": "option-4",
@@ -1461,17 +1461,17 @@
         "difficulty": "NORMAL",
         "questionText": "朝の道はとても「混んで」いた。意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 混む ≒ 사람이나 차가 많다(붐비다)\n아침 길이 붐볐다는 뜻입니다. 広かった·暗かった·工事中だった는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：混む＝人や車が多い\n朝の道に人や車が多かったという意味です。「広かった」「暗かった」「工事中だった」はちがいます。",
+        "explanationKo": "핵심: 混む ≒ 사람이나 차가 많다(붐비다)\n아침 길이 붐볐다는 뜻입니다. 広々としていた·とても暗かった·工事中で静かだった는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：混む＝人や車が多い\n朝の道に人や車が多かったという意味です。「広々としていた」「とても暗かった」「工事中で静かだった」はちがいます。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "広かった"
+            "text": "広々としていた"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "暗かった"
+            "text": "とても暗かった"
           },
           {
             "clientOptionKey": "option-3",
@@ -1479,7 +1479,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "工事中だった"
+            "text": "工事中で静かだった"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1527,13 +1527,13 @@
         "difficulty": "NORMAL",
         "questionText": "父は「無口な」人だ。意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 無口な ≒ あまり話さない(과묵한)\n말이 적은 사람이라는 뜻입니다. よく笑う·怒りやすい·体が大きい는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：無口な＝あまり話さない\n話すことが少ない人という意味です。「よく笑う」「怒りやすい」「体が大きい」はちがいます。",
+        "explanationKo": "핵심: 無口な ≒ あまり話さない(과묵한)\n말이 적은 사람이라는 뜻입니다. よく笑って話す·とても怒りやすい·体がとても大きい는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：無口な＝あまり話さない\n話すことが少ない人という意味です。「よく笑って話す」「とても怒りやすい」「体がとても大きい」はちがいます。",
         "tagNames": ["vocab.adjective"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "よく笑う"
+            "text": "よく笑って話す"
           },
           {
             "clientOptionKey": "option-2",
@@ -1541,11 +1541,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "怒りやすい"
+            "text": "とても怒りやすい"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "体が大きい"
+            "text": "体がとても大きい"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1669,7 +1669,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "このかばんはすっかり安い。"
+            "text": "あの店で売っているかばんはすっかり安い。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1677,7 +1677,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "すっかり来週また会いましょう。"
+            "text": "では、すっかり来週また会いましょう。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1706,7 +1706,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "友だちがもったいない顔で笑った。"
+            "text": "隣の席の友だちがもったいない顔で笑った。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1731,15 +1731,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "川の水が速く流行している。"
+            "text": "雨で、川の水が速く流行している。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "電車が駅に流行した。"
+            "text": "東京から来た電車が駅に流行した。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "毎朝、公園を流行している。"
+            "text": "毎朝、犬と公園を流行している。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1764,7 +1764,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "時計がおとなしく止まった。"
+            "text": "古い時計がおとなしく止まった。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1772,7 +1772,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "駅までおとなしい道を歩いた。"
+            "text": "毎朝、駅までおとなしい道を歩く。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1797,11 +1797,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "朝早く駅を直した。"
+            "text": "電車に乗るため、朝早く駅を直した。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "窓から外を直した。"
+            "text": "二階にある部屋の窓から外を直した。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1809,7 +1809,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "友だちに電話を直した。"
+            "text": "駅に着いて、友だちに電話を直した。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1830,19 +1830,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "これから空港に向かいます。"
+            "text": "これから車で空港に向かいます。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "かぜが向かってよかった。"
+            "text": "かぜが早く向かってよかった。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "新しいくつが足に向かっている。"
+            "text": "このくつが足に向かっている。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この料理は塩が向かいすぎている。"
+            "text": "この料理は塩が向かいすぎだ。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1867,7 +1867,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この部屋は我慢で明るい。"
+            "text": "南向きのこの部屋は我慢で明るい。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1900,7 +1900,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "駅で切符を手入れした。"
+            "text": "駅の窓口で切符を手入れした。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1908,7 +1908,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "雨が手入れして降った。"
+            "text": "昨日の夜は雨が手入れして降った。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1962,7 +1962,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "彼はちょうど背が高い。"
+            "text": "同じクラスの彼はちょうど背が高い。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1970,11 +1970,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ちょうど走らないでください。"
+            "text": "廊下では、ちょうど走らないでください。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "このスープはちょうど辛い。"
+            "text": "母が作ったこのスープはちょうど辛い。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1995,11 +1995,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅の近くに済んでいる。"
+            "text": "家族で駅のすぐ近くに済んでいる。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この本はとても済んでいる。"
+            "text": "兄に借りた本はとても済んでいる。"
           },
           {
             "clientOptionKey": "option-3",
@@ -2028,11 +2028,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "病気が交換してよくなった。"
+            "text": "薬を飲んで、病気が交換してよくなった。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "毎朝、公園で交換している。"
+            "text": "毎朝、犬と一緒に公園で交換している。"
           },
           {
             "clientOptionKey": "option-3",
@@ -2040,7 +2040,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "先生に交換の言葉を伝えた。"
+            "text": "卒業式で、先生に交換の言葉を伝えた。"
           }
         ],
         "correctOptionKey": "option-3"

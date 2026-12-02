@@ -1,6 +1,7 @@
 # #1183: passage read-aloud audio. Private bucket; learners get it from the
 # site's CloudFront at /audio/* (origin access control in edge.tf). The API
-# never reads it and never gets Polly.
+# never gets Polly; it reads only audio/listening/* (#1368, members only, never
+# CloudFront: the bucket policy lets CloudFront read audio/passages/* only).
 # Objects live under audio/passages/<cache key>.(mp3|marks.json); the cache key is a
 # hash of passage text, readings, voice, engine and generator version, so a new
 # version writes new keys and never overwrites what the app is serving.
@@ -79,6 +80,14 @@ data "aws_iam_policy_document" "audio_bucket" {
       values   = [aws_cloudfront_distribution.site.arn]
     }
   }
+}
+
+# #1368: the API finds the listening audio bucket through render-env.sh (api.env).
+# Not a secret; String so the plan shows it.
+resource "aws_ssm_parameter" "listening_audio_bucket" {
+  name  = "${local.param_path}/LISTENING_AUDIO_BUCKET"
+  type  = "String"
+  value = aws_s3_bucket.audio.bucket
 }
 
 resource "aws_s3_bucket_policy" "audio" {

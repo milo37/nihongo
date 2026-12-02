@@ -1,3 +1,4 @@
+import type { QuestionSubject } from '@nihongo/contracts/common/enum'
 import { randomInt, randomUUID } from 'node:crypto'
 import type { ReviewSelectionFilter } from '@nihongo/contracts/study/create-study-session'
 import { GUEST_DAILY_SESSION_LIMIT } from '@nihongo/contracts/study/guest-limits'
@@ -26,6 +27,13 @@ import type {
   QuestionTagRecord
 } from '../question/questionRepository.js'
 import { passageAudioFor } from '../question/passageAudioLookup.js'
+import { releaseListeningAudio } from '../content/listeningAudio.js'
+import { loadListeningVersionIdsWithAudio } from './listeningAudioCandidates.js'
+import type { QuestionType } from '@nihongo/contracts/common/enum'
+import {
+  listeningScriptSchema,
+  readsOptionsAloud
+} from '@nihongo/contracts/question/listening'
 import { toPassageFurigana } from '../question/passageFurigana.js'
 import { createCurrentReviewCandidatePredicate } from '../review/currentReviewCandidateQuery.js'
 import {
@@ -36,7 +44,6 @@ import {
   isDatabaseUnavailableError,
   isSerializableConflict as isPrismaSerializableConflict
 } from './studyRepositorySupport.js'
-import { servedQuestionType, servedSubject } from '../question/servedContent.js'
 
 interface StudySessionRepositoryOptions {
   afterOwnedSessionLocked?: () => Promise<void>
@@ -74,7 +81,7 @@ export interface CreateStudySessionInput {
   requestedCount: number
   reviewFilter?: ReviewSelectionFilter
   startedAt: Date
-  subject: 'VOCABULARY' | 'GRAMMAR' | 'READING'
+  subject: QuestionSubject
 }
 
 type CreateRandomStudySessionInput = Omit<CreateStudySessionInput, 'mode'>
@@ -199,6 +206,18 @@ const toOptions = (
 ): readonly QuestionOptionRecord[] =>
   options.map(({ id, label, text }) => ({ id, label, text }))
 
+/**
+ * #1368: options the audio reads aloud (quick response, summary) are only
+ * numbers while the set is solved; their text comes with the graded result.
+ */
+export const toSessionOptions = (
+  questionType: QuestionType,
+  options: readonly { id: string; label: string; text: string }[]
+): readonly QuestionOptionRecord[] =>
+  readsOptionsAloud(questionType)
+    ? options.map(({ id, label }) => ({ id, label, text: label }))
+    : toOptions(options)
+
 const groupByQuestionVersionId = <
   RecordValue extends { questionVersionId: string }
 >(
@@ -296,6 +315,7 @@ export const loadStudySessionRecord = async (
             subject: true,
             questionType: true,
             passageId: true,
+            listeningScript: true,
             readingPassage: {
               select: {
                 text: true,
@@ -339,7 +359,6 @@ export const loadStudySessionRecord = async (
 
   return {
     ...session,
-    subject: servedSubject(session.subject),
     practiceContractVersion,
     fallbackReason,
     questions: sessionQuestions.map((item) => {
@@ -361,15 +380,29 @@ export const loadStudySessionRecord = async (
           id: item.questionId,
           questionVersionId: version.id,
           level: version.level,
-          subject: servedSubject(version.subject),
-          questionType: servedQuestionType(version.questionType),
+          subject: version.subject,
+          questionType: version.questionType,
           passage,
           passageId: version.passageId,
           passageFurigana,
           passageAudio: passageAudioFor(passage, passageFurigana),
+          ...(version.subject === 'LISTENING'
+            ? {
+                listeningAudio: releaseListeningAudio().refFor({
+                  questionType: version.questionType,
+                  script: listeningScriptSchema.parse(version.listeningScript),
+                  optionTexts: (optionsByVersionId.get(version.id) ?? []).map(
+                    ({ text }) => text
+                  )
+                })
+              }
+            : {}),
           questionText: version.questionText,
           difficulty: version.difficulty,
-          options: toOptions(optionsByVersionId.get(version.id) ?? []),
+          options: toSessionOptions(
+            version.questionType,
+            optionsByVersionId.get(version.id) ?? []
+          ),
           tags: toTags(tagsByVersionId.get(version.id) ?? [])
         }
       }
@@ -674,15 +707,29 @@ const loadWeaknessCandidates = async (
   `)
 }
 
-const selectStudyQuestions = async (
+/** Exported for the #1368 unit test of the listening audio filter. */
+export const selectStudyQuestions = async (
   transaction: Prisma.TransactionClient,
   input: CreateStudySessionInput,
   owner: ExistingSelectionOwner,
   random: () => number
 ): Promise<SelectedQuestion[]> => {
+  // #1368: listening questions without audio in this release never come.
+  const audible = async <Row extends { questionVersionId: string }>(
+    rows: Row[]
+  ): Promise<Row[]> => {
+    if (input.subject !== 'LISTENING' || rows.length === 0) return rows
+    const kept = await loadListeningVersionIdsWithAudio(
+      transaction,
+      rows.map(({ questionVersionId }) => questionVersionId),
+      releaseListeningAudio()
+    )
+    return rows.filter(({ questionVersionId }) => kept.has(questionVersionId))
+  }
+
   if (input.mode === 'RANDOM') {
     return selectRandomStudyCandidates(
-      await loadEligibleCatalog(transaction, input, owner),
+      await audible(await loadEligibleCatalog(transaction, input, owner)),
       input.requestedCount,
       random
     ).map(({ questionId, questionVersionId }) => ({
@@ -696,7 +743,7 @@ const selectStudyQuestions = async (
       return []
     }
     return selectWeaknessStudyCandidates(
-      await loadWeaknessCandidates(transaction, input, owner),
+      await audible(await loadWeaknessCandidates(transaction, input, owner)),
       input.requestedCount
     ).map(({ questionId, questionVersionId }) => ({
       questionId,
@@ -709,7 +756,9 @@ const selectStudyQuestions = async (
       return []
     }
     return selectWrongNoteStudyCandidates(
-      await loadWrongNoteCandidates(transaction, input, owner.id),
+      await audible(
+        await loadWrongNoteCandidates(transaction, input, owner.id)
+      ),
       input.requestedCount
     ).map(({ questionId, questionVersionId }) => ({
       questionId,
@@ -722,7 +771,9 @@ const selectStudyQuestions = async (
       return []
     }
     return selectToReviewStudyCandidates(
-      await loadDailyReviewCandidates(transaction, input, owner.id),
+      await audible(
+        await loadDailyReviewCandidates(transaction, input, owner.id)
+      ),
       input.requestedCount
     ).map(({ questionId, questionVersionId }) => ({
       questionId,
@@ -735,7 +786,7 @@ const selectStudyQuestions = async (
       return []
     }
     return selectBookmarkStudyCandidates(
-      await loadBookmarkCandidates(transaction, input, owner.id),
+      await audible(await loadBookmarkCandidates(transaction, input, owner.id)),
       input.requestedCount
     ).map(({ questionId, questionVersionId }) => ({
       questionId,

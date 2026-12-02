@@ -339,7 +339,7 @@
         "difficulty": "EASY",
         "questionText": "この 道は 夜 とても（　）ので、一人で 歩かないで ください。",
         "passage": null,
-        "explanationKo": "핵심: あぶない = 위험하다\n혼자 걷지 말라는 이유이므로 「あぶない(위험하다)」가 맞습니다. ねむい(졸리다)는 사람의 상태이고, まずい(맛없다)와 にがい(쓰다)는 맛을 말하는 말이라 길에 쓰지 않습니다.",
+        "explanationKo": "핵심: あぶない = 위험하다\n혼자 걷지 말라는 이유이므로 「あぶない(위험하다)」가 맞습니다. ねむい(졸리다)는 사람의 상태이고, まずい(맛없다)는 맛, つめたい(차갑다)는 온도를 말하는 말이라 이유가 되지 않습니다.",
         "explanationJa": null,
         "tagNames": ["vocab.adjective"],
         "options": [
@@ -357,7 +357,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "にがい"
+            "text": "つめたい"
           }
         ],
         "correctOptionKey": "option-1"
@@ -576,11 +576,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "この ケーキは 不便で 食べられません。"
+            "text": "この 店の ケーキは 不便で 食べられません。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "弟は 不便な 声で 歌を 歌います。"
+            "text": "弟は おふろで 不便な 声で 歌を 歌います。"
           },
           {
             "clientOptionKey": "option-3",
@@ -609,19 +609,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "毎日 公園を 遠慮して 走って います。"
+            "text": "毎朝 学校へ 行く 前に 公園を 遠慮して 走って います。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この 花は 遠慮が よくて、いい においです。"
+            "text": "庭に さいた この 花は 遠慮が よくて、いい においです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "分からない ことが あったら、遠慮しないで 聞いて ください。"
+            "text": "分からない ときは、遠慮しないで 聞いて ください。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "雨が 遠慮して、川の 水が 増えました。"
+            "text": "きのうから 雨が 遠慮して、川の 水が 増えました。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -650,11 +650,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "どうぞ、だんだん 食べて ください。"
+            "text": "温かい うちに、どうぞ だんだん 食べて ください。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "きのう だんだん 駅で 先生に 会いました。"
+            "text": "きのう 帰りに だんだん 駅で 先生に 会いました。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1467,19 +1467,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "メールより 早く 届くから"
+            "text": "カードは メールより すぐ 送れるから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "メールより お金が かからないから"
+            "text": "メールなら お金が かからないから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "書いた 人の 気持ちが 伝わると 思うから"
+            "text": "心が 友だちに とどくと 考えるから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "自分の 字が 上手だから"
+            "text": "自分の 字が とても 上手だから"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1494,13 +1494,13 @@
         "difficulty": "NORMAL",
         "questionText": "去年、この 人に どんな ことが ありましたか。",
         "passage": "最近、手紙を 書く 人が 少なく なりました。メールなら すぐ 送れるし、お金も かかりません。でも、わたしは 友だちの 誕生日には 手で 書いた カードを 送って います。字が 下手でも、書いた 人の 気持ちが よく 伝わると 思うからです。去年 わたしも 友だちから カードを もらって、とても うれしかったです。",
-        "explanationKo": "핵심: 작년 = 친구에게서 카드를 받음\n「去年 わたしも 友だちから カードを もらって」 기뻤다고 했습니다. 글씨를 배웠다, 메일로 사과했다, 생일을 잊었다는 말은 글에 없습니다.",
+        "explanationKo": "핵심: 작년 = 친구에게서 카드를 받음\n「去年 わたしも 友だちから カードを もらって」 기뻤다고 했습니다. 글씨를 배웠다, 메일로 사과했다, 메일로 카드를 보냈다는 말은 글에 없습니다.",
         "explanationJa": null,
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "友だちから カードを もらった"
+            "text": "友だちが カードを くれた"
           },
           {
             "clientOptionKey": "option-2",
@@ -1512,7 +1512,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "友だちの 誕生日を 忘れた"
+            "text": "メールで カードを 送った"
           }
         ],
         "correctOptionKey": "option-1"

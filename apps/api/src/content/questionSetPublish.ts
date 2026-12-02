@@ -35,6 +35,107 @@ export const EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES = [
 ] as const
 
 /**
+ * The files of the 33 kanji reading questions whose options changed kana the
+ * question word shows (okurigana fix): the same files locate each question in
+ * the set and, as they were published, in the previous set.
+ */
+export const KANJI_READING_KANA_FILE_NAMES = [
+  'n3.v1.json',
+  'n1.add.v1.json',
+  'n1.add2.v1.json',
+  'n3.add2.v1.json',
+  'n5.kanji.v1.json',
+  'n4.kanji.v1.json',
+  'n3.kanji.v1.json',
+  'n2.kanji.v1.json',
+  'n1.kanji.v1.json',
+  'n5.b11.v1.json',
+  'n4.b11.v1.json',
+  'n3.b11.v1.json',
+  'n2.b11.v1.json',
+  'n1.b11.v1.json'
+] as const
+
+/** The five reading round 3 files whose options were rewritten (#1405). */
+export const READING_R3_FILE_NAMES = [
+  'n1.r3.v1.json',
+  'n2.r3.v1.json',
+  'n3.r3.v1.json',
+  'n4.r3.v1.json',
+  'n5.r3.v1.json'
+] as const
+
+/**
+ * The 26 files of the first option bias fix (#1405): long and middle reading
+ * of N1 to N3 and usage of N1 to N5. Their published questions get a new
+ * version with the rewritten options.
+ */
+export const OPTION_BIAS_P1_FILE_NAMES = [
+  'n1.v1.json',
+  'n1.add.v1.json',
+  'n1.add2.v1.json',
+  'n1.b1.v1.json',
+  'n1.b11.v1.json',
+  'n1.b13.v1.json',
+  'n2.v1.json',
+  'n2.add.v1.json',
+  'n2.add2.v1.json',
+  'n2.b2.v1.json',
+  'n2.b11.v1.json',
+  'n2.b13.v1.json',
+  'n3.v1.json',
+  'n3.add.v1.json',
+  'n3.add2.v1.json',
+  'n3.b3.v1.json',
+  'n3.b11.v1.json',
+  'n3.b13.v1.json',
+  'n4.v1.json',
+  'n4.add.v1.json',
+  'n4.add2.v1.json',
+  'n4.b11.v1.json',
+  'n5.v1.json',
+  'n5.add.v1.json',
+  'n5.add2.v1.json',
+  'n5.b11.v1.json'
+] as const
+
+/**
+ * The 28 files of the second option bias fix (#1405): the 115 questions of
+ * N1 to N5 whose options still gave the answer away after the first fix.
+ * Their published questions get a new version with the rewritten options.
+ */
+export const OPTION_BIAS_P2_FILE_NAMES = [
+  'n1.add.v1.json',
+  'n1.b1.v1.json',
+  'n1.b11.v1.json',
+  'n1.b13.v1.json',
+  'n2.v1.json',
+  'n2.add.v1.json',
+  'n2.add2.v1.json',
+  'n2.b2.v1.json',
+  'n2.b11.v1.json',
+  'n2.b13.v1.json',
+  'n3.v1.json',
+  'n3.add.v1.json',
+  'n3.add2.v1.json',
+  'n3.b3.v1.json',
+  'n3.b11.v1.json',
+  'n3.b13.v1.json',
+  'n4.v1.json',
+  'n4.add.v1.json',
+  'n4.add2.v1.json',
+  'n4.b6.v1.json',
+  'n4.b11.v1.json',
+  'n4.b13.v1.json',
+  'n5.v1.json',
+  'n5.add.v1.json',
+  'n5.add2.v1.json',
+  'n5.b7.v1.json',
+  'n5.b11.v1.json',
+  'n5.b13.v1.json'
+] as const
+
+/**
  * The files the Japanese explanation file points into: the 888 questions
  * published without a Japanese explanation (#976, #1243: the 500 above plus
  * the add2 and kanji files) and B1 to B8 of #1239, whose explanations the
@@ -63,7 +164,7 @@ export const EXPLANATION_JA_SET_FILE_NAMES = [
   'n1.b8.v1.json'
 ] as const
 
-/** The fixed 1948 question set, in import order (JLP-816, JLP-828, #1081, #1043, #1239, #1364). */
+/** The fixed 2490 question set, in import order (JLP-816, JLP-828, #1081, #1043, #1239, #1364, R3, #1368, G4). */
 export const QUESTION_SET_FILE_NAMES = [
   ...EXPLANATION_JA_SET_FILE_NAMES,
   'n4.b9.v1.json',
@@ -77,8 +178,36 @@ export const QUESTION_SET_FILE_NAMES = [
   'n2.b13.v1.json',
   'n3.b13.v1.json',
   'n4.b13.v1.json',
-  'n5.b13.v1.json'
+  'n5.b13.v1.json',
+  'n1.r3.v1.json',
+  'n2.r3.v1.json',
+  'n3.r3.v1.json',
+  'n4.r3.v1.json',
+  'n5.r3.v1.json',
+  'n1.listening.v1.json',
+  'n2.listening.v1.json',
+  'n3.listening.v1.json',
+  'n4.listening.v1.json',
+  'n5.listening.v1.json',
+  'n5.g4.v1.json',
+  'n4.g4.v1.json',
+  'n3.g4.v1.json',
+  'n2.g4.v1.json',
+  'n1.g4.v1.json'
 ] as const
+
+/**
+ * The set without the five listening files (2312 questions, JLP-1001), for an
+ * environment whose app has no listening yet. The listening files are left out
+ * as a whole; the order of the others is kept.
+ */
+export const QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES =
+  QUESTION_SET_FILE_NAMES.filter((name) => !name.endsWith('.listening.v1.json'))
+
+/** QUESTION_SET_FILE_GROUP: no group is the whole set. */
+export const QUESTION_SET_FILE_GROUPS = {
+  'without-listening': QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+} as const satisfies Record<string, readonly string[]>
 
 export interface QuestionSetFile {
   readonly name: string

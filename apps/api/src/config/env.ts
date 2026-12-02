@@ -215,6 +215,12 @@ const apiEnvironmentSchema = z
     WEB_PUSH_PUBLIC_KEY: z
       .string()
       .regex(/^[A-Za-z0-9_-]{87}$/u)
+      .optional(),
+    // #1368: the private bucket of the listening mp3s (audio/listening/*);
+    // unset keeps the member-only audio route off.
+    LISTENING_AUDIO_BUCKET: z
+      .string()
+      .regex(/^[a-z0-9][a-z0-9.-]{1,61}[a-z0-9]$/u)
       .optional()
   })
   .strict()
@@ -462,7 +468,13 @@ export const parseApiEnvironment = (
       (canUseDevelopmentDefaults ? '127.0.0.1/32,::1/128' : undefined),
     CSP_MODE: source.CSP_MODE === '' ? undefined : source.CSP_MODE,
     WEB_PUSH_PUBLIC_KEY:
-      source.WEB_PUSH_PUBLIC_KEY === '' ? undefined : source.WEB_PUSH_PUBLIC_KEY
+      source.WEB_PUSH_PUBLIC_KEY === ''
+        ? undefined
+        : source.WEB_PUSH_PUBLIC_KEY,
+    LISTENING_AUDIO_BUCKET:
+      source.LISTENING_AUDIO_BUCKET === ''
+        ? undefined
+        : source.LISTENING_AUDIO_BUCKET
   })
 
   if (parsed.success) {

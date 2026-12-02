@@ -5,6 +5,7 @@ import { Button } from '@nihongo/browser/common/components/Button'
 import type { WrongNoteReviewState } from '@nihongo/contracts/wrong-note/list-review-list'
 import type { useGetWrongNote } from '@app/wrong-note/hooks/useGetWrongNote'
 import { JaText } from '@common/components/JaText'
+import { useGradedFurigana } from '@app/practice/session/useFurigana'
 import { jaTextProps } from '@common/libs/jaSpacing'
 
 /** 24px outline icon drawn in the current text colour. */
@@ -97,8 +98,16 @@ export const AnswerComparison = ({
   const correct = item.question.options.find(
     (option) => option.id === item.correctOptionId
   )
+  const furigana = useGradedFurigana(
+    item.question.furigana,
+    [item.selectedOptionId, item.correctOptionId],
+    item.explanationJa
+  )
   return (
-    <dl className="review-answer-comparison">
+    <dl
+      className="review-answer-comparison"
+      data-furigana={furigana.isOn || undefined}
+    >
       <div>
         <dt
           className={
@@ -114,7 +123,13 @@ export const AnswerComparison = ({
         </dt>
         <dd {...(selected ? jaTextProps(selected.text) : {})}>
           {selected ? (
-            <JaText text={selected.text} />
+            <JaText
+              ruby={furigana.ruby(
+                selected.text,
+                item.question.furigana?.options?.[selected.id]
+              )}
+              text={selected.text}
+            />
           ) : (
             t('integration.complete.unanswered')
           )}
@@ -129,7 +144,13 @@ export const AnswerComparison = ({
         </dt>
         <dd {...(correct ? jaTextProps(correct.text) : {})}>
           {correct ? (
-            <JaText text={correct.text} />
+            <JaText
+              ruby={furigana.ruby(
+                correct.text,
+                item.question.furigana?.options?.[correct.id]
+              )}
+              text={correct.text}
+            />
           ) : (
             t('integration.complete.unconfirmed')
           )}

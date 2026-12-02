@@ -38,7 +38,8 @@ export const koCoreResources = {
       subjects: {
         VOCABULARY: '문자·어휘',
         GRAMMAR: '문법',
-        READING: '독해'
+        READING: '독해',
+        LISTENING: '청해'
       },
       studyModes: {
         RANDOM: '랜덤',
@@ -365,6 +366,10 @@ export const koCoreResources = {
       reading: {
         label: '독해',
         description: '글·안내문 읽고 답하기'
+      },
+      listening: {
+        label: '청해',
+        description: '대화·설명 듣고 답하기'
       }
     }
   },
@@ -593,6 +598,16 @@ export const koCoreResources = {
           empty: '복습할 문제가 없어요. 다른 방식으로 풀어 보세요.'
         }
       },
+      listeningGate: {
+        only: '전용',
+        badge: '회원',
+        title: '회원이 되면 들을 수 있어요',
+        description:
+          '청해는 회원용이에요. 독해·문법은 지금처럼 가입 없이 풀어도 돼요.',
+        signUp: '가입하고 듣기',
+        login: '로그인',
+        toReading: '독해 풀러 가기'
+      },
       dailyLimit: {
         title: '오늘 {{total}}번을 다 풀었어요',
         description: '로그인하면 계속 풀고, 틀린 문제도 모아 둘 수 있어요.',
@@ -725,7 +740,10 @@ export const koCoreResources = {
       },
       question: {
         passageLabel: '지문',
-        furiganaLabel: '후리가나 보기',
+        listeningLabel: '음성',
+        listeningPrompt: '잘 듣고 알맞은 대답을 고르세요.',
+        questionLabel: '문제',
+        furiganaLabel: 'ふりがな 보기',
         furiganaNone: '이 지문은 아직 후리가나가 없어요.',
         samePassage: '앞 문제와 같은 지문',
         openPassage: '지문 펼치기',
