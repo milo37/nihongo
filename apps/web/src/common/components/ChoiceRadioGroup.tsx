@@ -20,6 +20,8 @@ type ChoiceRadioGroupProps<Value extends string> = {
   appearance?: 'cards' | 'segmented'
   disabled?: boolean
   className?: string
+  /** A cell after the options that is not a choice (#1368: a locked subject). */
+  trailing?: ReactNode
 }
 
 export const ChoiceRadioGroup = <Value extends string>({
@@ -31,7 +33,8 @@ export const ChoiceRadioGroup = <Value extends string>({
   selectionIndicator,
   appearance = 'cards',
   disabled = false,
-  className
+  className,
+  trailing
 }: ChoiceRadioGroupProps<Value>): ReactElement => {
   const id = useId()
   return (
@@ -73,6 +76,7 @@ export const ChoiceRadioGroup = <Value extends string>({
             </span>
           </label>
         ))}
+        {trailing}
       </div>
     </fieldset>
   )

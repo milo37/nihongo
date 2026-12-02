@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import type { RefObject } from 'react'
 import { isShownSubject } from '@nihongo/browser/common/types/domain'
-import type { ShownSubject } from '@nihongo/browser/common/types/domain'
+import type { QuestionSubject } from '@nihongo/browser/common/types/domain'
 import { useLocation, useNavigate, useSearchParams } from 'react-router'
 import { useCreateStudySession } from '@app/practice/hooks/useCreateStudySession'
 import { useCancelStudySession } from '@app/practice/hooks/useCancelStudySession'
@@ -61,7 +61,7 @@ export const usePracticeSetupController = (
   // belongs to its subject: switching subject shows that subject's default
   // (#1244: reading 5, the others 10).
   const [memberCountPick, setMemberCountPick] = useState<{
-    subject: ShownSubject
+    subject: QuestionSubject
     count: number
   } | null>(null)
   // The target level wins, then the last level on this device (table 2).
@@ -74,8 +74,14 @@ export const usePracticeSetupController = (
     isReady || levels.some((value) => value === urlLevel)
       ? getInitialLevel(urlLevel, defaultLevel)
       : null
-  const subject = getInitialSubject(searchParams.get('subject'), defaultSubject)
   const isGuest = isReady && role === 'GUEST'
+  // #1368 v7: listening is for members; a guest's link to it opens the default.
+  const urlSubject = getInitialSubject(
+    searchParams.get('subject'),
+    defaultSubject
+  )
+  const subject =
+    isGuest && urlSubject === 'LISTENING' ? defaultSubject : urlSubject
   const requestedMode = getRequestedMode(searchParams.get('mode'))
   // Guests only try short random sessions; a shared link asking for review
   // keeps its level and subject and says why the mode changed (L12).
@@ -131,8 +137,12 @@ export const usePracticeSetupController = (
     ? getSessionCap(createSession.error)
     : null
   const resetCreateSession = createSession.reset
+  // #1001: a refusal with its own notice (no questions, restricted account)
+  // is not a connection problem, so no "check your internet" toast.
   const hasCreateError =
     createSession.isError &&
+    !noEligibleQuestions &&
+    !accountRestricted &&
     !guestLimitRejected &&
     !sessionCap &&
     !isAuthTransitionSupersededError(createSession.error)

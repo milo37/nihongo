@@ -8,7 +8,7 @@
 #   $(...) and `...` are never run, and unknown keys are refused;
 # - render-origin-env.sh (PRODUCTION, #40) writes the Cloudflare token literally
 #   and refuses an empty value or one with whitespace.
-# - question-set-publish.sh (JLP-828) fetches the fifty-five files of the deployed SHA
+# - question-set-publish.sh (JLP-828) fetches the fifty-five files (fifty without listening, JLP-1001) of the deployed SHA
 #   and gives the command the api.env URL through the environment only.
 # - explanation-ja-publish.sh (#976) does the same with the ten files plus the
 #   Japanese explanation file.
@@ -251,7 +251,21 @@ expected_urls="$(for f in $qs_files; do printf 'https://raw.githubusercontent.co
 qs confirm
 grep -q -- '-e QUESTION_SET_CONFIRM=PUBLISH_QUESTION_SET' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if qs other 2>/dev/null; then echo "question-set-publish accepted an unknown mode" >&2; exit 1; fi
-echo "ok question-set-publish: fifty-five files at the release SHA, URL by environment, confirm only on confirm"
+! grep -q QUESTION_SET_FILE_GROUP "$work/qs/argv" || { echo "whole set passed a file group" >&2; exit 1; }
+# Without listening (JLP-1001): the fifty other files, in a directory of their own, and the group.
+rm -f "$work/qs/urls"
+PATH="$work/qs/path:$PATH" QUESTION_SET_MODE=dry-run QUESTION_SET_GROUP=without-listening bash "$work/qs/run.sh"
+qs_no_listening="$(for f in $qs_files; do [[ "$f" == *.listening.v1.json ]] || printf '%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$(for f in $qs_no_listening; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"; done)" ]] \
+  || { echo "without-listening did not fetch the fifty other files in order" >&2; exit 1; }
+[[ "$(ls "$work/qs/opt/content/question-set-$sha-without-listening" | sort)" == "$(printf '%s\n' $qs_no_listening | sort)" ]] \
+  || { echo "without-listening dir is not exactly the fifty files" >&2; exit 1; }
+grep -q -- '-e QUESTION_SET_FILE_GROUP=without-listening' "$work/qs/argv" || { echo "without-listening group not passed" >&2; exit 1; }
+! grep -q QUESTION_SET_CONFIRM "$work/qs/argv" || { echo "without-listening dry run has the confirm" >&2; exit 1; }
+if PATH="$work/qs/path:$PATH" QUESTION_SET_MODE=dry-run QUESTION_SET_GROUP=other bash "$work/qs/run.sh" 2>/dev/null; then
+  echo "question-set-publish accepted an unknown group" >&2; exit 1
+fi
+echo "ok question-set-publish: fifty-five files at the release SHA, URL by environment, confirm only on confirm, fifty without listening"
 
 # 7. explanation-ja-publish.sh: the twenty-eight set files and the explanation file of the
 # deployed SHA, the first ten files before #936 as the previous set, the app URL by environment (never argv), confirm only in confirm mode.

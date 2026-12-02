@@ -92,6 +92,76 @@ section.practice-guest-limit,
   .choice-surface {
   font-weight: 700;
 }
+/* #1368 v7: four subjects in two columns of low cells, a rule between the
+   columns (design v7-parts.md). */
+.practice-setup-page .choice-subjects .choice-options {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.practice-setup-page .choice-subjects .choice-surface {
+  min-height: 0;
+  padding: 10px 8px 10px 2px;
+}
+.practice-setup-page
+  .choice-subjects
+  .choice-option:nth-child(odd)
+  .choice-surface {
+  border-right: 1px solid rgb(var(--color-line));
+}
+.practice-setup-page
+  .choice-subjects
+  .choice-option:nth-child(even)
+  .choice-surface {
+  padding-left: 12px;
+}
+.practice-setup-page .choice-subjects .choice-label {
+  gap: 10px;
+}
+.practice-setup-page .choice-subjects .subject-glyph {
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+}
+.practice-setup-page .choice-subjects .subject-description {
+  font-size: 12px;
+}
+/* A guest's listening cell: the app's disabled choice colors, no red, and a
+   small 「회원」 badge in the corner so the name line keeps its height. */
+.choice-option.is-locked {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: not-allowed;
+}
+.choice-option.is-locked:focus-visible {
+  outline: var(--focus-width) solid rgb(var(--focus-color));
+  outline-offset: var(--focus-offset);
+}
+.practice-setup-page .choice-subjects .is-locked .choice-surface {
+  position: relative;
+  background: rgb(var(--color-disabled-background));
+  color: rgb(var(--color-disabled-text));
+}
+.practice-setup-page .choice-subjects .is-locked .subject-glyph {
+  border-color: rgb(var(--color-line-strong));
+  color: rgb(var(--color-disabled-text));
+}
+.practice-setup-page .choice-subjects .is-locked .subject-description {
+  color: rgb(var(--color-disabled-text));
+}
+.subject-lock-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  padding: 0 4px;
+  background: rgb(var(--color-surface));
+  font-size: 11px;
+  line-height: 16px;
+}
 /* Levels and counts: manuscript squares, 1px rules between, no outer box.
    Both rows are five columns wide, so a count square is as wide as a level
    square however many counts there are, and the rules sit on the squares so

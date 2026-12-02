@@ -4,6 +4,7 @@ import { Icon } from '@nihongo/browser/common/components/Icon'
 import { formatNumber } from '@nihongo/browser/libs/localeFormatters'
 import { resolveUiLocale } from '@nihongo/browser/i18n/types'
 import type { usePracticeSetupController } from '@app/practice/hooks/usePracticeSetupController'
+import { isShownSubject } from '@nihongo/browser/common/types/domain'
 import { levels, subjects } from '@app/practice/practiceSetupOptions'
 
 const LEVEL_SLOT = '[[level]]'
@@ -110,7 +111,8 @@ export const StartSentence = ({
             label={t('today.pickSubject')}
             value={subject}
             disabled={pickDisabled}
-            options={subjects.map((value) => ({
+            // #1368: listening is picked on the practice screen only.
+            options={subjects.filter(isShownSubject).map((value) => ({
               value,
               label: t(subjectKeys[value])
             }))}
