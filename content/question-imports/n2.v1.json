@@ -306,7 +306,7 @@
         "difficulty": "NORMAL",
         "questionText": "雨の日が続いて、洗濯物がなかなか（　）。（　）に入ることばはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 乾く(かわく) = 마르다\n빨래는 「마르다」(乾く)입니다. 冷える(식다), 溶ける(녹다), 枯れる(시들다)는 빨래에 쓰지 않습니다.",
+        "explanationKo": "핵심: 乾く(かわく) = 마르다\n빨래는 「마르다」(乾く)입니다. 冷える(식다), 固まる(굳다), 枯れる(시들다)는 빨래에 쓰지 않습니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -320,7 +320,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "とけない"
+            "text": "かたまらない"
           },
           {
             "clientOptionKey": "option-4",

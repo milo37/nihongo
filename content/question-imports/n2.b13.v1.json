@@ -1302,7 +1302,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "中学生は、一人でもプールを利用できる。"
+            "text": "中学生は、保護者がいなくてもプールを利用できる。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1310,7 +1310,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "トレーニング室を初めて使う人は、無料の講習を受ける必要がある。"
+            "text": "トレーニング室の初回利用者は、無料の講習を受ける。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1335,19 +1335,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "管理事務所に預けられていて、平日の昼間に受け取れる。"
+            "text": "管理事務所にあり、平日の昼に受け取れる。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "まだロッカーに入っていて、暗証番号で取り出せる。"
+            "text": "まだロッカーにあり、暗証番号で取り出せる。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "送った人に、送り返されている。"
+            "text": "送った人のところに、送り返されている。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "郵便受けの中に、移されている。"
+            "text": "郵便受けの中に、紙と一緒に移されている。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1446,7 +1446,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "個人情報が書かれた書類は、総務部の前の専用の箱に入れる。"
+            "text": "個人情報のある書類は、専用の箱に入れる。"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1471,15 +1471,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "なくした場合は、無料で再発行してもらえる。"
+            "text": "なくした場合でも、無料で再発行してもらえる。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "大人は、1年間に3回入館すれば、1回ずつ払うより安くなる。"
+            "text": "大人は3回以上行くなら、パスポートのほうが得だ。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "友達を何回でも、半額で招待できる。"
+            "text": "お友達を何回でも、入館料半額でご招待できる。"
           }
         ],
         "correctOptionKey": "option-3"

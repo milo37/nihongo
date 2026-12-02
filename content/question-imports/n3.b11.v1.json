@@ -1263,17 +1263,17 @@
         "difficulty": "NORMAL",
         "questionText": "駅前に新しい店が「次々に」できた。意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 次々に ≒ あとからあとから(잇따라)\n가게가 하나씩 잇따라 생겼다는 뜻입니다. たまに는 가끔, 急に는 갑자기, やっと는 겨우·드디어입니다.",
-        "explanationJa": "ポイント：次々に＝あとからあとから\n店が一つずつ続けてできたという意味です。「たまに」「急に」「やっと」は意味がちがいます。",
+        "explanationKo": "핵심: 次々に ≒ あとからあとから(잇따라)\n가게가 하나씩 잇따라 생겼다는 뜻입니다. ときどき少しずつ는 가끔 조금씩, 急にいっぺんに는 갑자기 한꺼번에, やっとのことで는 겨우라는 뜻입니다.",
+        "explanationJa": "ポイント：次々に＝あとからあとから\n店が一つずつ続けてできたという意味です。「ときどき少しずつ」「急にいっぺんに」「やっとのことで」は意味がちがいます。",
         "tagNames": ["vocab.adverb-phrase"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "たまに"
+            "text": "ときどき少しずつ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "急に"
+            "text": "急にいっぺんに"
           },
           {
             "clientOptionKey": "option-3",
@@ -1281,7 +1281,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "やっと"
+            "text": "やっとのことで"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1296,13 +1296,13 @@
         "difficulty": "NORMAL",
         "questionText": "彼はいつも「あいまいな」返事をする。意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: あいまいな ≒ はっきりしない(애매한)\n분명하지 않은 대답이라는 뜻입니다. 元気な·短い·ていねいな는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：あいまいな＝はっきりしない\n意味がはっきりわからない返事です。「元気な」「短い」「ていねいな」は意味がちがいます。",
+        "explanationKo": "핵심: あいまいな ≒ はっきりしない(애매한)\n분명하지 않은 대답이라는 뜻입니다. 元気いっぱいな·とても短い·ていねいな는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：あいまいな＝はっきりしない\n意味がはっきりわからない返事です。「元気いっぱいな」「とても短い」「ていねいな」は意味がちがいます。",
         "tagNames": ["vocab.adjective"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "元気な"
+            "text": "元気いっぱいな"
           },
           {
             "clientOptionKey": "option-2",
@@ -1310,7 +1310,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "短い"
+            "text": "とても短い"
           },
           {
             "clientOptionKey": "option-4",
@@ -1461,17 +1461,17 @@
         "difficulty": "NORMAL",
         "questionText": "朝の道はとても「混んで」いた。意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 混む ≒ 사람이나 차가 많다(붐비다)\n아침 길이 붐볐다는 뜻입니다. 広かった·暗かった·工事中だった는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：混む＝人や車が多い\n朝の道に人や車が多かったという意味です。「広かった」「暗かった」「工事中だった」はちがいます。",
+        "explanationKo": "핵심: 混む ≒ 사람이나 차가 많다(붐비다)\n아침 길이 붐볐다는 뜻입니다. 広々としていた·とても暗かった·工事中で静かだった는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：混む＝人や車が多い\n朝の道に人や車が多かったという意味です。「広々としていた」「とても暗かった」「工事中で静かだった」はちがいます。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "広かった"
+            "text": "広々としていた"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "暗かった"
+            "text": "とても暗かった"
           },
           {
             "clientOptionKey": "option-3",
@@ -1479,7 +1479,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "工事中だった"
+            "text": "工事中で静かだった"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1527,13 +1527,13 @@
         "difficulty": "NORMAL",
         "questionText": "父は「無口な」人だ。意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 無口な ≒ あまり話さない(과묵한)\n말이 적은 사람이라는 뜻입니다. よく笑う·怒りやすい·体が大きい는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：無口な＝あまり話さない\n話すことが少ない人という意味です。「よく笑う」「怒りやすい」「体が大きい」はちがいます。",
+        "explanationKo": "핵심: 無口な ≒ あまり話さない(과묵한)\n말이 적은 사람이라는 뜻입니다. よく笑って話す·とても怒りやすい·体がとても大きい는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：無口な＝あまり話さない\n話すことが少ない人という意味です。「よく笑って話す」「とても怒りやすい」「体がとても大きい」はちがいます。",
         "tagNames": ["vocab.adjective"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "よく笑う"
+            "text": "よく笑って話す"
           },
           {
             "clientOptionKey": "option-2",
@@ -1541,11 +1541,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "怒りやすい"
+            "text": "とても怒りやすい"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "体が大きい"
+            "text": "体がとても大きい"
           }
         ],
         "correctOptionKey": "option-2"

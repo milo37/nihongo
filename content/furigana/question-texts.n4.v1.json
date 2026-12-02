@@ -374,10 +374,10 @@
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
-      "textMd5": "fdaee772907fffef8faf4666fd10d40b",
-      "ruby": "ポイント：あぶない＝{危険|きけん}だ\n「{一人|ひとり}で {歩|ある}かないで」の {理由|りゆう}なので、「あぶない」が {合|あ}います。「ねむい」は {人|ひと}の {状態|じょうたい}です。「まずい」「にがい」は {味|あじ}を {言|い}う ことばなので、{道|みち}には {使|つか}いません。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "cbf1d6f1f3fcabe22f9337bec5f25bc7",
+      "ruby": "ポイント：あぶない＝{危険|きけん}だ\n「{一|いち}{人|にん}で {歩|ある}かないで」の {理由|りゆう}なので、「あぶない」が {合|あ}います。「ねむい」は {人|ひと}の {状態|じょうたい}です。「まずい」は {味|あじ}、「つめたい」は {温度|おんど}を {言|い}う ことばなので、{理由|りゆう}に なりません。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -1798,34 +1798,34 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "30a6508d365c93b0520a7682d46f69c9",
-      "ruby": "メールより {早|はや}く {届|とど}くから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "6d6035a98aaea7881b77398688778478",
+      "ruby": "カードは メールより すぐ {送|おく}れるから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7101e2b147abfbeef6a09239018570f1",
-      "ruby": "メールより お{金|かね}が かからないから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "615b5699c720637eb0ffbc934fd12a20",
+      "ruby": "メールなら お{金|かね}が かからないから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e1e00ee6aa3394017dfaf6f42255b088",
-      "ruby": "{書|か}いた {人|ひと}の {気持|きも}ちが {伝|つた}わると {思|おも}うから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "3b34de63fac347af51bd12a5579893db",
+      "ruby": "{心|こころ}が {友|とも}だちに とどくと {考|かんが}えるから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0f3be67e27a91d646dfb1a300a56df76",
-      "ruby": "{自分|じぶん}の {字|じ}が {上手|じょうず}だから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "0406dcd078a11b3282503cf26aa348a9",
+      "ruby": "{自分|じぶん}の {字|じ}が とても {上手|じょうず}だから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -1854,10 +1854,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "edbf80792591b9e6745f5f65f7224e99",
-      "ruby": "{友|とも}だちから カードを もらった",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "2c6aedd4e3daa7e6a4cf7bc3d756666d",
+      "ruby": "{友|とも}だちが カードを くれた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -1878,26 +1878,26 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4210f0d554158e8f1d028de7de04a4bf",
-      "ruby": "{友|とも}だちの {誕生|たんじょう}{日|び}を {忘|わす}れた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "bc52649699b79f2d3539009f6f8200f4",
+      "ruby": "メールで カードを {送|おく}った",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "fd481c29770d3f722679f27027991f79",
-      "ruby": "ポイント：{去年|きょねん}＝{友|とも}だちから カードを もらった\n「{去年|きょねん} わたしも {友|とも}だちから カードを もらって」うれしかった と あります。{字|じ}を {習|なら}った、メールで {謝|あやま}った、{誕生|たんじょう}{日|び}を {忘|わす}れたとは {書|か}いて ありません。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "177d46ebfea2b22b4b03d49b2fac547c",
+      "ruby": "ポイント：{去年|きょねん}＝{友|とも}だちから カードを もらった\n「{去年|きょねん} わたしも {友|とも}だちから カードを もらって」うれしかった と あります。{字|じ}を {習|なら}った、メールで {謝|あやま}った、メールで カードを {送|おく}ったとは {書|か}いて ありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "93024b75a6a33be4dd45bac7871ca024",
-      "ruby": "핵심: 작년 = 친구에게서 카드를 받음\n「{去年|きょねん} わたしも {友|とも}だちから カードを もらって」 기뻤다고 했습니다. 글씨를 배웠다, 메일로 사과했다, 생일을 잊었다는 말은 글에 없습니다.",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "0273cd040cbec328787c913fc931b4ff",
+      "ruby": "핵심: 작년 = 친구에게서 카드를 받음\n「{去年|きょねん} わたしも {友|とも}だちから カードを もらって」 기뻤다고 했습니다. 글씨를 배웠다, 메일로 사과했다, 메일로 카드를 보냈다는 말은 글에 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -2454,10 +2454,10 @@
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
-      "textMd5": "df37e1256a9ebdc5104f9999b70de3cb",
-      "ruby": "ポイント：{練習|れんしゅう}して → じょうずに なる\n{毎日|まいにち} {練習|れんしゅう}した {結果|けっか}なので「じょうず」です。「へた」「きらい」は {練習|れんしゅう}の {結果|けっか}と {反対|はんたい}で、「ふべん」は ピアノが できる ことと {関係|かんけい}が ありません。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "cb20c4055d69029cb682a94de3cba5fa",
+      "ruby": "ポイント：{練習|れんしゅう}して → じょうずに なる\n{毎日|まいにち} {練習|れんしゅう}した {結果|けっか}なので「じょうず」です。「へた」「きらい」は {練習|れんしゅう}の {結果|けっか}と {反対|はんたい}で、「ざんねん」は ピアノが できる ことと {関係|かんけい}が ありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -3534,26 +3534,26 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0fd51ff24b1377b006e2610c98311409",
-      "ruby": "{寝|ね}る {前|まえ}は {時間|じかん}が ないから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "e899b1ff303a1f57c5a19ff8fc49bf86",
+      "ruby": "{寝|ね}る {前|まえ}は いつも {時間|じかん}が ないから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "67e4f6f31e843b2fcc9350e120c6b77a",
-      "ruby": "{子|こ}どもの ころに {書|か}いた {日記|にっき}が {短|みじか}かったから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "e566c913fc9f4b8924658c7f5f701e7e",
+      "ruby": "{子|こ}どもの {日記|にっき}が {短|みじか}かったから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "bee35e452f20d91839b8cd05aa0849f0",
-      "ruby": "{毎日|まいにち} {続|つづ}ける ことが {大切|たいせつ}だと {思|おも}うから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "c29bd40a177b2d9492c08495242811bc",
+      "ruby": "{短|みじか}くても {毎日|まいにち} {書|か}く ほうが いいから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -3646,26 +3646,26 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "546e65f3b4e1ec5fe19937fe72adab88",
-      "ruby": "{駅|えき}で {切符|きっぷ}を {買|か}う こと",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "9af1f441b1426a2e22f630ffbb5a56d4",
+      "ruby": "{駅|えき}で {切符|きっぷ}の {買|か}い{方|かた}を {聞|き}く こと",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "88dee4e3ad27dab46fd626ed6a61a919",
-      "ruby": "{電話|でんわ}で {日本語|にほんご}を {話|はな}す こと",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "322754fc882d1d3cf3aed63b91721124",
+      "ruby": "{電話|でんわ}で {日本語|にほんご}を {使|つか}う こと",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b75f588a5bc81ab7d5759c70c3fc4598",
-      "ruby": "{一人|ひとり}で {出|で}かける こと",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "5f58fa57bbc338db0962095c91ee203a",
+      "ruby": "{一|いち}{人|にん}で {遠|とお}くへ {出|で}かける こと",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -3702,26 +3702,26 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "92c112f1414ef8c676e4fa59e9a8e2d4",
-      "ruby": "スーパーより {安|やす}いから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "a2b416117c38150340866503365f1cfc",
+      "ruby": "{家|いえ}の {近|ちか}くの {八百屋|やおや}は {安|やす}いから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b1bef31df94c0dba5ff0ee0b133e9d92",
-      "ruby": "{店|みせ}の {人|ひと}が {食|た}べ{方|かた}を {教|おし}えて くれるから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "ed7025cabd17fbb67f169943aaaf4b18",
+      "ruby": "おいしい {食|た}べ{方|かた}が {聞|き}けるから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d6fd595181561090611ce035b1b5c9c8",
-      "ruby": "{駅|えき}が {家|いえ}から {遠|とお}いから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "174a0c43e5e39a3ee6f7c2155ae89028",
+      "ruby": "{駅|えき}が {家|いえ}から とても {遠|とお}いから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -3758,10 +3758,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6f136984ad097bf80c9cd9bb55e1f8c0",
-      "ruby": "{毎日|まいにち} {七|なな}{時|じ}ごろ",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "0d277c6556c63de5198526937f8bbe72",
+      "ruby": "ほかの {日|にち}の {七|なな}{時|じ}ごろ",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -3774,18 +3774,18 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d78bf0501075ce5c9a6e417fd8612732",
-      "ruby": "{土曜日|どようび}と {日曜日|にちようび}",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "56019766baae9b2d19d379dd4122c0bc",
+      "ruby": "{土曜日|どようび}と {日曜日|にちようび}の {午後|ごご}",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ed486f469b44d42f8514d912326e4407",
-      "ruby": "{金曜日|きんようび}の {仕事|しごと}が {終|お}わった あと",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "09f22f8beafa054a5f6c95a2832ba672",
+      "ruby": "{金曜日|きんようび}の {四|よん}{時|じ}より あと",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -5606,26 +5606,26 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "5f1fb22cdbfac4b58dce77146c313306",
-      "ruby": "{兄|あに}は {私|わたし}に {本当|ほんとう}の ことを {言|い}いました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "f01bd441c97971114ae1a2f1313fb675",
+      "ruby": "{兄|あに}は {私|わたし}に {本当|ほんとう}に あった ことを {言|い}いました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "bd0e1040b9d459099ab92c6609eb30ba",
-      "ruby": "{兄|あに}は {私|わたし}に {何|なに}も {言|い}いませんでした。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "2ae9db6801d094446bc7549627f6d1ee",
+      "ruby": "{兄|あに}は {私|わたし}に {何|なに}も {話|はな}して くれませんでした。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "a0cba4d02197c86f87c60a35d7191931",
-      "ruby": "{兄|あに}は {私|わたし}に {大|おお}きな {声|こえ}で {話|はな}しました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "f219f5a884c15356eb3efeddde154a1f",
+      "ruby": "{兄|あに}は {私|わたし}に {大|おお}きな {声|こえ}で {何|なん}{回|かい}も {話|はな}しました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -5662,34 +5662,34 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "130c4910d05a2653af8f3f09145ef8be",
-      "ruby": "{先生|せんせい}は よく {分|わ}かるように {気|き}を つけて {説明|せつめい}して くれました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "4b16928e9b7b93b12b6cbe5a9c107251",
+      "ruby": "{先生|せんせい}は {分|わ}かりやすく しっかり {説明|せつめい}して くれました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "86c28e69eedf153757edf8d8ad56b30d",
-      "ruby": "{先生|せんせい}は {早|はや}く {短|みじか}く {説明|せつめい}して くれました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "c0a24481df7cfa52975efa9eee4c428b",
+      "ruby": "{先生|せんせい}は いつもより {早|はや}く {短|みじか}く {説明|せつめい}して くれました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "db94e64ee3e1f7da039b620bba34f1bb",
-      "ruby": "{先生|せんせい}は {大|おお}きな {声|こえ}で {説明|せつめい}して くれました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "79c8ff60a28807d509a1401f30a7563e",
+      "ruby": "{先生|せんせい}は とても {大|おお}きな {声|こえ}で {何|なん}{回|かい}も {説明|せつめい}して くれました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "66a844311d81603c10b237a66a28b4b3",
-      "ruby": "{先生|せんせい}は {少|すこ}しだけ {説明|せつめい}して くれました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "efbdc6586887f44c9ca2cbb9b62dacf5",
+      "ruby": "{先生|せんせい}は {少|すこ}しだけ {早口|はやくち}で {説明|せつめい}を して くれました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -6126,34 +6126,34 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "0e5844b25daafe2a836bd849b7f744c9",
-      "ruby": "{毎日|まいにち} {会|あ}う {友|とも}だちに {会|あ}いました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "6f7afc28eb115a9855d6e95ab0364f24",
+      "ruby": "{毎日|まいにち} {学校|がっこう}で よく {会|あ}う {友|とも}だちに {会|あ}いました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "252d6a79145b6fa2fe61c3bf9280b18b",
-      "ruby": "{初|はじ}めて {友|とも}だちに {会|あ}いました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "5587692380bee94481389e0ef6677e69",
+      "ruby": "{今日|きょう} {初|はじ}めて {会|あ}う クラスの {友|とも}だちに {会|あ}いました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "6b8be2c054665b18d38e10814efd7945",
-      "ruby": "{長|なが}い {間|ま} {会|あ}って いなかった {友|とも}だちに {会|あ}いました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "35e3ee293a715aa0be02371deeac5d65",
+      "ruby": "しばらく {会|あ}わなかった {友|とも}だちに {会|あ}いました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "68cb6c461622ad53ede2d210c82ebbad",
-      "ruby": "きのうも {会|あ}った {友|とも}だちに {会|あ}いました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "d4127253e1b0ddf688d9f19bd4189d71",
+      "ruby": "きのうも いっしょに いた {友|とも}だちに {会|あ}いました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -6182,18 +6182,18 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "5f60bb11bdfd024cb2c27e79373c92be",
-      "ruby": "{今朝|けさ} {早|はや}く {起|お}きました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "41bb2d2944673841078823fafa0bbf1a",
+      "ruby": "{今朝|けさ} いつもより ずっと {早|はや}く {起|お}きました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "486f173f463eaec5c8a9991584b42a06",
-      "ruby": "ゆうべ {早|はや}く {寝|ね}ました。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "ef4492e722dcd4cb91aad8c74408ebc3",
+      "ruby": "ゆうべ いつもより {早|はや}く {寝|ね}ました。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
@@ -6934,34 +6934,34 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3bf34ad9974dad3678d26565dd5c7239",
-      "ruby": "{病院|びょういん}の {前|まえ}の {道|みち}を {右|みぎ}に まがって、{二|ふた}つ{目|め}の たてもの",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "f0a401998bc96ed049386031c1d4c745",
+      "ruby": "{病院|びょういん}の {前|まえ}から {右|みぎ}へ {行|おこな}った {二|ふた}つ{目|め}の たてもの",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "eeaa50d97b8d68910b19502677ad3399",
-      "ruby": "{駅|えき}の {北口|きたぐち}を {出|で}て すぐの たてもの",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "7c11d6fbf8a73c9995069452320839ca",
+      "ruby": "{駅|えき}の {北口|きたぐち}を {出|で}て {五|ご}{分|ふん}ぐらいの たてもの",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "dc61baf303780978f29e022a252d88d4",
-      "ruby": "{病院|びょういん}の となりの {白|しろ}い たてもの",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "7cd8baaead868f847ad5e2b0f16c7e65",
+      "ruby": "{病院|びょういん}の {前|まえ}の {道|みち}の となりの {白|しろ}い たてもの",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f8ef0a6efbfab02c1d2f245ff5c3d1bc",
-      "ruby": "{病院|びょういん}の {前|まえ}の {道|みち}を {左|ひだり}に まがって、{二|ふた}つ{目|め}の たてもの",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "3236e54620fb0921f302447aa1a7d3f9",
+      "ruby": "{病院|びょういん}の {前|まえ}の {道|みち}を {左|ひだり}に まがって {二|ふた}つ{目|め}の {家|いえ}",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7062,34 +7062,34 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "f66f50fac7d137713a86c86627453aa3",
-      "ruby": "{電車|でんしゃ}が すぐに トンネルに {入|はい}ったから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "30c7bd713d08c6d930e5b30363114a91",
+      "ruby": "{電車|でんしゃ}が トンネルに {入|はい}ったから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "08ccf24fe11c17a0cbe1de6379c38a91",
-      "ruby": "{写真|しゃしん}を とるのが {禁止|きんし}だったから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "8ca051d1b3c61c4e06f3727855897c14",
+      "ruby": "{何|なん}{回|かい}も {見|み}た ことが あったから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "3ab7073a3a2bc35add7dc33285856047",
-      "ruby": "ポイント：「すぐに トンネルに {入|はい}って しまったので、{写真|しゃしん}を とる ことが できませんでした」\nカメラが なかった、{雲|くも}で {見|み}えなかった、{禁止|きんし}だった という {話|はなし}は ありません。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "e0a30265293209219796f962e40a28eb",
+      "ruby": "ポイント：「すぐに トンネルに {入|はい}って しまったので、{写真|しゃしん}を とる ことが できませんでした」\nカメラが なかった、{雲|くも}で {見|み}えなかった という {話|はなし}は ありません。{写真|しゃしん}で {何|なん}{回|かい}も {見|み}た ことは、とれなかった {理由|りゆう}では ありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "2a179d884852dc06df0dd562840e10b4",
-      "ruby": "핵심: 「すぐに トンネルに {入|はい}って しまったので、{写真|しゃしん}を とる ことが できませんでした」\n카메라가 없었다거나 구름, 촬영 금지 이야기는 없습니다.",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "709b073771138326514ced7fbd528b22",
+      "ruby": "핵심: 「すぐに トンネルに {入|はい}って しまったので、{写真|しゃしん}を とる ことが できませんでした」\n카메라가 없었다거나 구름 이야기는 없고, 사진으로 여러 번 본 것은 사진을 못 찍은 이유가 아닙니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7102,18 +7102,18 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "99244358c3feaf1e5db65f480ea7330c",
-      "ruby": "{友|とも}だちと {富士山|ふじさん}に のぼりたい",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "15650e339de5e9ba1012f1b447ed858b",
+      "ruby": "{夏|なつ}に {友|とも}だちと {山|やま}に のぼる",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7d6d8824f22908763e5459a14c53a137",
-      "ruby": "もう {一度|いちど} {新幹線|しんかんせん}で {富士山|ふじさん}を {見|み}たい",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "4ccccf98a5f025818510c455376ee88b",
+      "ruby": "{新幹線|しんかんせん}で また {富士山|ふじさん}を {見|み}たい",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7126,10 +7126,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7bfa5530c72350cc9f96c6d7a4ccae7e",
-      "ruby": "{家族|かぞく}と {富士山|ふじさん}の {近|ちか}くに {住|す}みたい",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "7a757baa7b7e52f7f14b90f74d412ff2",
+      "ruby": "{家族|かぞく}と {富士山|ふじさん}の {近|ちか}くに {行|い}く",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7198,34 +7198,34 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c061b57ad212a604b33e338cb9e1235a",
-      "ruby": "お{母|かあ}さんに {花|はな}を とどけて くれた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "0539896f525ea4e5f5944d50ca7fd20c",
+      "ruby": "お{母|かあ}さんの {誕生|たんじょう}{日|び}に {花|はな}を とどけて くれた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4820d588c128cf92aa85b71c8d725c01",
-      "ruby": "お{母|かあ}さんの {好|す}きな {色|いろ}の {花|はな}を えらんで くれた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "a41bb9d37c14848894b713b63d54199f",
+      "ruby": "お{母|かあ}さんが すきな {色|いろ}の {花|はな}を {見|み}つけて くれた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e7eb0d7935bae3257b550964e72ccb5c",
-      "ruby": "{花|はな}の {写真|しゃしん}を とって くれた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "25e2778887880e2877e2840d5b5061c4",
+      "ruby": "お{母|かあ}さんの {好|す}きな {花|はな}の {写真|しゃしん}を とって くれた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "aabca5fbfc93ef89999cedf319e81798",
-      "ruby": "{花|はな}を {安|やす}く して くれた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "50be7d64d7c27a65070e818cb67f91db",
+      "ruby": "{母|はは}の {誕生|たんじょう}{日|び}だから {花|はな}を {安|やす}く して くれた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7254,34 +7254,34 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8d76b156c53b7cb90fcda4d673061ac1",
-      "ruby": "ホテルの {部屋|へや}を そうじする {仕事|しごと}",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "018469d13c62b35a9fceb3710104fb53",
+      "ruby": "ホテルで {部屋|へや}を きれいに する {仕事|しごと}",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "02c810c95ff0b85a7d46079b7dd298f1",
-      "ruby": "ホテルの {受付|うけつけ}の {仕事|しごと}",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "c5acb7bf5c07e1ef61fff90e92be2088",
+      "ruby": "ホテルの {受付|うけつけ}で あいさつする {仕事|しごと}",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "00a43527e85a67513a4557cbdd2bbfb8",
-      "ruby": "{駅|えき}を そうじする {仕事|しごと}",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "9a63c339eb0b4eb1c701650af68af23e",
+      "ruby": "{駅|えき}の {近|ちか}くの {道|みち}を そうじする {仕事|しごと}",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2641d57632ab0a9d3f889b1849b73455",
-      "ruby": "ホテルの レストランの {仕事|しごと}",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "9da161fb5d8d86c460c1dcdea778c150",
+      "ruby": "ホテルの レストランで はたらく {仕事|しごと}",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7598,18 +7598,18 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "02db52b280a01e1ab92a97508d233ef2",
-      "ruby": "{祖父|そふ}が もう ボールを {買|か}って いたから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "b97423f4bcdc2cd111a0e4c2fb86a907",
+      "ruby": "{祖父|そふ}が {先|さき}に {買|か}って いたから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c6abd03d1116bb310c5ae98465ca4130",
-      "ruby": "{母|はは}が {本|ほん}の ほうが いいと {言|い}ったから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "b41da125afddf482d347e087ab908ec7",
+      "ruby": "{母|はは}が {本|ほん}が いいと {言|い}ったから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7758,10 +7758,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4d354031c3b0db0e0e69f36f714e3d3a",
-      "ruby": "{日本語|にほんご}の {発音|はつおん}を よく する ため",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "a0290c411a920ace7f19b75a1dcdb0f2",
+      "ruby": "{日本語|にほんご}を きれいに {発音|はつおん}する ため",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7814,18 +7814,18 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "4f51295d8395592162a0f795c52888b6",
-      "ruby": "{新|あたら}しい {歌|うた}を {十|じゅっ}{曲|きょく} {覚|おぼ}えた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "0c4d817886177ef7043770ab094edad3",
+      "ruby": "{新|あたら}しい {歌|うた}を {十|じゅう}{曲|きょく} {歌|うた}えるように なった",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "650b7ea7418e61a561c64fd93da2ab96",
-      "ruby": "{歌詞|かし}を {見|み}ないで {歌|うた}えるように なった",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "ebdd1b211bb92abbea0addc5af85f715",
+      "ruby": "{歌詞|かし}なしで {歌|うた}えるように なった",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -7982,18 +7982,18 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9177a66076b77dcb8ae5523f03356468",
-      "ruby": "{大|おお}きな {声|こえ}で おこった ことを あやまった",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "fde7a921d4128c28c6e25bf889cea214",
+      "ruby": "{大|おお}きな {声|こえ}を {出|だ}した ことを あやまった",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "70bb908c5badb2b0d3f54d20f902a9c1",
-      "ruby": "{何|なに}も {言|い}わなかった",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "35c18c6b76ef044b3e685c1813c88739",
+      "ruby": "{妹|いもうと}の {絵|え}を {見|み}て {何|なに}も {言|い}わなかった",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -8070,34 +8070,34 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2f875708eee424f7340bb23fe0d475d9",
-      "ruby": "{店|みせ}の {人|ひと}が お{金|かね}を かして くれた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "765f1547de926fd7018ea2b01c4a6f1b",
+      "ruby": "レジの {人|ひと}が お{金|かね}を {少|すこ}し かして くれた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c36761e61adfc6527842df80e6a35cea",
-      "ruby": "{買|か}い{物|もの}を やめて {家|いえ}に {帰|かえ}った",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "be38fcda47b630c7a6345ea8fdfa6c6c",
+      "ruby": "{買|か}い{物|もの}を やめて {一|いち}{人|にん}で {家|いえ}に {帰|かえ}った",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "da60afb47410575803c67a54f22b6e14",
-      "ruby": "{友|とも}だちが さいふを {持|も}って きて くれた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "127228fc5e6ca6decff0f3f8e80a3433",
+      "ruby": "{友|とも}だちが {家|いえ}から さいふを {持|も}って きて くれた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b8069b8727fa02d613618c4db1a7a354",
-      "ruby": "{友|とも}だちの お{母|かあ}さんが はらって くれた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "f09000afb2b792ef1bbdb9d06886fe53",
+      "ruby": "うしろの {人|ひと}が かわりに はらって くれた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -8118,10 +8118,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "594e08095e44e56c98469951ee9b0aa9",
-      "ruby": "{友|とも}だちの お{母|かあ}さんに お{金|かね}を {返|かえ}しに {行|い}った",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "174f941b8267f48a21c36ea55bc7b6b6",
+      "ruby": "お{母|かあ}さんに お{金|かね}を {返|かえ}しに {行|おこな}った",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -9294,26 +9294,26 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6db94eddc23e86ea887c86e1411d21ca",
-      "ruby": "{自転車|じてんしゃ}が こわれて しまったから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "735fe1b4682bfbf5159363c0d0eb8db8",
+      "ruby": "{前|まえ}の {自転車|じてんしゃ}が こわれて しまったから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b9fd8f431aa329adaa5371fd38a016b7",
-      "ruby": "バスより {早|はや}く {駅|えき}に {着|つ}くから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "11d6eca8717fa76383c81788ac2501d6",
+      "ruby": "{雨|あめ}の {日|ひ}は バスより {早|はや}く {着|つ}くから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "75465acab120e335a548981eeee226a3",
-      "ruby": "{気持|きも}ちが よくて、{一|いち}{日|にち} {元気|げんき}に すごせるから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "9bbe61a641ce295e170ecaca43ddbfcc",
+      "ruby": "{朝|あさ} {歩|ある}くと {一|いち}{日|にち} {元気|げんき}で いられるから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -9462,18 +9462,18 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3f73877a0956a5ec64ea37160226dbd9",
-      "ruby": "{店|みせ}が {小|ちい}さいので、{本|ほん}が {見|み}つけにくい",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "b85bd559543d67b1e5b714e649a2e381",
+      "ruby": "{店|みせ}が {小|ちい}さくて、{本|ほん}も {多|おお}くないので、{行|い}かない",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7aeb9c19f10da92c87c6dd76dd2cd556",
-      "ruby": "インターネットより {安|やす}いので、いい",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "883c1915232d5a88ba7cfff9203ded39",
+      "ruby": "インターネットより {安|やす}いので、よく {行|い}く",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -9486,10 +9486,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "269dae7547ae4437e1bd27d936ad0ba1",
-      "ruby": "おじいさんと {話|はな}せるので、この {店|みせ}で {買|か}いたい",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "8654c74b0e589808b251136c2ba143f2",
+      "ruby": "おじいさんと {話|はな}せるから、ここで {買|か}いたい",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -9630,18 +9630,18 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b2f207f01a1f96866701fcab3a6b6a5f",
-      "ruby": "{店|みせ}の {人|ひと}に {写真|しゃしん}を とって もらった",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "d14c55ed12fb03665e4124efe943a3f5",
+      "ruby": "{店|みせ}の {人|ひと}が {写真|しゃしん}を とった",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "fbf806030b71c70a0e50b9d016181108",
-      "ruby": "{好|す}きな {髪型|かみがた}の {写真|しゃしん}を {見|み}せた",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "f9a2cb939654099704ad5a4ae86c885f",
+      "ruby": "{髪|かみ}の {形|かたち}を {写真|しゃしん}で {伝|つた}えた",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -10062,26 +10062,26 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8018152f8d787aab2967af0d4503c1c4",
-      "ruby": "あした {帰|かえ}る ときに、{受付|うけつけ}で {受|う}け{取|と}る",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "381ef347b396cca7f4f2fe3630e99c65",
+      "ruby": "あしたの {帰|かえ}りに {受付|うけつけ}で もらう",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3e64dd5dd1f888074470dc7e91085b58",
-      "ruby": "あした {駅|えき}で {受|う}け{取|と}る",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "d0be85df83e51383e518ce37f1e1c56e",
+      "ruby": "あした {駅|えき}の {前|まえ}で {受|う}け{取|と}る",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "fe0fa50374c8c3da7a79f057519eb3cd",
-      "ruby": "コーヒーを {飲|の}みに {行|い}った ときに {受|う}け{取|と}る",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "6d77fbdf0e5b5e21bce169158251fa9c",
+      "ruby": "コーヒーの ときに {受|う}け{取|と}る",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -10278,18 +10278,18 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9441761c1308a77be40b1f4064d3802a",
-      "ruby": "{会社|かいしゃ}の {友|とも}だちが いっしょに {習|なら}おうと {言|い}って くれたから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "08f0f1e242c0fc200b784eb2c9d87102",
+      "ruby": "{友|とも}だちに さそわれたから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d3b3c323dd9c8a8453884097ab3cbb41",
-      "ruby": "{仕事|しごと}で テニスが {必要|ひつよう}に なったから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "69c917cd7dec9b5e6317981691e0ebe7",
+      "ruby": "{仕事|しごと}で テニスが いるから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -10374,42 +10374,50 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "725d17b177db17301cceae0d911a6f2c",
-      "ruby": "{散歩|さんぽ}の {時間|じかん}が なく なったから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "6a49f9cc56f1fe03e34f61fa6a839424",
+      "ruby": "{前|まえ}は {一|いち}{時間|じかん} {散歩|さんぽ}して いたから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cd45ad2c99fd43aedcfde6ecb418fe60",
-      "ruby": "{雨|あめ}の {日|ひ}が {多|おお}いから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "369154757b6eb1640f7078fdfe7832db",
+      "ruby": "{年|とし}を とって つかれやすいから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b57bd47f52194db01a6afb91ae5daf10",
-      "ruby": "{医者|いしゃ}に {短|みじか}く するように {言|い}われたから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "3795cf3f4252a643e95c2fb33899c4d3",
+      "ruby": "このごろ {雨|あめ}の {日|ひ}が {多|おお}いから",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "33b894890809550f9c026a63cef3a8a4",
+      "ruby": "{医者|いしゃ}に {短|みじか}くしてと {言|い}われたから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "2e9aca9e274e3955ca759707f3194d80",
-      "ruby": "ポイント：「{今|いま}は すぐ つかれて しまうので」\nポチが {年|とし}を とって、すぐ つかれるからです。{時間|じかん}や {雨|あめ}、{医者|いしゃ}の {話|はなし}は ありません。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "f337b549a2c7de3eea8ff03f462f3008",
+      "ruby": "ポイント：「{今|いま}は すぐ つかれて しまうので」\nポチが {年|とし}を とって、すぐ つかれるからです。{前|まえ}に {一|いち}{時間|じかん} {散歩|さんぽ}して いた ことは {理由|りゆう}では なく、{雨|あめ}や {医者|いしゃ}の {話|はなし}は ありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "a55123ab8c6d47da67875a08408c8d60",
-      "ruby": "핵심: 「{今|いま}は すぐ つかれて しまうので」\n포치가 나이가 들어 금방 지치기 때문입니다. 시간·비·의사 이야기는 없습니다.",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "999dd8197347f61fabb4af7a5503215e",
+      "ruby": "핵심: 「{今|いま}は すぐ つかれて しまうので」\n포치가 나이가 들어 금방 지치기 때문입니다. 전에 한 시간 걸었던 것은 이유가 아니고, 비·의사 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -10454,10 +10462,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d4050b4226811d6cef64e808b94ce9a2",
-      "ruby": "{夜|よる} {十|じゅう}{一|いち}{時|じ}まで あいて いる",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "2f76b644d0a2fd7ba190a0551f10c7d1",
+      "ruby": "{夜|よる} おそくまで あいて いる",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -10510,26 +10518,26 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "343209b31652ac54c417a89428b5205b",
-      "ruby": "{八百屋|やおや}さんで {働|はたら}く",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "7fa35f32313c41e5029240e300917102",
+      "ruby": "{八百屋|やおや}さんで {働|はたら}く ことに した",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "29339b2361257ff55e9c83ec8303f364",
-      "ruby": "ときどき {八百屋|やおや}さんで {野菜|やさい}を {買|か}う",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "db1e660be5ccff8028163262026e70f7",
+      "ruby": "たまに {八百屋|やおや}さんで {買|か}い{物|もの}を する",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "26e30f8fd9e8e86a17d166178791d59f",
-      "ruby": "{夜|よる} おそく スーパーへ {行|い}く",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "7703e94cacd1c85cdfbcdcda2e5fae21",
+      "ruby": "{夜|よる} {十|じゅう}{一|いち}{時|じ}まで スーパーで {買|か}う",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -10558,10 +10566,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1ac365a5043642b08a2c5ad0bc405555",
-      "ruby": "{字幕|じまく}が あると、{日本語|にほんご}を {聞|き}かなく なるから",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "97e2fa463f7c10f577f120db40c1efa5",
+      "ruby": "{字|じ}ばかり {読|よ}んで、{聞|き}かなく なるから",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -18902,10 +18910,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7e2e52863a0e7c8639b35e0f9e488a8d",
-      "ruby": "ごみは {自分|じぶん}で {家|いえ}に {持|も}って {帰|かえ}った ほうが いい。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "4936e7033b1b1e61e7f07a408c7fe896",
+      "ruby": "ごみを {町|まち}に のこさない ほうが いい。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -18942,10 +18950,10 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "539320a2482296f202fd9cac65ed1821",
-      "ruby": "{道|みち}に ごみが たくさん ある。",
-      "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "textMd5": "3a4c49ff64e048971e7317d5f184d21b",
+      "ruby": "{道|みち}が ごみで よごれて いる。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "READING",
@@ -19168,6 +19176,734 @@
       "target": "EXPLANATION_KO",
       "textMd5": "3c154577612c764acbc3c320019cf696",
       "ruby": "핵심: 비로 못 쓰면 돈을 돌려준다\n「{雨|あめ}で {使|つか}えない ときは、お{金|かね}を {返|かえ}します」와 같은 내용입니다. 월요일은 쉬는 날, 예약은 인터넷으로만, 예약은 1주일 전부터입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "fdaee772907fffef8faf4666fd10d40b",
+      "ruby": "ポイント：あぶない＝{危険|きけん}だ\n「{一人|ひとり}で {歩|ある}かないで」の {理由|りゆう}なので、「あぶない」が {合|あ}います。「ねむい」は {人|ひと}の {状態|じょうたい}です。「まずい」「にがい」は {味|あじ}を {言|い}う ことばなので、{道|みち}には {使|つか}いません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "30a6508d365c93b0520a7682d46f69c9",
+      "ruby": "メールより {早|はや}く {届|とど}くから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7101e2b147abfbeef6a09239018570f1",
+      "ruby": "メールより お{金|かね}が かからないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e1e00ee6aa3394017dfaf6f42255b088",
+      "ruby": "{書|か}いた {人|ひと}の {気持|きも}ちが {伝|つた}わると {思|おも}うから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0f3be67e27a91d646dfb1a300a56df76",
+      "ruby": "{自分|じぶん}の {字|じ}が {上手|じょうず}だから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "edbf80792591b9e6745f5f65f7224e99",
+      "ruby": "{友|とも}だちから カードを もらった",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4210f0d554158e8f1d028de7de04a4bf",
+      "ruby": "{友|とも}だちの {誕生|たんじょう}{日|び}を {忘|わす}れた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "fd481c29770d3f722679f27027991f79",
+      "ruby": "ポイント：{去年|きょねん}＝{友|とも}だちから カードを もらった\n「{去年|きょねん} わたしも {友|とも}だちから カードを もらって」うれしかった と あります。{字|じ}を {習|なら}った、メールで {謝|あやま}った、{誕生|たんじょう}{日|び}を {忘|わす}れたとは {書|か}いて ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "93024b75a6a33be4dd45bac7871ca024",
+      "ruby": "핵심: 작년 = 친구에게서 카드를 받음\n「{去年|きょねん} わたしも {友|とも}だちから カードを もらって」 기뻤다고 했습니다. 글씨를 배웠다, 메일로 사과했다, 생일을 잊었다는 말은 글에 없습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "df37e1256a9ebdc5104f9999b70de3cb",
+      "ruby": "ポイント：{練習|れんしゅう}して → じょうずに なる\n{毎日|まいにち} {練習|れんしゅう}した {結果|けっか}なので「じょうず」です。「へた」「きらい」は {練習|れんしゅう}の {結果|けっか}と {反対|はんたい}で、「ふべん」は ピアノが できる ことと {関係|かんけい}が ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0fd51ff24b1377b006e2610c98311409",
+      "ruby": "{寝|ね}る {前|まえ}は {時間|じかん}が ないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "67e4f6f31e843b2fcc9350e120c6b77a",
+      "ruby": "{子|こ}どもの ころに {書|か}いた {日記|にっき}が {短|みじか}かったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "bee35e452f20d91839b8cd05aa0849f0",
+      "ruby": "{毎日|まいにち} {続|つづ}ける ことが {大切|たいせつ}だと {思|おも}うから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "546e65f3b4e1ec5fe19937fe72adab88",
+      "ruby": "{駅|えき}で {切符|きっぷ}を {買|か}う こと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "88dee4e3ad27dab46fd626ed6a61a919",
+      "ruby": "{電話|でんわ}で {日本語|にほんご}を {話|はな}す こと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b75f588a5bc81ab7d5759c70c3fc4598",
+      "ruby": "{一人|ひとり}で {出|で}かける こと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "92c112f1414ef8c676e4fa59e9a8e2d4",
+      "ruby": "スーパーより {安|やす}いから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b1bef31df94c0dba5ff0ee0b133e9d92",
+      "ruby": "{店|みせ}の {人|ひと}が {食|た}べ{方|かた}を {教|おし}えて くれるから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d6fd595181561090611ce035b1b5c9c8",
+      "ruby": "{駅|えき}が {家|いえ}から {遠|とお}いから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6f136984ad097bf80c9cd9bb55e1f8c0",
+      "ruby": "{毎日|まいにち} {七|なな}{時|じ}ごろ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d78bf0501075ce5c9a6e417fd8612732",
+      "ruby": "{土曜日|どようび}と {日曜日|にちようび}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ed486f469b44d42f8514d912326e4407",
+      "ruby": "{金曜日|きんようび}の {仕事|しごと}が {終|お}わった あと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "5f1fb22cdbfac4b58dce77146c313306",
+      "ruby": "{兄|あに}は {私|わたし}に {本当|ほんとう}の ことを {言|い}いました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "bd0e1040b9d459099ab92c6609eb30ba",
+      "ruby": "{兄|あに}は {私|わたし}に {何|なに}も {言|い}いませんでした。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "a0cba4d02197c86f87c60a35d7191931",
+      "ruby": "{兄|あに}は {私|わたし}に {大|おお}きな {声|こえ}で {話|はな}しました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "130c4910d05a2653af8f3f09145ef8be",
+      "ruby": "{先生|せんせい}は よく {分|わ}かるように {気|き}を つけて {説明|せつめい}して くれました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "86c28e69eedf153757edf8d8ad56b30d",
+      "ruby": "{先生|せんせい}は {早|はや}く {短|みじか}く {説明|せつめい}して くれました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "db94e64ee3e1f7da039b620bba34f1bb",
+      "ruby": "{先生|せんせい}は {大|おお}きな {声|こえ}で {説明|せつめい}して くれました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "66a844311d81603c10b237a66a28b4b3",
+      "ruby": "{先生|せんせい}は {少|すこ}しだけ {説明|せつめい}して くれました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "0e5844b25daafe2a836bd849b7f744c9",
+      "ruby": "{毎日|まいにち} {会|あ}う {友|とも}だちに {会|あ}いました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "252d6a79145b6fa2fe61c3bf9280b18b",
+      "ruby": "{初|はじ}めて {友|とも}だちに {会|あ}いました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "6b8be2c054665b18d38e10814efd7945",
+      "ruby": "{長|なが}い {間|ま} {会|あ}って いなかった {友|とも}だちに {会|あ}いました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "68cb6c461622ad53ede2d210c82ebbad",
+      "ruby": "きのうも {会|あ}った {友|とも}だちに {会|あ}いました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "5f60bb11bdfd024cb2c27e79373c92be",
+      "ruby": "{今朝|けさ} {早|はや}く {起|お}きました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "OPTION",
+      "textMd5": "486f173f463eaec5c8a9991584b42a06",
+      "ruby": "ゆうべ {早|はや}く {寝|ね}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "3bf34ad9974dad3678d26565dd5c7239",
+      "ruby": "{病院|びょういん}の {前|まえ}の {道|みち}を {右|みぎ}に まがって、{二|ふた}つ{目|め}の たてもの",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "eeaa50d97b8d68910b19502677ad3399",
+      "ruby": "{駅|えき}の {北口|きたぐち}を {出|で}て すぐの たてもの",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "dc61baf303780978f29e022a252d88d4",
+      "ruby": "{病院|びょういん}の となりの {白|しろ}い たてもの",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f8ef0a6efbfab02c1d2f245ff5c3d1bc",
+      "ruby": "{病院|びょういん}の {前|まえ}の {道|みち}を {左|ひだり}に まがって、{二|ふた}つ{目|め}の たてもの",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f66f50fac7d137713a86c86627453aa3",
+      "ruby": "{電車|でんしゃ}が すぐに トンネルに {入|はい}ったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "08ccf24fe11c17a0cbe1de6379c38a91",
+      "ruby": "{写真|しゃしん}を とるのが {禁止|きんし}だったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3ab7073a3a2bc35add7dc33285856047",
+      "ruby": "ポイント：「すぐに トンネルに {入|はい}って しまったので、{写真|しゃしん}を とる ことが できませんでした」\nカメラが なかった、{雲|くも}で {見|み}えなかった、{禁止|きんし}だった という {話|はなし}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2a179d884852dc06df0dd562840e10b4",
+      "ruby": "핵심: 「すぐに トンネルに {入|はい}って しまったので、{写真|しゃしん}を とる ことが できませんでした」\n카메라가 없었다거나 구름, 촬영 금지 이야기는 없습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "99244358c3feaf1e5db65f480ea7330c",
+      "ruby": "{友|とも}だちと {富士山|ふじさん}に のぼりたい",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7d6d8824f22908763e5459a14c53a137",
+      "ruby": "もう {一度|いちど} {新幹線|しんかんせん}で {富士山|ふじさん}を {見|み}たい",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7bfa5530c72350cc9f96c6d7a4ccae7e",
+      "ruby": "{家族|かぞく}と {富士山|ふじさん}の {近|ちか}くに {住|す}みたい",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c061b57ad212a604b33e338cb9e1235a",
+      "ruby": "お{母|かあ}さんに {花|はな}を とどけて くれた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4820d588c128cf92aa85b71c8d725c01",
+      "ruby": "お{母|かあ}さんの {好|す}きな {色|いろ}の {花|はな}を えらんで くれた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e7eb0d7935bae3257b550964e72ccb5c",
+      "ruby": "{花|はな}の {写真|しゃしん}を とって くれた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "aabca5fbfc93ef89999cedf319e81798",
+      "ruby": "{花|はな}を {安|やす}く して くれた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8d76b156c53b7cb90fcda4d673061ac1",
+      "ruby": "ホテルの {部屋|へや}を そうじする {仕事|しごと}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "02c810c95ff0b85a7d46079b7dd298f1",
+      "ruby": "ホテルの {受付|うけつけ}の {仕事|しごと}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "00a43527e85a67513a4557cbdd2bbfb8",
+      "ruby": "{駅|えき}を そうじする {仕事|しごと}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "2641d57632ab0a9d3f889b1849b73455",
+      "ruby": "ホテルの レストランの {仕事|しごと}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "02db52b280a01e1ab92a97508d233ef2",
+      "ruby": "{祖父|そふ}が もう ボールを {買|か}って いたから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c6abd03d1116bb310c5ae98465ca4130",
+      "ruby": "{母|はは}が {本|ほん}の ほうが いいと {言|い}ったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4d354031c3b0db0e0e69f36f714e3d3a",
+      "ruby": "{日本語|にほんご}の {発音|はつおん}を よく する ため",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4f51295d8395592162a0f795c52888b6",
+      "ruby": "{新|あたら}しい {歌|うた}を {十|じゅっ}{曲|きょく} {覚|おぼ}えた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "650b7ea7418e61a561c64fd93da2ab96",
+      "ruby": "{歌詞|かし}を {見|み}ないで {歌|うた}えるように なった",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9177a66076b77dcb8ae5523f03356468",
+      "ruby": "{大|おお}きな {声|こえ}で おこった ことを あやまった",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "70bb908c5badb2b0d3f54d20f902a9c1",
+      "ruby": "{何|なに}も {言|い}わなかった",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "2f875708eee424f7340bb23fe0d475d9",
+      "ruby": "{店|みせ}の {人|ひと}が お{金|かね}を かして くれた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c36761e61adfc6527842df80e6a35cea",
+      "ruby": "{買|か}い{物|もの}を やめて {家|いえ}に {帰|かえ}った",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "da60afb47410575803c67a54f22b6e14",
+      "ruby": "{友|とも}だちが さいふを {持|も}って きて くれた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b8069b8727fa02d613618c4db1a7a354",
+      "ruby": "{友|とも}だちの お{母|かあ}さんが はらって くれた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "594e08095e44e56c98469951ee9b0aa9",
+      "ruby": "{友|とも}だちの お{母|かあ}さんに お{金|かね}を {返|かえ}しに {行|い}った",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6db94eddc23e86ea887c86e1411d21ca",
+      "ruby": "{自転車|じてんしゃ}が こわれて しまったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b9fd8f431aa329adaa5371fd38a016b7",
+      "ruby": "バスより {早|はや}く {駅|えき}に {着|つ}くから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "75465acab120e335a548981eeee226a3",
+      "ruby": "{気持|きも}ちが よくて、{一|いち}{日|にち} {元気|げんき}に すごせるから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "3f73877a0956a5ec64ea37160226dbd9",
+      "ruby": "{店|みせ}が {小|ちい}さいので、{本|ほん}が {見|み}つけにくい",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7aeb9c19f10da92c87c6dd76dd2cd556",
+      "ruby": "インターネットより {安|やす}いので、いい",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "269dae7547ae4437e1bd27d936ad0ba1",
+      "ruby": "おじいさんと {話|はな}せるので、この {店|みせ}で {買|か}いたい",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b2f207f01a1f96866701fcab3a6b6a5f",
+      "ruby": "{店|みせ}の {人|ひと}に {写真|しゃしん}を とって もらった",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "fbf806030b71c70a0e50b9d016181108",
+      "ruby": "{好|す}きな {髪型|かみがた}の {写真|しゃしん}を {見|み}せた",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8018152f8d787aab2967af0d4503c1c4",
+      "ruby": "あした {帰|かえ}る ときに、{受付|うけつけ}で {受|う}け{取|と}る",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "3e64dd5dd1f888074470dc7e91085b58",
+      "ruby": "あした {駅|えき}で {受|う}け{取|と}る",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "fe0fa50374c8c3da7a79f057519eb3cd",
+      "ruby": "コーヒーを {飲|の}みに {行|い}った ときに {受|う}け{取|と}る",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9441761c1308a77be40b1f4064d3802a",
+      "ruby": "{会社|かいしゃ}の {友|とも}だちが いっしょに {習|なら}おうと {言|い}って くれたから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d3b3c323dd9c8a8453884097ab3cbb41",
+      "ruby": "{仕事|しごと}で テニスが {必要|ひつよう}に なったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "725d17b177db17301cceae0d911a6f2c",
+      "ruby": "{散歩|さんぽ}の {時間|じかん}が なく なったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "cd45ad2c99fd43aedcfde6ecb418fe60",
+      "ruby": "{雨|あめ}の {日|ひ}が {多|おお}いから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b57bd47f52194db01a6afb91ae5daf10",
+      "ruby": "{医者|いしゃ}に {短|みじか}く するように {言|い}われたから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "2e9aca9e274e3955ca759707f3194d80",
+      "ruby": "ポイント：「{今|いま}は すぐ つかれて しまうので」\nポチが {年|とし}を とって、すぐ つかれるからです。{時間|じかん}や {雨|あめ}、{医者|いしゃ}の {話|はなし}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "a55123ab8c6d47da67875a08408c8d60",
+      "ruby": "핵심: 「{今|いま}は すぐ つかれて しまうので」\n포치가 나이가 들어 금방 지치기 때문입니다. 시간·비·의사 이야기는 없습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d4050b4226811d6cef64e808b94ce9a2",
+      "ruby": "{夜|よる} {十|じゅう}{一|いち}{時|じ}まで あいて いる",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "343209b31652ac54c417a89428b5205b",
+      "ruby": "{八百屋|やおや}さんで {働|はたら}く",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "29339b2361257ff55e9c83ec8303f364",
+      "ruby": "ときどき {八百屋|やおや}さんで {野菜|やさい}を {買|か}う",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "26e30f8fd9e8e86a17d166178791d59f",
+      "ruby": "{夜|よる} おそく スーパーへ {行|い}く",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "1ac365a5043642b08a2c5ad0bc405555",
+      "ruby": "{字幕|じまく}が あると、{日本語|にほんご}を {聞|き}かなく なるから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7e2e52863a0e7c8639b35e0f9e488a8d",
+      "ruby": "ごみは {自分|じぶん}で {家|いえ}に {持|も}って {帰|かえ}った ほうが いい。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "539320a2482296f202fd9cac65ed1821",
+      "ruby": "{道|みち}に ごみが たくさん ある。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
     },

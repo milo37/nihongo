@@ -1296,8 +1296,8 @@
         "difficulty": "HARD",
         "questionText": "予算をめぐって、会議は「紛糾した」。「紛糾した」に意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 紛糾する ≒ もめてまとまらない(분규, 옥신각신하다)\n静かに進んだ는 반대이고, 나머지는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：紛糾する＝もめてまとまらない\n「静かに進んだ」は反対で、ほかは意味がちがいます。",
+        "explanationKo": "핵심: 紛糾する ≒ もめてまとまらない(분규, 옥신각신하다)\n静かに予定どおり進んだ는 반대이고, 나머지는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：紛糾する＝もめてまとまらない\n「静かに予定どおり進んだ」は反対で、ほかは意味がちがいます。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -1310,11 +1310,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "静かに進んだ"
+            "text": "静かに予定どおり進んだ"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "延期された"
+            "text": "別の日に延期されてしまった"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1339,15 +1339,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "時間のかかる"
+            "text": "何をするにも時間のかかる"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "冷たくそっけない"
+            "text": "相手に冷たくそっけない"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "大げさな"
+            "text": "いつも大げさで派手な"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1362,17 +1362,17 @@
         "difficulty": "HARD",
         "questionText": "社長が交代し、その計画は「白紙に戻った」。「白紙に戻った」に意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 白紙に戻る ≒ 아무것도 정해지지 않은 상태가 되다(백지화)\n予定どおり進んだ는 반대이고, 나머지는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：白紙に戻る＝何も決まっていない状態になる\n「予定どおり進んだ」は反対で、ほかは意味がちがいます。",
+        "explanationKo": "핵심: 白紙に戻る ≒ 아무것도 정해지지 않은 상태가 되다(백지화)\n予定どおり順調に進んでいった는 반대이고, 나머지는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：白紙に戻る＝何も決まっていない状態になる\n「予定どおり順調に進んでいった」は反対で、ほかは意味がちがいます。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "予定どおり進んだ"
+            "text": "予定どおり順調に進んでいった"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "規模が小さくなった"
+            "text": "計画の規模が少し小さくなった"
           },
           {
             "clientOptionKey": "option-3",
@@ -1380,7 +1380,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "別の部署に移った"
+            "text": "別の部署が担当することになった"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1527,7 +1527,7 @@
         "difficulty": "HARD",
         "questionText": "今回の小さなミスは「不問に付す」ことにした。「不問に付す」に意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 不問に付す ≒ 문제 삼지 않다(불문에 부치다)\n詳しく調べる·公表する는 반대 방향이고, あとで話し合う는 뜻이 다릅니다.",
+        "explanationKo": "핵심: 不問に付す ≒ 문제 삼지 않다(불문에 부치다)\n原因を詳しく調べる·みんなに広く公表する는 반대 방향이고, あとでもう一度話し合う는 뜻이 다릅니다.",
         "explanationJa": "ポイント：不問に付す＝取り上げて問題にしない\nほかは意味がちがいます。",
         "tagNames": ["vocab.verb"],
         "options": [
@@ -1537,15 +1537,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "詳しく調べる"
+            "text": "原因を詳しく調べる"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あとで話し合う"
+            "text": "あとでもう一度話し合う"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "みんなに公表する"
+            "text": "みんなに広く公表する"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1626,13 +1626,13 @@
         "difficulty": "HARD",
         "questionText": "警察は事故の現場を「つぶさに」調べた。「つぶさに」に意味が最も近いものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: つぶさに ≒ 細かいところまで詳しく(자세히)\n急いで簡単に는 반대이고, 나머지는 뜻이 다릅니다.",
-        "explanationJa": "ポイント：つぶさに＝細かいところまで詳しく\n「急いで簡単に」は反対で、ほかは意味がちがいます。",
+        "explanationKo": "핵심: つぶさに ≒ 細かいところまで詳しく(자세히)\n急いで簡単に済ませて는 반대이고, 나머지는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：つぶさに＝細かいところまで詳しく\n「急いで簡単に済ませて」は反対で、ほかは意味がちがいます。",
         "tagNames": ["vocab.adverb-phrase"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "急いで簡単に"
+            "text": "急いで簡単に済ませて"
           },
           {
             "clientOptionKey": "option-2",
@@ -1640,11 +1640,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "何度もくり返し"
+            "text": "同じ所を何度もくり返し"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "人に頼んで"
+            "text": "ほかの専門家に頼んで"
           }
         ],
         "correctOptionKey": "option-2"

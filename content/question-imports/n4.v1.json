@@ -1475,7 +1475,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ごみは 自分で 家に 持って 帰った ほうが いい。"
+            "text": "ごみを 町に のこさない ほうが いい。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1500,7 +1500,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "道に ごみが たくさん ある。"
+            "text": "道が ごみで よごれて いる。"
           },
           {
             "clientOptionKey": "option-2",

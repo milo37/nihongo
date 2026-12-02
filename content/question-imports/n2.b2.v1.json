@@ -1401,7 +1401,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "前日の夜9時以降も、水なら当日の朝まで飲んでよい。"
+            "text": "夜9時以降も、水なら当日の朝も飲んでよい。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1413,7 +1413,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "前日の夜9時以降は何も食べず、当日の朝は水も飲まない。"
+            "text": "前の晩9時から食べず、当日の朝は水もだめ。"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1434,7 +1434,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "本もDVDも、返却ポストに入れる。"
+            "text": "本もDVDも、入り口横の返却ポストに入れる。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1442,11 +1442,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "DVDだけ返却ポストに入れ、本はカウンターへ返す。"
+            "text": "DVDだけポストに入れ、本はカウンターへ返す。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "本は返却ポストに入れ、DVDは開館時間にカウンターへ返す。"
+            "text": "本はポストへ、DVDは開館中にカウンターへ。"
           }
         ],
         "correctOptionKey": "option-4"

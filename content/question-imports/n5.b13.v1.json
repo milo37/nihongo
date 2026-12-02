@@ -81,15 +81,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "へやの 中を はしって いる"
+            "text": "へやの 中を げんきに はしる"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "まどの ちかくで ねて いる"
+            "text": "まどの そばで ねて いる"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ベッドの 上で あそんで いる"
+            "text": "ベッドの 上で ねて いる"
           },
           {
             "clientOptionKey": "option-4",
@@ -279,7 +279,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "つぎの バスで いきました"
+            "text": "つぎの バスを まって いきました"
           },
           {
             "clientOptionKey": "option-2",
@@ -291,7 +291,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "あるいて いきました"
+            "text": "あるいて 駅まで いきました"
           }
         ],
         "correctOptionKey": "option-4"
@@ -306,25 +306,25 @@
         "difficulty": "NORMAL",
         "questionText": "この 人は どうして かみの じしょが すきですか。",
         "passage": "きのう、駅の ちかくの ほんやで じしょを かいました。かみの じしょは おもいですが、ひくと ちかくの ことばも 目に はいります。だから、わたしは かみの じしょが すきです。まいばん、日本語の しゅくだいの とき、この じしょを つかって います。",
-        "explanationKo": "핵심: 「ひくと ちかくの ことばも 目に はいります。だから、わたしは かみの じしょが すきです」\n종이 사전은 무겁다고 했고, 값이나 선생님 이야기는 없습니다.",
-        "explanationJa": "ポイント：「ひくと ちかくの ことばも 目に はいります。だから、わたしは かみの じしょが すきです」\nかみの じしょは おもいと 言って います。ねだんや 先生の 話は ありません。",
+        "explanationKo": "핵심: 「ひくと ちかくの ことばも 目に はいります。だから、わたしは かみの じしょが すきです」\n종이 사전은 무겁다고 했고, 역 근처에서 산 것은 좋아하는 이유가 아닙니다. 선생님 이야기는 없습니다.",
+        "explanationJa": "ポイント：「ひくと ちかくの ことばも 目に はいります。だから、わたしは かみの じしょが すきです」\nかみの じしょは おもいと 言って います。駅の ちかくで かいましたが、だから すきなのでは ありません。先生の 話は ありません。",
         "tagNames": ["reading.reason-purpose"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "かるいから"
+            "text": "かみの じしょは かるいから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "やすいから"
+            "text": "駅の ちかくで かったから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ちかくの ことばも 目に はいるから"
+            "text": "ほかの ことばも 見えるから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "先生に もらったから"
+            "text": "先生に もらった じしょだから"
           }
         ],
         "correctOptionKey": "option-3"
@@ -345,15 +345,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "じぶんの シャツが まだ かわいて いなかったから"
+            "text": "きのう あらった シャツが まだ かわかないから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "じぶんの シャツが きたなかったから"
+            "text": "おねえちゃんの シャツが すきだったから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "しろい シャツが ほしかったから"
+            "text": "あした しろい シャツを きて いきたかったから"
           },
           {
             "clientOptionKey": "option-4",
@@ -405,13 +405,13 @@
         "difficulty": "NORMAL",
         "questionText": "この 人は 来年 なにを したいですか。",
         "passage": "わたしは 先月から ギターを ならって います。先生は 父の ともだちです。まいしゅう 土よう日に 1時間 ならいます。いまは まだ みじかい うたしか ひけません。でも、来年の 母の たんじょうびに、母の すきな うたを ひきたいです。",
-        "explanationKo": "핵심: 「来年の 母の たんじょうびに、母の すきな うたを ひきたいです」\n어머니 생일에 좋아하는 노래를 치고 싶어 합니다.",
-        "explanationJa": "ポイント：「来年の 母の たんじょうびに、母の すきな うたを ひきたいです」\n母の たんじょうびに うたを ひきたいです。",
+        "explanationKo": "핵심: 「来年の 母の たんじょうびに、母の すきな うたを ひきたいです」\n어머니 생일에 좋아하는 노래를 치고 싶어 합니다. 기타를 사거나 노래를 만든다는 말은 없습니다.",
+        "explanationJa": "ポイント：「来年の 母の たんじょうびに、母の すきな うたを ひきたいです」\n母の たんじょうびに うたを ひきたいです。ギターを かう ことや うたを つくる ことは 書いて ありません。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "お父さんと いっしょに ギターを ならう"
+            "text": "来年 母と いっしょに ギターを ならう"
           },
           {
             "clientOptionKey": "option-2",
@@ -419,11 +419,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あたらしい ギターを かう"
+            "text": "来年の 母の たんじょうびに ギターを かう"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "ながい うたを つくる"
+            "text": "母の すきな うたを つくって うたう"
           }
         ],
         "correctOptionKey": "option-2"
@@ -444,19 +444,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あしたの あさ"
+            "text": "あしたの あさ 学校の まえに"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "あさっての あさ"
+            "text": "あしたの 学校の あとで すぐ"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "じぶんの じてんしゃが なおった あと"
+            "text": "あにが 会社へ いく まえに"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "あしたの ゆうがた 6時までに"
+            "text": "あしたの ゆうがたまでに"
           }
         ],
         "correctOptionKey": "option-4"
@@ -481,15 +481,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "すきな チームが 1たい 2で まけた"
+            "text": "わたしたちの すきな チームが まけた"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "2たい 2で おわった"
+            "text": "しあいは 2たい 2で おわった"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "あめで しあいが なかった"
+            "text": "あめで しあいが ありませんでした"
           }
         ],
         "correctOptionKey": "option-1"
@@ -510,19 +510,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "えきの ちかくで ラーメンを たべた"
+            "text": "えきの そばで ラーメンを たべた"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "テレビで しあいを 見た"
+            "text": "うちの テレビで しあいを 見た"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ともだちの うちへ いった"
+            "text": "ともだちの うちへ あそびに いった"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "サッカーを した"
+            "text": "もう いちど サッカーの しあいを 見た"
           }
         ],
         "correctOptionKey": "option-1"
@@ -576,7 +576,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅の ちかくの 大きい おてら"
+            "text": "山の 上の 大きくて 人が 多い おてら"
           },
           {
             "clientOptionKey": "option-2",
@@ -588,7 +588,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "あたらしい おてら"
+            "text": "駅の ちかくの あたらしい おてら"
           }
         ],
         "correctOptionKey": "option-3"
@@ -708,7 +708,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "はやく うちを 出て、すいて いる 電車に のる"
+            "text": "人が 少ない 電車に のる"
           },
           {
             "clientOptionKey": "option-2",
@@ -716,11 +716,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "人が 多い 電車に のる"
+            "text": "人が とても 多い 電車に のる"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "おそく うちを 出る"
+            "text": "すこし おそく うちを 出る"
           }
         ],
         "correctOptionKey": "option-1"
@@ -745,15 +745,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "おかねが なかったから"
+            "text": "おかねが たりなかったから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あめが ふったから"
+            "text": "あめが たくさん ふったから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "おとうとが こわがったから"
+            "text": "大きい のりものが こわかったから"
           }
         ],
         "correctOptionKey": "option-1"
@@ -840,11 +840,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "字が 多いから"
+            "text": "カタカナは 字が 多いから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ノートが ないから"
+            "text": "ノートが もう ないから"
           },
           {
             "clientOptionKey": "option-3",
@@ -852,7 +852,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "にて いる 字が 多いから"
+            "text": "おなじような 字が 多いから"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1005,7 +1005,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ともだちに もらった 外国の きって"
+            "text": "ともだちに もらった ふるい きって"
           },
           {
             "clientOptionKey": "option-2",
@@ -1013,11 +1013,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "そふに もらった ふるい きって"
+            "text": "おじいさんに もらった ふるい きって"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "りょこうで かった きって"
+            "text": "りょこうで じぶんで かった きって"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1042,15 +1042,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "山田さんの たんじょうびだから"
+            "text": "山田さんの たんじょうびが 近いから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "いつも にもつを うけとって くれるから"
+            "text": "いない とき にもつを とって くれるから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "山田さんが おかしを すきだから"
+            "text": "山田さんが おきなわの おかしを すきだから"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1368,19 +1368,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "3月 20日までに くるまで とりに いく"
+            "text": "3月 20日までに 車で もらいに いく"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "田中さんに おかねを はらう"
+            "text": "田中さんに おかねを はらって かう"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "田中さんに もって きて もらう"
+            "text": "田中さんに うちまで もって きて もらう"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "3月 20日に でんしゃで とりに いく"
+            "text": "3月 20日までに でんしゃで とりに 来る"
           }
         ],
         "correctOptionKey": "option-1"
