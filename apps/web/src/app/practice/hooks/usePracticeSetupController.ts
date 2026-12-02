@@ -77,12 +77,11 @@ export const usePracticeSetupController = (
       ? getInitialLevel(urlLevel, defaultLevel)
       : null
   const isGuest = isReady && role === 'GUEST'
-  // JLP-1001: listening shows once the server has its questions (and audio).
-  // While loading or after a failure all four stay, so none disappears.
+  // JLP-1001: listening shows only once the server says it has questions
+  // (and audio). Loading or failed: hidden, so it never shows and vanishes.
   const questionSubjects = useQuery(questionSubjectsQueries.list())
   const isListeningHidden =
-    questionSubjects.data !== undefined &&
-    !questionSubjects.data.subjects.includes('LISTENING')
+    !questionSubjects.data?.subjects.includes('LISTENING')
   const shownSubjects = isListeningHidden
     ? subjects.filter((value) => value !== 'LISTENING')
     : subjects

@@ -216,7 +216,7 @@ describe('PracticePage setup', () => {
     ).toHaveLength(3)
   })
 
-  it('과목 목록을 못 받으면 청해 칸을 그대로 둔다 (JLP-1001)', async () => {
+  it('과목 목록을 못 받으면 청해 칸을 숨긴다 (JLP-1001)', async () => {
     mockServer.use(
       http.get('*/api/v1/question-subjects', () =>
         HttpResponse.json(
@@ -232,10 +232,12 @@ describe('PracticePage setup', () => {
     )
     mockDatabase.loginAs('USER')
     renderPractice('?level=N3&subject=LISTENING')
-    expect(
-      await screen.findByRole('button', { name: 'N3 청해 5문제 시작' })
-    ).toBeInTheDocument()
-    expect(screen.getByRole('radio', { name: /청해/u })).toBeChecked()
+    await waitFor(() =>
+      expect(
+        screen.getByRole('button', { name: 'N3 문자·어휘 10문제 시작' })
+      ).toBeInTheDocument()
+    )
+    expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
   })
 
   it('독해 10을 고르고 어휘에 갔다 독해로 돌아오면 기본 5로 돌아온다 (#1244)', async () => {
