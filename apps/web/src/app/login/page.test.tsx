@@ -246,7 +246,7 @@ describe('현재 Google SSO 로그인', () => {
         name: 'Google로 계속하기'
       })
       await userEvent.setup().click(chosen)
-      await screen.findByRole('alert')
+      await screen.findByRole('article')
       expect(starts).toEqual([{ provider, callbackURL: target }])
       expect(
         new URLSearchParams(router.state.location.search).getAll('redirect')
@@ -295,7 +295,7 @@ describe('현재 Google SSO 로그인', () => {
     await act(async () => {
       respond?.()
     })
-    expect(await screen.findByRole('alert')).toHaveTextContent(
+    expect(await screen.findByRole('article')).toHaveTextContent(
       '지금은 Google로 로그인할 수 없어요.'
     )
     expect(google).toBeEnabled()
