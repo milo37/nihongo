@@ -284,15 +284,6 @@
     color: rgb(var(--color-brand));
   }
   /* Notices: stale result, retry warnings and errors. */
-  .study-result-no-retry {
-    margin-top: 1rem;
-    border-radius: var(--radius-lg);
-    border-style: solid;
-    border-width: var(--border-width-default);
-    border-color: rgb(var(--color-warning-line));
-    background-color: rgb(var(--color-warning-soft));
-  }
-  .study-result-restricted,
   .study-result-warning-spaced {
     margin-top: 1rem;
   }

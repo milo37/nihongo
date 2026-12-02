@@ -75,10 +75,7 @@ const MemberReview = (): ReactElement => {
           />
         ) : null}
         {canStart ? startButton('wrong-note-start-narrow') : null}
-        <ReviewNotices
-          notice={review.notice}
-          offline={list.fetchStatus === 'paused'}
-        />
+        <ReviewNotices notice={review.notice} />
         {isLoading ? (
           <LoadingState message={t('center.states.loading')} />
         ) : null}

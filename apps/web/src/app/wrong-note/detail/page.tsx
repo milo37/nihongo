@@ -126,11 +126,6 @@ export const WrongNoteDetailPage = (): ReactElement => {
         }
       />
 
-      {isDetailPaused ? (
-        <p className="wrong-note-warning" role="status">
-          {t('detail.states.cachedOffline')}
-        </p>
-      ) : null}
       {wrongNoteQuery.isError ? (
         <ErrorState
           className="wrong-note-block"

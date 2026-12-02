@@ -84,9 +84,7 @@ export const SubjectChoice = ({
             className="choice-option is-locked"
             aria-disabled="true"
             disabled={disabled}
-            onClick={
-              isListeningUpcoming ? undefined : () => setGateOpen(true)
-            }
+            onClick={isListeningUpcoming ? undefined : () => setGateOpen(true)}
           >
             <span className="choice-surface">
               {/* The name is the visible text plus 「전용」 for screen

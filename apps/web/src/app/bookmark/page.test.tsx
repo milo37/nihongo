@@ -319,11 +319,12 @@ describe('BookmarkPage pagination settlement', () => {
     const fixture = renderBookmarkPage(client)
 
     expect(await screen.findByText('1 / 2쪽')).toBeVisible()
+    // JLP-1001: offline is the shared connection toast, not a line here.
     expect(
-      screen.getByText(
+      screen.queryByText(
         '인터넷 연결이 끊겼어요. 지금 목록은 그대로 두고, 연결되면 이어서 불러올게요.'
       )
-    ).toBeVisible()
+    ).toBeNull()
     expect(screen.getByRole('link', { name: '앞쪽' })).toHaveAttribute(
       'aria-disabled',
       'true'
@@ -686,7 +687,9 @@ it('이용이 제한된 계정이면 BOOKMARK 학습 시작 오류 대신 제한
     await screen.findByText(
       '지금은 이용이 잠시 제한된 계정이에요. 제한이 풀리면 다시 학습하고 신고할 수 있어요.'
     )
-  ).toHaveAttribute('role', 'alert')
+    // JLP-1001: a toast, not a line under the buttons.
+  ).toBeInTheDocument()
+  expect(screen.queryByRole('alert')).toBeNull()
   expect(
     screen.queryByText('시작하지 못했어요. 잠시 뒤에 다시 시도해 주세요.')
   ).toBeNull()

@@ -532,7 +532,7 @@ describe('approved general result navigation', () => {
     fixture.client.clear()
   })
 
-  it('이용이 제한된 계정이 오답 다시 풀기를 누르면 결과 화면에 남아 제한 안내로 초점을 옮긴다', async () => {
+  it('이용이 제한된 계정이 오답 다시 풀기를 누르면 결과 화면에 남아 제한 안내 토스트를 띄운다 (JLP-1001)', async () => {
     const fixture = await createFixture({ mixed: false })
     const restricted = mockDatabase.getCurrentUser()
     if (!restricted) throw new Error('Signed-in fixture required')
@@ -542,10 +542,11 @@ describe('approved general result navigation', () => {
     await user.click(
       await screen.findByRole('button', { name: '틀린 문제만 다시 풀기' })
     )
-    const notice = await screen.findByText(
-      '지금은 이용이 잠시 제한된 계정이에요. 제한이 풀리면 다시 학습하고 신고할 수 있어요.'
-    )
-    await waitFor(() => expect(notice).toHaveFocus())
+    expect(
+      await screen.findByText(
+        '지금은 이용이 잠시 제한된 계정이에요. 제한이 풀리면 다시 학습하고 신고할 수 있어요.'
+      )
+    ).toBeInTheDocument()
     expect(router.state.location.pathname).toMatch(/^\/practice\/result\//u)
     expect(screen.queryByText('다시 풀기를 시작하지 못했어요.')).toBeNull()
     view.unmount()
@@ -1023,7 +1024,7 @@ describe('approved general result navigation', () => {
     member.client.clear()
   })
 
-  it('다음 10문제가 세트 상한에 걸리면 그 자리에 상한 안내를 보여 준다 (#1006)', async () => {
+  it('다음 10문제가 세트 상한에 걸리면 상한 안내 토스트를 띄운다 (#1006, JLP-1001)', async () => {
     const member = await createFixture()
     const { router, view } = member.mount()
     mockServer.use(
@@ -1046,11 +1047,12 @@ describe('approved general result navigation', () => {
     await userEvent
       .setup()
       .click(await screen.findByRole('button', { name: '다음 10문제' }))
-    const notice = await screen.findByRole('alert')
-    const title = within(notice).getByText('오늘은 여기까지 풀었어요')
-    expect(within(notice).getByRole('link', { name: '오답노트' })).toBeVisible()
-    // It appears under the pressed button; focus moves to its title.
-    await waitFor(() => expect(title).toHaveFocus())
+    const notice = (
+      await screen.findByText('오늘은 여기까지 풀었어요')
+    ).closest('article') as HTMLElement
+    expect(
+      within(notice).getByRole('button', { name: '오답노트' })
+    ).toBeVisible()
     expect(
       screen.queryByText('학습을 시작하지 못했어요', { exact: false })
     ).toBeNull()

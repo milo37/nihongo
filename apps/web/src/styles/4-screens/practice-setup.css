@@ -264,26 +264,4 @@ section.practice-guest-limit,
     clip-path: none;
     white-space: normal;
   }
-  /* Setup notices: session cap, nothing to study, and the cancel dialog's error. */
-  .practice-alert-body {
-    margin-top: var(--spacing);
-    line-height: 1.5rem;
-  }
-  .practice-alert-action {
-    margin-top: 0.75rem;
-  }
-  .practice-alert {
-    border-radius: var(--radius-lg);
-    border-style: solid;
-    border-width: var(--border-width-default);
-    border-color: var(--color-amber-200);
-    background-color: var(--color-amber-50);
-    padding: 1rem;
-    font-size: var(--text-sm);
-    line-height: var(--text-sm--line-height);
-    color: var(--color-amber-950);
-  }
-  .practice-alert-title {
-    font-weight: var(--font-weight-bold);
-  }
 }

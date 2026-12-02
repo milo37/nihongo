@@ -203,7 +203,6 @@ export const useBookmarkPageController = () => {
     isBookmarksPaused,
     isPracticeStarting,
     isRemoving: deleteBookmark.isPending,
-    isPracticeSessionPaused: createSession.isPaused,
     noEligibleQuestions,
     page,
     pageCount,

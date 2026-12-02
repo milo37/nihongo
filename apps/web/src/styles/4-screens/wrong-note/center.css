@@ -128,9 +128,6 @@
     font-weight: var(--font-weight-semibold);
     color: rgb(var(--color-muted));
   }
-  .wrong-note-restricted {
-    margin-top: 1rem;
-  }
   .wrong-note-error {
     margin-top: 1rem;
     font-size: var(--text-sm);

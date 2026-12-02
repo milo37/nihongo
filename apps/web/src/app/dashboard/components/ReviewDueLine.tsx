@@ -1,13 +1,12 @@
-import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { ReactElement } from 'react'
 import { Button } from '@nihongo/browser/common/components/Button'
 import { Icon } from '@nihongo/browser/common/components/Icon'
 import {
   useErrorToast,
-  useToast
+  useInfoToast
 } from '@nihongo/browser/common/components/Toast'
-import { AccountRestrictedNotice } from '@common/components/AccountRestrictedNotice'
+import { useAccountRestrictedToast } from '@common/components/AccountRestrictedNotice'
 import { useReviewDue } from '@app/dashboard/hooks/useReviewDue'
 import { useStartReview } from '@app/wrong-note/hooks/useStartReview'
 
@@ -26,17 +25,12 @@ export const ReviewDueLine = (): ReactElement | null => {
     'set-create'
   )
   // #1292: nothing left to review is news, not an error: an info toast.
-  const { addToast } = useToast()
-  const isEmpty = review.notice === 'empty'
-  useEffect(() => {
-    if (isEmpty)
-      addToast({
-        key: 'set-create',
-        title: wrongNoteT('startEmpty'),
-        variant: 'info'
-      })
-  }, [isEmpty, addToast, wrongNoteT])
-  if (due.count === 0 && review.notice !== 'accountRestricted') return null
+  useInfoToast(
+    review.notice === 'empty' ? wrongNoteT('startEmpty') : null,
+    'set-create'
+  )
+  useAccountRestrictedToast(review.notice === 'accountRestricted')
+  if (due.count === 0) return null
   return (
     <>
       {due.count > 0 ? (
@@ -55,9 +49,6 @@ export const ReviewDueLine = (): ReactElement | null => {
             <Icon name="chevron-right" className="home-more-chevron" />
           </Button>
         </p>
-      ) : null}
-      {review.notice === 'accountRestricted' ? (
-        <AccountRestrictedNotice className="home-more-notice" focusOnMount />
       ) : null}
     </>
   )
