@@ -7,6 +7,7 @@ import {
 } from '../common/enum.js'
 import { opaqueIdSchema } from '../common/id.js'
 import {
+  furiganaSegmentSchema,
   comparePublicQuestionTags,
   normalizeQuestionTagText,
   publicQuestionTagSchema
@@ -23,6 +24,11 @@ export const publicQuestionSummarySchema = z
     questionType: questionTypeSchema,
     difficulty: questionDifficultySchema,
     questionTextPreview: nonBlankTextSchema.max(160),
+    // JLP-1006: reviewed readings of the preview; null or absent without.
+    questionTextPreviewFurigana: z
+      .array(furiganaSegmentSchema)
+      .nullable()
+      .optional(),
     tags: z.array(publicQuestionTagSchema).min(1)
   })
   .strict()

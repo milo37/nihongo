@@ -103,6 +103,11 @@ const versionSummarySelect = {
   difficulty: true,
   questionText: true,
   status: true,
+  // JLP-1006: the question text's readings for the list preview.
+  furiganas: {
+    where: { target: 'QUESTION_TEXT' },
+    select: { origin: true, textMd5: true, segments: true }
+  },
   tags: {
     orderBy: [{ tag: { label: 'asc' } }, { tagId: 'asc' }],
     select: { tagId: true, tag: { select: { label: true, labelJa: true } } }
@@ -151,6 +156,9 @@ const toQuestionRecord = (
   questionType: version.questionType,
   difficulty: version.difficulty,
   questionText: version.questionText,
+  ...(version.furiganas[0]
+    ? { questionTextFurigana: version.furiganas[0] }
+    : {}),
   tags: version.tags.map(({ tag, tagId }) => ({
     id: tagId,
     label: tag.label,

@@ -1,3 +1,5 @@
+import type { PassageFuriganaRow } from '../question/passageFurigana.js'
+import { findQuestionTextFurigana } from '../question/reviewedFurigana.js'
 import type {
   DashboardRepeatedWrongQuestion,
   DashboardSubjectStat
@@ -51,6 +53,9 @@ interface DashboardRepeatedWrongRecord {
   readonly level: DashboardRepeatedWrongQuestion['level']
   readonly questionId: string
   readonly questionText: string
+  /** JLP-1006: the shown version and its question text readings. */
+  readonly questionVersionId?: string
+  readonly questionTextFurigana?: PassageFuriganaRow
   readonly status: DashboardRepeatedWrongQuestion['status']
   readonly subject: DashboardRepeatedWrongQuestion['subject']
   readonly wrongCount: number
@@ -247,11 +252,12 @@ export const createPrismaDashboardRepository = (
             )
           }
 
-          const repeatedWrongQuestions = await transaction.$queryRaw<
+          const repeatedRows = await transaction.$queryRaw<
             DashboardRepeatedWrongRecord[]
           >(Prisma.sql`
             SELECT
               note."questionId",
+              version."id"::text AS "questionVersionId",
               version."questionText",
               version."level",
               version."subject",
@@ -270,6 +276,18 @@ export const createPrismaDashboardRepository = (
               note."lastWrongAt" DESC,
               note."id" ASC
             LIMIT 5`)
+          const repeatedFurigana = await findQuestionTextFurigana(
+            transaction,
+            repeatedRows.flatMap(({ questionVersionId }) =>
+              questionVersionId ? [questionVersionId] : []
+            )
+          )
+          const repeatedWrongQuestions = repeatedRows.map((row) => {
+            const questionTextFurigana = row.questionVersionId
+              ? repeatedFurigana.get(row.questionVersionId)
+              : undefined
+            return questionTextFurigana ? { ...row, questionTextFurigana } : row
+          })
 
           return {
             subjectStats,

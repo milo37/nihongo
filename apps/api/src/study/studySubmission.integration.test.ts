@@ -13,6 +13,12 @@ import { assertSafeTestDatabase } from '../db/databaseTargetGuard.js'
 import { Prisma } from '../generated/prisma/client.js'
 import { createPrismaQuestionRepository } from '../question/questionRepository.js'
 import { createPrismaWrongNoteRepository } from '../wrong-note/wrongNoteRepository.js'
+import {
+  createPrismaWrongNoteReviewListRepository,
+  createWrongNoteReviewListService
+} from '../wrong-note/wrongNoteReviewList.js'
+import { toBookmarkSummary } from '../bookmark/bookmarkMapper.js'
+import { createPrismaBookmarkRepository } from '../bookmark/bookmarkRepository.js'
 import { createPrismaWrongNoteTargetedReviewRepository } from '../wrong-note/wrongNoteTargetedReviewRepository.js'
 import { createWrongNoteTargetedReviewService } from '../wrong-note/wrongNoteTargetedReviewService.js'
 import {
@@ -778,6 +784,34 @@ describe('Study submission PostgreSQL transaction', () => {
       )
       expect(readings?.optionFurigana.get(firstOption.id)).toEqual(
         readingFor(firstOption.text)
+      )
+
+      // JLP-1006: the list previews carry the same question text readings.
+      const reviewList = await createWrongNoteReviewListService(
+        createPrismaWrongNoteReviewListRepository(database.client)
+      ).listReviewList(userId, {
+        state: 'TO_REVIEW',
+        page: 1,
+        pageSize: 20
+      })
+      const listed = reviewList.items.find(
+        (item) => item.questionId === sessionQuestion.question.id
+      )
+      expect(listed?.questionPreviewFurigana).toEqual(
+        readingFor(version.questionText)
+      )
+      const bookmarks = createPrismaBookmarkRepository(database.client)
+      await bookmarks.createOwned({
+        id: randomUUID(),
+        userId,
+        questionId: sessionQuestion.question.id,
+        createdAt: new Date()
+      })
+      const bookmarked = (
+        await bookmarks.listOwned({ userId, page: 1, pageSize: 20 })
+      ).items.map(toBookmarkSummary)
+      expect(bookmarked[0]?.question.questionTextPreviewFurigana).toEqual(
+        readingFor(version.questionText)
       )
     } finally {
       await fixtureDatabase.client.furigana.deleteMany({

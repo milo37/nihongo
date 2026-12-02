@@ -10,6 +10,7 @@ import {
 } from '../common/enum.js'
 import { createApiFailureSchema } from '../common/error.js'
 import { opaqueIdSchema } from '../common/id.js'
+import { furiganaSegmentSchema } from '../question/get-question.js'
 import {
   createPageResponseSchema,
   pageRequestSchema
@@ -29,6 +30,16 @@ export const wrongNoteQuestionPreviewSchema = nonBlankTextSchema.refine(
   (value) => [...value].length <= 160,
   '문제 미리보기는 Unicode code point 기준 160자 이하여야 합니다.'
 )
+
+/**
+ * JLP-1006: the reviewed readings of a question preview, the same groups as
+ * the question text's (furiganaSegmentSchema) cut to the shown part. Null or
+ * absent when the text has none.
+ */
+export const questionPreviewFuriganaSchema = z
+  .array(furiganaSegmentSchema)
+  .nullable()
+  .optional()
 
 export const compareWrongNoteTagLabels = (
   left: string,
@@ -86,6 +97,7 @@ export const wrongNoteSummarySchema = z
     subject: questionSubjectSchema,
     questionType: questionTypeSchema,
     questionPreview: wrongNoteQuestionPreviewSchema,
+    questionPreviewFurigana: questionPreviewFuriganaSchema,
     wrongCount: z.number().int().positive(),
     correctStreak: z.number().int().nonnegative(),
     status: wrongNoteStatusSchema,
