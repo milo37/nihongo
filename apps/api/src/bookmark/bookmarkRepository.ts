@@ -2,6 +2,7 @@ import type { ParsedListBookmarksQuery } from '@nihongo/contracts/bookmark/list-
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import type { PublishedQuestionSummaryRecord } from '../question/questionRepository.js'
 import type { MigrationCompatibilityProfile } from '../db/readiness.js'
+import { findQuestionTextFurigana } from '../question/reviewedFurigana.js'
 
 export interface BookmarkReadRecord {
   readonly availability: 'AVAILABLE' | 'ARCHIVED'
@@ -103,11 +104,6 @@ const versionSummarySelect = {
   difficulty: true,
   questionText: true,
   status: true,
-  // JLP-1006: the question text's readings for the list preview.
-  furiganas: {
-    where: { target: 'QUESTION_TEXT' },
-    select: { origin: true, textMd5: true, segments: true }
-  },
   tags: {
     orderBy: [{ tag: { label: 'asc' } }, { tagId: 'asc' }],
     select: { tagId: true, tag: { select: { label: true, labelJa: true } } }
@@ -156,9 +152,6 @@ const toQuestionRecord = (
   questionType: version.questionType,
   difficulty: version.difficulty,
   questionText: version.questionText,
-  ...(version.furiganas[0]
-    ? { questionTextFurigana: version.furiganas[0] }
-    : {}),
   tags: version.tags.map(({ tag, tagId }) => ({
     id: tagId,
     label: tag.label,
@@ -308,7 +301,26 @@ export const createPrismaBookmarkRepository = (
                     take: input.pageSize,
                     select: createBookmarkReadSelect(options.migrationProfile)
                   })
-            return { total, items: rows.map(toBookmarkRecord) }
+            const items = rows.map(toBookmarkRecord)
+            // JLP-1006: the question text's readings for the list preview, in
+            // their own query after the list. A nested relation beside tags
+            // made the engine run two queries at once on this transaction.
+            const furigana = await findQuestionTextFurigana(
+              transaction,
+              items.map((item) => item.question.questionVersionId)
+            )
+            return {
+              total,
+              items: items.map((item) => {
+                const row = furigana.get(item.question.questionVersionId)
+                return row
+                  ? {
+                      ...item,
+                      question: { ...item.question, questionTextFurigana: row }
+                    }
+                  : item
+              })
+            }
           },
           { isolationLevel: Prisma.TransactionIsolationLevel.RepeatableRead }
         )

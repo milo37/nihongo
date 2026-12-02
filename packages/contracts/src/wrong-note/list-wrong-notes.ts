@@ -10,7 +10,7 @@ import {
 } from '../common/enum.js'
 import { createApiFailureSchema } from '../common/error.js'
 import { opaqueIdSchema } from '../common/id.js'
-import { furiganaSegmentSchema } from '../question/get-question.js'
+import { furiganaSegmentSchema } from '../question/furigana-segment.js'
 import {
   createPageResponseSchema,
   pageRequestSchema

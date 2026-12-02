@@ -1,5 +1,4 @@
 import type { PassageFuriganaRow } from '../question/passageFurigana.js'
-import { findQuestionTextFurigana } from '../question/reviewedFurigana.js'
 import type {
   DashboardRepeatedWrongQuestion,
   DashboardSubjectStat
@@ -53,9 +52,8 @@ interface DashboardRepeatedWrongRecord {
   readonly level: DashboardRepeatedWrongQuestion['level']
   readonly questionId: string
   readonly questionText: string
-  /** JLP-1006: the shown version and its question text readings. */
-  readonly questionVersionId?: string
-  readonly questionTextFurigana?: PassageFuriganaRow
+  /** JLP-1006: the shown version's question text readings. */
+  readonly questionTextFurigana: PassageFuriganaRow | null
   readonly status: DashboardRepeatedWrongQuestion['status']
   readonly subject: DashboardRepeatedWrongQuestion['subject']
   readonly wrongCount: number
@@ -252,12 +250,19 @@ export const createPrismaDashboardRepository = (
             )
           }
 
-          const repeatedRows = await transaction.$queryRaw<
+          const repeatedWrongQuestions = await transaction.$queryRaw<
             DashboardRepeatedWrongRecord[]
           >(Prisma.sql`
             SELECT
               note."questionId",
-              version."id"::text AS "questionVersionId",
+              CASE
+                WHEN furigana."id" IS NULL THEN NULL::jsonb
+                ELSE jsonb_build_object(
+                  'origin', furigana."origin",
+                  'textMd5', furigana."textMd5",
+                  'segments', furigana."segments"
+                )
+              END AS "questionTextFurigana",
               version."questionText",
               version."level",
               version."subject",
@@ -268,6 +273,10 @@ export const createPrismaDashboardRepository = (
             JOIN "QuestionVersion" AS version
               ON version."questionId" = note."questionId"
               AND version."id" = note."lastWrongQuestionVersionId"
+            -- JLP-1006: at most one row per version and target (unique index).
+            LEFT JOIN "Furigana" AS furigana
+              ON furigana."questionVersionId" = version."id"
+              AND furigana."target" = 'QUESTION_TEXT'::"FuriganaTarget"
             WHERE note."userId" = ${input.userId}::uuid
               ${noteLevel}
               ${NOTE_SUBJECT}
@@ -276,18 +285,6 @@ export const createPrismaDashboardRepository = (
               note."lastWrongAt" DESC,
               note."id" ASC
             LIMIT 5`)
-          const repeatedFurigana = await findQuestionTextFurigana(
-            transaction,
-            repeatedRows.flatMap(({ questionVersionId }) =>
-              questionVersionId ? [questionVersionId] : []
-            )
-          )
-          const repeatedWrongQuestions = repeatedRows.map((row) => {
-            const questionTextFurigana = row.questionVersionId
-              ? repeatedFurigana.get(row.questionVersionId)
-              : undefined
-            return questionTextFurigana ? { ...row, questionTextFurigana } : row
-          })
 
           return {
             subjectStats,

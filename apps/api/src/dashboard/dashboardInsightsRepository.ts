@@ -1,5 +1,4 @@
 import type { PassageFuriganaRow } from '../question/passageFurigana.js'
-import { findQuestionTextFurigana } from '../question/reviewedFurigana.js'
 import type {
   JlptLevel,
   QuestionSubject,
@@ -67,9 +66,8 @@ export interface DashboardInsightsReviewRecord {
   readonly level: JlptLevel | null
   readonly questionId: string | null
   readonly questionText: string | null
-  /** JLP-1006: REPEATED_CANDIDATE only, for the preview readings. */
-  readonly questionVersionId?: string | null
-  readonly questionTextFurigana?: PassageFuriganaRow
+  /** JLP-1006: REPEATED_CANDIDATE only, the preview's question text readings. */
+  readonly questionTextFurigana?: PassageFuriganaRow | null
   readonly repeatedCount: bigint | null
   readonly status: WrongNoteStatus | null
   readonly subject: QuestionSubject | null
@@ -612,7 +610,7 @@ export const createDashboardInsightsReviewQuery = (
       NULL::"WrongNoteStatus" AS "status",
       NULL::timestamptz AS "lastWrongAt",
       NULL::boolean AS "isDue",
-      NULL::uuid AS "questionVersionId"
+      NULL::jsonb AS "questionTextFurigana"
     FROM queue_counts
 
     UNION ALL
@@ -630,7 +628,7 @@ export const createDashboardInsightsReviewQuery = (
       NULL::"WrongNoteStatus",
       NULL::timestamptz,
       NULL::boolean,
-      NULL::uuid
+      NULL::jsonb
     FROM due_groups
 
     UNION ALL
@@ -648,8 +646,19 @@ export const createDashboardInsightsReviewQuery = (
       repeated_candidate."status",
       repeated_candidate."lastWrongAt",
       false,
-      repeated_candidate."questionVersionId"
+      CASE
+        WHEN furigana."id" IS NULL THEN NULL::jsonb
+        ELSE jsonb_build_object(
+          'origin', furigana."origin",
+          'textMd5', furigana."textMd5",
+          'segments', furigana."segments"
+        )
+      END
     FROM repeated_candidate
+    -- JLP-1006: at most one row per version and target (unique index).
+    LEFT JOIN "Furigana" AS furigana
+      ON furigana."questionVersionId" = repeated_candidate."questionVersionId"
+      AND furigana."target" = 'QUESTION_TEXT'::"FuriganaTarget"
 
     UNION ALL
 
@@ -666,7 +675,7 @@ export const createDashboardInsightsReviewQuery = (
       NULL::"WrongNoteStatus",
       NULL::timestamptz,
       NULL::boolean,
-      NULL::uuid
+      NULL::jsonb
     FROM actionable_counts
 
     ORDER BY "kind", "level", "subject", "questionId"
@@ -784,7 +793,7 @@ export const createPrismaDashboardInsightsRepository = (
               clock.observedAt
             )
           )
-          const queriedReviewRows = await transaction.$queryRaw<
+          const reviewRows = await transaction.$queryRaw<
             DashboardInsightsReviewRecord[]
           >(
             createDashboardInsightsReviewQuery(
@@ -792,19 +801,6 @@ export const createPrismaDashboardInsightsRepository = (
               clock.observedAt
             )
           )
-          // JLP-1006: readings of the repeated wrong question previews.
-          const reviewFurigana = await findQuestionTextFurigana(
-            transaction,
-            queriedReviewRows.flatMap(({ questionVersionId }) =>
-              questionVersionId ? [questionVersionId] : []
-            )
-          )
-          const reviewRows = queriedReviewRows.map((row) => {
-            const questionTextFurigana = row.questionVersionId
-              ? reviewFurigana.get(row.questionVersionId)
-              : undefined
-            return questionTextFurigana ? { ...row, questionTextFurigana } : row
-          })
           const targetRows = await transaction.$queryRaw<
             DashboardInsightsTargetRecord[]
           >(
