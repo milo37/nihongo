@@ -619,6 +619,10 @@ describe('PracticePage setup', () => {
       )
     ).toBeInTheDocument()
     expect(screen.queryByRole('alert')).toBeNull()
+    // #1001: no "check your internet" toast with it.
+    expect(
+      screen.queryByText('학습을 시작하지 못했어요', { exact: false })
+    ).toBeNull()
     expect(requested).toMatchObject({
       level: 'N2',
       subject: 'VOCABULARY',

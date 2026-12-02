@@ -1019,6 +1019,10 @@ describe('approved general result navigation', () => {
         "지금 조건으로는 '랜덤'에서 풀 수 있는 문제가 없어요."
       )
     ).toBeVisible()
+    // #1001: no connection toast next to the no-questions notice.
+    expect(
+      screen.queryByText('학습을 시작하지 못했어요', { exact: false })
+    ).toBeNull()
     expect(router.state.location.pathname).toBe(resultPath)
     view.unmount()
     member.client.clear()

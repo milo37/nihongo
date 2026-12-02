@@ -147,8 +147,12 @@ export const usePracticeSetupController = (
     ? getSessionCap(createSession.error)
     : null
   const resetCreateSession = createSession.reset
+  // #1001: a refusal with its own notice (no questions, restricted account)
+  // is not a connection problem, so no "check your internet" toast.
   const hasCreateError =
     createSession.isError &&
+    !noEligibleQuestions &&
+    !accountRestricted &&
     !guestLimitRejected &&
     !sessionCap &&
     !isAuthTransitionSupersededError(createSession.error)
