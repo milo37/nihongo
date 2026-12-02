@@ -2,21 +2,24 @@
 # Run from infra/aws with `aws login` and the environment's terraform state:
 #   bash scripts/question-set-publish.sh dry-run   # reports only
 #   bash scripts/question-set-publish.sh confirm   # imports, reviews, approves, publishes
+#   bash scripts/question-set-publish.sh dry-run without-listening   # the set without the five listening files (JLP-1001)
 # Sends files/question-set-publish.sh to the host (SSM AWS-RunShellScript),
 # waits (at most 31 minutes), and prints the status and the command's JSON line only.
 set -euo pipefail
 mode="${1:-}"
-case "$mode" in dry-run|confirm) ;; *) echo "usage: $0 dry-run|confirm" >&2; exit 2 ;; esac
+group="${2:-}"
+case "$mode" in dry-run|confirm) ;; *) echo "usage: $0 dry-run|confirm [without-listening]" >&2; exit 2 ;; esac
+case "$group" in ""|without-listening) ;; *) echo "usage: $0 dry-run|confirm [without-listening]" >&2; exit 2 ;; esac
 iid="${INSTANCE_ID:-$(terraform output -raw instance_id)}"
-params="$(python3 - "$mode" files/question-set-publish.sh <<'PY'
+params="$(python3 - "$mode" files/question-set-publish.sh "$group" <<'PY'
 import json, sys
-mode, path = sys.argv[1], sys.argv[2]
+mode, path, group = sys.argv[1], sys.argv[2], sys.argv[3]
 lines = open(path).read().splitlines()
-print(json.dumps({"commands": [f"export QUESTION_SET_MODE={mode}"] + lines, "executionTimeout": ["1800"]}))
+print(json.dumps({"commands": [f"export QUESTION_SET_MODE={mode}", f"export QUESTION_SET_GROUP={group}"] + lines, "executionTimeout": ["1800"]}))
 PY
 )"
 cid="$(aws ssm send-command --instance-ids "$iid" --document-name AWS-RunShellScript \
-  --comment "question-set-publish $mode" --parameters "$params" \
+  --comment "question-set-publish $mode${group:+ $group}" --parameters "$params" \
   --query Command.CommandId --output text)"
 echo "command $cid"
 # executionTimeout is 1800 s: wait that long plus a minute, then give up.

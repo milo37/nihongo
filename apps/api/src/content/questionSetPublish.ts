@@ -196,6 +196,19 @@ export const QUESTION_SET_FILE_NAMES = [
   'n1.g4.v1.json'
 ] as const
 
+/**
+ * The set without the five listening files (2312 questions, JLP-1001), for an
+ * environment whose app has no listening yet. The listening files are left out
+ * as a whole; the order of the others is kept.
+ */
+export const QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES =
+  QUESTION_SET_FILE_NAMES.filter((name) => !name.endsWith('.listening.v1.json'))
+
+/** QUESTION_SET_FILE_GROUP: no group is the whole set. */
+export const QUESTION_SET_FILE_GROUPS = {
+  'without-listening': QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+} as const satisfies Record<string, readonly string[]>
+
 export interface QuestionSetFile {
   readonly name: string
   readonly sha256: string
