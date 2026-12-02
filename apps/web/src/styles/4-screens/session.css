@@ -150,6 +150,13 @@ label:has(input:checked) .study-option-text {
   font-size: 22px;
   line-height: 1.6;
 }
+/* #1368: options the audio reads are bare numbers, two to a row on phones
+   too, so the last one is not under the action bar (design v5). */
+.study-session .study-answer-numbers > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+}
 /* Jump window: current = ink 2px square like the strip; the shared 4px
    answered underline is heavy for a 44px square (design-858). */
 .ui-question-jump[data-answered='true'] {

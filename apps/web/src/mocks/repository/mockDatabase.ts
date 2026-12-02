@@ -110,6 +110,10 @@ import {
 } from '@mocks/adapters/studyCandidateSelection'
 import { calculateStudyResult } from '@mocks/util/study'
 import {
+  mockListeningScript,
+  mockPreviewText
+} from '@mocks/data/questions/listening'
+import {
   createWrongNoteFromIncorrectAnswer,
   updateWrongNoteAfterCorrectReview,
   updateWrongNoteAfterIncorrectAnswer
@@ -686,7 +690,8 @@ const toCanonicalReviewedQuestion = (
     ),
     correctOptionId: getCanonicalOptionId(question, correctOption.id),
     explanationKo: question.explanationKo,
-    explanationJa: question.explanationJa
+    explanationJa: question.explanationJa,
+    listeningScript: mockListeningScript(question.id)
   }
 }
 
@@ -2608,7 +2613,8 @@ export class MockDatabase {
         ) {
           return []
         }
-        const characters = [...question.questionText]
+        const previewText = mockPreviewText(question)
+        const characters = [...previewText]
         return [
           {
             questionId: getCanonicalQuestionId(question),
@@ -2618,7 +2624,7 @@ export class MockDatabase {
             questionType: question.questionType,
             questionPreview:
               characters.length <= 160
-                ? question.questionText
+                ? previewText
                 : `${characters.slice(0, 157).join('')}...`,
             reviewState: toWrongNoteReviewState(note.status),
             wrongCount: note.wrongCount,
@@ -3094,7 +3100,12 @@ export class MockDatabase {
   private listAuthoritativeTaxonomySources(): MockCanonicalAdminQuestionSource[] {
     return clone(
       mockSeedData.questions
-        .filter((question) => question.status === 'PUBLISHED')
+        // #1368: the admin CMS copy has no listening script, so listening
+        // stays out of it; sessions read the seed directly.
+        .filter(
+          (question) =>
+            question.status === 'PUBLISHED' && question.subject !== 'LISTENING'
+        )
         .map((question) => ({ question }))
     )
   }

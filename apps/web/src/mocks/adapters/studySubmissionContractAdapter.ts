@@ -14,6 +14,7 @@ import type {
   MockCanonicalSubmissionOperations,
   MockStudySessionSnapshotRecord
 } from '@mocks/repository/mockDatabase'
+import { mockListeningScript } from '@mocks/data/questions/listening'
 import { toPracticeQuestion } from '@mocks/util/question'
 
 const STUDY_SUBMISSION_CANONICAL_PREFIX = 'submit-v1:'
@@ -212,7 +213,8 @@ const gradeMockCanonicalStudySubmission = (
           ...publicQuestion,
           correctOptionId,
           explanationKo: question.explanationKo,
-          explanationJa: question.explanationJa
+          explanationJa: question.explanationJa,
+          listeningScript: mockListeningScript(question.id)
         },
         selectedOptionId: answer.selectedOptionId,
         isCorrect

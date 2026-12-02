@@ -24,7 +24,8 @@ export const PassageHead = ({
   hasAudio: boolean
   hasFurigana: boolean
   isFuriganaOn: boolean
-  label?: 'passage' | 'question'
+  /** #1368: a listening question's head names the audio, with no switch. */
+  label?: 'passage' | 'question' | 'listening'
   /** #986: opens a folded passage before the bar shows. */
   onOpenForAudio?: () => void
 }): ReactElement => {
@@ -33,9 +34,11 @@ export const PassageHead = ({
     <p className="study-passage-head">
       <SheetTail side="left" />
       {t(
-        label === 'question'
-          ? 'session.question.questionLabel'
-          : 'session.question.passageLabel'
+        label === 'listening'
+          ? 'session.question.listeningLabel'
+          : label === 'question'
+            ? 'session.question.questionLabel'
+            : 'session.question.passageLabel'
       )}
       {hasAudio && audio ? (
         <button
@@ -68,18 +71,20 @@ export const PassageHead = ({
           </span>
         </button>
       ) : null}
-      <button
-        aria-label={t('session.question.furiganaLabel')}
-        aria-pressed={hasFurigana && isFuriganaOn}
-        className="study-furigana-toggle"
-        disabled={!hasFurigana}
-        type="button"
-        onClick={() => setFurigana(!isFuriganaOn)}
-      >
-        <span aria-hidden="true" className="study-furigana-box" />
-        {/* Only the word is Japanese; the name is read in the UI language. */}
-        <span lang="ja">ふりがな</span>
-      </button>
+      {label === 'listening' ? null : (
+        <button
+          aria-label={t('session.question.furiganaLabel')}
+          aria-pressed={hasFurigana && isFuriganaOn}
+          className="study-furigana-toggle"
+          disabled={!hasFurigana}
+          type="button"
+          onClick={() => setFurigana(!isFuriganaOn)}
+        >
+          <span aria-hidden="true" className="study-furigana-box" />
+          {/* Only the word is Japanese; the name is read in the UI language. */}
+          <span lang="ja">ふりがな</span>
+        </button>
+      )}
     </p>
   )
 }

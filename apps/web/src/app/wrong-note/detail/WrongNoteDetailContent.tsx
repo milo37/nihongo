@@ -5,7 +5,10 @@ import { Explanation } from '@common/components/Explanation'
 import type { WrongNoteDetailView } from '@app/wrong-note/adapters/wrongNoteView'
 import type { WrongNotePreviousAnswer } from '@app/wrong-note/adapters/wrongNotePreviousAnswer'
 import { JaText } from '@common/components/JaText'
-import { QuestionPassage } from '@app/practice/session/components/QuestionPassage'
+import {
+  QuestionListening,
+  QuestionPassage
+} from '@app/practice/session/components/QuestionPassage'
 import { useGradedFurigana } from '@app/practice/session/useFurigana'
 import { PassageHead } from '@app/practice/session/components/QuestionPassageSections'
 import type { JaRuby } from '@common/components/JaText'
@@ -90,6 +93,7 @@ export const WrongNoteDetailContent = ({
 }: WrongNoteDetailContentProps): ReactElement => {
   const { t } = useTranslation('wrongNote')
   const { t: commonT } = useTranslation('common')
+  const { t: practiceT } = useTranslation('practice')
   const passageRef = useRef<HTMLElement>(null)
   const furigana = useGradedFurigana(data.question.furigana)
   const readings = data.question.furigana
@@ -130,6 +134,16 @@ export const WrongNoteDetailContent = ({
           />
         </div>
       ) : null}
+      {data.question.listeningAudio ? (
+        // #1368: the result's audio row and dialogue.
+        <QuestionListening
+          key={data.question.id}
+          isDecorative={false}
+          listeningAudio={data.question.listeningAudio}
+          push={undefined}
+          script={data.question.listeningScript ?? null}
+        />
+      ) : null}
       <h1
         ref={headingRef}
         className="review-question wrong-note-question"
@@ -137,10 +151,15 @@ export const WrongNoteDetailContent = ({
         {...jaTextProps(data.question.questionText)}
         tabIndex={-1}
       >
-        <JaText
-          ruby={furigana.ruby(data.question.questionText, readings?.question)}
-          text={data.question.questionText}
-        />
+        {data.question.questionText ? (
+          <JaText
+            ruby={furigana.ruby(data.question.questionText, readings?.question)}
+            text={data.question.questionText}
+          />
+        ) : (
+          // #1368: a quick response question has no text of its own.
+          practiceT('session.question.listeningPrompt')
+        )}
       </h1>
       {previousAnswer.status === 'unanswered' ? (
         <p className="review-notice" role="status">
