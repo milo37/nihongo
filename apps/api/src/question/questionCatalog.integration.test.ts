@@ -2,6 +2,7 @@ import { createHash, randomUUID } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { getDailyQuestionResponseSchema } from '@nihongo/contracts/question/get-daily-question'
+import { questionSubjectsResponseSchema } from '@nihongo/contracts/question/question-subjects'
 import { afterAll, afterEach, beforeEach, describe, expect, it } from 'vitest'
 import {
   buildAllQuestionSeeds,
@@ -23,6 +24,10 @@ import {
   dailySheetLengthSql,
   toDayNumber
 } from './dailyQuestion.js'
+import {
+  createPrismaQuestionSubjectsRepository,
+  createQuestionSubjectsService
+} from './questionSubjects.js'
 import {
   RUSH_WORD_ROWS_SQL,
   applyRushWordLoad,
@@ -95,6 +100,10 @@ const app = createApiApp({
     rateLimiter: applicationRateLimiter
   }
 })
+
+const questionSubjectsRepository = createPrismaQuestionSubjectsRepository(
+  database.client
+)
 
 const DAILY_QUESTION_RATE_LIMIT_PREFIX = 'application:daily-question-read:'
 
@@ -285,6 +294,43 @@ describe('question catalog PostgreSQL integration', () => {
     expect(body.question.options.map(({ id }) => id)).toContain(
       body.question.correctOptionId
     )
+  })
+
+  it('과목 목록은 학습자가 볼 수 있는 문제가 있는 과목만, 청해는 음성이 있는 환경에서만 준다 (JLP-1001)', async () => {
+    const visible = await database.client.question.findMany({
+      where: {
+        lifecycleStatus: 'ACTIVE',
+        currentPublishedVersion: { is: { status: 'PUBLISHED' } }
+      },
+      select: { currentPublishedVersion: { select: { subject: true } } }
+    })
+    const expected = [
+      ...new Set(visible.map((row) => row.currentPublishedVersion!.subject))
+    ].toSorted()
+    expect(expected.length).toBeGreaterThan(0)
+    expect(
+      [...(await questionSubjectsRepository.findPublishedSubjects())].toSorted()
+    ).toEqual(expected)
+
+    for (const listeningAvailable of [false, true]) {
+      const subjectsApp = createApiApp({
+        checkReadiness: database.checkReadiness,
+        logger: createJsonLogger('silent'),
+        questionSubjectsReader: createQuestionSubjectsService(
+          questionSubjectsRepository,
+          { listeningAvailable }
+        )
+      })
+      const response = await subjectsApp.request('/api/v1/question-subjects')
+      expect(response.status).toBe(200)
+      expect(response.headers.get('cache-control')).toBe('public, max-age=300')
+      const body = questionSubjectsResponseSchema.parse(await response.json())
+      expect([...body.subjects].toSorted()).toEqual(
+        expected.filter(
+          (subject) => listeningAvailable || subject !== 'LISTENING'
+        )
+      )
+    }
   })
 
   it('러시 한자 쌍은 운영자가 넣은 RushKanjiWord로 만들고 앱은 읽기만 한다 (#1043)', async () => {

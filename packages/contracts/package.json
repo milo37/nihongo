@@ -119,6 +119,10 @@
       "types": "./dist/question/get-daily-question.d.ts",
       "import": "./dist/question/get-daily-question.js"
     },
+    "./question/question-subjects": {
+      "types": "./dist/question/question-subjects.d.ts",
+      "import": "./dist/question/question-subjects.js"
+    },
     "./question/listening": {
       "types": "./dist/question/listening.d.ts",
       "import": "./dist/question/listening.js"
