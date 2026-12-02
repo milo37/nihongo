@@ -6,6 +6,10 @@ import { Client } from 'pg'
 import { z } from 'zod'
 import { createPrismaAccountRestrictionReader } from '../account/accountRestriction.js'
 import { createApiApp } from '../app/createApp.js'
+import {
+  createPrismaQuestionSubjectsRepository,
+  createQuestionSubjectsService
+} from '../question/questionSubjects.js'
 import { createSsoAuthentication } from '../auth/createSsoAuthentication.js'
 import { createGoogleSsoProvider } from '../auth/ssoGoogleProvider.js'
 import type { SsoProvider } from '../auth/ssoProtocol.js'
@@ -474,6 +478,12 @@ export const createBrowserApi = async ({
         parseBrowserApiLogLevel(source.BROWSER_API_LOG_LEVEL)
       ),
       ...(environment.RELEASE_ID ? { releaseId: environment.RELEASE_ID } : {}),
+      questionSubjectsReader: createQuestionSubjectsService(
+        createPrismaQuestionSubjectsRepository(database.client),
+        // #1444: browser runs have no listening audio bucket, like an
+        // environment without LISTENING_AUDIO_BUCKET.
+        { listeningAvailable: false }
+      ),
       dailyQuestionReader: createDailyQuestionService(
         createPrismaDailyQuestionRepository(database.client)
       ),

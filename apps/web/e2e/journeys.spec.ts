@@ -1278,11 +1278,12 @@ test('guest SSO boundary and authenticated practice transition match the active 
     await expect(page).toHaveURL(
       (url) => url.pathname === '/login' && url.search === '' && url.hash === ''
     )
+    // JLP-1001: the outcome is a toast now, not a line in the card.
     await expect(
-      page.getByText(
-        '로그인 방법이 Google로 바뀌었어요. Google 계정으로 계속해 주세요.',
-        { exact: true }
-      )
+      page.locator('.ui-toast', {
+        hasText:
+          '로그인 방법이 Google로 바뀌었어요. Google 계정으로 계속해 주세요.'
+      })
     ).toBeVisible()
     await expect(
       page.locator(
