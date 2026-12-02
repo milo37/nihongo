@@ -6,7 +6,7 @@
 気軽に開いて数問解き、間違えた問題は「間違いノート」で解き直す、という流れに絞って作りました。
 問題と解説はすべてオリジナルで、実際の JLPT 過去問や市販教材の問題は使っていません。
 
-- サービス URL: https://harumaru.app （2026 年 11 月公開予定）
+- サービス URL: https://harumaru.app
 
 ## 主な機能
 
@@ -16,6 +16,7 @@
 | ゲスト体験               | ログインなしで 1 日 3 回、5 問ずつ解けます。ログインすると直前の結果をアカウントに引き継ぎます。                                 |
 | 間違いノート             | 間違えた問題が自動で集まり、解き直して正解すると「復習済み」に移ります。問題ごとにメモを残せます。                               |
 | ブックマーク・今日の一問 | 見直したい問題を保存でき、トップ画面で 1 日 1 問をすぐ解けます。                                                                 |
+| 朝の通知                 | 目標画面でオンにすると、毎朝 8 時（韓国時間）に学習通知が届きます（Web プッシュ）。                                              |
 | 管理画面                 | 問題作成 → レビュー依頼 → 承認 → 公開のワークフロー、JSON 一括インポート、問題報告の対応、会員管理。                             |
 | 画面                     | 韓国語・日本語 UI、スマートフォン・PC 対応、キーボード操作とスクリーンリーダーへの配慮。                                         |
 
@@ -23,14 +24,14 @@
 
 ## 技術スタック
 
-| 区分       | 技術                                                                                                         |
-| ---------- | ------------------------------------------------------------------------------------------------------------ |
-| Web        | React 19, TypeScript, Vite, React Router, TanStack Query, Zustand, Tailwind CSS 4, React Hook Form, Zod, MSW |
-| API        | Node.js 22, Hono, Prisma 7, PostgreSQL 18, Better Auth（Google OAuth）                                       |
-| 共有コード | `packages/contracts`（リクエスト・レスポンス契約、Zod）、`packages/domain`（ドメインルール）                 |
-| テスト     | Vitest, Playwright（実ブラウザ・アクセシビリティ検査）, API・DB 統合テスト                                   |
-| インフラ   | AWS（CloudFront・WAF, EC2, S3, ECR, SSM, CloudWatch, Budgets）, Terraform, Docker Compose, Caddy             |
-| CI/CD      | GitHub Actions, GitHub OIDC（固定アクセスキーなし）, gitleaks によるシークレット検査, Dependabot             |
+| 区分       | 技術                                                                                                                                      |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Web        | React 19, TypeScript, Vite, React Router, TanStack Query, Zustand, 画面ごとの CSS（管理画面は Tailwind CSS 4）, React Hook Form, Zod, MSW |
+| API        | Node.js 22, Hono, Prisma 7, PostgreSQL 18, Better Auth（Google OAuth）                                                                    |
+| 共有コード | `packages/contracts`（リクエスト・レスポンス契約、Zod）、`packages/domain`（ドメインルール）                                              |
+| テスト     | Vitest, Playwright（実ブラウザ・アクセシビリティ検査）, API・DB 統合テスト                                                                |
+| インフラ   | AWS（CloudFront・WAF, EC2, S3, ECR, SSM, EventBridge Scheduler, CloudWatch, Budgets）, Terraform, Docker Compose, Caddy                   |
+| CI/CD      | GitHub Actions, GitHub OIDC（固定アクセスキーなし）, gitleaks によるシークレット検査, Dependabot                                          |
 
 ## 構成
 
@@ -41,6 +42,7 @@
                                          └─ PostgreSQL 18 ──▶ S3 バックアップ
 
 GitHub Actions ─▶ ECR（イメージ）─▶ SSM Run Command でデプロイ
+EventBridge Scheduler ─▶ SSM Run Command（朝の通知、整理ジョブ）
 シークレット: SSM Parameter Store / アラート: CloudWatch・Budgets
 ```
 

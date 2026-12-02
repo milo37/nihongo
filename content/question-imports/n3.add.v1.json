@@ -1335,7 +1335,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "修理が終わる日がおくれることを知らせるため"
+            "text": "修理の完成が予定より遅れると伝えるため"
           },
           {
             "clientOptionKey": "option-2",
@@ -1368,7 +1368,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "借りたい日の前の日までに、店に電話する"
+            "text": "前日までに、店へ電話する"
           },
           {
             "clientOptionKey": "option-2",
@@ -1376,11 +1376,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "十二日までに店に行って、お金をはらう"
+            "text": "十二日までに店でお金をはらう"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "十五日に店に電話して、予約する"
+            "text": "十五日に店に電話する"
           }
         ],
         "correctOptionKey": "option-1"

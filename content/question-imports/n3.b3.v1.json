@@ -15,7 +15,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "十日の午後三時に、歯医者に行く"
+            "text": "十日の午後三時に、そのまま歯医者に行く"
           },
           {
             "clientOptionKey": "option-2",
@@ -23,11 +23,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "八日までに、都合のよい時間を電話で知らせる"
+            "text": "八日までに、どちらがいいか電話で伝える"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "十一日の午前十時に、歯医者に行く"
+            "text": "十一日の午前十時に、歯医者で治療を受ける"
           }
         ],
         "correctOptionKey": "option-3"
@@ -48,11 +48,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "冷蔵庫をきれいにするため"
+            "text": "冷蔵庫の中をきれいにしておくため"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "家にある物を、また買わないようにするため"
+            "text": "同じ物を二回買わないようにするため"
           },
           {
             "clientOptionKey": "option-3",
@@ -60,7 +60,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "家族に買い物を頼むため"
+            "text": "家族に写真を見せて買い物を頼むため"
           }
         ],
         "correctOptionKey": "option-2"
@@ -118,7 +118,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "家だと、テレビを見たり横になったりしてしまうから"
+            "text": "家では勉強に集中できないから"
           },
           {
             "clientOptionKey": "option-3",
@@ -151,15 +151,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "コーヒーは、一杯しか注文しない"
+            "text": "コーヒーは、一杯しか注文しないようにする"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "パソコンを使わないようにする"
+            "text": "店ではパソコンを使わないようにする"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "二時間たったら、もう一杯注文するか、店を出る"
+            "text": "長くいるときは、追加で注文するか帰る"
           }
         ],
         "correctOptionKey": "option-4"
@@ -213,7 +213,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "英語の先生に、三行がいいと言われたから"
+            "text": "先生に三行がいいと言われたから"
           },
           {
             "clientOptionKey": "option-2",
@@ -221,11 +221,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ノートが小さくて、三行しか書けないから"
+            "text": "ノートが小さくて三行しか書けないから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "長く書くと時間がかかって、続かなかったから"
+            "text": "最初の長い日記が続かなかったから"
           }
         ],
         "correctOptionKey": "option-4"
@@ -312,15 +312,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "小さいことをしてもらったときこそ、お礼を言うのが大切だ"
+            "text": "小さなことでも、お礼を口にするのが大切だ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "大きなことをしてもらったら、必ずお礼の物を返すべきだ"
+            "text": "大きなことをしてもらったら、お礼の物を返す"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ドアは人に開けてもらわないで、自分で開けるべきだ"
+            "text": "ドアは人に開けてもらわず、自分で開けるべきだ"
           },
           {
             "clientOptionKey": "option-4",
@@ -477,7 +477,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "早く眠れて、朝も楽に起きられるようになった"
+            "text": "早く眠れて、朝起きるのも楽になった"
           },
           {
             "clientOptionKey": "option-2",
@@ -489,7 +489,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "台所で本を読むようになった"
+            "text": "スマートフォンを台所で見るようになった"
           }
         ],
         "correctOptionKey": "option-1"

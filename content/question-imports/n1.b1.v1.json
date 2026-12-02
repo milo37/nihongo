@@ -1302,11 +1302,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "申し込みが多い場合は、先に申し込んだ人から決まる。"
+            "text": "応募が多いときは、早く申し込んだ人に決まる。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "区画は、家族以外の人になら貸してもよい。"
+            "text": "区画は、家族以外の人になら貸しても構わない。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1314,7 +1314,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "花壇型の区画は、車いすを利用している人が優先される。"
+            "text": "車いすの人の申し込みは、花壇型で優先される。"
           }
         ],
         "correctOptionKey": "option-4"

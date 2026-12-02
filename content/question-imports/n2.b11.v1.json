@@ -1343,7 +1343,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "彼の意見はだれも聞いていない。"
+            "text": "彼の意見はまだだれも聞いていない。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1537,7 +1537,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "新しいシステムを初めて買ってみた。"
+            "text": "新しいシステムを初めて自分で買ってみた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1611,7 +1611,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "その件ははっきりしないまま終わった。"
+            "text": "その件は結論が出ずに終わった。"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1636,7 +1636,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "兄はときどきジョギングをしている。"
+            "text": "兄はときどき気が向いたらジョギングをしている。"
           },
           {
             "clientOptionKey": "option-3",
