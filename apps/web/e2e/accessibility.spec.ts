@@ -1,5 +1,4 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expectTextWithoutRuby } from './rubyText'
 import { expect, test } from '@playwright/test'
 import { createHash } from 'node:crypto'
 import { getCurrentPrincipalResponseSchema } from '@nihongo/contracts/auth/get-current-principal'
@@ -2399,16 +2398,18 @@ test('learner routes pass KO/JA axe, state, viewport, motion, and forced-colors 
       (url) => url.searchParams.get('question') === item.question.id
     )
     await expect(selectedArticle).toHaveCount(1)
-    await expectTextWithoutRuby(
-      selectedArticle.locator('#selected-result-question-title'),
-      item.question.questionText
-    )
+    await expect(
+      selectedArticle.getByRole('heading', {
+        name: item.question.questionText,
+        exact: true
+      })
+    ).toBeVisible()
     if (!item.question.explanationKo) {
       throw new Error('Accessibility Korean explanation fixture is missing.')
     }
-    const explanation = selectedArticle.locator('.explanation-text')
-    await expect(explanation).toHaveAttribute('lang', 'ko')
-    await expectTextWithoutRuby(explanation, item.question.explanationKo)
+    await expect(
+      selectedArticle.getByText(item.question.explanationKo, { exact: true })
+    ).toHaveAttribute('lang', 'ko')
     // One explanation in the screen language, no language tabs.
     await expect(selectedArticle.getByRole('tablist')).toHaveCount(0)
     // The missing-Japanese notice shows only on the Japanese screen (G).
@@ -2443,10 +2444,12 @@ test('learner routes pass KO/JA axe, state, viewport, motion, and forced-colors 
   await expect(page).toHaveURL(
     (url) => url.searchParams.get('question') === targetQuestion.question.id
   )
-  await expectTextWithoutRuby(
-    selectedArticle.locator('#selected-result-question-title'),
-    targetQuestion.question.questionText
-  )
+  await expect(
+    selectedArticle.getByRole('heading', {
+      name: targetQuestion.question.questionText,
+      exact: true
+    })
+  ).toBeVisible()
   await flushTransportEvidence(transport)
   expect(transport.requests).toHaveLength(explanationRequestsBefore)
 
