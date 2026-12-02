@@ -54,6 +54,46 @@ const rubyWord = (surface: string, reading: string): string | null => {
     .join('')
 }
 
+// A digit with its reading just before, e.g. {十|じゅう}: 十一人 stays いちにん.
+const AFTER_DIGIT = String.raw`(?<!\{[一二三四五六七八九十百千]\|[ぁ-ゖ]+\})`
+
+/**
+ * Counter readings the analyzer reads digit by digit, as reviewers corrected
+ * them (#1405): 四時 よじ, 九時 くじ, 七時 しちじ, 四人 よにん, 一人 ひとり,
+ * 二人 ふたり, X十分 じゅっぷん, 一しゅうかん・一か月・一こ いっ, 十こ じゅっ,
+ * 六こ ろっ, 四年 よねん, 何曜日 なんようび, 十七日 じゅうしちにち and 〜の日 ひ.
+ */
+const COUNTER_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
+  [/\{四\|よん\}(?=\{(?:時|人\|にん|年))/gu, '{四|よ}'],
+  [/\{九\|きゅう\}(?=\{時)/gu, '{九|く}'],
+  [/\{七\|なな\}(?=\{時)/gu, '{七|しち}'],
+  [
+    new RegExp(`${AFTER_DIGIT}\\{一\\|いち\\}\\{人\\|にん\\}`, 'gu'),
+    '{一人|ひとり}'
+  ],
+  [
+    new RegExp(`${AFTER_DIGIT}\\{二\\|に\\}\\{人\\|にん\\}`, 'gu'),
+    '{二人|ふたり}'
+  ],
+  [
+    /(\{[二三四五六七八九]\|[ぁ-ゖ]+\})\{十\|じゅう\}\{分\|ふん\}/gu,
+    '$1{十|じゅっ}{分|ぷん}'
+  ],
+  [/\{一\|いち\}(?=しゅうかん|\{週|か\{?月|こ)/gu, '{一|いっ}'],
+  [/\{十\|じゅう\}(?=こ)/gu, '{十|じゅっ}'],
+  [/\{六\|ろく\}(?=こ)/gu, '{六|ろっ}'],
+  [/\{何\|なに\}(?=\{曜)/gu, '{何|なん}'],
+  [/(\{十\|じゅう\})\{七\|なな\}(?=\{日\|にち\})/gu, '$1{七|しち}'],
+  [/の\{日\|にち\}/gu, 'の{日|ひ}']
+]
+
+/** Applies the counter readings to a draft ruby string. */
+export const fixCounterReadings = (ruby: string): string =>
+  COUNTER_READINGS.reduce(
+    (current, [pattern, replacement]) => current.replace(pattern, replacement),
+    ruby
+  )
+
 /**
  * Builds the reviewable ruby string from analyzer tokens. Tokens must cover
  * the text in order; text the analyzer skipped (spaces) is kept as is. Kanji
@@ -92,7 +132,7 @@ export const draftRuby = (
       ? `{${token.surface}|${reading}}`
       : token.surface
   }
-  return ruby + text.slice(cursor)
+  return fixCounterReadings(ruby + text.slice(cursor))
 }
 
 /**
