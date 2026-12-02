@@ -1,5 +1,6 @@
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
+import { toGradedFurigana } from '@app/practice/session/passageFurigana'
 import type { GradedFurigana } from '@app/practice/session/passageFurigana'
 import type {
   ListeningAudioRef,
@@ -29,7 +30,7 @@ interface StudyResultQuestionView {
   listeningScript?: ListeningScript | null
   /** #1389: the reviewed readings, as on the solve screen; null if none. */
   passageFurigana?: readonly FuriganaSegment[] | null
-  /** furi3: question, option and explanation readings (not sent yet). */
+  /** #1413: question, option and explanation readings. */
   furigana?: GradedFurigana
   questionText: string
   options: PracticeQuestionOption[]
@@ -97,6 +98,7 @@ export const toCanonicalStudyResultView = (
         listeningAudio: item.question.listeningAudio ?? null,
         listeningScript: item.question.listeningScript ?? null,
         passageFurigana: item.question.passageFurigana ?? null,
+        furigana: toGradedFurigana(item.question),
         questionText: item.question.questionText,
         options: item.question.options,
         difficulty: item.question.difficulty,

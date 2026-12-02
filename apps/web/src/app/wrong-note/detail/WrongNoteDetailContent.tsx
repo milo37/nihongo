@@ -114,6 +114,7 @@ export const WrongNoteDetailContent = ({
           key={data.question.id}
           className="review-passage"
           furigana={data.question.passageFurigana}
+          furiganaScope="graded"
           hasOtherFurigana={furigana.hasOther}
           isDecorative={false}
           isSamePassage={false}
@@ -131,6 +132,7 @@ export const WrongNoteDetailContent = ({
             hasFurigana
             isFuriganaOn={furigana.isFuriganaOn}
             label="question"
+            scope="graded"
           />
         </div>
       ) : null}

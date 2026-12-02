@@ -89,3 +89,90 @@ export const mockPassageFurigana = (
 
 /** #1183 mock: the passages with reviewed readings (only these get audio). */
 export const mockFuriganaPassages = (): string[] => [...BY_PASSAGE.keys()]
+
+// #1413 mock: readings for any graded text (question, option, explanation),
+// found by word. Only whole kanji words, longest first, so a word inside a
+// longer one is not read twice; a text with none of them gets null.
+const WORDS: ReadonlyArray<readonly [string, string]> = (
+  [
+    ['自転車', 'じてんしゃ'],
+    ['図書館', 'としょかん'],
+    ['会社', 'かいしゃ'],
+    ['電車', 'でんしゃ'],
+    ['時間', 'じかん'],
+    ['運動', 'うんどう'],
+    ['先月', 'せんげつ'],
+    ['仕事', 'しごと'],
+    ['場所', 'ばしょ'],
+    ['今日', 'きょう'],
+    ['毎朝', 'まいあさ'],
+    ['学校', 'がっこう'],
+    ['先生', 'せんせい'],
+    ['友達', 'ともだち'],
+    ['日本語', 'にほんご'],
+    ['勉強', 'べんきょう'],
+    ['理由', 'りゆう'],
+    ['質問', 'しつもん'],
+    ['意味', 'いみ'],
+    ['文章', 'ぶんしょう'],
+    ['駅', 'えき'],
+    ['朝', 'あさ'],
+    ['雨', 'あめ'],
+    ['箱', 'はこ']
+  ] as const satisfies ReadonlyArray<readonly [string, string]>
+).toSorted(([a], [b]) => b.length - a.length)
+
+export const mockTextFurigana = (
+  text: string | null | undefined
+): FuriganaSegment[] | null => {
+  if (!text) return null
+  const segments: FuriganaSegment[] = []
+  const points = Array.from(text)
+  for (let at = 0; at < points.length;) {
+    const rest = points.slice(at).join('')
+    const word = WORDS.find(([base]) => rest.startsWith(base))
+    if (word) {
+      const length = Array.from(word[0]).length
+      segments.push({ start: at, length, reading: word[1] })
+      at += length
+    } else at += 1
+  }
+  return segments.length ? segments : null
+}
+
+/**
+ * #1413 mock: a graded question with its readings added, keys in the order
+ * the reviewed-question schema gives them (readings before the answer). The
+ * result write and the result read both use this, so the two copies stay
+ * equal when the mock compares them as JSON.
+ */
+export const withMockGradedFurigana = <
+  Q extends {
+    readonly questionText: string
+    readonly options: ReadonlyArray<{ readonly text: string }>
+    readonly correctOptionId: string
+    readonly explanationKo: string
+    readonly explanationJa: string | null
+    readonly listeningScript?: unknown
+  }
+>({
+  correctOptionId,
+  explanationKo,
+  explanationJa,
+  listeningScript,
+  ...question
+}: Q): Q =>
+  ({
+    ...question,
+    options: question.options.map((option) => ({
+      ...option,
+      textFurigana: mockTextFurigana(option.text)
+    })),
+    questionTextFurigana: mockTextFurigana(question.questionText),
+    explanationJaFurigana: mockTextFurigana(explanationJa),
+    explanationKoFurigana: mockTextFurigana(explanationKo),
+    correctOptionId,
+    explanationKo,
+    explanationJa,
+    listeningScript
+  }) as unknown as Q

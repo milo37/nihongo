@@ -113,6 +113,7 @@ export const ResultQuestionDetail = ({
           key={item.question.id}
           className="study-result-passage"
           furigana={item.question.passageFurigana}
+          furiganaScope="graded"
           hasOtherFurigana={furigana.hasOther}
           isDecorative={false}
           isSamePassage={false}
@@ -130,6 +131,7 @@ export const ResultQuestionDetail = ({
             hasFurigana
             isFuriganaOn={furigana.isFuriganaOn}
             label="question"
+            scope="graded"
           />
         </div>
       ) : null}

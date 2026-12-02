@@ -28,7 +28,19 @@ import { writeUiLocalePreference } from '@nihongo/browser/libs/localeStorage'
 import { mockDatabase } from '@mocks/repository/mockDatabase'
 import { mockGuestAllowance } from '@mocks/handlers/guestAllowanceHandlers'
 import { mockServer } from '@/test/server'
+import {
+  resetFuriganaForTest,
+  setFurigana
+} from '@app/practice/session/useFurigana'
 import { GUEST_SESSION_QUESTION_LIMIT } from '@nihongo/contracts/study/guest-limits'
+
+// #1413: these tests read the plain question and explanation text, so the
+// after-grading readings (on by default) are off; ResultQuestionDetail tests
+// them.
+beforeEach(() => {
+  resetFuriganaForTest()
+  setFurigana(false, 'graded')
+})
 
 const originalScrollIntoView = Object.getOwnPropertyDescriptor(
   HTMLElement.prototype,

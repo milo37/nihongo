@@ -21,7 +21,19 @@ import { http, HttpResponse } from 'msw'
 import { createMemoryRouter, Outlet, RouterProvider } from 'react-router'
 import { appI18n } from '@nihongo/browser/i18n/config'
 import { mockServer } from '@/test/server'
+import {
+  resetFuriganaForTest,
+  setFurigana
+} from '@app/practice/session/useFurigana'
 import { analyticsClient } from '@/analytics/client'
+
+// #1413: these tests read the plain question and explanation text, so the
+// after-grading readings (on by default) are off; ResultQuestionDetail tests
+// them.
+beforeEach(() => {
+  resetFuriganaForTest()
+  setFurigana(false, 'graded')
+})
 
 // Japanese text keeps marks with their letters in small spans (JLP-865), so
 // match the element whose whole text is the option, not one text node.

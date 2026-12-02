@@ -30,8 +30,8 @@ export const paragraphRuby = (
 
 /**
  * furi3: readings of a graded question beyond its passage, one list per
- * text; options by option id. The API does not send them yet (JLP-1009), so
- * until it does the switch turns on the passage alone.
+ * text; options by option id. A text the content team has not reviewed has
+ * none, and then the switch turns on the passage alone.
  */
 export type GradedFurigana = {
   readonly question?: readonly FuriganaSegment[] | null
@@ -62,3 +62,29 @@ export const textRuby = (
   isOn && segments?.length
     ? paragraphRuby({ start: 0, text }, segments)
     : undefined
+
+type Readings = readonly FuriganaSegment[] | null | undefined
+
+/**
+ * #1413: the graded readings as the API sends them (result, review and
+ * wrong-note reads), keyed for the screens. Options without readings are left
+ * out; a text without readings stays null.
+ */
+export const toGradedFurigana = (question: {
+  readonly questionTextFurigana?: Readings
+  readonly options: ReadonlyArray<{
+    readonly id: string
+    readonly textFurigana?: Readings
+  }>
+  readonly explanationJaFurigana?: Readings
+  readonly explanationKoFurigana?: Readings
+}): GradedFurigana => ({
+  question: question.questionTextFurigana ?? null,
+  options: Object.fromEntries(
+    question.options.flatMap(({ id, textFurigana }) =>
+      textFurigana?.length ? [[id, textFurigana]] : []
+    )
+  ),
+  explanationJa: question.explanationJaFurigana ?? null,
+  explanationKo: question.explanationKoFurigana ?? null
+})

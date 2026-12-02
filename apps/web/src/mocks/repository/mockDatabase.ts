@@ -79,6 +79,7 @@ import type {
   MockCanonicalGrading
 } from '@mocks/adapters/studySubmissionContractAdapter'
 import { mockSeedData } from '@mocks/data'
+import { withMockGradedFurigana } from '@mocks/data/passageFurigana'
 import { DEMO_ADMIN_ID, DEMO_USER_ID } from '@mocks/data/users'
 import {
   createMockActiveContentState,
@@ -682,7 +683,7 @@ const toCanonicalReviewedQuestion = (
   }
   const fingerprint = getQuestionVersionFingerprint(question)
 
-  return {
+  return withMockGradedFurigana({
     ...toContractPracticeQuestion(
       toPracticeQuestion(question),
       fingerprint,
@@ -692,7 +693,7 @@ const toCanonicalReviewedQuestion = (
     explanationKo: question.explanationKo,
     explanationJa: question.explanationJa,
     listeningScript: mockListeningScript(question.id)
-  }
+  })
 }
 
 const assertCanonicalProjectionEqual = (

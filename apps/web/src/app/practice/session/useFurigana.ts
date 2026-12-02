@@ -8,34 +8,58 @@ import {
 } from '@app/practice/session/passageFurigana'
 import type { GradedFurigana } from '@app/practice/session/passageFurigana'
 
-const FURIGANA_KEY = 'harumaru:furigana:v1'
+/**
+ * #1182 solve: off by default. #1413 graded (results, review, wrong notes):
+ * its own value, on by default, so turning readings off while solving does
+ * not hide them when studying the answers.
+ */
+export type FuriganaScope = 'solve' | 'graded'
 
-// #1182: off by default and kept on this device only. Held in memory too,
-// so a browser that blocks storage keeps the choice until the page reloads.
-let isOn: boolean | undefined
+const KEYS: Record<FuriganaScope, string> = {
+  solve: 'harumaru:furigana:v1',
+  graded: 'harumaru:furigana-graded:v1'
+}
+const DEFAULTS: Record<FuriganaScope, boolean> = { solve: false, graded: true }
+
+// Kept on this device only. Held in memory too, so a browser that blocks
+// storage keeps the choice until the page reloads.
+const values: Partial<Record<FuriganaScope, boolean>> = {}
 const listeners = new Set<() => void>()
 
-const read = (): boolean =>
-  (isOn ??= cachedStorage.getItem(FURIGANA_KEY) === '1')
+const read = (scope: FuriganaScope): boolean => {
+  if (values[scope] === undefined) {
+    const stored = cachedStorage.getItem(KEYS[scope])
+    values[scope] = stored === null ? DEFAULTS[scope] : stored === '1'
+  }
+  return values[scope]
+}
 
 const subscribe = (listener: () => void): (() => void) => {
   listeners.add(listener)
   return () => listeners.delete(listener)
 }
 
-export const setFurigana = (on: boolean): void => {
-  isOn = on
-  cachedStorage.setItem(FURIGANA_KEY, on ? '1' : '0')
+export const setFurigana = (
+  on: boolean,
+  scope: FuriganaScope = 'solve'
+): void => {
+  values[scope] = on
+  cachedStorage.setItem(KEYS[scope], on ? '1' : '0')
   for (const listener of listeners) listener()
 }
 
-/** Whether the passage furigana is turned on. */
-export const useFurigana = (): boolean =>
-  useSyncExternalStore(subscribe, read, () => false)
+/** Whether furigana is turned on for the solve or the graded screens. */
+export const useFurigana = (scope: FuriganaScope = 'solve'): boolean =>
+  useSyncExternalStore(
+    subscribe,
+    () => read(scope),
+    () => DEFAULTS[scope]
+  )
 
-/** Tests only: forget the value read from storage. */
+/** Tests only: forget the values read from storage. */
 export const resetFuriganaForTest = (): void => {
-  isOn = undefined
+  delete values.solve
+  delete values.graded
 }
 
 /**
@@ -44,7 +68,7 @@ export const resetFuriganaForTest = (): void => {
  * readings exist, for the wider line spacing.
  */
 export const useGradedFurigana = (furigana: GradedFurigana | undefined) => {
-  const isFuriganaOn = useFurigana()
+  const isFuriganaOn = useFurigana('graded')
   const hasOther = hasGradedFurigana(furigana)
   return {
     hasOther,

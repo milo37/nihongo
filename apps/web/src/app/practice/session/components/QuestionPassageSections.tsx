@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import type { ReactElement } from 'react'
 import { setFurigana } from '@app/practice/session/useFurigana'
+import type { FuriganaScope } from '@app/practice/session/useFurigana'
 import { PlayIcon } from '@app/practice/session/passageAudio/passageAudioIcons'
 import type { usePassageAudio } from '@app/practice/session/passageAudio/usePassageAudio'
 import { SheetTail } from '@common/components/manuscript/ManuscriptSheet'
@@ -17,7 +18,8 @@ export const PassageHead = ({
   hasFurigana,
   isFuriganaOn,
   label = 'passage',
-  onOpenForAudio
+  onOpenForAudio,
+  scope = 'solve'
 }: {
   audio?: ReturnType<typeof usePassageAudio>
   audioRowId?: string
@@ -28,6 +30,8 @@ export const PassageHead = ({
   label?: 'passage' | 'question' | 'listening'
   /** #986: opens a folded passage before the bar shows. */
   onOpenForAudio?: () => void
+  /** #1413: graded screens keep their own furigana value. */
+  scope?: FuriganaScope
 }): ReactElement => {
   const { t } = useTranslation('practice')
   return (
@@ -78,7 +82,7 @@ export const PassageHead = ({
           className="study-furigana-toggle"
           disabled={!hasFurigana}
           type="button"
-          onClick={() => setFurigana(!isFuriganaOn)}
+          onClick={() => setFurigana(!isFuriganaOn, scope)}
         >
           <span aria-hidden="true" className="study-furigana-box" />
           {/* Only the word is Japanese; the name is read in the UI language. */}
