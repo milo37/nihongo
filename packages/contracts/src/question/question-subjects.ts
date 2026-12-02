@@ -6,22 +6,12 @@ import { createApiFailureSchema } from '../common/error.js'
  * GET /api/v1/question-subjects (JLP-1001). The subjects a learner can study
  * now: at least one published question at any level. Listening also needs the
  * listening audio of the environment. The same for everyone, no sign-in.
- * Subjects come in the enum order, each at most once.
+ * The server sends them in the enum order, each once (its route test holds
+ * that); the schema does not check it, to keep the web bundle small.
  */
 export const questionSubjectsResponseSchema = z
   .object({
-    subjects: z
-      .array(questionSubjectSchema)
-      .refine(
-        (subjects) =>
-          subjects.every(
-            (subject, index) =>
-              index === 0 ||
-              questionSubjectSchema.options.indexOf(subjects[index - 1]!) <
-                questionSubjectSchema.options.indexOf(subject)
-          ),
-        { message: '과목은 정해진 순서로 한 번씩만 옵니다.' }
-      )
+    subjects: z.array(questionSubjectSchema)
   })
   .strict()
 
