@@ -85,27 +85,38 @@ export const useQuestionImport = ({
   const heading = useRef<HTMLHeadingElement>(null)
   const resultHeading = useRef<HTMLHeadingElement>(null)
   // One pending focus move at a time: a newer move (or apply starting)
-  // cancels the older frame, so the validation heading never takes focus
-  // back after apply has begun (JLP-796).
-  const focusFrame = useRef<number | null>(null)
-  const cancelFocusFrame = (): void => {
-    if (focusFrame.current !== null) cancelAnimationFrame(focusFrame.current)
-    focusFrame.current = null
+  // replaces or drops the older one, so the validation heading never takes
+  // focus back after apply has begun (JLP-796). The move runs after a render
+  // in which its heading exists: a frame-timed move could run before React
+  // rendered the result heading and focus nothing.
+  const pendingFocus = useRef<{
+    target: RefObject<HTMLHeadingElement | null>
+    revision: number
+  } | null>(null)
+  const cancelFocusMove = (): void => {
+    pendingFocus.current = null
   }
-  const focusNextFrame = (
+  const focusAfterRender = (
     target: RefObject<HTMLHeadingElement | null>,
     revision: number
   ): void => {
-    cancelFocusFrame()
-    focusFrame.current = requestAnimationFrame(() => {
-      focusFrame.current = null
-      if (selectionRevision.current === revision) target.current?.focus()
-    })
+    pendingFocus.current = { target, revision }
   }
+  useEffect(() => {
+    const move = pendingFocus.current
+    if (!move) return
+    if (selectionRevision.current !== move.revision) {
+      pendingFocus.current = null
+      return
+    }
+    if (!move.target.current) return
+    pendingFocus.current = null
+    move.target.current.focus()
+  })
   useEffect(
     () => () => {
       selectionRevision.current += 1
-      cancelFocusFrame()
+      pendingFocus.current = null
     },
     []
   )
@@ -165,7 +176,7 @@ export const useQuestionImport = ({
       if (selectionRevision.current !== revision) return
       assertActor()
       setValidated({ request: input, result, revision })
-      focusNextFrame(resultHeading, revision)
+      focusAfterRender(resultHeading, revision)
     } catch {
       /* The current mutation exposes the canonical error. */
     } finally {
@@ -187,7 +198,7 @@ export const useQuestionImport = ({
     )
       return
     operationInFlight.current = true
-    cancelFocusFrame()
+    cancelFocusMove()
     const revision = selectionRevision.current
     const digest = validated.result.validationDigest
     const importId = importIds.current.get(digest) ?? crypto.randomUUID()
@@ -203,7 +214,7 @@ export const useQuestionImport = ({
       assertActor()
       setCreatedCount(result.createdCount)
       setAppliedDigests((previous) => new Set([...previous, digest]))
-      focusNextFrame(heading, revision)
+      focusAfterRender(heading, revision)
     } catch (error) {
       if (selectionRevision.current !== revision) return
       if (
@@ -222,7 +233,7 @@ export const useQuestionImport = ({
           setRecovery(null)
           setCreatedCount(recovered.createdCount)
           setAppliedDigests((previous) => new Set([...previous, digest]))
-          focusNextFrame(heading, revision)
+          focusAfterRender(heading, revision)
         } catch (recoveryError) {
           if (selectionRevision.current !== revision) return
           setRecovery(
