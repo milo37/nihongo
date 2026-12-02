@@ -258,6 +258,7 @@ export const ToastProvider = ({
   const [toasts, setToasts] = useState<ToastRecord[]>([])
   const [announcement, setAnnouncement] = useState('')
   const toastsRef = useRef(toasts)
+  const keyIdsRef = useRef(new Map<string, string>())
   useLayoutEffect(() => {
     toastsRef.current = toasts
   }, [toasts])
@@ -299,7 +300,13 @@ export const ToastProvider = ({
       const existing = toast.key
         ? toastsRef.current.find((entry) => entry.key === toast.key)
         : undefined
-      const id = existing?.id ?? createToastId()
+      // JLP-1001: two adds with one key before a render (an effect run twice
+      // on mount) find the same id, so they merge instead of stacking.
+      const id =
+        existing?.id ??
+        (toast.key ? keyIdsRef.current.get(toast.key) : undefined) ??
+        createToastId()
+      if (toast.key) keyIdsRef.current.set(toast.key, id)
       const opener =
         typeof document === 'undefined' ? null : document.activeElement
 

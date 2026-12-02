@@ -1,3 +1,4 @@
+import { toPreviewFurigana } from './reviewedFurigana.js'
 import {
   comparePublicQuestionTags,
   type PublicPracticeQuestion
@@ -38,6 +39,15 @@ export const toPublicQuestionSummary = (
   questionType: question.questionType,
   difficulty: question.difficulty,
   questionTextPreview: createQuestionTextPreview(question.questionText),
+  ...(question.questionTextFurigana === undefined
+    ? {}
+    : {
+        questionTextPreviewFurigana: toPreviewFurigana(
+          question.questionText,
+          createQuestionTextPreview(question.questionText),
+          question.questionTextFurigana
+        )
+      }),
   tags: toSortedPublicTags(question.tags)
 })
 

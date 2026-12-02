@@ -5,6 +5,7 @@ import { linkConsent } from '@app/login/components/linkConsent'
 import { AuthFlowError } from '@nihongo/browser/app/login/authFlowErrors'
 import { SsoProviderButton } from '@app/login/components/SsoProviderButton'
 import { useStartSocialSignIn } from '@app/login/hooks/useStartSocialSignIn'
+import { useToast } from '@nihongo/browser/common/components/Toast'
 
 export type SignInNotice = { message: string; tone: 'error' | 'info' }
 
@@ -57,6 +58,19 @@ export const SignInCard = ({
   const shown: SignInNotice | null = error
     ? { message: error, tone: 'error' }
     : notice
+  // JLP-1001: a failed start or a returned outcome is a toast, not a line
+  // in the card (#1262). Errors warn; news (signed out, unlinked) informs.
+  const { addToast } = useToast()
+  const shownMessage = shown?.message
+  const shownTone = shown?.tone
+  useEffect(() => {
+    if (!shownMessage) return
+    addToast({
+      key: 'sign-in',
+      title: shownMessage,
+      variant: shownTone === 'error' ? 'warning' : 'info'
+    })
+  }, [shownMessage, shownTone, addToast])
   return (
     <div className={icon ? 'auth-panel guest-gate' : 'auth-panel'}>
       {icon ? (
@@ -72,19 +86,7 @@ export const SignInCard = ({
         {title}
       </Heading>
       <p className="auth-description">{description}</p>
-      {shown ? (
-        <p
-          className={
-            'auth-notice' + (shown.tone === 'error' ? ' auth-error' : '')
-          }
-          role={shown.tone === 'error' ? 'alert' : 'status'}
-        >
-          {shown.message}
-        </p>
-      ) : null}
-      <div
-        className={shown ? 'auth-actions auth-actions-tight' : 'auth-actions'}
-      >
+      <div className="auth-actions">
         <SsoProviderButton
           provider="google"
           label={buttonLabel ?? t('sso.continueGoogle')}

@@ -406,6 +406,12 @@ export interface DashboardRepeatedWrongCandidate {
   readonly level: DashboardInsightLevel
   readonly questionId: string
   readonly questionPreview: string
+  /** JLP-1006: reviewed readings of the preview; null or absent without. */
+  readonly questionPreviewFurigana?: ReadonlyArray<{
+    readonly start: number
+    readonly length: number
+    readonly reading: string
+  }> | null
   readonly status: 'NEW' | 'REVIEWING' | 'AGAIN'
   readonly subject: DashboardInsightSubject
   readonly wrongCount: number
@@ -468,6 +474,12 @@ interface DashboardRepeatedWrongRecommendation extends RankedRecommendation {
     readonly level: DashboardInsightLevel
     readonly questionId: string
     readonly questionPreview: string
+    /** JLP-1006: reviewed readings of the preview; null or absent without. */
+    readonly questionPreviewFurigana?: ReadonlyArray<{
+      readonly start: number
+      readonly length: number
+      readonly reading: string
+    }> | null
     readonly subject: DashboardInsightSubject
     readonly wrongCount: number
   }
@@ -842,6 +854,9 @@ export const buildDashboardRecommendations = (
         subject: repeated.subject,
         questionId: repeated.questionId,
         questionPreview: repeated.questionPreview,
+        ...(repeated.questionPreviewFurigana === undefined
+          ? {}
+          : { questionPreviewFurigana: repeated.questionPreviewFurigana }),
         wrongCount: repeated.wrongCount,
         lastWrongAt: repeated.lastWrongAt
       },
