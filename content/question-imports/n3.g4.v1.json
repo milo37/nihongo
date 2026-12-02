@@ -1,0 +1,829 @@
+{
+  "items": [
+    {
+      "clientItemId": "n3-g4-vocabulary-01",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "電気代を「節約」するために、使わない部屋の明かりを消している。「節約」の読み方として正しいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 節約 = せつやく(절약)\nせつかく는 「約」을 「かく」로, せちやく는 「せつ」를 「せち」로 잘못 읽었고, せつやっく는 없는 촉음을 넣었습니다.",
+        "explanationJa": "ポイント：節約＝せつやく\n「せつかく」「せちやく」「せつやっく」は どれも 音が 違います。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "せつかく"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "せちやく"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "せつやく"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "せつやっく"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-02",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "あの店の店員は、いつも「笑顔」で客を迎えている。「笑顔」の読み方として正しいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 笑顔 = えがお(웃는 얼굴)\nえかお는 「が」의 탁음을 빠뜨렸고, しょうがん은 두 글자를 음독으로, わらいがお는 「笑」를 「わらい」로 읽은 틀린 읽기입니다.",
+        "explanationJa": "ポイント：笑顔＝えがお\n「えかお」は「が」の濁音がなく、「しょうがん」「わらいがお」は読み方が違います。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "えがお"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "えかお"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "しょうがん"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "わらいがお"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-03",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この川は見た目より「深い」ので、泳がないでください。「深い」の読み方として正しいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 深い = ふかい(깊다)\nふるい는 「古い」(오래되다), こわい는 「怖い」(무섭다), ふとい는 「太い」(굵다)의 읽기입니다.",
+        "explanationJa": "ポイント：深い＝ふかい\n「ふるい」は「古い」、「こわい」は「怖い」、「ふとい」は「太い」の読み方です。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ふるい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "こわい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ふとい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ふかい"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-04",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "店の人にプレゼントをきれいな紙で「包んで」もらった。「包んで」の読み方として正しいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 包む = つつむ(싸다, 포장하다)\nつかんで는 「つかむ」(쥐다), たのんで는 「頼んで」(부탁하다), かこんで는 「囲んで」(둘러싸다)의 읽기입니다.",
+        "explanationJa": "ポイント：包む＝つつむ\n「つかんで」は「つかむ」、「たのんで」は「頼んで」、「かこんで」は「囲んで」の読み方です。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "つつんで"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "つかんで"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "たのんで"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "かこんで"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-05",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "どちらの道を行けばいいか、すぐには「判断」できなかった。「判断」の読み方として正しいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 判断 = はんだん(판단)\nばんだん은 「は」에 탁음을 붙였고, はんたん은 「だ」의 탁음을 빠뜨렸고, はんどう는 「断」를 다르게 읽은 것입니다.",
+        "explanationJa": "ポイント：判断＝はんだん\n「ばんだん」「はんたん」「はんどう」は音が違います。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はんだん"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ばんだん"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "はんたん"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "はんどう"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-06",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "弟はゲームに「ねっちゅう」して、宿題をするのを忘れた。「ねっちゅう」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ねっちゅう = 熱中(열중)\n熱仲·熱忠은 「中」 대신 소리가 같은 「仲」「忠」을 썼고, 暑中은 「しょちゅう」(한여름)라는 다른 말입니다.",
+        "explanationJa": "ポイント：ねっちゅう＝熱中\n「仲」「忠」は「中」と同じ音の別の字です。「暑中」は「しょちゅう」と読む別の言葉です。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "熱中"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "熱仲"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "暑中"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "熱忠"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-07",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "クラスのみんなで「きょうりょく」して、教室をきれいにした。「きょうりょく」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: きょうりょく = 協力(협력)\n함께 힘을 모았으므로 「協力」입니다. 強力(강력)는 소리가 같은 다른 말이고, 共力·協刀는 비슷한 소리·모양의 한자를 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：きょうりょく＝協力\nみんなで力を合わせたので「協力」です。「強力」は力が強いという別の言葉で、「共力」「協刀」はありません。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "強力"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "共力"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "協力"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "協刀"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-08",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "遠くにいる友達の名前を、大きな声で「さけんだ」。「さけんだ」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: さけぶ = 叫ぶ(외치다)\n呼んだ는 「よんだ」(불렀다)로 읽는 다른 말이고, 叶んだ·招んだ는 「さけぶ」로 읽지 않는 한자를 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：さけぶ＝叫ぶ\n「呼んだ」は「よんだ」と読む別の言葉です。「叶」「招」は「さけぶ」とは読みません。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "呼んだ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "叶んだ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "招んだ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "叫んだ"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-09",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "野菜には体に必要な「えいよう」がたくさんある。「えいよう」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: えいよう = 栄養(영양)\n栄様·栄洋은 「養」 대신 소리가 같은 「様」「洋」을, 営養은 「栄」와 모양이 비슷한 「営」을 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：えいよう＝栄養\n「様」「洋」は「養」と同じ音、「営」は「栄」と形が似ている別の字です。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "栄様"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "栄養"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "営養"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "栄洋"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-10",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "暑いので、ジュースに「こおり」を入れて飲んだ。「こおり」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: こおり = 氷(얼음)\n水(물)·永(길 영)·泳(헤엄칠 영)은 모양이 비슷한 다른 한자입니다.",
+        "explanationJa": "ポイント：こおり＝氷\n「水」「永」「泳」は形が似ていますが、違う字です。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "水"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "永"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "氷"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "泳"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-11",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "この機械は（　）が簡単で、初めての人でもすぐに使える。",
+        "passage": null,
+        "explanationKo": "핵심: 操作 = 조작(기계를 다루는 것)\n처음인 사람도 바로 쓸 수 있다는 것은 다루기 쉽다는 뜻이므로 「操作」입니다. 製作(제작)·発明(발명)·修理(수리)는 「すぐに使える」와 이어지지 않습니다.",
+        "explanationJa": "ポイント：操作（機械を動かすこと）\nすぐに使えるのは操作が簡単だからです。「製作」「発明」「修理」は「使える」と合いません。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "操作"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "製作"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "発明"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "修理"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-12",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "冷蔵庫に入れておかないと、牛乳が（　）しまう。",
+        "passage": null,
+        "explanationKo": "핵심: くさる = 상하다, 썩다\n냉장고에 넣지 않으면 우유가 상한다는 뜻입니다. こわれる(부서지다)는 물건, やぶれる(찢어지다)는 종이·옷, ほどける(풀리다)는 끈에 씁니다.",
+        "explanationJa": "ポイント：くさる（食べ物が悪くなる）\n「こわれる」は機械など、「やぶれる」は紙や服、「ほどける」はひもに使います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "こわれて"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "やぶれて"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "くさって"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ほどけて"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-13",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "隣の部屋で赤ちゃんが寝ているので、（　）声で話してください。",
+        "passage": null,
+        "explanationKo": "핵심: 小さな声 = 작은 목소리\n아기가 자고 있으니 작은 소리로 말하라는 뜻입니다. 短い(짧다)·狭い(좁다)·浅い(얕다)는 「声」를 꾸미지 않습니다.",
+        "explanationJa": "ポイント：小さな声\n「短い」「狭い」「浅い」は「声」には使いません。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "短い"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "狭い"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "浅い"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "小さな"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-14",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "明日から夏休みなので、子どもたちは朝から（　）している。",
+        "passage": null,
+        "explanationKo": "핵심: わくわく = 설렘, 두근두근 기대함\n여름방학을 앞두고 들떠 있다는 뜻입니다. いらいら는 짜증, ふらふら는 비틀비틀, ぺこぺこ는 배고픔이라 맞지 않습니다.",
+        "explanationJa": "ポイント：わくわく（楽しみで落ち着かない）\n「いらいら」は怒っているようす、「ふらふら」は体がゆれるようす、「ぺこぺこ」はおなかがすいたようすです。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "いらいら"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ふらふら"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ぺこぺこ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "わくわく"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-15",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "財布を（　）しまったので、交番に行って相談した。",
+        "passage": null,
+        "explanationKo": "핵심: 落とす = 떨어뜨리다, 잃어버리다\n지갑을 잃어버려 파출소에 상담하러 갔다는 뜻입니다. 預ける(맡기다)·拾う(줍다)·貸す(빌려주다)는 「~てしまった」로 곤란한 상황이 되지 않습니다.",
+        "explanationJa": "ポイント：落とす（なくす）\n財布をなくしたので交番へ行きました。「預ける」「拾う」「貸す」では困ったことになりません。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "預けて"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "拾って"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "落として"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "貸して"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-16",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "彼は「いつのまにか」部屋からいなくなっていた。意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: いつのまにか = 어느새\n모르는 사이에 없어졌다는 뜻이라 「気づかないうちに」입니다. 「みんなよりずっと先に」(모두보다 훨씬 먼저), 「ずっと前から」(오래전부터), 「しばらくの間」(한동안)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：いつのまにか＝気づかないうちに\nほかは意味が違います。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "気づかないうちに"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "みんなよりずっと先に"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ずっと前から"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "しばらくの間"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-17",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "駅までの道を「たずねた」。意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: (길을) たずねる = 묻다\n「道をたずねる」는 길을 묻는다는 뜻이라 「聞いた」입니다. 歩いた(걸었다)·探した(찾았다)·教えた(가르쳐 주었다)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：道をたずねる＝道を聞く\n「歩く」「探す」「教える」は、道について聞くことではありません。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "歩いた"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "聞いた"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "探した"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "教えた"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-18",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "彼の話は「でたらめ」だった。意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: でたらめ = 엉터리, 근거 없는 말\n「でたらめな話」는 사실이 아닌 엉터리 이야기라 「うそばかり」입니다. 너무 길다·매우 재미있다·알기 어렵다는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：でたらめ＝うそばかり\n「長すぎる」「とても面白い」「わかりにくい」は意味が違います。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "長すぎる"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "とても面白い"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "わかりにくい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "うそばかり"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-19",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "会議の時間を「ずらした」。意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ずらす = (시간·위치를) 옮기다, 늦추다\n회의 시간을 옮겼다는 뜻이라 「変えた」입니다. 決めた(정했다)·守った(지켰다)·忘れた(잊었다)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：ずらす＝少し変える\n「決めた」「守った」「忘れた」は意味が違います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "決めた"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "変えた"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "守った"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "忘れた"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-20",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "この店のパンは「評判がいい」。意味が最も近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 評判がいい = 평판이 좋다\n많은 사람이 칭찬한다는 뜻입니다. 값이 싸다, 종류가 많다, 매일 아침 굽는다는 것은 평판과 다른 내용입니다.",
+        "explanationJa": "ポイント：評判がいい＝多くの人がほめている\nほかは値段や種類など、評判とは違うことです。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "値段がとても安い"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "多くの人がほめている"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "種類がとても多い"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "毎朝早く店で焼いている"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-21",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「くやしい」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: くやしい = 분하다, 억울하다\n한 점 차로 져서 분하다는 쓰임이 맞습니다. 너무 더운 방은 「暑い」, 엄마를 만난 기쁨은 「うれしかった」, 쓴 약은 「苦い」를 씁니다.",
+        "explanationJa": "ポイント：くやしい（負けたり失敗したりして残念で腹が立つ）\n部屋は「暑い」、母に会えたときは「うれしい」、薬の味は「苦い」です。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "この部屋は暖房が強すぎて、くやしい。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "あと一点で負けてしまい、とてもくやしい。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "久しぶりに母に会えて、くやしかった。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "この薬はとても苦くて、くやしい味がする。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-22",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「たまたま」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: たまたま = 우연히, 마침\n역에서 우연히 옛 친구를 만났다는 쓰임이 맞습니다. 매일 하는 습관은 「いつも」, 내일 날씨 추측은 「たぶん」, 늘 약속을 지키는 사람은 「必ず」 등을 씁니다.",
+        "explanationJa": "ポイント：たまたま（偶然）\n毎朝の習慣は「いつも」、天気の予想は「たぶん」、約束をよく守る人は「必ず」などを使います。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "毎朝たまたまジョギングをしている。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "駅でたまたま昔の友達に会った。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "たまたま明日は雨が降るだろう。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "彼はたまたま約束を守る人だ。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-23",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「ほどく」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ほどく = (매듭·끈을) 풀다\n꽉 묶은 끈을 풀었다는 쓰임이 맞습니다. 문제는 「解いた(といた)」, 언 고기는 「解凍した」, 친구와는 「仲直りした」라고 합니다.",
+        "explanationJa": "ポイント：ほどく（結んだものをとく）\n問題は「解く（とく）」、肉は「解凍する」、友達とは「仲直りする」を使います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "きつく結んだひもを、やっとほどいた。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "難しい数学の問題を、やっとほどいた。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "冷凍の肉を、電子レンジでほどいた。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "けんかした友達と、やっとほどいた。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-24",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「おぼれる」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: おぼれる = (물에) 빠지다\n바다에서 헤엄치던 아이가 물에 빠질 뻔했다는 쓰임이 맞습니다. 비에 젖은 옷은 「ぬれて」, 졸린 것은 「眠ってしまいそうに」, 넘치는 수프는 「あふれて」를 씁니다.",
+        "explanationJa": "ポイント：おぼれる（水の中で泳げなくなる）\n服は「ぬれる」、眠いときは「眠ってしまう」、スープは「あふれる」を使います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "急に雨が降って、服がすっかりおぼれてしまった。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "眠くて、授業中に何度もおぼれそうになった。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "海で泳いでいた子どもがおぼれそうになった。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "スープを作りすぎて、なべからおぼれてしまった。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n3-g4-vocabulary-25",
+      "content": {
+        "level": "N3",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「受け取る」の使い方として最もよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 受け取る = 받다, 수령하다\n엄마가 보낸 짐을 우체국에서 받았다는 쓰임이 맞습니다. 질문에는 「答えた」, 빌린 책은 「返した」, 새날은 「迎えた」를 씁니다.",
+        "explanationJa": "ポイント：受け取る（送られたものなどをもらう）\n質問は「答える」、借りた本は「返す」、新しい一日は「迎える」を使います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "授業中、先生の質問に手をあげてすぐ受け取った。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "友達に借りていた本を、昨日駅で友達に受け取った。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "朝早く起きて、気持ちよく新しい一日を受け取った。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "郵便局で、母から送られてきた荷物を受け取った。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    }
+  ]
+}

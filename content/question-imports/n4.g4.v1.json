@@ -1,0 +1,829 @@
+{
+  "items": [
+    {
+      "clientItemId": "n4-g4-vocabulary-01",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "父は 車の 「工場」で 働いて います。「工場」の 読み方は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 工場 = こうじょう(공장)\nこうじょ는 「じょう」를 짧게 읽었고, くじょう는 「工」를 「く」로, こうしょう는 「場」의 탁음을 빠뜨린 것입니다.",
+        "explanationJa": "ポイント：工場＝こうじょう\n「こうじょ」は「じょう」が みじかく、「くじょう」「こうしょう」は 音が ちがいます。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "こうじょう"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "こうじょ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "くじょう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "こうしょう"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-02",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "食事の 前に 手を 「洗って」 ください。「洗って」の 読み方は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 洗う = あらう(씻다)\nわらって는 「笑って」(웃다), ならって는 「習って」(배우다), はらって는 「払って」(지불하다)의 읽기입니다.",
+        "explanationJa": "ポイント：洗う＝あらう\n「わらって」は「笑って」、「ならって」は「習って」、「はらって」は「払って」の 読み方です。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "わらって"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ならって"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あらって"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "はらって"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-03",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "ホテルの 人は とても 「親切」でした。「親切」の 読み方は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 親切 = しんせつ(친절)\nしんせち는 「つ」를 「ち」로, しんぜつ는 「せ」에 탁음을 붙였고, おやせつ는 「親」를 훈독(おや)으로 읽은 것입니다.",
+        "explanationJa": "ポイント：親切＝しんせつ\n「しんせち」「しんぜつ」は 音が ちがい、「おやせつ」は「親」を「おや」と 読んだ まちがいです。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "しんせち"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "しんせつ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "しんぜつ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "おやせつ"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-04",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "つぎの 駅は 「急行」が 止まりません。「急行」の 読み方は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 急行 = きゅうこう(급행)\nきゅこう는 「きゅう」를 짧게, きゅうぎょう는 「行」를 「ぎょう」로, いそこう는 「急」를 훈독(いそぐ)으로 읽은 것입니다.",
+        "explanationJa": "ポイント：急行＝きゅうこう\n「きゅこう」は「きゅう」が みじかく、「きゅうぎょう」「いそこう」は 読み方が ちがいます。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "きゅこう"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "きゅうぎょう"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "いそこう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "きゅうこう"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-05",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "EASY",
+        "questionText": "この 町には 大きな 「港」が あります。「港」の 読み方は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 港 = みなと(항구)\nみさき는 「岬」(곶), みやこ는 「都」(도읍)의 읽기이고, みなど는 「と」에 탁음을 잘못 붙인 것입니다.",
+        "explanationJa": "ポイント：港＝みなと\n「みさき」は「岬」、「みやこ」は「都」の 読み方です。「みなど」は まちがいです。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "みさき"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "みなど"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "みやこ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "みなと"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-06",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "日曜日の 朝、家族で 「きょうかい」へ 行きます。正しい 漢字は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: きょうかい = 教会(교회)\n教界는 「宗教界」처럼 쓰는 같은 소리의 다른 말이고, 教回은 「回」를, 郊会는 「教」와 모양이 비슷한 「郊」를 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：きょうかい＝教会\n「教界」は おなじ 音の べつの ことばです。「回」は「会」と、「郊」は「教」と にて いますが、ちがう 漢字です。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "教界"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "教回"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "郊会"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "教会"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-07",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "京都では 古い 「りょかん」に とまりました。正しい 漢字は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: りょかん = 旅館(여관)\n族館·施館은 「旅」와 모양이 비슷한 「族」「施」를, 旅官은 「館」 대신 소리가 같은 「官」을 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：りょかん＝旅館\n「族」「施」は「旅」と、「官」は「館」と にて いますが、ちがう 漢字です。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "族館"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "旅官"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "旅館"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "施館"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-08",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "こくばんの 字を ノートに 「うつしました」。正しい 漢字は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: (글자를) うつす = 写す(베껴 쓰다)\n칠판 글씨를 노트에 베꼈으므로 「写す」입니다. 移す는 장소를 옮기다, 映す는 비추다라는 다른 말이고, 与す는 없는 표기입니다.",
+        "explanationJa": "ポイント：字を うつす＝写す\n「移す」は ばしょを かえる こと、「映す」は かがみなどに 見せる ことです。「与す」は ありません。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "移しました"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "写しました"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "映しました"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "与しました"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-09",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "まどから 明るい 「ひかり」が 入って きます。正しい 漢字は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ひかり = 光(빛)\n先(먼저)·兄(형)·元(근원)은 아랫부분 모양이 비슷한 다른 한자입니다.",
+        "explanationJa": "ポイント：ひかり＝光\n「先」「兄」「元」は 下の 形が にて いますが、ちがう 漢字です。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "先"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "兄"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "光"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "元"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-10",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "EASY",
+        "questionText": "この 店は 「しなもの」が 多いです。正しい 漢字は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: しなもの = 品物(물건, 상품)\n口物은 「品」을 「口」 하나로, 品者는 「物」 대신 「者」를, 晶物은 모양이 비슷한 「晶」를 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：しなもの＝品物\n「口」「晶」は「品」と、「者」は「物」と にて いますが、ちがいます。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "口物"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "品物"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "品者"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "晶物"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-11",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "わたしは こまかい ことは（　）気に しません。",
+        "passage": null,
+        "explanationKo": "핵심: ちっとも + ない = 조금도 ~않다\n뒤에 「しません」(부정)이 있으므로 「ちっとも」입니다. きっと는 틀림없이(추측), しっかり는 단단히·확실히, もっと는 더라서 「조금도 신경 쓰지 않는다」는 뜻이 되지 않습니다.",
+        "explanationJa": "ポイント：ちっとも〜ない（すこしも〜ない）\n「しません」と いっしょに つかうので「ちっとも」です。「きっと」は 「たぶん そうだ」と 思う とき、「しっかり」「もっと」も いみが ちがいます。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ちっとも"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "きっと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "しっかり"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "もっと"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-12",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "めがねを かけると、字が（　）見えます。",
+        "passage": null,
+        "explanationKo": "핵심: はっきり = 또렷하게\n안경을 쓰면 글자가 또렷하게 보인다는 뜻입니다. すっかり는 완전히, ゆっくり는 천천히, びっくり는 깜짝 놀람이라 「見えます」를 꾸미기에 맞지 않습니다.",
+        "explanationJa": "ポイント：はっきり（よく わかる ように）\nめがねで 字が はっきり 見えます。「すっかり」「ゆっくり」「びっくり」は あいません。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "すっかり"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "はっきり"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ゆっくり"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "びっくり"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-13",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "ケーキを 作るのに（　）して、まっくろに なって しまいました。",
+        "passage": null,
+        "explanationKo": "핵심: しっぱい(失敗) = 실패\n케이크가 새까맣게 탔으므로 만드는 데 실패한 것입니다. せいこう(성공)는 반대 뜻이고, けんぶつ(구경)·よやく(예약)는 「作るのに」와 이어지지 않습니다.",
+        "explanationJa": "ポイント：しっぱい（うまく いかない こと）\nケーキが まっくろに なったので しっぱいです。「せいこう」は はんたいの いみ、「けんぶつ」「よやく」は あいません。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "せいこう"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "しっぱい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "けんぶつ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "よやく"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-14",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "いちばん なかが よかった 友だちが 引っこして しまったので、とても（　）です。",
+        "passage": null,
+        "explanationKo": "핵심: さびしい = 외롭다, 쓸쓸하다\n친한 친구가 이사 가서 쓸쓸하다는 뜻입니다. うれしい(기쁘다)는 반대 감정이고, うつくしい(아름답다)·やさしい(상냥하다)는 기분을 나타내지 않습니다.",
+        "explanationJa": "ポイント：さびしい\n友だちが 引っこしたので さびしいです。「うれしい」は はんたいの 気もち、「うつくしい」「やさしい」は 気もちでは ありません。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "さびしい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "うれしい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "うつくしい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "やさしい"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-15",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "この 店は 品物が 多くて、なんでも（　）います。",
+        "passage": null,
+        "explanationKo": "핵심: そろう = (필요한 것이) 다 갖춰지다\n물건이 많아서 무엇이든 다 있다는 뜻입니다. ふとる(살찌다)·すべる(미끄러지다)·こまる(곤란하다)는 「なんでも」와 이어지지 않습니다.",
+        "explanationJa": "ポイント：そろう（ぜんぶ ある）\n品物が 多いので なんでも そろって います。「ふとる」「すべる」「こまる」は あいません。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ふとって"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "そろって"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "すべって"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "こまって"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-16",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "田中さんは 「きゅうに」 立ち上がりました。この 文と だいたい 同じ 意味の 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: きゅうに = 갑자기\n「きゅうに」는 「とつぜん」과 같은 뜻입니다. ゆっくり(천천히)·しずかに(조용히)·やっと(겨우)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：きゅうに＝とつぜん\n「ゆっくり」「しずかに」「やっと」は いみが ちがいます。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "田中さんは ゆっくり 立ち上がりました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "田中さんは しずかに 立ち上がりました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "田中さんは やっと 立ち上がりました。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "田中さんは とつぜん 立ち上がりました。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-17",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "この 本は 「やくに たちます」。この 文と だいたい 同じ 意味の 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: やくに たつ = 도움이 되다\n이 책은 쓰면 도움이 된다는 뜻이라 「使うと たすかります」입니다. 졸리다, 비싸다, 전에 읽었다는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：やくに たつ＝使うと たすかる\nほかの 文は いみが ちがいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "この 本は 読むと ねむく なります。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "この 本は とても 高いです。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "この 本は 前に 読みました。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "この 本は 使うと たすかります。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-18",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "この 店は いつも 「こんで」 います。この 文と だいたい 同じ 意味の 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: こむ = 붐비다\n가게가 붐빈다는 것은 사람이 많다는 뜻입니다. 사람이 적다는 반대이고, 물건이 싸다·밤늦게까지 한다는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：こむ＝人が 多い\n「人が 少ない」は はんたい、ほかは いみが ちがいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "この 店は いつも 人が 少ないです。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "この 店は いつも 品物が 安いです。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "この 店は いつも 人が 多いです。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "この 店は いつも 夜 おそいです。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-19",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "母は いつも 「にこにこして」 います。この 文と だいたい 同じ 意味の 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: にこにこする = 싱글벙글 웃다\n「にこにこ」는 기분 좋게 웃는 모양이라 「わらって います」입니다. おこる(화내다)·なく(울다)·ねる(자다)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：にこにこする＝わらう\n「おこる」「なく」「ねる」は いみが ちがいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "母は いつも おこって います。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "母は いつも ないて います。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "母は いつも わらって います。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "母は いつも ねて います。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-20",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "わたしは 「おととし」 日本へ 来ました。この 文と だいたい 同じ 意味の 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: おととし = 재작년(2년 전)\n「おととし」는 2년 전입니다. 1년 전은 「去年」, 3년 전, 2년 뒤는 때가 다릅니다.",
+        "explanationJa": "ポイント：おととし＝二年前\n一年前は「去年」です。三年前、二年後は ちがいます。",
+        "tagNames": ["vocab.basic-noun"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "わたしは 一年前に 日本へ 来ました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "わたしは 三年前に 日本へ 来ました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "わたしは 二年後に 日本へ 来ます。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "わたしは 二年前に 日本へ 来ました。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-21",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「おどろく」の 使い方が 正しい 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: おどろく = 놀라다\n생각보다 점수가 좋아서 놀랐다는 쓰임이 맞습니다. 감기로 하루 종일 누워 있었다면 「ねて いました」, 길을 물을 때는 「聞きました」, 공원에서 개와 하는 것은 「さんぽします」입니다.",
+        "explanationJa": "ポイント：おどろく（びっくりする）\nかぜの ときは「ねて いました」、道は「聞きました」、犬とは「さんぽします」と いいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "テストの 点が とても よくて、おどろきました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "かぜを ひいて、きのうは 一日中 おどろきました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "きのう 駅で となりの 人に 道を おどろきました。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "毎朝 公園で 犬と いっしょに おどろきます。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-22",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「わかす」の 使い方が 正しい 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: わかす = (물을) 끓이다\n차를 타려고 물을 끓였다는 쓰임이 맞습니다. 창문은 「しめました」, 셔츠는 「かわかしました」(말렸다), 냉장고에서 주스는 「ひやしました」(차게 했다)입니다.",
+        "explanationJa": "ポイント：わかす（お湯を あつく する）\nまどは「しめる」、シャツは「かわかす」、ジュースは「ひやす」を つかいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "お茶を 入れる ために、お湯を わかしました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "さむいので、へやの まどを わかしました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "洗たくした シャツを 外で わかしました。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "れいぞうこで ジュースを わかしました。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-23",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「ひどい」の 使い方が 正しい 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ひどい = 심하다, 지독하다(나쁜 정도가 큼)\n비가 심해서 우산이 망가졌다는 쓰임이 맞습니다. 친절한 선생님, 공원에서 놀자는 날씨, 기분 좋은 방처럼 좋은 내용에는 쓰지 않습니다.",
+        "explanationJa": "ポイント：ひどい（とても わるい）\nいい ことには つかいません。親切な 先生、あそびたい 天気、気持ちの いい へやには あいません。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "きのうは ひどい 雨で、かさが こわれました。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "先生は ひどい 人で、とても 親切に 教えます。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ひどい 天気なので、公園で あそびましょう。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "この へやは ひどくて、とても 気持ちが いいです。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-24",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「むかえる」の 使い方が 正しい 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: むかえる = 마중하다, 맞이하다\n역까지 친구를 마중하러 간다는 쓰임이 맞습니다. 학교에는 「行きます」, 편지는 「出しました·送りました」, 버스는 「いそぎます」가 맞습니다.",
+        "explanationJa": "ポイント：むかえる（来る 人を 待って むかえる）\n学校は「行く」、手紙は「出す」、バスに おくれない ためには「いそぐ」を つかいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "毎朝 七時に 学校を むかえます。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "友だちに 手紙を むかえました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "駅まで 友だちを むかえに 行きます。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "バスに おくれないように むかえます。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n4-g4-vocabulary-25",
+      "content": {
+        "level": "N4",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「すてる」の 使い方が 正しい 文は どれですか。",
+        "passage": null,
+        "explanationKo": "핵심: すてる = 버리다\n필요 없는 종이를 상자에 버리라는 쓰임이 맞습니다. 친구에게 옷을 준 것은 「あげました」, 자리는 「ゆずって」, 모르고 지갑을 잃은 것은 「おとして」입니다.",
+        "explanationJa": "ポイント：すてる（いらない ものを なくす）\n人に あげる ときは「あげる」、席は「ゆずる」、さいふは「おとす」を つかいます。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "いらない 紙は この はこに すてて ください。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ふるい 服を 友だちに すてて あげました。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "となりの 人に 席を すてて あげました。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "さいふを 道に すてて、こまって います。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    }
+  ]
+}

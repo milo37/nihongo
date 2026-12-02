@@ -641,6 +641,151 @@ describe('Study submission PostgreSQL transaction', () => {
     }
   })
 
+  it('#1413 결과·오답노트는 문제 문장·보기·해설 검수 후리가나를 보내고 풀이 응답에는 없다', async () => {
+    const userId = await createUser()
+    const owner = { kind: 'USER' as const, userId }
+    const startedAt = new Date()
+    const created = await sessionRepository.createRandom({
+      level: 'N5',
+      subject: 'VOCABULARY',
+      owner,
+      requestedCount: 1,
+      startedAt,
+      expiresAt: new Date(startedAt.getTime() + DAY_MS)
+    })
+    const sessionQuestion = created.session.questions[0]
+    if (!sessionQuestion) {
+      throw new Error('A published N5 vocabulary fixture is required.')
+    }
+    const version =
+      await fixtureDatabase.client.questionVersion.findUniqueOrThrow({
+        where: { id: sessionQuestion.question.questionVersionId },
+        select: {
+          id: true,
+          questionText: true,
+          explanationKo: true,
+          options: {
+            orderBy: { ordinal: 'asc' },
+            select: { id: true, text: true }
+          }
+        }
+      })
+    const firstOption = version.options[0]
+    if (!firstOption) throw new Error('The fixture has no option.')
+    // One group over the first visible character; the API checks the text
+    // and the place, not the reading itself.
+    const readingFor = (text: string) => [
+      {
+        start: Array.from(text).findIndex((char) => !/\s/u.test(char)),
+        length: 1,
+        reading: 'て'
+      }
+    ]
+    const md5 = (text: string) =>
+      createHash('md5').update(text, 'utf8').digest('hex')
+    const reviewed = (text: string) => ({
+      textMd5: md5(text),
+      segments: readingFor(text),
+      origin: 'REVIEWED' as const,
+      reviewedAt: new Date(),
+      reviewedBy: 'test'
+    })
+    const rows = [
+      await fixtureDatabase.client.furigana.create({
+        data: {
+          target: 'QUESTION_TEXT',
+          questionVersionId: version.id,
+          ...reviewed(version.questionText)
+        },
+        select: { id: true }
+      }),
+      await fixtureDatabase.client.furigana.create({
+        data: {
+          target: 'EXPLANATION_KO',
+          questionVersionId: version.id,
+          ...reviewed(version.explanationKo)
+        },
+        select: { id: true }
+      }),
+      await fixtureDatabase.client.furigana.create({
+        data: {
+          target: 'OPTION',
+          questionOptionId: firstOption.id,
+          ...reviewed(firstOption.text)
+        },
+        select: { id: true }
+      }),
+      // An automatic draft is never shown.
+      await fixtureDatabase.client.furigana.create({
+        data: {
+          target: 'EXPLANATION_JA',
+          questionVersionId: version.id,
+          textMd5: md5(version.explanationKo),
+          segments: readingFor(version.explanationKo),
+          origin: 'AUTO'
+        },
+        select: { id: true }
+      })
+    ]
+    try {
+      const session = await sessionRepository.findOwnedById(
+        created.session.id,
+        owner,
+        startedAt
+      )
+      const solving = session?.questions[0]?.question
+      expect(solving).toBeDefined()
+      expect(solving).not.toHaveProperty('questionTextFurigana')
+      expect(solving).not.toHaveProperty('explanationKoFurigana')
+      expect(solving?.options[0]).not.toHaveProperty('textFurigana')
+
+      const material = await loadAnswerMaterial(created.session.id)
+      const service = createStudySubmissionService(
+        submissionRepository,
+        () => new Date(startedAt.getTime() + 1_000)
+      )
+      const body = await prepareBody(
+        created.session.id,
+        owner,
+        createBody(material, () => null),
+        startedAt
+      )
+      await service.submit(created.session.id, randomUUID(), body, owner)
+      const reviewedQuestion = (
+        await service.getResult(created.session.id, owner)
+      ).items[0]?.question
+      expect(reviewedQuestion?.questionTextFurigana).toEqual(
+        readingFor(version.questionText)
+      )
+      expect(reviewedQuestion?.explanationKoFurigana).toEqual(
+        readingFor(version.explanationKo)
+      )
+      expect(reviewedQuestion?.explanationJaFurigana).toBeNull()
+      expect(
+        reviewedQuestion?.options.map((option) => option.textFurigana)
+      ).toEqual(
+        version.options.map((option, index) =>
+          index === 0 ? readingFor(option.text) : null
+        )
+      )
+
+      const wrongNote = await createPrismaWrongNoteRepository(
+        database.client
+      ).findOwnedDetail(userId, sessionQuestion.question.id)
+      const readings = wrongNote?.question.readings
+      expect(readings?.questionTextFurigana).toEqual(
+        reviewedQuestion?.questionTextFurigana
+      )
+      expect(readings?.optionFurigana.get(firstOption.id)).toEqual(
+        readingFor(firstOption.text)
+      )
+    } finally {
+      await fixtureDatabase.client.furigana.deleteMany({
+        where: { id: { in: rows.map(({ id }) => id) } }
+      })
+    }
+  })
+
   it('#1094 하루 목표에 닿는 세트에서만 도장 1개를 적립하고 재시도는 같은 답을 돌려준다', async () => {
     const userId = await createUser()
     const owner = { kind: 'USER' as const, userId }

@@ -543,15 +543,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "雨が 片づけて、空が 晴れました。"
+            "text": "夕方に なって 雨が 片づけて、空が 晴れました。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この 料理は 片づけて おいしいです。"
+            "text": "母が 作る 料理は 片づけて おいしいです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "来年 大学を 片づけて、働きたいです。"
+            "text": "来年 東京の 大学を 片づけて、働きたいです。"
           },
           {
             "clientOptionKey": "option-4",
@@ -588,7 +588,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "父は 背が にぎやかです。"
+            "text": "私の 父は 家族の 中で 一番 背が にぎやかです。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -613,11 +613,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "この 予定は 赤くて きれいです。"
+            "text": "姉に もらった 予定は 赤くて きれいです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "予定を 飲んで、早く 寝ました。"
+            "text": "夜、予定を 飲んで、早く 寝ました。"
           },
           {
             "clientOptionKey": "option-4",
@@ -642,15 +642,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "どうぞ、なかなか 食べて ください。"
+            "text": "料理が たくさん あるので、なかなか 食べて ください。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "わたしは きのう なかなか 学校を 休みました。"
+            "text": "わたしは きのう かぜで なかなか 学校を 休みました。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "なかなか 三時に 駅で 会いましょう。"
+            "text": "あしたの 午後、なかなか 三時に 駅で 会いましょう。"
           },
           {
             "clientOptionKey": "option-4",
