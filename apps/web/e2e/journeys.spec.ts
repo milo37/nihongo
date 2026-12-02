@@ -24,6 +24,7 @@ import type {
   RequestLedgerContractEntry
 } from './request-ledger'
 import { moveQuestionAndSettle } from './questionPush'
+import { expectTextWithoutRuby } from './rubyText'
 
 import process from 'node:process'
 import { expect, test } from '@playwright/test'
@@ -1537,13 +1538,10 @@ test('USER completes one setup-to-dashboard journey with an exact mutation ledge
       url.pathname === `/wrong-notes/${incorrect.question.id}` &&
       url.searchParams.get('returnTo') === returnTo
   )
-  await expect(
-    page.getByRole('heading', {
-      level: 1,
-      name: incorrect.question.questionText,
-      exact: true
-    })
-  ).toBeVisible()
+  await expectTextWithoutRuby(
+    page.locator('h1.wrong-note-question'),
+    incorrect.question.questionText
+  )
 
   const targetedInitialDraft = page
     .waitForResponse(
