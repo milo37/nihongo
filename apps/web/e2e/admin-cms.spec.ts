@@ -168,12 +168,15 @@ const login = async (
   // settles, which can be after the ledger looks quiet; wait for it so the
   // next navigation does not abort it.
   const resumable = waitForResponse(page, 'GET', '/api/v1/study-sessions')
+  // JLP-1001: the practice page also reads which subjects have questions.
+  const subjects = waitForResponse(page, 'GET', '/api/v1/question-subjects')
   // Enter the installed TEST provider callback; no credentials, cookies or session state are injected.
   await page.goto(callbackPath(started.body, actor))
   await expect(page).toHaveURL(
     (url) => url.origin === publicOrigin && url.pathname === '/practice'
   )
   expect((await resumable).status()).toBe(200)
+  expect((await subjects).status()).toBe(200)
   await confirmActor(page, actor)
   await waitForLedgerToQuiesce(ledger)
 }
