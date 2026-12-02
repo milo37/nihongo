@@ -73,7 +73,7 @@ export const BookmarkListItem = ({
       }
       text={
         ruby ? (
-          <JaText ruby={ruby} text={question.questionTextPreview} />
+          <JaText ruby={ruby} rubyUnit text={question.questionTextPreview} />
         ) : (
           question.questionTextPreview
         )

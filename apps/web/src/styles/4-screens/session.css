@@ -99,7 +99,7 @@
      together and centre the reading over them (診療 not 診 療). */
   ruby-align: center;
 }
-/* JLP-1006: on a one-line cut row a read word shows whole or goes into
+/* JLP-1006: on a list row cut with … a read word shows whole or goes into
    the … whole, so its reading is never left beside the …. */
 .ja-ruby-unit {
   display: inline-block;

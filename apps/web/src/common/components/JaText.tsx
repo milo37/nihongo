@@ -124,11 +124,13 @@ const withRuby = (
 
 const JaRubyText = ({
   mark,
+  oneLine,
   ruby,
   rubyUnit,
   text
 }: {
   mark: JaMark | undefined
+  oneLine: boolean
   ruby: readonly JaRuby[]
   rubyUnit: boolean
   text: string
@@ -138,7 +140,7 @@ const JaRubyText = ({
   for (const [from, to] of heldRanges(text, ruby)) {
     nodes.push(...withRuby(text, at, from, ruby, mark, rubyUnit))
     nodes.push(
-      <Held key={`held-${from}`} oneLine={rubyUnit} text={text.slice(from, to)}>
+      <Held key={`held-${from}`} oneLine={oneLine} text={text.slice(from, to)}>
         {withRuby(text, from, to, ruby, mark, rubyUnit)}
       </Held>
     )
@@ -153,21 +155,31 @@ const JaRubyText = ({
  * breaks (JLP-865). Renders inside the element that carries jaTextProps.
  * With `ruby` (#1182) the readings sit over their groups; with `mark`
  * (#1183) the word being read aloud gets its own span. `rubyUnit`
- * (JLP-1006) holds each read word in one box for a one-line cut row.
+ * (JLP-1006) holds each read word in one box for a list row cut with …,
+ * so the word and its reading show or go together; `oneLine` drops the
+ * extra break chances for a one-line row.
  */
 export const JaText = ({
   mark,
+  oneLine = false,
   ruby,
   rubyUnit = false,
   text
 }: {
   mark?: JaMark | undefined
+  oneLine?: boolean
   ruby?: readonly JaRuby[] | undefined
   rubyUnit?: boolean
   text: string
 }): ReactElement =>
   ruby?.length || mark ? (
-    <JaRubyText mark={mark} ruby={ruby ?? []} rubyUnit={rubyUnit} text={text} />
+    <JaRubyText
+      mark={mark}
+      oneLine={oneLine}
+      ruby={ruby ?? []}
+      rubyUnit={rubyUnit}
+      text={text}
+    />
   ) : (
     <>
       {jaLineSegments(text).map((segment, index) =>

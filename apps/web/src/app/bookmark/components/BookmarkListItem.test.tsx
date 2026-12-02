@@ -79,6 +79,13 @@ describe('list readings (JLP-1006)', () => {
     expect(
       [...container.querySelectorAll('ruby')].map((ruby) => ruby.textContent)
     ).toEqual(['本ほん', '上うえ'])
+    // Each read word is one box, so the two-line … takes it whole with
+    // its reading (none left over the …).
+    expect(
+      [...container.querySelectorAll('.ja-ruby-unit')].map(
+        (unit) => unit.textContent
+      )
+    ).toEqual(['本ほん', '上うえ'])
     // The readings are for the eye; the text reads as written.
     expect(text?.querySelector('rt')).toHaveAttribute('aria-hidden', 'true')
   })

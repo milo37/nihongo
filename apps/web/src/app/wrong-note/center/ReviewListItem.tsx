@@ -58,7 +58,7 @@ export const ReviewListItem = ({
           lang="ja"
         >
           {ruby ? (
-            <JaText ruby={ruby} rubyUnit text={item.questionPreview} />
+            <JaText oneLine ruby={ruby} rubyUnit text={item.questionPreview} />
           ) : (
             item.questionPreview
           )}
