@@ -14,7 +14,9 @@ import {
   KANJI_READING_KANA_FILE_NAMES,
   OPTION_BIAS_P1_FILE_NAMES,
   OPTION_BIAS_P2_FILE_NAMES,
+  QUESTION_SET_FILE_GROUPS,
   QUESTION_SET_FILE_NAMES,
+  QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES,
   READING_R3_FILE_NAMES,
   readQuestionSet
 } from './questionSetPublish.js'
@@ -85,6 +87,49 @@ describe('question set files (JLP-828)', () => {
       2490
     )
     for (const file of files) expect(file.sha256).toMatch(/^[0-9a-f]{64}$/u)
+  })
+
+  it('reads the set without the five listening files (JLP-1001)', async () => {
+    expect(QUESTION_SET_FILE_GROUPS['without-listening']).toBe(
+      QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+    )
+    expect(QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES).toEqual(
+      QUESTION_SET_FILE_NAMES.filter(
+        (name) =>
+          ![
+            'n1.listening.v1.json',
+            'n2.listening.v1.json',
+            'n3.listening.v1.json',
+            'n4.listening.v1.json',
+            'n5.listening.v1.json'
+          ].includes(name)
+      )
+    )
+    expect(QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES).toHaveLength(50)
+    const files = await readQuestionSet(
+      await copySet(QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES),
+      QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+    )
+    expect(files.map(({ name }) => name)).toEqual(
+      QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+    )
+    expect(files.reduce((total, file) => total + file.items.length, 0)).toBe(
+      2312
+    )
+    for (const file of files)
+      for (const item of file.items)
+        expect(item.content.subject).not.toBe('LISTENING')
+    // A directory still holding the listening files is refused, and so is
+    // the whole set read without them.
+    await expect(
+      readQuestionSet(
+        await copySet(),
+        QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES
+      )
+    ).rejects.toMatchObject({ code: 'QUESTION_SET_FILES_INVALID' })
+    await expect(
+      readQuestionSet(await copySet(QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES))
+    ).rejects.toMatchObject({ code: 'QUESTION_SET_FILES_INVALID' })
   })
 
   it('reads the 28 files of the Japanese explanation set (#1081, #1243, #1239)', async () => {
