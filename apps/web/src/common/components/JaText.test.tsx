@@ -1,4 +1,4 @@
-import { render } from '@testing-library/react'
+import { render, screen } from '@testing-library/react'
 import { JaText } from '@common/components/JaText'
 
 const html = (node: Parameters<typeof render>[0]) =>
@@ -24,7 +24,10 @@ describe('JaText ruby (#1182)', () => {
     )
     expect(
       [...container.querySelectorAll('ruby')].map((ruby) => ruby.innerHTML)
-    ).toEqual(['今日<rt>きょう</rt>', '雨<rt>あめ</rt>'])
+    ).toEqual([
+      '今日<rt aria-hidden="true">きょう</rt>',
+      '雨<rt aria-hidden="true">あめ</rt>'
+    ])
     expect(container.textContent).toBe('今日きょうは雨あめです')
   })
 
@@ -39,7 +42,7 @@ describe('JaText ruby (#1182)', () => {
     // 「東 is held with its bracket; the piece grows to hold 東京, and 京」
     // joins it, so the reading never splits.
     expect([...held].map((span) => span.innerHTML)).toEqual([
-      '「<ruby>東京<rt>とうきょう</rt></ruby>」'
+      '「<ruby>東京<rt aria-hidden="true">とうきょう</rt></ruby>」'
     ])
   })
 })
@@ -67,5 +70,31 @@ describe('JaText reading mark (#1183)', () => {
     )
     expect(container.querySelector('.study-read-mark')?.textContent).toBe('は')
     expect(container.textContent).toBe('今日は雨')
+  })
+})
+
+describe('JaText accessible name (#1413)', () => {
+  it('keeps the readings out of a heading name', () => {
+    const text = '「川」の 読み方は どれですか。'
+    render(
+      <h2>
+        <JaText
+          ruby={[
+            { from: 1, to: 2, reading: 'かわ' },
+            { from: 5, to: 6, reading: 'よ' },
+            { from: 7, to: 8, reading: 'かた' }
+          ]}
+          text={text}
+        />
+      </h2>
+    )
+    // jsdom spaces around <ruby> (it has no ruby layout), so compare
+    // without spaces; the browser name is checked in the accessibility e2e.
+    const bare = (value: string) => value.replace(/\s+/gu, '')
+    expect(
+      screen.getByRole('heading', {
+        name: (name) => bare(name) === bare(text)
+      })
+    ).toBeVisible()
   })
 })

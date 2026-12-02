@@ -16,7 +16,8 @@ export interface OriginalQuestionSeed {
   questionType: QuestionType
   passage?: string
   questionText: string
-  options: [string, string, string, string]
+  /** #1368: a listening quick response question has three. */
+  options: [string, string, string] | [string, string, string, string]
   correctIndex: 0 | 1 | 2 | 3
   explanationKo: string
   explanationJa?: string

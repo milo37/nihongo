@@ -24,6 +24,17 @@ import { ProtectedRouteProvider } from '@nihongo/browser/provider/ProtectedRoute
 import { mockDatabase } from '@mocks/repository/mockDatabase'
 import { ToastProvider } from '@nihongo/browser/common/components/Toast'
 import { mockServer } from '@/test/server'
+import {
+  resetFuriganaForTest,
+  setFurigana
+} from '@app/practice/session/useFurigana'
+
+// #1413: the wrong-note title is read as plain question text, so the
+// after-grading readings (on by default) are off here.
+beforeEach(() => {
+  resetFuriganaForTest()
+  setFurigana(false, 'graded')
+})
 
 const renderPage = async (
   path: string,

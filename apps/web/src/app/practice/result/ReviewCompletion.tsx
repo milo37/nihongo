@@ -19,6 +19,9 @@ import { QuestionPassage } from '@app/practice/session/components/QuestionPassag
 import { useGradedFurigana } from '@app/practice/session/useFurigana'
 import { PassageHead } from '@app/practice/session/components/QuestionPassageSections'
 import { jaTextProps } from '@common/libs/jaSpacing'
+import { QuestionListening } from '@app/practice/session/components/QuestionPassage'
+import { readsOptionsAloud } from '@nihongo/contracts/question/listening'
+import { ResultOptionBoxes } from '@app/practice/result/ResultQuestionSections'
 import {
   AnswerComparison,
   OutlineIcon,
@@ -34,6 +37,7 @@ export const ReviewCompletion = ({
 }): ReactElement => {
   const { i18n, t } = useTranslation('wrongNote')
   const { t: commonT } = useTranslation('common')
+  const { t: practiceT } = useTranslation('practice')
   const { user } = useAuth()
   const locale = resolveUiLocale(i18n.resolvedLanguage)
   const current = useGetWrongNote(item.question.id, true)
@@ -45,7 +49,13 @@ export const ReviewCompletion = ({
     context?.questionId === item.question.id ? context.returnTo : '/wrong-notes'
   const heading = useRef<HTMLHeadingElement>(null)
   const passageRef = useRef<HTMLElement>(null)
-  const furigana = useGradedFurigana(item.question.furigana)
+  const furigana = useGradedFurigana(
+    item.question.furigana,
+    readsOptionsAloud(item.question.questionType)
+      ? []
+      : [item.selectedOptionId, item.correctOptionId],
+    item.explanationJa
+  )
   const readings = item.question.furigana
   useEffect(() => {
     heading.current?.focus()
@@ -88,6 +98,7 @@ export const ReviewCompletion = ({
           key={item.question.id}
           className="review-passage"
           furigana={item.question.passageFurigana}
+          furiganaScope="graded"
           hasOtherFurigana={furigana.hasOther}
           isDecorative={false}
           isSamePassage={false}
@@ -105,20 +116,40 @@ export const ReviewCompletion = ({
             hasFurigana
             isFuriganaOn={furigana.isFuriganaOn}
             label="question"
+            scope="graded"
           />
         </div>
+      ) : null}
+      {item.question.listeningAudio ? (
+        // #1368: the same audio head, open play row and script as the result.
+        <QuestionListening
+          key={item.question.id}
+          isDecorative={false}
+          listeningAudio={item.question.listeningAudio}
+          push={undefined}
+          script={item.question.listeningScript ?? null}
+        />
       ) : null}
       <h2
         className="review-question"
         data-furigana={furigana.isOn || undefined}
         {...jaTextProps(item.question.questionText)}
       >
-        <JaText
-          ruby={furigana.ruby(item.question.questionText, readings?.question)}
-          text={item.question.questionText}
-        />
+        {item.question.questionText ? (
+          <JaText
+            ruby={furigana.ruby(item.question.questionText, readings?.question)}
+            text={item.question.questionText}
+          />
+        ) : (
+          // #1368: a quick response question has no text of its own.
+          practiceT('session.question.listeningPrompt')
+        )}
       </h2>
-      <AnswerComparison item={item} />
+      {readsOptionsAloud(item.question.questionType) ? (
+        <ResultOptionBoxes item={item} />
+      ) : (
+        <AnswerComparison item={item} />
+      )}
       <section
         className="review-explanation"
         aria-labelledby="review-completion-explanation"

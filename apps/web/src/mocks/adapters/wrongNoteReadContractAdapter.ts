@@ -1,5 +1,8 @@
 import type { GetWrongNoteResponse } from '@nihongo/contracts/wrong-note/get-wrong-note'
-import { mockPassageFurigana } from '@mocks/data/passageFurigana'
+import {
+  mockPassageFurigana,
+  mockTextFurigana
+} from '@mocks/data/passageFurigana'
 import { normalizeQuestionTagText } from '@nihongo/contracts/question/get-question'
 import {
   compareWrongNoteTagLabels,
@@ -12,6 +15,11 @@ import {
   getQuestionVersionFingerprint,
   toStableMockUuid
 } from '@mocks/adapters/questionContractAdapter'
+import {
+  mockListeningAudio,
+  mockListeningScript,
+  mockPreviewText
+} from '@mocks/data/questions/listening'
 import type { MockCanonicalWrongNoteRecord } from '@mocks/repository/mockDatabase'
 
 const QUESTION_PREVIEW_MAX_LENGTH = 160
@@ -76,7 +84,7 @@ export const toContractWrongNoteSummary = (
   subject: record.lastWrongQuestion.subject,
   questionType: record.lastWrongQuestion.questionType,
   questionPreview: createMockWrongNoteQuestionPreview(
-    record.lastWrongQuestion.questionText
+    mockPreviewText(record.lastWrongQuestion)
   ),
   wrongCount: record.wrongCount,
   correctStreak: record.correctStreak,
@@ -128,16 +136,28 @@ const toContractReviewedQuestion = (record: MockCanonicalWrongNoteRecord) => {
     passage: record.lastWrongQuestion.passage,
     passageFurigana: mockPassageFurigana(record.lastWrongQuestion.passage),
     questionText: record.lastWrongQuestion.questionText,
+    questionTextFurigana: mockTextFurigana(
+      record.lastWrongQuestion.questionText
+    ),
     options: record.lastWrongQuestion.options.map(({ id, label, text }) => ({
       id: toContractOptionId(id),
       label,
-      text
+      text,
+      textFurigana: mockTextFurigana(text)
     })),
     difficulty: record.lastWrongQuestion.difficulty,
     tags: toHistoricalTags(record),
     correctOptionId: toContractOptionId(correctOption.id),
     explanationKo: record.lastWrongQuestion.explanationKo,
-    explanationJa: record.lastWrongQuestion.explanationJa
+    explanationJa: record.lastWrongQuestion.explanationJa,
+    explanationJaFurigana: mockTextFurigana(
+      record.lastWrongQuestion.explanationJa
+    ),
+    explanationKoFurigana: mockTextFurigana(
+      record.lastWrongQuestion.explanationKo
+    ),
+    listeningAudio: mockListeningAudio(record.lastWrongQuestion.id),
+    listeningScript: mockListeningScript(record.lastWrongQuestion.id)
   }
 }
 

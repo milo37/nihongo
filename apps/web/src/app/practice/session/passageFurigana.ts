@@ -30,8 +30,8 @@ export const paragraphRuby = (
 
 /**
  * furi3: readings of a graded question beyond its passage, one list per
- * text; options by option id. The API does not send them yet (JLP-1009), so
- * until it does the switch turns on the passage alone.
+ * text; options by option id. A text the content team has not reviewed has
+ * none, and then the switch turns on the passage alone.
  */
 export type GradedFurigana = {
   readonly question?: readonly FuriganaSegment[] | null
@@ -40,14 +40,20 @@ export type GradedFurigana = {
   readonly explanationKo?: readonly FuriganaSegment[] | null
 }
 
+/**
+ * QA #1433: only readings on texts the screen shows count: the question, the
+ * options it lists and the explanation in the screen's language.
+ */
 export const hasGradedFurigana = (
-  furigana: GradedFurigana | undefined
+  furigana: GradedFurigana | undefined,
+  optionIds: readonly (string | null)[],
+  isJaExplanation: boolean
 ): boolean =>
   Boolean(
     furigana?.question?.length ||
-    furigana?.explanationJa?.length ||
-    furigana?.explanationKo?.length ||
-    Object.values(furigana?.options ?? {}).some((list) => list.length > 0)
+    (isJaExplanation ? furigana?.explanationJa : furigana?.explanationKo)
+      ?.length ||
+    optionIds.some((id) => id && furigana?.options?.[id]?.length)
   )
 
 /**

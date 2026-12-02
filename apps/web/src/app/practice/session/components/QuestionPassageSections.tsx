@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import type { ReactElement } from 'react'
 import { setFurigana } from '@app/practice/session/useFurigana'
+import type { FuriganaScope } from '@app/practice/session/useFurigana'
 import { PlayIcon } from '@app/practice/session/passageAudio/passageAudioIcons'
 import type { usePassageAudio } from '@app/practice/session/passageAudio/usePassageAudio'
 import { SheetTail } from '@common/components/manuscript/ManuscriptSheet'
@@ -17,25 +18,31 @@ export const PassageHead = ({
   hasFurigana,
   isFuriganaOn,
   label = 'passage',
-  onOpenForAudio
+  onOpenForAudio,
+  scope = 'solve'
 }: {
   audio?: ReturnType<typeof usePassageAudio>
   audioRowId?: string
   hasAudio: boolean
   hasFurigana: boolean
   isFuriganaOn: boolean
-  label?: 'passage' | 'question'
+  /** #1368: a listening question's head names the audio, with no switch. */
+  label?: 'passage' | 'question' | 'listening'
   /** #986: opens a folded passage before the bar shows. */
   onOpenForAudio?: () => void
+  /** #1413: graded screens keep their own furigana value. */
+  scope?: FuriganaScope
 }): ReactElement => {
   const { t } = useTranslation('practice')
   return (
     <p className="study-passage-head">
       <SheetTail side="left" />
       {t(
-        label === 'question'
-          ? 'session.question.questionLabel'
-          : 'session.question.passageLabel'
+        label === 'listening'
+          ? 'session.question.listeningLabel'
+          : label === 'question'
+            ? 'session.question.questionLabel'
+            : 'session.question.passageLabel'
       )}
       {hasAudio && audio ? (
         <button
@@ -68,18 +75,21 @@ export const PassageHead = ({
           </span>
         </button>
       ) : null}
-      <button
-        aria-label={t('session.question.furiganaLabel')}
-        aria-pressed={hasFurigana && isFuriganaOn}
-        className="study-furigana-toggle"
-        disabled={!hasFurigana}
-        type="button"
-        onClick={() => setFurigana(!isFuriganaOn)}
-      >
-        <span aria-hidden="true" className="study-furigana-box" />
-        {/* Only the word is Japanese; the name is read in the UI language. */}
-        <span lang="ja">ふりがな</span>
-      </button>
+      {/* #1413: a screen with no readings has no switch (no control that
+          cannot be used); the head row stays. */}
+      {label === 'listening' || !hasFurigana ? null : (
+        <button
+          aria-label={t('session.question.furiganaLabel')}
+          aria-pressed={isFuriganaOn}
+          className="study-furigana-toggle"
+          type="button"
+          onClick={() => setFurigana(!isFuriganaOn, scope)}
+        >
+          <span aria-hidden="true" className="study-furigana-box" />
+          {/* Only the word is Japanese; the name is read in the UI language. */}
+          <span lang="ja">ふりがな</span>
+        </button>
+      )}
     </p>
   )
 }

@@ -22,6 +22,7 @@ export const ResultQuestionNavigation = ({
   onSelect
 }: ResultQuestionNavigationProps): ReactElement => {
   const { i18n, t } = useTranslation('result')
+  const { t: practiceT } = useTranslation('practice')
   const locale = resolveUiLocale(i18n.resolvedLanguage)
   const navigationRef = useRef<HTMLElement>(null)
 
@@ -81,8 +82,13 @@ export const ResultQuestionNavigation = ({
             <span className="result-row-number" aria-hidden="true">
               {index + 1}
             </span>
-            <span className="result-row-text" lang="ja">
-              {item.question.questionText}
+            <span
+              className="result-row-text"
+              lang={item.question.questionText ? 'ja' : undefined}
+            >
+              {/* #1368: a quick response question has no text. */}
+              {item.question.questionText ||
+                practiceT('session.question.listeningPrompt')}
             </span>
             <span className="sr-only">{`, ${t(`items.${status}`)}`}</span>
             <ResultStatusIcon status={status} />
