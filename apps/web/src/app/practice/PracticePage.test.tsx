@@ -174,6 +174,70 @@ describe('PracticePage setup', () => {
     ).toBeNull()
   })
 
+  it('청해 문항이 없으면 게스트에게 청해 칸이 없고, 청해 주소는 기본 과목으로 연다 (JLP-1001)', async () => {
+    mockServer.use(
+      http.get('*/api/v1/question-subjects', () =>
+        HttpResponse.json({ subjects: ['VOCABULARY', 'GRAMMAR', 'READING'] })
+      )
+    )
+    renderPractice('?subject=LISTENING')
+    expect(
+      await screen.findByRole('button', {
+        name: `N5 문자·어휘 ${GUEST_SESSION_QUESTION_LIMIT}문제 시작`
+      })
+    ).toBeInTheDocument()
+    await waitFor(() =>
+      expect(
+        screen.queryByRole('button', { name: /^청해 .*회원 전용$/ })
+      ).toBeNull()
+    )
+    expect(
+      screen.getAllByRole('radio', { name: /문자·어휘|문법|독해/u })
+    ).toHaveLength(3)
+  })
+
+  it('청해 문항이 없으면 회원의 청해 주소도 기본 과목으로 연다 (JLP-1001)', async () => {
+    mockServer.use(
+      http.get('*/api/v1/question-subjects', () =>
+        HttpResponse.json({ subjects: ['VOCABULARY', 'GRAMMAR', 'READING'] })
+      )
+    )
+    mockDatabase.loginAs('USER')
+    renderPractice('?level=N3&subject=LISTENING')
+    // Signing in clears the cache, so wait for the list read after it.
+    await waitFor(() => {
+      expect(
+        screen.getByRole('button', { name: 'N3 문자·어휘 10문제 시작' })
+      ).toBeInTheDocument()
+      expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
+    })
+    expect(
+      screen.getAllByRole('radio', { name: /문자·어휘|문법|독해/u })
+    ).toHaveLength(3)
+  })
+
+  it('과목 목록을 못 받으면 청해 칸을 그대로 둔다 (JLP-1001)', async () => {
+    mockServer.use(
+      http.get('*/api/v1/question-subjects', () =>
+        HttpResponse.json(
+          {
+            code: 'SERVICE_UNAVAILABLE',
+            message: 'synthetic',
+            requestId: crypto.randomUUID(),
+            retryable: true
+          },
+          { status: 503 }
+        )
+      )
+    )
+    mockDatabase.loginAs('USER')
+    renderPractice('?level=N3&subject=LISTENING')
+    expect(
+      await screen.findByRole('button', { name: 'N3 청해 5문제 시작' })
+    ).toBeInTheDocument()
+    expect(screen.getByRole('radio', { name: /청해/u })).toBeChecked()
+  })
+
   it('독해 10을 고르고 어휘에 갔다 독해로 돌아오면 기본 5로 돌아온다 (#1244)', async () => {
     mockDatabase.loginAs('USER')
     const user = userEvent.setup()

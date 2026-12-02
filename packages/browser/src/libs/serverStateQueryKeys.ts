@@ -9,6 +9,8 @@ export const serverStateQueryKeys = {
   bookmark: { all: () => ['bookmark'] as const },
   // Public and the same for everyone, so sign-in changes need not clear it.
   dailyQuestion: (level: string) => ['daily-question', level] as const,
+  // JLP-1001: public too; which subjects have questions now.
+  questionSubjects: () => ['question-subjects'] as const,
   study: {
     all: () => ['study'] as const,
     sessions: () => ['study', 'sessions'] as const,

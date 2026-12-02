@@ -14,6 +14,7 @@ import { rushHandlers } from '@mocks/handlers/rushHandlers'
 import { passageAudioHandlers } from '@mocks/handlers/passageAudioHandlers'
 import { guestResultImportHandlers } from '@mocks/handlers/guestResultImportHandlers'
 import { pushHandlers } from '@mocks/handlers/pushHandlers'
+import { questionSubjectsHandlers } from '@mocks/handlers/questionSubjectsHandlers'
 
 export const handlers = [
   ...authHandlers,
@@ -31,5 +32,6 @@ export const handlers = [
   ...operationsHandlers,
   ...rushHandlers,
   ...passageAudioHandlers,
-  ...pushHandlers
+  ...pushHandlers,
+  ...questionSubjectsHandlers
 ]
