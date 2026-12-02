@@ -29,6 +29,10 @@
     overflow-wrap: break-word;
     color: rgb(var(--color-muted));
   }
+  /* #1368 v7: Korean lines break between words, never mid-word. */
+  .ui-dialog-description:lang(ko) {
+    word-break: keep-all;
+  }
   .ui-dialog-layout {
     display: flex;
     max-height: min(90dvh, 56rem);

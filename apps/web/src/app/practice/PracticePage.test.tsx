@@ -125,6 +125,55 @@ describe('PracticePage setup', () => {
     ).toBeInTheDocument()
   })
 
+  it('게스트에게 청해는 잠긴 칸이고 누르면 회원 안내가 열리며, 독해 풀러 가기는 독해를 고른다 (#1368 v7)', async () => {
+    const user = userEvent.setup()
+    renderPractice('?subject=LISTENING')
+    // A guest's link to listening opens the default subject.
+    expect(
+      await screen.findByRole('button', {
+        name: `N5 문자·어휘 ${GUEST_SESSION_QUESTION_LIMIT}문제 시작`
+      })
+    ).toBeInTheDocument()
+    expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
+    const locked = screen.getByRole('button', { name: /^청해 .*회원 전용$/ })
+    expect(locked).toHaveAttribute('aria-disabled', 'true')
+
+    await user.click(locked)
+    const dialog = await screen.findByRole('dialog', {
+      name: '회원이 되면 들을 수 있어요'
+    })
+    expect(
+      within(dialog).getByRole('link', { name: '가입하고 듣기' })
+    ).toHaveAttribute(
+      'href',
+      `/login?redirect=${encodeURIComponent('/practice?subject=LISTENING')}`
+    )
+    expect(within(dialog).getByRole('link', { name: '로그인' })).toBeVisible()
+
+    await user.click(
+      within(dialog).getByRole('button', { name: '독해 풀러 가기' })
+    )
+    expect(
+      await screen.findByRole('button', {
+        name: `N5 독해 ${GUEST_SESSION_QUESTION_LIMIT}문제 시작`
+      })
+    ).toBeInTheDocument()
+    expect(screen.getByRole('radio', { name: /독해/u })).toBeChecked()
+  })
+
+  it('회원은 청해를 고를 수 있고 청해 세트는 5문제다 (#1368 v7)', async () => {
+    mockDatabase.loginAs('USER')
+    const user = userEvent.setup()
+    renderPractice('?level=N3')
+    await user.click(await screen.findByRole('radio', { name: /청해/u }))
+    expect(
+      await screen.findByRole('button', { name: 'N3 청해 5문제 시작' })
+    ).toBeInTheDocument()
+    expect(
+      screen.queryByRole('button', { name: /^청해 .*회원 전용$/ })
+    ).toBeNull()
+  })
+
   it('독해 10을 고르고 어휘에 갔다 독해로 돌아오면 기본 5로 돌아온다 (#1244)', async () => {
     mockDatabase.loginAs('USER')
     const user = userEvent.setup()

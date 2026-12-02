@@ -386,6 +386,10 @@ export const jaCoreResources = {
       reading: {
         label: '読解',
         description: '文章・案内文を読んで答える'
+      },
+      listening: {
+        label: '聴解',
+        description: '会話・説明を聞いて答える'
       }
     }
   },
@@ -624,6 +628,16 @@ export const jaCoreResources = {
             '復習する問題を、前に間違えたものから出します。足りないときは、ある分だけ出ます。',
           empty: '復習する問題がありません。ほかの方法で解いてみてください。'
         }
+      },
+      listeningGate: {
+        only: 'のみ',
+        badge: '会員',
+        title: '会員になると聞けます',
+        description:
+          '聴解は会員向けです。読解・文法はこれまでどおり登録なしで解けます。',
+        signUp: '登録して聞く',
+        login: 'ログイン',
+        toReading: '読解を解きに行く'
       },
       dailyLimit: {
         title: '今日の{{total}}回をすべて解きました',

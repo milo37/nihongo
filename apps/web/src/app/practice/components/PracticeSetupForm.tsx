@@ -3,7 +3,7 @@ import type { ReactElement, ReactNode } from 'react'
 import { ChoiceRadioGroup } from '@common/components/ChoiceRadioGroup'
 import type {
   JlptLevel,
-  ShownSubject,
+  QuestionSubject,
   StudyMode
 } from '@nihongo/browser/common/types/domain'
 import { formatNumber } from '@nihongo/browser/libs/localeFormatters'
@@ -19,14 +19,16 @@ import { StartSummary } from '@app/practice/components/PracticeStartSummary'
 export type PracticeSetupFormProps = {
   /** Null until the default level is known. */
   level: JlptLevel | null
-  subject: ShownSubject
+  subject: QuestionSubject
   count: number
   mode: StudyMode
   levels: readonly JlptLevel[]
-  subjects: readonly ShownSubject[]
+  subjects: readonly QuestionSubject[]
   modes: readonly StudyMode[]
   isReady: boolean
   isGuest: boolean
+  /** #1368 v7: where a guest goes to sign in for listening. */
+  listeningLoginHref: string
   isCreating: boolean
   /** Guest who used today's tries: no start button (L18 card shows above). */
   isGuestDailyLimitReached: boolean
@@ -36,7 +38,7 @@ export type PracticeSetupFormProps = {
   startLabel: string
   feedback: ReactNode
   onLevelChange: (level: JlptLevel) => void
-  onSubjectChange: (subject: ShownSubject) => void
+  onSubjectChange: (subject: QuestionSubject) => void
   onModeChange: (mode: StudyMode) => void
   onCountChange: (count: number) => void
   onStart: () => void
@@ -52,6 +54,7 @@ export const PracticeSetupForm = ({
   modes,
   isReady,
   isGuest,
+  listeningLoginHref,
   isCreating,
   isGuestDailyLimitReached,
   guestAllowance,
@@ -87,6 +90,8 @@ export const PracticeSetupForm = ({
         subject={subject}
         subjects={subjects}
         disabled={isCreating}
+        isGuest={isGuest}
+        listeningLoginHref={listeningLoginHref}
         onSubjectChange={onSubjectChange}
       />
       <ChoiceRadioGroup
