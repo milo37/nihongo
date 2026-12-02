@@ -117,10 +117,14 @@
 
 /* JLP-491: approved shared shell, semantic controls and learning composition. */
 
+/* JLP-1012: an iOS home screen app counts the status bar in 100svh/100vh
+   (874 on a 812 tall view), so the shell ran 62px past the screen and the
+   page scrolled. 100dvh is the visible height; 100vh is only the fallback. */
 .app-shell {
   display: flex;
   flex-direction: column;
-  min-height: 100svh;
+  min-height: 100vh;
+  min-height: 100dvh;
   --shell-gutter: 20px;
 }
 
@@ -1949,7 +1953,8 @@
   display: flex;
   flex: 1 1 auto;
   flex-direction: column;
-  min-height: 100svh;
+  min-height: 100vh;
+  min-height: 100dvh;
   min-width: 0;
 }
 .app-shell-body > main {
@@ -2155,7 +2160,10 @@
 @media (max-width: 639.98px) {
   .app-shell:not(.app-shell-focus) .app-shell-body {
     min-height: calc(
-      100svh - var(--mobile-navigation-height) - env(safe-area-inset-bottom)
+      100vh - var(--mobile-navigation-height) - env(safe-area-inset-bottom)
+    );
+    min-height: calc(
+      100dvh - var(--mobile-navigation-height) - env(safe-area-inset-bottom)
     );
   }
 }
@@ -2311,7 +2319,8 @@ html:lang(ja) .auth-consent {
 }
 .auth-route-fallback {
   padding: 60px 20px;
-  min-height: 100svh;
+  min-height: 100vh;
+  min-height: 100dvh;
   background: rgb(var(--color-canvas));
 }
 .auth-fallback-action {

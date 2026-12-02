@@ -1041,5 +1041,85 @@ describe.sequential(
           [index]!.content.options.map(({ text }) => text)
       )
     }, 120_000)
+
+    it('takes changed options over a Korean explanation an earlier file corrected (#1405)', async () => {
+      const all = files.flatMap((file) => file.items)
+      const index = all.findLastIndex(
+        (item) =>
+          item.content.passage == null &&
+          item.content.questionType !== 'KANJI_READING'
+      )
+      expect(index).toBeGreaterThan(8)
+      const original = setItem(index).content
+      const { clientItemId } = setItem(index)
+      // An earlier explanation file corrected the Korean explanation.
+      const earlierKo = `${original.explanationKo} (이전 파일 고침)`
+      expect(
+        await explainWith(
+          [
+            {
+              clientItemId,
+              explanationJa: '前の解説',
+              explanationKo: earlierKo
+            }
+          ],
+          files
+        )
+      ).toMatchObject({ published: 1, conflicts: [], failures: [] })
+      const distractor = original.options.findIndex(
+        ({ clientOptionKey }) => clientOptionKey !== original.correctOptionKey
+      )
+      const newer = newerSet(index, (content) => ({
+        ...content,
+        options: content.options.map((option, at) =>
+          at === distractor
+            ? { ...option, text: `${option.text}（改）` }
+            : option
+        )
+      }))
+      const fix = {
+        clientItemId,
+        explanationJa: '新しい選択肢の解説',
+        explanationKo: `${original.explanationKo} (보기 고침)`
+      }
+      // Without the earlier Korean the published version looks edited.
+      const counts = await contentRowCounts()
+      expect((await explainWith([fix], newer, files)).conflicts).toEqual([
+        { clientItemId, reason: 'PUBLISHED_CONTENT_CHANGED' }
+      ])
+      expect(await contentRowCounts()).toEqual(counts)
+      const items = [{ ...fix, previousExplanationKo: earlierKo }]
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 1,
+        published: 1,
+        conflicts: [],
+        failures: []
+      })
+      const version = await database.client.questionVersion.findUniqueOrThrow({
+        where: {
+          id: (await questionOf(index)).currentPublishedVersionId as string
+        },
+        select: {
+          explanationJa: true,
+          explanationKo: true,
+          options: { select: { text: true } }
+        }
+      })
+      // The earlier Korean only matched; the new version takes this run's.
+      expect(version).toMatchObject({
+        explanationJa: fix.explanationJa,
+        explanationKo: fix.explanationKo
+      })
+      expect(version.options.map(({ text }) => text)).toContain(
+        `${original.options[distractor]!.text}（改）`
+      )
+      const published = await contentRowCounts()
+      expect(await explainWith(items, newer, files)).toMatchObject({
+        created: 0,
+        skippedPublished: 1,
+        conflicts: []
+      })
+      expect(await contentRowCounts()).toEqual(published)
+    }, 120_000)
   }
 )

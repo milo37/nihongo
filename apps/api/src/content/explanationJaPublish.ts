@@ -29,6 +29,9 @@ import {
  * carry a corrected Korean explanation, which the new version takes too.
  * #1405: a fix run may give null for a question without a Japanese
  * explanation; it publishes the set's new content and keeps that null.
+ * previousExplanationKo is the Korean explanation published before the fix
+ * when an earlier explanation file corrected it; it only lets the published
+ * version count as the previous content, never goes into the new version.
  */
 const explanationFileSchema = z
   .object({
@@ -39,7 +42,8 @@ const explanationFileSchema = z
           .object({
             clientItemId: z.string().min(1),
             explanationJa: z.string().min(1).nullable(),
-            explanationKo: z.string().min(1).optional()
+            explanationKo: z.string().min(1).optional(),
+            previousExplanationKo: z.string().min(1).optional()
           })
           .strict()
       )
@@ -53,6 +57,7 @@ export interface ExplanationJaFile {
     clientItemId: string
     explanationJa: string | null
     explanationKo?: string | undefined
+    previousExplanationKo?: string | undefined
   }>
 }
 
@@ -395,7 +400,8 @@ export const publishExplanationJa = async ({
   for (const {
     clientItemId,
     explanationJa,
-    explanationKo
+    explanationKo,
+    previousExplanationKo
   } of explanations.items) {
     const item = setItems.get(clientItemId)
     if (!item) {
@@ -404,7 +410,8 @@ export const publishExplanationJa = async ({
     }
     // Validates and normalizes like the admin screen before any write.
     const setContent = (
-      content: typeof item.content
+      content: typeof item.content,
+      korean: string | undefined = explanationKo
     ): SetContent | undefined => {
       const imported = createAdminQuestionVersionRequestSchema.safeParse({
         ...content,
@@ -412,12 +419,12 @@ export const publishExplanationJa = async ({
         expectedQuestionRowVersion: 1
       })
       const parsed =
-        explanationKo === undefined
+        korean === undefined
           ? imported
           : createAdminQuestionVersionRequestSchema.safeParse({
               ...content,
               explanationJa,
-              explanationKo,
+              explanationKo: korean,
               expectedQuestionRowVersion: 1
             })
       return imported.success &&
@@ -435,7 +442,11 @@ export const publishExplanationJa = async ({
     const changed =
       previousItem !== undefined &&
       JSON.stringify(previousItem.content) !== JSON.stringify(item.content)
-    const previous = changed ? setContent(previousItem.content) : undefined
+    // The previous content matches the Korean published before the fix: the
+    // earlier file's correction when there was one, else this run's (#1405).
+    const previous = changed
+      ? setContent(previousItem.content, previousExplanationKo ?? explanationKo)
+      : undefined
     if (current === undefined || (changed && previous === undefined)) {
       conflicts.push({ clientItemId, reason: 'EXPLANATION_JA_INVALID' })
       continue
