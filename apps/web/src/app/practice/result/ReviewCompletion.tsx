@@ -15,6 +15,9 @@ import { useAuth } from '@nihongo/browser/provider/ProtectedRouteProvider'
 import { resolveUiLocale } from '@nihongo/browser/i18n/types'
 import { formatNumber } from '@nihongo/browser/libs/localeFormatters'
 import { JaText } from '@common/components/JaText'
+import { QuestionPassage } from '@app/practice/session/components/QuestionPassage'
+import { useGradedFurigana } from '@app/practice/session/useFurigana'
+import { PassageHead } from '@app/practice/session/components/QuestionPassageSections'
 import { jaTextProps } from '@common/libs/jaSpacing'
 import { QuestionListening } from '@app/practice/session/components/QuestionPassage'
 import { readsOptionsAloud } from '@nihongo/contracts/question/listening'
@@ -45,6 +48,9 @@ export const ReviewCompletion = ({
   const returnTo =
     context?.questionId === item.question.id ? context.returnTo : '/wrong-notes'
   const heading = useRef<HTMLHeadingElement>(null)
+  const passageRef = useRef<HTMLElement>(null)
+  const furigana = useGradedFurigana(item.question.furigana)
+  const readings = item.question.furigana
   useEffect(() => {
     heading.current?.focus()
   }, [])
@@ -81,8 +87,29 @@ export const ReviewCompletion = ({
         )}
       </div>
       {item.question.passage ? (
-        <div className="review-passage" {...jaTextProps(item.question.passage)}>
-          <JaText text={item.question.passage} />
+        // #1389: the solve screen's passage, ふりがな switch included.
+        <QuestionPassage
+          key={item.question.id}
+          className="review-passage"
+          furigana={item.question.passageFurigana}
+          hasOtherFurigana={furigana.hasOther}
+          isDecorative={false}
+          isSamePassage={false}
+          passage={item.question.passage}
+          passageAudio={null}
+          passageRef={passageRef}
+          push={undefined}
+        />
+      ) : furigana.hasOther ? (
+        // furi3: no passage, so the same head row named 「문제」 holds the
+        // switch for the question, options and explanation.
+        <div className="study-passage review-passage">
+          <PassageHead
+            hasAudio={false}
+            hasFurigana
+            isFuriganaOn={furigana.isFuriganaOn}
+            label="question"
+          />
         </div>
       ) : null}
       {item.question.listeningAudio ? (
@@ -97,11 +124,16 @@ export const ReviewCompletion = ({
       ) : null}
       <h2
         className="review-question"
+        data-furigana={furigana.isOn || undefined}
         {...jaTextProps(item.question.questionText)}
       >
         {item.question.questionText ? (
-          <JaText text={item.question.questionText} />
+          <JaText
+            ruby={furigana.ruby(item.question.questionText, readings?.question)}
+            text={item.question.questionText}
+          />
         ) : (
+          // #1368: a quick response question has no text of its own.
           practiceT('session.question.listeningPrompt')
         )}
       </h2>
@@ -119,6 +151,11 @@ export const ReviewCompletion = ({
           key={item.question.id}
           explanationJa={item.explanationJa}
           explanationKo={item.explanationKo}
+          rubyJa={furigana.ruby(
+            item.explanationJa ?? '',
+            readings?.explanationJa
+          )}
+          rubyKo={furigana.ruby(item.explanationKo, readings?.explanationKo)}
         />
       </section>
       <div className="review-document-actions">

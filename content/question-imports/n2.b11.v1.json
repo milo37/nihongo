@@ -75,8 +75,8 @@
         "difficulty": "NORMAL",
         "questionText": "医者に運動を「勧められた」。「勧められた」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 勧める = すすめる(권하다)\nすずめられた는 탁음을 잘못 붙인 것, かんめられた는 「勧」의 음독 「かん」을 붙인 것, すすみられた는 「進む」와 섞은 것입니다.",
-        "explanationJa": "ポイント：勧める＝すすめる\n「すずめられた」はにごる音がまちがい、「かんめられた」は「勧」の音「かん」を使ったもの、「すすみられた」は「進む」とまぜたものです。",
+        "explanationKo": "핵심: 勧める = すすめる(권하다)\nすずめられた는 탁음을 잘못 붙인 것, かんめられた는 「勧」의 음독 「かん」을 붙인 것, ほめられた는 「褒められた」(칭찬받았다)의 읽기입니다.",
+        "explanationJa": "ポイント：勧める＝すすめる\n「すずめられた」はにごる音がまちがい、「かんめられた」は「勧」の音「かん」を使ったもの、「ほめられた」は「褒められた」の読み方です。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -93,7 +93,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "すすみられた"
+            "text": "ほめられた"
           }
         ],
         "correctOptionKey": "option-3"
@@ -207,8 +207,8 @@
         "difficulty": "NORMAL",
         "questionText": "今年の旅行は天気に「恵まれた」。「恵まれた」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 恵まれる = めぐまれる(혜택받다, 운이 좋다)\nめくまれた는 탁음을 빠뜨린 것, けいまれた는 「恵」의 음독 「けい」를 붙인 것, めぐみれた는 「恵み」와 섞은 것입니다.",
-        "explanationJa": "ポイント：恵まれる＝めぐまれる\n「めくまれた」はにごる音がなく、「けいまれた」は「恵」の音「けい」を使ったもの、「めぐみれた」は「恵み」とまぜたものです。",
+        "explanationKo": "핵심: 恵まれる = めぐまれる(혜택받다, 운이 좋다)\nめくまれた는 탁음을 빠뜨린 것, けいまれた는 「恵」의 음독 「けい」를 붙인 것, うまれた는 「生まれた」(태어났다)의 읽기입니다.",
+        "explanationJa": "ポイント：恵まれる＝めぐまれる\n「めくまれた」はにごる音がなく、「けいまれた」は「恵」の音「けい」を使ったもの、「うまれた」は「生まれた」の読み方です。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
@@ -225,7 +225,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "めぐみれた"
+            "text": "うまれた"
           }
         ],
         "correctOptionKey": "option-3"
@@ -339,13 +339,13 @@
         "difficulty": "NORMAL",
         "questionText": "帰ってすぐシャワーを「浴びた」。「浴びた」の読み方はどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 浴びる = あびる(뒤집어쓰다, 샤워하다)\nあぴた는 반탁음을 잘못 붙인 것, よくびた는 「浴」의 음독 「よく」를 붙인 것, あみた는 없는 읽기입니다.",
-        "explanationJa": "ポイント：浴びる＝あびる\n「あぴた」は「ぴ」がまちがい、「よくびた」は「浴」の音「よく」を使ったもの、「あみた」という読み方はありません。",
+        "explanationKo": "핵심: 浴びる = あびる(뒤집어쓰다, 샤워하다)\nのびた는 「伸びた」(늘어났다), さびた는 「錆びた」(녹슬었다)의 읽기, よくびた는 「浴」의 음독 「よく」를 붙인 것입니다.",
+        "explanationJa": "ポイント：浴びる＝あびる\n「のびた」は「伸びた」、「さびた」は「錆びた」の読み方、「よくびた」は「浴」の音「よく」を使ったものです。",
         "tagNames": ["vocab.verb"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あぴた"
+            "text": "のびた"
           },
           {
             "clientOptionKey": "option-2",
@@ -353,7 +353,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "あみた"
+            "text": "さびた"
           },
           {
             "clientOptionKey": "option-4",
@@ -1673,11 +1673,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この料理は見当が多すぎる。"
+            "text": "この店の料理は見当が多すぎて、食べきれない。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "先生に見当の電話をかけた。"
+            "text": "卒業式のあと、先生に見当の電話をかけた。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1706,7 +1706,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "毎朝七時に家を発揮する。"
+            "text": "私は毎朝七時に家を発揮する。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1731,19 +1731,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "彼は心当たりがやさしい人だ。"
+            "text": "クラスの中でも、彼は特に心当たりがやさしい人だ。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "心当たりに、ありがとうと言いたい。"
+            "text": "卒業式の日に、心当たりにありがとうと言いたい。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この部屋は心当たりがよくて明るい。"
+            "text": "南向きのこの部屋は心当たりがよくて明るい。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "財布をなくしたが、心当たりの場所はすべて探した。"
+            "text": "財布をなくしたが、心当たりの場所は全部探した。"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1768,15 +1768,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "電車が駅に取り扱った。"
+            "text": "予定より五分遅れて、電車が駅に取り扱った。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "彼は毎朝公園を取り扱っている。"
+            "text": "彼は毎朝犬を連れて公園を取り扱っている。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "雨が急に取り扱ってきた。"
+            "text": "午後になって、雨が急に取り扱ってきた。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1797,7 +1797,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "この部屋は窓が大きくてまぎらわしい。"
+            "text": "新しく借りたこの部屋は、窓が大きくてまぎらわしい。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1809,7 +1809,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "この二つの薬は名前がまぎらわしいので注意してください。"
+            "text": "二つの薬の名前がまぎらわしいので、注意しよう。"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1834,11 +1834,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "このパンはいっそう三百円です。"
+            "text": "あの店のこのパンは、いっそう三百円です。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "彼はいっそう遅刻したことがない。"
+            "text": "まじめな彼は、いっそう遅刻したことがない。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1863,11 +1863,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "旅行の気配を立てた。"
+            "text": "家族で夏休みの旅行の気配を立てた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "このスープは気配がうすい。"
+            "text": "母が作ったこのスープは気配がうすい。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1896,7 +1896,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ご飯を打ち合わせして食べた。"
+            "text": "昨日の残りのご飯を打ち合わせして食べた。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1904,7 +1904,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "雨が打ち合わせに降ってきた。"
+            "text": "夕方になって、雨が打ち合わせに降ってきた。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1929,19 +1929,19 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "熱が下がって、かぜがずれた。"
+            "text": "薬を飲んだら熱が下がって、かぜがずれた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "机の位置が少しずれているので、直してください。"
+            "text": "机の位置が少しずれているので、直そう。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "友だちに本をずれて返した。"
+            "text": "先月、友だちに本をずれて、今日返した。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "毎朝六時にずれて、散歩をする。"
+            "text": "毎朝六時にずれて、公園で散歩をする。"
           }
         ],
         "correctOptionKey": "option-2"
@@ -1970,7 +1970,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "彼の家は駅から有効に近い。"
+            "text": "彼の家は駅から有効に近くて便利だ。"
           },
           {
             "clientOptionKey": "option-4",
@@ -2003,7 +2003,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "駅まですがすがしく遠い。"
+            "text": "ここから駅まですがすがしく遠い。"
           },
           {
             "clientOptionKey": "option-4",
@@ -2028,15 +2028,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ドアに手がけて開けた。"
+            "text": "重いドアに手がけて、ゆっくり開けた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "毎朝、手がけてから朝ご飯を食べる。"
+            "text": "毎朝、きれいに手がけてから朝ご飯を食べる。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "友だちの手がけて引っ越しをした。"
+            "text": "週末に、友だちの手がけて引っ越しをした。"
           },
           {
             "clientOptionKey": "option-4",

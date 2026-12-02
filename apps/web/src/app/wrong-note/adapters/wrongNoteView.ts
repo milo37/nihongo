@@ -1,4 +1,6 @@
+import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { GetWrongNoteResponse } from '@nihongo/contracts/wrong-note/get-wrong-note'
+import type { GradedFurigana } from '@app/practice/session/passageFurigana'
 import type {
   ListeningAudioRef,
   ListeningScript
@@ -33,6 +35,10 @@ export interface WrongNoteDetailView {
     /** #1368: a listening question's audio and dialogue. */
     listeningAudio?: ListeningAudioRef | null
     listeningScript?: ListeningScript | null
+    /** #1389: the reviewed readings, as on the solve screen; null if none. */
+    passageFurigana?: readonly FuriganaSegment[] | null
+    /** furi3: question, option and explanation readings (not sent yet). */
+    furigana?: GradedFurigana
     questionText: string
     options: Array<PracticeQuestionOption & { isCorrect: boolean }>
     explanationKo: string
@@ -69,6 +75,7 @@ export const toCanonicalWrongNoteDetailView = (
     passage: response.question.passage,
     listeningAudio: response.question.listeningAudio ?? null,
     listeningScript: response.question.listeningScript ?? null,
+    passageFurigana: response.question.passageFurigana ?? null,
     questionText: response.question.questionText,
     options: response.question.options.map((option) => ({
       ...option,

@@ -2,6 +2,10 @@ import type { ListeningScript } from '@nihongo/contracts/question/listening'
 import type { StudyResult } from '@nihongo/contracts/study/study-result'
 import { toPublicPracticeQuestion } from '../question/questionMapper.js'
 import type { PublishedQuestionDetailRecord } from '../question/questionRepository.js'
+import {
+  withReviewedReadings,
+  type ReviewedReadings
+} from '../question/reviewedFurigana.js'
 
 export interface ReviewedQuestionRecord extends PublishedQuestionDetailRecord {
   correctOptionId: string
@@ -9,6 +13,8 @@ export interface ReviewedQuestionRecord extends PublishedQuestionDetailRecord {
   explanationKo: string
   /** #1368: listening only. */
   listeningScript?: ListeningScript
+  /** #1413: readings of the question text, options and explanations. */
+  readings?: ReviewedReadings
 }
 
 interface StudyResultQuestionRecord {
@@ -51,19 +57,22 @@ export const toStudyResult = (record: StudyResultRecord): StudyResult => ({
   submittedAt: record.submittedAt.toISOString(),
   items: record.questions.map(({ answer, question, sessionQuestionId }) => ({
     sessionQuestionId,
-    question: {
-      ...toPublicPracticeQuestion(question),
-      correctOptionId: question.correctOptionId,
-      explanationKo: question.explanationKo,
-      explanationJa: question.explanationJa,
-      ...(question.listeningScript === undefined
-        ? {}
-        : {
-            listeningScript: question.listeningScript.map((line) => ({
-              ...line
-            }))
-          })
-    },
+    question: withReviewedReadings(
+      {
+        ...toPublicPracticeQuestion(question),
+        correctOptionId: question.correctOptionId,
+        explanationKo: question.explanationKo,
+        explanationJa: question.explanationJa,
+        ...(question.listeningScript === undefined
+          ? {}
+          : {
+              listeningScript: question.listeningScript.map((line) => ({
+                ...line
+              }))
+            })
+      },
+      question.readings
+    ),
     selectedOptionId: answer.selectedOptionId,
     isCorrect: answer.isCorrect,
     wrongNoteStatus: answer.reviewEvent?.nextStatus ?? null

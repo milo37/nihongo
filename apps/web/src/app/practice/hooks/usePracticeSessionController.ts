@@ -269,7 +269,13 @@ export const usePracticeSessionController = ({
     // shows the card from its start, never jumping to the question.
     headingRef.current?.focus({ preventScroll: true })
     const stage = stageRef.current
-    if (stage && stage.getBoundingClientRect().top < 0)
+    // JLP-1012: on phones the sticky bar covers the top, and the stage's
+    // scroll margin is the bar's height.
+    if (
+      stage &&
+      stage.getBoundingClientRect().top <
+        (parseFloat(getComputedStyle(stage).scrollMarginTop) || 0)
+    )
       stage.scrollIntoView({ block: 'start' })
   }, [
     canFocusCurrentQuestion,

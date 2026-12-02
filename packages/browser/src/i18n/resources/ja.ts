@@ -779,6 +779,7 @@ export const jaCoreResources = {
         passageLabel: '文章',
         listeningLabel: '音声',
         listeningPrompt: 'よく聞いて、正しい答えを選んでください。',
+        questionLabel: '問題',
         furiganaLabel: 'ふりがなを表示',
         furiganaNone: 'この文章にはまだふりがながありません。',
         samePassage: '前の問題と同じ文章',

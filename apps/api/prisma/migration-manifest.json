@@ -119,6 +119,10 @@
     {
       "name": "20261205100000_listening_script",
       "checksum": "39720fe5d319b27f245bb6f266226aa37a58e6bcb35733cd71281649a4cfb8f8"
+    },
+    {
+      "name": "20261206090000_furigana_question_texts",
+      "checksum": "2d874fe2e63f51f93a9a2df21d213decb2df4744c36346840d42a6261150b9ff"
     }
   ]
 }

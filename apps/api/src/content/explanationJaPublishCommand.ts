@@ -13,6 +13,9 @@ import {
 import {
   EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES,
   EXPLANATION_JA_SET_FILE_NAMES,
+  KANJI_READING_KANA_FILE_NAMES,
+  OPTION_BIAS_P1_FILE_NAMES,
+  READING_R3_FILE_NAMES,
   QuestionSetInputError,
   readQuestionSet
 } from './questionSetPublish.js'
@@ -21,8 +24,33 @@ const inputSchema = z.object({
   QUESTION_SET_DIR: z.string().min(1),
   QUESTION_SET_PREVIOUS_DIR: z.string().min(1).optional(),
   EXPLANATION_JA_FILE: z.string().min(1),
+  // Which files the run reads: the Japanese explanations (#976, default),
+  // the 14 files of the kanji reading kana fix (#1403) or the five reading
+  // round 3 files of the option bias fix (#1405), or the 26 files of the
+  // first option bias fix (#1405).
+  EXPLANATION_JA_FILE_GROUP: z
+    .enum([
+      'explanation-ja',
+      'kanji-reading-kana',
+      'reading-r3-bias',
+      'option-bias-p1'
+    ])
+    .default('explanation-ja'),
   EXPLANATION_JA_CONFIRM: z.literal('PUBLISH_EXPLANATION_JA').optional()
 })
+
+// A fix group reads the same files now and as published before the fix.
+const FIX_FILE_NAMES: Readonly<
+  Record<
+    z.infer<typeof inputSchema>['EXPLANATION_JA_FILE_GROUP'],
+    readonly string[] | undefined
+  >
+> = {
+  'explanation-ja': undefined,
+  'kanji-reading-kana': KANJI_READING_KANA_FILE_NAMES,
+  'reading-r3-bias': READING_R3_FILE_NAMES,
+  'option-bias-p1': OPTION_BIAS_P1_FILE_NAMES
+}
 
 const write = (
   stream: NodeJS.WriteStream,
@@ -48,16 +76,17 @@ export const runExplanationJaPublishCommand = async (
   try {
     const input = inputSchema.parse(source)
     const execute = input.EXPLANATION_JA_CONFIRM !== undefined
+    const fixFiles = FIX_FILE_NAMES[input.EXPLANATION_JA_FILE_GROUP]
     const files = await readQuestionSet(
       input.QUESTION_SET_DIR,
-      EXPLANATION_JA_SET_FILE_NAMES
+      fixFiles ?? EXPLANATION_JA_SET_FILE_NAMES
     )
     const previousFiles =
       input.QUESTION_SET_PREVIOUS_DIR === undefined
         ? undefined
         : await readQuestionSet(
             input.QUESTION_SET_PREVIOUS_DIR,
-            EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES
+            fixFiles ?? EXPLANATION_JA_PREVIOUS_SET_FILE_NAMES
           )
     const explanations = await readExplanationJaFile(input.EXPLANATION_JA_FILE)
     // Validates the deployment and database target only; the operator

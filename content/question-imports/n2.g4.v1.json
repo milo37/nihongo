@@ -1,0 +1,1027 @@
+{
+  "items": [
+    {
+      "clientItemId": "n2-g4-grammar-01",
+      "content": {
+        "level": "N2",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "NORMAL",
+        "questionText": "文章の（　）に入るいちばんよいものはどれですか。",
+        "passage": "在宅勤務が広がり、通勤の負担は確かに減った。（　）、同僚と顔を合わせる機会が少なくなり、気軽に相談しにくくなったという声も多い。",
+        "explanationKo": "핵심: とはいえ = 그렇다고는 하지만(앞을 인정하고 반대되는 점을 말함)\n통근 부담이 줄었다는 좋은 점을 인정한 뒤 상담하기 어려워졌다는 문제를 말하므로 「とはいえ」입니다. 「それゆえ」는 앞이 이유인 결과, 「すなわち」는 바꿔 말하기, 「おまけに」는 같은 방향의 내용을 더할 때 씁니다.",
+        "explanationJa": "ポイント：とはいえ（前のことを認めたうえで、反対のことを述べる）\n負担が減ったという良い点のあと、相談しにくいという問題を述べているので「とはいえ」です。「それゆえ」は結果、「すなわち」は言い換え、「おまけに」は同じ方向のことを加えるときに使います。",
+        "tagNames": ["grammar.contrast-connect"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "それゆえ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "すなわち"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "おまけに"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "とはいえ"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-grammar-02",
+      "content": {
+        "level": "N2",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "NORMAL",
+        "questionText": "文章の（　）に入るいちばんよいものはどれですか。",
+        "passage": "最近、駅前の自転車置き場はいつも満車で、道に自転車を止める人が増えている。（　）、市は来年から置き場の台数を倍に増やすことを決めた。",
+        "explanationKo": "핵심: そこで = 그래서(앞의 상황에 대응해서)\n자전거 주차장이 늘 꽉 차는 문제에 대응해 시가 대수를 늘리기로 했으므로 「そこで」입니다. 「ところで」는 화제 전환, 「それとも」는 선택 질문, 「もっとも」는 앞 내용에 단서를 붙일 때 씁니다.",
+        "explanationJa": "ポイント：そこで（前の状況に対応して）\n置き場がいつも満車だという問題を受けて、市が台数を増やすので「そこで」です。「ところで」は話題を変えるとき、「それとも」はどちらかをたずねるとき、「もっとも」は前の内容に注意を加えるときに使います。",
+        "tagNames": ["grammar.cause-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "そこで"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ところで"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "それとも"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "もっとも"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-grammar-03",
+      "content": {
+        "level": "N2",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "NORMAL",
+        "questionText": "文章の（　）に入るいちばんよいものはどれですか。",
+        "passage": "祖父は若いころ、船乗りとして世界中を旅した（　）。家には外国の古い地図や港で撮った写真が今もたくさん残っている。",
+        "explanationKo": "핵심: 보통형 + らしい = ~한 것 같다(근거가 있는 추측)\n집에 남은 외국 지도와 항구 사진을 근거로 할아버지가 세계를 여행했다고 추측하므로 「らしい」입니다. 「べきだ」는 의무, 「わけがない」는 강한 부정, 「ものか」는 절대 ~하지 않겠다는 반발이라 뒤의 근거와 이어지지 않습니다.",
+        "explanationJa": "ポイント：〜らしい（根拠のある推測）\n家に地図や写真が残っていることから、旅をしたと推測しているので「らしい」です。「べきだ」は義務、「わけがない」「ものか」は強い否定で、後の文と合いません。",
+        "tagNames": ["grammar.guess-hearsay"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "べきだ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "らしい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "わけがない"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ものか"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-grammar-04",
+      "content": {
+        "level": "N2",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "NORMAL",
+        "questionText": "文章の（　）に入るいちばんよいものはどれですか。",
+        "passage": "この町の人口は、二十年前に新しい駅ができたの（　）、少しずつ増え続けている。今では駅の周りにマンションが立ち並んでいる。",
+        "explanationKo": "핵심: ~を きっかけに = ~을 계기로\n새 역이 생긴 것을 계기로 인구가 늘기 시작했으므로 「をきっかけに」입니다. 「にかわって」는 대신, 「にこたえて」는 요구·기대에 부응해서, 「にもかかわらず」는 ~인데도라는 역접이라 맞지 않습니다.",
+        "explanationJa": "ポイント：〜をきっかけに（何かが始まる理由・機会）\n駅ができたことで人口が増え始めたので「をきっかけに」です。「にかわって」は代わり、「にこたえて」は希望などに応じること、「にもかかわらず」は逆接です。",
+        "tagNames": ["grammar.time-change"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "にかわって"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "にこたえて"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "をきっかけに"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "にもかかわらず"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-grammar-05",
+      "content": {
+        "level": "N2",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "NORMAL",
+        "questionText": "文章の（　）に入るいちばんよいものはどれですか。",
+        "passage": "駅の裏にある小さなパン屋は、地元の人（　）、遠くから電車で来る観光客にも人気がある。週末は開店前から長い列ができる。",
+        "explanationKo": "핵심: ~のみならず = ~뿐만 아니라\n뒤에 「観光客にも」가 있어 동네 사람뿐 아니라 관광객에게도 인기가 있다는 뜻이므로 「のみならず」입니다. 「に限って」는 ~만은 특별히, 「にとって」는 ~의 입장에서, 「に比べて」는 비교라 「~にも」와 이어지지 않습니다.",
+        "explanationJa": "ポイント：〜のみならず（〜だけでなく）\n後に「観光客にも」とあるので、「地元の人だけでなく」という意味の「のみならず」です。「に限って」「にとって」「に比べて」は「〜にも」と合いません。",
+        "tagNames": ["grammar.scope-emphasis"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "のみならず"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "に限って"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "にとって"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "に比べて"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-grammar-06",
+      "content": {
+        "level": "N2",
+        "subject": "GRAMMAR",
+        "questionType": "TEXT_GRAMMAR",
+        "difficulty": "NORMAL",
+        "questionText": "文章の（　）に入るいちばんよいものはどれですか。",
+        "passage": "新しい薬は効果が高いと評判だ。しかし、決められた量を守らなければ、かえって体に悪い影響が出る（　）。使う前に必ず説明書を読んでほしい。",
+        "explanationKo": "핵심: ~おそれがある = ~할 우려가 있다\n양을 지키지 않으면 몸에 나쁜 영향이 나올 위험이 있으니 설명서를 읽으라는 흐름이므로 「おそれがある」입니다. 「ことはない」는 ~할 필요 없다, 「わけがない」는 그럴 리 없다, 「までもない」는 ~할 것까지도 없다라서 뒤의 주의와 맞지 않습니다.",
+        "explanationJa": "ポイント：〜おそれがある（悪いことが起こる可能性）\n量を守らないと悪い影響が出る危険があるので、説明書を読むように言っています。「ことはない」「わけがない」「までもない」では注意の文につながりません。",
+        "tagNames": ["grammar.condition"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ことはない"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "おそれがある"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "わけがない"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "までもない"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-01",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この道は、駅を過ぎるとしばらく「緩やか」な坂が続く。「緩やか」の読み方はどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 緩やか = ゆるやか(완만함)\nおだやか는 「穏やか」(온화함), なごやか는 「和やか」(화기애애함), すこやか는 「健やか」(건강함)의 읽기입니다.",
+        "explanationJa": "ポイント：緩やか＝ゆるやか\n「おだやか」は「穏やか」、「なごやか」は「和やか」、「すこやか」は「健やか」の読み方です。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "おだやか"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "なごやか"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "すこやか"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ゆるやか"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-02",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "この雑誌は「隔週」の木曜日に発行されている。「隔週」の読み方はどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 隔週 = かくしゅう(격주)\nかくしゅ는 「しゅう」를 짧게 읽었고, けいしゅう·らくしゅう는 「隔」를 다른 소리로 읽은 것입니다.",
+        "explanationJa": "ポイント：隔週＝かくしゅう\n「かくしゅ」は「しゅう」が短く、「けいしゅう」「らくしゅう」は「隔」の読み方が違います。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "かくしゅ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "けいしゅう"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "かくしゅう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "らくしゅう"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-03",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "雨の日が続いて、洗濯物がまだ「湿って」いる。「湿って」の読み方はどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 湿る = しめる(눅눅하다, 축축하다)\nうるおって는 「潤って」(윤택해지다), かわって는 「変わって」(바뀌다)의 읽기, しぼって는 「絞って」(짜다)의 읽기입니다.",
+        "explanationJa": "ポイント：湿る＝しめる\n「うるおって」は「潤って」、「かわって」は「変わって」、「しぼって」は「絞って」の読み方です。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "うるおって"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "かわって"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "しめって"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "しぼって"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-04",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "その町は観光業によって大きな発展を「遂げた」。「遂げた」の読み方はどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 遂げる = とげる(이루다)\n「発展を遂げる」는 발전을 이루다라는 뜻입니다. つげた는 「告げた」(알렸다), あげた는 「上げた·挙げた」, ささげた는 「捧げた」(바쳤다)의 읽기입니다.",
+        "explanationJa": "ポイント：遂げる＝とげる\n「つげた」は「告げた」、「あげた」は「上げた・挙げた」、「ささげた」は「捧げた」の読み方です。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "つげた"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "とげた"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あげた"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ささげた"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-05",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "KANJI_READING",
+        "difficulty": "NORMAL",
+        "questionText": "新しい部長は、まず現場の問題を「把握」することから始めた。「把握」の読み方はどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 把握 = はあく(파악)\nはおく·はわく는 「握」(あく)를 다르게 읽었고, ぱあく는 「は」를 반탁음으로 잘못 읽은 것입니다.",
+        "explanationJa": "ポイント：把握＝はあく\n「はおく」「はわく」は「握」の読み方が違い、「ぱあく」は「は」の音が違います。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "はおく"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "はあく"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ぱあく"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "はわく"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-06",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "大雪の影響で、荷物の配達が「とどこおって」いる。「とどこおって」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: とどこおる = 滞る(밀리다, 정체되다)\n帯って는 「滞」에서 물 수(氵)가 빠진 「帯」를 썼고, 停って·留って는 「멈추다」라는 뜻이 비슷한 다른 한자라 「とどこおる」로 읽지 않습니다.",
+        "explanationJa": "ポイント：とどこおる＝滞る\n「帯」は「滞」の さんずいがない字です。「停」「留」は意味が似ていますが、「とどこおる」とは読みません。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "帯って"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "停って"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "留って"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "滞って"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-07",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "住民たちは、川の近くに工場を建てる計画に「こうぎ」した。「こうぎ」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: こうぎ = 抗議(항의)\n계획에 반대 의견을 말한 것이므로 「抗議」입니다. 講義(강의)는 같은 소리의 다른 말이고, 坑議·抗義는 비슷한 모양·소리의 한자를 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：こうぎ＝抗議\n計画に反対したので「抗議」です。「講義」は大学の授業などの意味で、「坑議」「抗義」は形や音が似た字を使った間違いです。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "講義"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "坑議"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "抗議"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "抗義"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-08",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "忙しかったので、友人からの飲み会の誘いを「ことわった」。「ことわった」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ことわる = 断る(거절하다)\n絶った는 「たった」(끊었다)로 읽는 다른 말이고, 継った·析った는 「断」와 모양이 비슷한 한자를 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：ことわる＝断る\n「絶った」は「たった」と読む別の言葉です。「継」「析」は「断」と形が似ている字です。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "断った"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "絶った"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "継った"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "析った"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-09",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "秋になると、この村では米の「しゅうかく」が始まる。「しゅうかく」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: しゅうかく = 収穫(수확)\n농작물을 거두는 것은 벼 화(禾)가 붙은 「穫」입니다. 収獲은 짐승을 잡는 「獲」를, 修穫·集穫은 소리가 같은 「修」「集」을 쓴 틀린 표기입니다.",
+        "explanationJa": "ポイント：しゅうかく＝収穫\n作物を取り入れるときは のぎへん の「穫」です。「獲」は動物をとるときの字で、「修」「集」は同じ音の別の字です。",
+        "tagNames": ["vocab.kango"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "収穫"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "収獲"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "修穫"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "集穫"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-10",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "ORTHOGRAPHY",
+        "difficulty": "NORMAL",
+        "questionText": "人の家で勝手に冷蔵庫を開けるなんて、「あつかましい」人だ。「あつかましい」を漢字で書くとどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: あつかましい = 厚かましい(뻔뻔하다)\n얼굴 가죽이 두껍다는 뜻이라 「厚」를 씁니다. 暑·熱·圧은 같은 「あつ」 소리의 다른 한자라 틀린 표기입니다.",
+        "explanationJa": "ポイント：あつかましい＝厚かましい\n「暑」「熱」「圧」は同じ「あつ」の音ですが、この言葉には使いません。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "暑かましい"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "熱かましい"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "圧かましい"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "厚かましい"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-11",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "電子レンジで温めるだけなので、忙しい日でも（　）に作れる料理です。（　）に入ることばはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 手軽 = 손쉬움, 간편함\n전자레인지로 데우기만 하면 되니 간편하게 만들 수 있다는 뜻입니다. 手近는 가까이 있음, 手頃는 값·크기가 알맞음, 手厚는 「手厚い」(극진하다)라 「作れる」를 꾸미지 못합니다.",
+        "explanationJa": "ポイント：手軽（簡単にできる）\n温めるだけなので手軽に作れます。「手近」は近くにあること、「手頃」は値段や大きさがちょうどいいこと、「手厚い」はていねいなことです。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "手近"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "手頃"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "手軽"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "手厚"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-12",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "毎日の点検を（　）と、大きな事故につながりかねない。（　）に入ることばはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 怠る = 게을리하다\n점검을 게을리하면 큰 사고로 이어질 수 있다는 뜻입니다. 妨げる는 방해하다, 損なう는 해치다, 逃す는 놓치다라서 「点検を」와 뜻이 이어지지 않습니다.",
+        "explanationJa": "ポイント：怠る（しなければならないことをしない）\n点検を怠ると事故につながります。「妨げる」は じゃまをする、「損なう」は悪くする、「逃す」は機会などをのがすことです。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "怠る"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "妨げる"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "損なう"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "逃す"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-13",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "朝から一日中歩き回ったので、もう（　）だ。（　）に入ることばはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: くたくた = 몹시 지쳐서 녹초가 됨\n하루 종일 걸어 다녀서 지쳤다는 뜻입니다. ぴかぴか는 반짝반짝, ぎりぎり는 겨우·아슬아슬, そわそわ는 안절부절이라 맞지 않습니다.",
+        "explanationJa": "ポイント：くたくた（とても疲れたようす）\n一日中歩いて疲れたので「くたくた」です。「ぴかぴか」は光るようす、「ぎりぎり」は余裕がないこと、「そわそわ」は落ち着かないようすです。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ぴかぴか"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ぎりぎり"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "そわそわ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "くたくた"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-14",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "話し合いが（　）、会議はいったん休憩をとることになった。（　）に入ることばはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 行き詰まる = 막히다, 진전이 없다\n논의가 진전되지 않아 잠깐 쉬기로 했다는 뜻입니다. 行き届く는 세심하게 미치다, 行き渡る는 골고루 퍼지다, 行き過ぎる는 지나치다라 맞지 않습니다.",
+        "explanationJa": "ポイント：行き詰まる（先に進めなくなる）\n話し合いが進まなくなったので休憩します。「行き届く」は注意が細かく届くこと、「行き渡る」は全体に配られること、「行き過ぎる」は度をこえることです。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "行き詰まり"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "行き届き"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "行き渡り"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "行き過ぎ"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-15",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "CONTEXT_VOCABULARY",
+        "difficulty": "NORMAL",
+        "questionText": "テレビの前を離れていて、試合の大事な場面を（　）しまった。（　）に入ることばはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 見逃す = 놓치다(보지 못하다)\nTV 앞을 떠나 있어서 중요한 장면을 보지 못했다는 뜻입니다. 見直す는 다시 보다, 見送る는 배웅하다·보류하다, 見習う는 본받다라 맞지 않습니다.",
+        "explanationJa": "ポイント：見逃す（見ないでしまう）\nテレビの前にいなかったので、大事な場面を見逃しました。「見直す」はもう一度よく見ること、「見送る」は人を送ることや先にのばすこと、「見習う」はまねて学ぶことです。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "見逃して"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "見直して"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "見送って"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "見習って"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-16",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「雨の日に出かけるのはおっくうだ。」と意味がいちばん近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: おっくうだ = 귀찮다, 내키지 않다\n「おっくう」는 하기 귀찮다는 뜻이라 「面倒だ」와 같습니다. 危険だ(위험하다)·楽しみだ(기대된다)·珍しい(드물다)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：おっくうだ＝面倒だ\n「危険だ」「楽しみだ」「珍しい」は意味が違います。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "雨の日に出かけるのは危険だ。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "雨の日に出かけるのは面倒だ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "雨の日に出かけるのは楽しみだ。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "雨の日に出かけるのは珍しい。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-17",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「ボールが飛んできたので、とっさに目を閉じた。」と意味がいちばん近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: とっさに = 순간적으로, 반사적으로\n공이 날아온 순간 바로 눈을 감았다는 뜻이라 「その瞬間に」입니다. ゆっくりと(천천히)·わざと(일부러)·しばらく(한동안)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：とっさに＝その瞬間に\n「ゆっくりと」「わざと」「しばらく」は意味が違います。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ボールが飛んできたので、その瞬間に目を閉じた。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ボールが飛んできたので、ゆっくりと目を閉じた。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ボールが飛んできたので、わざと目を閉じた。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ボールが飛んできたので、しばらく目を閉じた。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-18",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「それはありふれた話だ。」と意味がいちばん近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: ありふれた = 흔한, 어디에나 있는\n「ありふれた話」는 흔히 있는 이야기라 「よくある話」입니다. めったにない(좀처럼 없는)·初めて聞く(처음 듣는)는 반대이고, 本当にあった(실제로 있었던)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：ありふれた＝よくある\n「めったにない」「初めて聞く」は反対の意味で、「本当にあった」は意味が違います。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "それはめったにない話だ。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "それは本当にあった話だ。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "それは初めて聞く話だ。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "それはよくある話だ。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-19",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「いきなり雨が降り出した。」と意味がいちばん近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: いきなり = 갑자기\n「いきなり」는 「突然」과 같은 뜻입니다. 少しずつ(조금씩)·やっと(겨우, 마침내)·また(또)는 뜻이 다릅니다.",
+        "explanationJa": "ポイント：いきなり＝突然\n「少しずつ」「やっと」「また」は意味が違います。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "突然雨が降り出した。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "少しずつ雨が降り出した。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "やっと雨が降り出した。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "また雨が降り出した。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-20",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "PARAPHRASE",
+        "difficulty": "NORMAL",
+        "questionText": "「その件は、かねて相談していたとおりに進めます。」と意味がいちばん近いものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: かねて = 전부터, 미리\n「かねて相談していた」는 전부터 상의해 왔다는 뜻이라 「以前から」입니다. 오늘 처음, 앞으로, 나중에 상의한다는 것은 때가 다릅니다.",
+        "explanationJa": "ポイント：かねて＝以前から\n「今日初めて」「これから」「あとで」は時が違います。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "その件は、今日初めて相談したとおりに進めます。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "その件は、これから相談するとおりに進めます。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "その件は、以前から相談していたとおりに進めます。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "その件は、あとで相談してから進めていきます。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-21",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「はかどる」の使い方としていちばんよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: はかどる = (일·공부가) 순조롭게 진척되다\n공부가 잘 진행된다는 쓰임이 맞습니다. 비가 세지는 것은 「強くなる」, 차가 나아가지 않는 것은 「進まない」, 감기가 낫는 것은 「治る」를 씁니다.",
+        "explanationJa": "ポイント：はかどる（仕事や勉強が順調に進む）\n雨は「強くなる」、車は「進まない」、かぜは「治る」を使います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "台風が近づいて、雨がだんだんはかどってきた。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "駅前の道がこんでいて、車がなかなかはかどらない。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "静かな図書館で勉強すると、宿題がよくはかどる。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "薬を飲んで熱が下がり、かぜがすっかりはかどった。"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-22",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「目覚ましい」の使い方としていちばんよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 目覚ましい = 눈부시다(발전·활약이 놀랄 만큼 뛰어나다)\n의료가 눈부시게 발전했다는 쓰임이 맞습니다. 알람 소리는 「目覚まし時計の音」, 매우 슬픈 것은 「ひどく悲しい」, 개운하게 깬 것은 「目覚めがよかった」라고 합니다.",
+        "explanationJa": "ポイント：目覚ましい（進歩や活躍がすばらしい）\n時計の音は「目覚まし時計の音」、気持ちよく起きたことは「目覚めがよかった」と言います。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "毎朝六時に、隣の部屋の目覚ましい音で起こされる。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "新しい技術のおかげで、医療は目覚ましく進歩した。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "そのドラマの最終回は、目覚ましいほど悲しかった。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ゆうべはよく眠れたので、今朝は目覚ましかった。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-23",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「さしつかえない」の使い方としていちばんよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: さしつかえない = 지장이 없다, ~해도 괜찮다\n「~ても さしつかえない」(~해도 괜찮다)가 맞는 쓰임입니다. 성격은 「付き合いやすい」, 감기가 심하지 않은 것은 「大したことない」, 맛은 「とても」 등으로 말합니다.",
+        "explanationJa": "ポイント：さしつかえない（〜てもかまわない）\n「〜てもさしつかえない」の形で使います。性格や料理の味、かぜの重さには使いません。",
+        "tagNames": ["vocab.adjective"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "彼はさしつかえない性格で、友達が多い。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "この書類は鉛筆で書いてもさしつかえない。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "かぜがさしつかえないので、学校へ行けます。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "この料理は、さしつかえないほどおいしかった。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-24",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「とりあえず」の使い方としていちばんよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: とりあえず = 우선, 일단(나중 일은 두고 지금 먼저)\n자세한 것은 나중에 하고 우선 결과만 전한다는 쓰임이 맞습니다. 한 번도 없다는 「これまで」, 마침내 이룬 것은 「ついに」, 매우 아름다운 것은 「とても」를 씁니다.",
+        "explanationJa": "ポイント：とりあえず（あとのことは別にして、まず）\n「これまで一度も」「ついに優勝できた」「とても美しかった」のように言います。",
+        "tagNames": ["vocab.adverb-phrase"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "彼はとりあえず一度も遅刻したことがない、まじめな社員だ。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "詳しいことは後で話すので、とりあえず結果だけ伝えます。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "一年間毎日練習を続けて、とりあえず大会で優勝できた。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "山の頂上から見下ろす景色は、とりあえず美しかった。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n2-g4-vocabulary-25",
+      "content": {
+        "level": "N2",
+        "subject": "VOCABULARY",
+        "questionType": "WORD_USAGE",
+        "difficulty": "NORMAL",
+        "questionText": "「乗り越える」の使い方としていちばんよいものはどれですか。",
+        "passage": null,
+        "explanationKo": "핵심: 乗り越える = (어려움을) 극복하다\n많은 어려움을 극복하고 가게를 열었다는 쓰임이 맞습니다. 내릴 역을 지나친 것은 「乗り越した」, 버스를 탄 것은 「乗って」, 남의 말을 잘 듣는 것은 「聞く」입니다.",
+        "explanationJa": "ポイント：乗り越える（困難などに負けずに進む）\n駅を過ぎたときは「乗り越した」、バスは「乗って」、話は「聞く」を使います。",
+        "tagNames": ["vocab.verb"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "帰りの電車で寝てしまい、降りる駅を乗り越えた。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "バスに乗り越えて、駅前のデパートへ行った。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "彼は誰にでも優しく、人の話をよく乗り越える。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "多くの困難を乗り越えて、彼はついに店を開いた。"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    }
+  ]
+}

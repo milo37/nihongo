@@ -438,7 +438,7 @@
         "difficulty": "NORMAL",
         "questionText": "この小説を書き上げるのに、十年を「費やした」。「費やした」の読み方として最もよいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 費やした = ついやした(들였다, 썼다)\n「費やす」는 「ついやす」입니다. ひやした는 「冷やした」(식혔다)의 읽기, ついかした는 없는 읽기, ひいやした는 「費」를 음독 「ひ」로 읽고 늘인 것입니다.",
+        "explanationKo": "핵심: 費やした = ついやした(들였다, 썼다)\n「費やす」는 「ついやす」입니다. ひやした는 「冷やした」(식혔다), ふやした는 「増やした」(늘렸다)의 읽기, ひいやした는 「費」를 음독 「ひ」로 읽고 늘인 것입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -448,7 +448,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ついかした"
+            "text": "ふやした"
           },
           {
             "clientOptionKey": "option-3",
@@ -471,7 +471,7 @@
         "difficulty": "NORMAL",
         "questionText": "会議の内容が外部に「漏れて」いたことがわかった。「漏れて」の読み方として最もよいものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 漏れて = もれて(새어)\n「漏れる」는 「もれる」입니다. ろうれて는 「漏」를 음독 「ろう」로 읽은 것, ぬれて는 「濡れて」(젖어)의 읽기, もえて는 「燃えて」(타서)의 읽기입니다.",
+        "explanationKo": "핵심: 漏れて = もれて(새어)\n「漏れる」는 「もれる」입니다. ろうれて는 「漏」를 음독 「ろう」로 읽은 것, ぬれて는 「濡れて」(젖어), たれて는 「垂れて」(늘어져, 방울져 떨어져)의 읽기입니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -485,7 +485,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "もえて"
+            "text": "たれて"
           },
           {
             "clientOptionKey": "option-4",
