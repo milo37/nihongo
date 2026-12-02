@@ -1302,7 +1302,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "利用日の前日にキャンセルすると、料金は全額かかる。"
+            "text": "前日にキャンセルすると、料金は全額かかる。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1310,11 +1310,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ペットを連れて行く場合は、テントサイトを予約する必要がある。"
+            "text": "ペット連れなら、テントサイトを選ぶことになる。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "火曜日でも、祝日であれば営業する。"
+            "text": "火曜日でも、祝日であれば通常どおり営業する。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -1442,7 +1442,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "2025年夏に市内の花火大会の花火をスマートフォンで撮影し、どこにも出していない写真"
+            "text": "2025年夏に市内の花火大会をスマートフォンで撮った、未発表の写真"
           },
           {
             "clientOptionKey": "option-4",

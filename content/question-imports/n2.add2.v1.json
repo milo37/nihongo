@@ -419,11 +419,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "彼の説明は、同じことを何度も言っていて長かった。"
+            "text": "彼の説明は、同じ話をくり返して長かった。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "彼の説明は、難しい言葉が多かった。"
+            "text": "彼の説明は、難しい言葉がとても多かった。"
           }
         ],
         "correctOptionKey": "option-3"
@@ -452,7 +452,7 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "この仕事はしばらくの間続けるつもりだ。"
+            "text": "この仕事はしばらく続けるつもりだ。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1636,15 +1636,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "電話で木曜日の夕方を予約する。"
+            "text": "初めてなので、電話で木曜日の夕方を予約する。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "木曜日の午後は休みなので、ほかの日を電話で予約する。"
+            "text": "木曜午後は休診なので、別の日を電話予約する。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "予約をしないで、木曜日の夕方に行く。"
+            "text": "予約をしないで、木曜日の夕方に直接行く。"
           }
         ],
         "correctOptionKey": "option-3"

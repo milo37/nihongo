@@ -1533,7 +1533,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "かんたんで、たのしかった"
+            "text": "かんたんで、とても たのしかった"
           },
           {
             "clientOptionKey": "option-2",
@@ -1545,7 +1545,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "むずかしかったが、たのしかった"
+            "text": "たいへんだったが、おもしろかった"
           }
         ],
         "correctOptionKey": "option-4"
@@ -1566,7 +1566,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "てんぷらを つくりたい"
+            "text": "てんぷらを つくって みたい"
           },
           {
             "clientOptionKey": "option-2",
@@ -1578,7 +1578,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "マリアさんに すしを おしえたい"
+            "text": "マリアさんに すしを おしえる"
           }
         ],
         "correctOptionKey": "option-1"

@@ -430,8 +430,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "99d3850c8e05e5d04ce7256af8511062",
-      "ruby": "{外|はず}れる",
+      "textMd5": "b46571718394ed0ff2a2784c87e36f05",
+      "ruby": "{間違|まちが}える",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -454,16 +454,16 @@
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
-      "textMd5": "de03082b7ec5cec60915c0adb7e927a6",
-      "ruby": "ポイント：{評価|ひょうか}が{分|わ}かれる\n{人|ひと}によって{評価|ひょうか}がちがうという{意味|いみ}なので「{分|わ}かれる」です。「{離|はな}れる」は{距離|きょり}が{遠|とお}くなる、「{外|はず}れる」はとれる・{当|あ}たらない、「{崩|くず}れる」はこわれて{形|かたち}がなくなるという{意味|いみ}で、{評価|ひょうか}には{使|つか}いません。",
+      "textMd5": "adf4b39fa1e0483482045ebf0c522ae4",
+      "ruby": "ポイント：{評価|ひょうか}が{分|わ}かれる\n{人|ひと}によって{評価|ひょうか}がちがうという{意味|いみ}なので「{分|わ}かれる」です。「{離|はな}れる」は{距離|きょり}が{遠|とお}くなる、「{間違|まちが}える」はまちがう、「{崩|くず}れる」はこわれて{形|かたち}がなくなるという{意味|いみ}で、「{評価|ひょうか}が{大|おお}きく〜」には{合|あ}いません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
-      "textMd5": "caa8617bb33c2b910745f18db1e190d6",
-      "ruby": "핵심: {評価|ひょうか}が{分|わ}かれる = 평가가 갈리다\n사람마다 평가가 다르다는 뜻이므로 「{分|わ}かれる」입니다. 「{離|はな}れる」는 거리가 멀어지다, 「{外|はず}れる」는 빠지다·빗나가다, 「{崩|くず}れる」는 무너지다라 평가에 쓰지 않습니다.",
+      "textMd5": "d5f1ae5d29dd39f927b40bada68bc2ef",
+      "ruby": "핵심: {評価|ひょうか}が{分|わ}かれる = 평가가 갈리다\n사람마다 평가가 다르다는 뜻이므로 「{分|わ}かれる」입니다. 「{離|はな}れる」는 거리가 멀어지다, 「{間違|まちが}える」는 틀리다, 「{崩|くず}れる」는 무너지다라 「{評価|ひょうか}が{大|おお}きく〜」에 맞지 않습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -686,16 +686,16 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "47ea468c7fbcd883c11a881875d86d59",
-      "ruby": "{会議|かいぎ}の{前|まえ}に{資料|しりょう}を{一|いち}{人|にん}で{読|よ}んだ。",
+      "textMd5": "8b5d286f03953b0ac6fde045f0e22b95",
+      "ruby": "{会議|かいぎ}の{前|まえ}に{資料|しりょう}を{一|いち}{人|にん}で{静|しず}かに{読|よ}んだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "40a941c3c8ddddb54507b7d3d4c26bdb",
-      "ruby": "{会議|かいぎ}の{前|まえ}に{資料|しりょう}を{最初|さいしょ}から{最後|さいご}までざっと{読|よ}んだ。",
+      "textMd5": "f6f26cec28a7ff967ad6c6506e47705e",
+      "ruby": "{会議|かいぎ}の{前|まえ}に{資料|しりょう}を{全体|ぜんたい}にざっと{読|よ}んだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2630,16 +2630,16 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "40e0720c0d0f6c4275db46bfa25de4f1",
-      "ruby": "{彼|かれ}の{説明|せつめい}は、{同|おな}じことを{何|なん}{度|ど}も{言|い}っていて{長|なが}かった。",
+      "textMd5": "b8e70701f2d336ed4a803572871a7162",
+      "ruby": "{彼|かれ}の{説明|せつめい}は、{同|おな}じ{話|はなし}をくり{返|かえ}して{長|なが}かった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "62532b22b712f8df04e0c3ce18e0529e",
-      "ruby": "{彼|かれ}の{説明|せつめい}は、{難|むずか}しい{言葉|ことば}が{多|おお}かった。",
+      "textMd5": "ea6af8fbc356633da92140c2da6c4f20",
+      "ruby": "{彼|かれ}の{説明|せつめい}は、{難|むずか}しい{言葉|ことば}がとても{多|おお}かった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -2678,8 +2678,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "1039664a834d65f85a2c94d4c26c2e30",
-      "ruby": "この{仕事|しごと}はしばらくの{間|ま}{続|つづ}けるつもりだ。",
+      "textMd5": "b0a51639568cbc0479095185d77e456c",
+      "ruby": "この{仕事|しごと}はしばらく{続|つづ}けるつもりだ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -4062,24 +4062,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e78192d34cdce10ccd829fa1ebd434ea",
-      "ruby": "{電話|でんわ}で{木曜日|もくようび}の{夕方|ゆうがた}を{予約|よやく}する。",
+      "textMd5": "b029294dd91bfbd0d833bc3caa55839a",
+      "ruby": "{初|はじ}めてなので、{電話|でんわ}で{木曜日|もくようび}の{夕方|ゆうがた}を{予約|よやく}する。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cd690a289c29cef4dad6e601ba2cc3f6",
-      "ruby": "{木曜日|もくようび}の{午後|ごご}は{休|やす}みなので、ほかの{日|ひ}を{電話|でんわ}で{予約|よやく}する。",
+      "textMd5": "11322942162584280724cd3e31cde8c2",
+      "ruby": "{木曜|もくよう}{午後|ごご}は{休診|きゅうしん}なので、{別|べつ}の{日|ひ}を{電話|でんわ}{予約|よやく}する。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "bd32ae786e029b7846b76b0fc4c1f719",
-      "ruby": "{予約|よやく}をしないで、{木曜日|もくようび}の{夕方|ゆうがた}に{行|い}く。",
+      "textMd5": "57a69056d842ccff017405fdfaa6f192",
+      "ruby": "{予約|よやく}をしないで、{木曜日|もくようび}の{夕方|ゆうがた}に{直接|ちょくせつ}{行|い}く。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -5838,8 +5838,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "49f688a701b3ca3d7b8034445f032a87",
-      "ruby": "{彼|かれ}の{意見|いけん}はだれも{聞|き}いていない。",
+      "textMd5": "c1cef3b7385bc6157dec0a82d43ba401",
+      "ruby": "{彼|かれ}の{意見|いけん}はまだだれも{聞|き}いていない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6166,8 +6166,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "daa2aba0bee2ef6c9b0ba51cf1068559",
-      "ruby": "{新|あたら}しいシステムを{初|はじ}めて{買|か}ってみた。",
+      "textMd5": "adf7991a9dde6914e8b70c92a24ae3f6",
+      "ruby": "{新|あたら}しいシステムを{初|はじ}めて{自分|じぶん}で{買|か}ってみた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6286,8 +6286,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "c050a2e601bcb26533cdf2e673b8baf7",
-      "ruby": "その{件|けん}ははっきりしないまま{終|お}わった。",
+      "textMd5": "03040c331d715034bde3c9878afcec64",
+      "ruby": "その{件|けん}は{結論|けつろん}が{出|で}ずに{終|お}わった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6326,8 +6326,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "7de09f08bc7d2523e829cd9ddf62f20b",
-      "ruby": "{兄|あに}はときどきジョギングをしている。",
+      "textMd5": "88736297777a22d40d9b5a244f1b13da",
+      "ruby": "{兄|あに}はときどき{気|き}が{向|む}いたらジョギングをしている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9206,8 +9206,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7e840f4fbdacf7fee0a8e22a0947c3f0",
-      "ruby": "{中学生|ちゅうがくせい}は、{一|いち}{人|にん}でもプールを{利用|りよう}できる。",
+      "textMd5": "0b0176176f1088dd75b8ae0564bdd396",
+      "ruby": "{中学生|ちゅうがくせい}は、{保護|ほご}{者|しゃ}がいなくてもプールを{利用|りよう}できる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9222,8 +9222,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "56a5172ee4d0dae1b1fbde0db209473c",
-      "ruby": "トレーニング{室|しつ}を{初|はじ}めて{使|つか}う{人|ひと}は、{無料|むりょう}の{講習|こうしゅう}を{受|う}ける{必要|ひつよう}がある。",
+      "textMd5": "bf970f6a3a15bbfafb9a62b8688231df",
+      "ruby": "トレーニング{室|しつ}の{初回|しょかい}{利用|りよう}{者|しゃ}は、{無料|むりょう}の{講習|こうしゅう}を{受|う}ける。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9262,32 +9262,32 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a9aa9edd2f91c3b62add458622a084d4",
-      "ruby": "{管理|かんり}{事務所|じむしょ}に{預|あづ}けられていて、{平日|へいじつ}の{昼間|ひるま}に{受|う}け{取|と}れる。",
+      "textMd5": "1363c3dd879d9a8baf79e12c7c66ba7c",
+      "ruby": "{管理|かんり}{事務所|じむしょ}にあり、{平日|へいじつ}の{昼|ひる}に{受|う}け{取|と}れる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5702ddc68bf1974ce2a38e99e8791605",
-      "ruby": "まだロッカーに{入|はい}っていて、{暗証|あんしょう}{番号|ばんごう}で{取|と}り{出|だ}せる。",
+      "textMd5": "b65cdc8d5edd2a03367afd6595da7e75",
+      "ruby": "まだロッカーにあり、{暗証|あんしょう}{番号|ばんごう}で{取|と}り{出|だ}せる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "80df27f4e59147f69a4ed12ea0a3cc0d",
-      "ruby": "{送|おく}った{人|ひと}に、{送|おく}り{返|かえ}されている。",
+      "textMd5": "2d4785644fc032b755648daf977aad90",
+      "ruby": "{送|おく}った{人|ひと}のところに、{送|おく}り{返|かえ}されている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "13598d61828bdac2fb85284fd9572956",
-      "ruby": "{郵便受|ゆうびんう}けの{中|なか}に、{移|うつ}されている。",
+      "textMd5": "169e00641e595e70eda79cd2e4bd5333",
+      "ruby": "{郵便受|ゆうびんう}けの{中|なか}に、{紙|かみ}と{一緒|いっしょ}に{移|うつ}されている。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9454,8 +9454,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "6e1549db2979a55bbc520872261054a8",
-      "ruby": "{個人|こじん}{情報|じょうほう}が{書|か}かれた{書類|しょるい}は、{総務|そうむ}{部|ぶ}の{前|まえ}の{専用|せんよう}の{箱|はこ}に{入|い}れる。",
+      "textMd5": "7744eabafe3ec93b4df29a49d7732d7b",
+      "ruby": "{個人|こじん}{情報|じょうほう}のある{書類|しょるい}は、{専用|せんよう}の{箱|はこ}に{入|い}れる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -9494,24 +9494,24 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0886b766bfb6c0f742a9335e4a7b57d9",
-      "ruby": "なくした{場合|ばあい}は、{無料|むりょう}で{再|さい}{発行|はっこう}してもらえる。",
+      "textMd5": "9aa34f0b89dea597e9711e7afd57e6ce",
+      "ruby": "なくした{場合|ばあい}でも、{無料|むりょう}で{再|さい}{発行|はっこう}してもらえる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "61a9a728ba1f2c0fa06eeec08e7ebbdc",
-      "ruby": "{大人|おとな}は、1{年間|ねんかん}に3{回|かい}{入館|にゅうかん}すれば、1{回|かい}ずつ{払|はら}うより{安|やす}くなる。",
+      "textMd5": "30af08793253c16d5090ecb8d0d61d36",
+      "ruby": "{大人|おとな}は3{回|かい}{以上|いじょう}{行|い}くなら、パスポートのほうが{得|とく}だ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "1150a47ce1aa9e6a2dfa25b2171d451f",
-      "ruby": "{友達|ともだち}を{何|なん}{回|かい}でも、{半額|はんがく}で{招待|しょうたい}できる。",
+      "textMd5": "889e7d29fbba713cac44fa7ca42ff33f",
+      "ruby": "お{友達|ともだち}を{何|なん}{回|かい}でも、{入館|にゅうかん}{料|りょう}{半額|はんがく}でご{招待|しょうたい}できる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -11830,8 +11830,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8e618c37334abedbc9f7be3aaf86c6e7",
-      "ruby": "{前日|ぜんじつ}の{夜|よる}9{時|じ}{以降|いこう}も、{水|みず}なら{当日|とうじつ}の{朝|あさ}まで{飲|の}んでよい。",
+      "textMd5": "8aa7ab5c4023a1960cb66ecdafe37083",
+      "ruby": "{夜|よる}9{時|じ}{以降|いこう}も、{水|みず}なら{当日|とうじつ}の{朝|あさ}も{飲|の}んでよい。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -11854,8 +11854,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "16c16f8940830f927be6214f29882bc3",
-      "ruby": "{前日|ぜんじつ}の{夜|よる}9{時|じ}{以降|いこう}は{何|なに}も{食|た}べず、{当日|とうじつ}の{朝|あさ}は{水|みず}も{飲|の}まない。",
+      "textMd5": "d996bae5dfe21879dd6866d93f291905",
+      "ruby": "{前|まえ}の{晩|ばん}9{時|じ}から{食|た}べず、{当日|とうじつ}の{朝|あさ}は{水|みず}もだめ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -11886,8 +11886,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "dfdc12451c2021b1b85ed426856b28f4",
-      "ruby": "{本|ほん}もDVDも、{返却|へんきゃく}ポストに{入|い}れる。",
+      "textMd5": "77514d81b8864746df43321ecaf157ff",
+      "ruby": "{本|ほん}もDVDも、{入|い}り{口|くち}{横|よこ}の{返却|へんきゃく}ポストに{入|い}れる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -11902,16 +11902,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8b06faf706aec0f048af02c27026fb7d",
-      "ruby": "DVDだけ{返却|へんきゃく}ポストに{入|い}れ、{本|ほん}はカウンターへ{返|かえ}す。",
+      "textMd5": "9f6cacf8fde86656456ed693afe27acb",
+      "ruby": "DVDだけポストに{入|い}れ、{本|ほん}はカウンターへ{返|かえ}す。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "793ffb4cb23112a385f562a074798949",
-      "ruby": "{本|ほん}は{返却|へんきゃく}ポストに{入|い}れ、DVDは{開館|かいかん}{時間|じかん}にカウンターへ{返|かえ}す。",
+      "textMd5": "d78f0bc68dcaa04c160e3d162e239e25",
+      "ruby": "{本|ほん}はポストへ、DVDは{開館|かいかん}{中|ちゅう}にカウンターへ。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -19054,16 +19054,16 @@
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
-      "textMd5": "5f42e1c99c36a41d65ca24be80896781",
-      "ruby": "ポイント：{乾|かわ}く（かわく）\n{洗濯|せんたく}{物|ぶつ}には「{乾|かわ}く」を{使|つか}います。「{冷|ひ}える」「{溶|と}ける」「{枯|か}れる」は{洗濯|せんたく}{物|ぶつ}には{使|つか}いません。",
+      "textMd5": "5510d350757474b56bd240c52bc0d4b3",
+      "ruby": "ポイント：{乾|かわ}く（かわく）\n{洗濯|せんたく}{物|ぶつ}には「{乾|かわ}く」を{使|つか}います。「{冷|ひ}える」「{固|かた}まる」「{枯|か}れる」は{洗濯|せんたく}{物|ぶつ}には{使|つか}いません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
-      "textMd5": "d2bb8be0783af7ae062fe776add9a432",
-      "ruby": "핵심: {乾|かわ}く(かわく) = 마르다\n빨래는 「마르다」({乾|かわ}く)입니다. {冷|ひ}える(식다), {溶|と}ける(녹다), {枯|か}れる(시들다)는 빨래에 쓰지 않습니다.",
+      "textMd5": "2bbffe9ad2def410f1ccb70285dc47a0",
+      "ruby": "핵심: {乾|かわ}く(かわく) = 마르다\n빨래는 「마르다」({乾|かわ}く)입니다. {冷|ひ}える(식다), {固|かた}まる(굳다), {枯|か}れる(시들다)는 빨래에 쓰지 않습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },

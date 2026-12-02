@@ -339,7 +339,7 @@
         "difficulty": "NORMAL",
         "questionText": "その映画の評価は、見た人によって大きく（　）。（　）に入ることばはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 評価が分かれる = 평가가 갈리다\n사람마다 평가가 다르다는 뜻이므로 「分かれる」입니다. 「離れる」는 거리가 멀어지다, 「外れる」는 빠지다·빗나가다, 「崩れる」는 무너지다라 평가에 쓰지 않습니다.",
+        "explanationKo": "핵심: 評価が分かれる = 평가가 갈리다\n사람마다 평가가 다르다는 뜻이므로 「分かれる」입니다. 「離れる」는 거리가 멀어지다, 「間違える」는 틀리다, 「崩れる」는 무너지다라 「評価が大きく〜」에 맞지 않습니다.",
         "explanationJa": null,
         "tagNames": ["vocab.verb"],
         "options": [
@@ -349,7 +349,7 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "外れる"
+            "text": "間違える"
           },
           {
             "clientOptionKey": "option-3",
@@ -514,11 +514,11 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "会議の前に資料を一人で読んだ。"
+            "text": "会議の前に資料を一人で静かに読んだ。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "会議の前に資料を最初から最後までざっと読んだ。"
+            "text": "会議の前に資料を全体にざっと読んだ。"
           },
           {
             "clientOptionKey": "option-4",

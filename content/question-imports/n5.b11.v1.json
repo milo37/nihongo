@@ -1339,15 +1339,15 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "わたしは あるいて がっこうへ 行きます。"
+            "text": "わたしは まいにち あるいて がっこうへ 行きます。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "わたしは バスを まって います。"
+            "text": "わたしは バスていで バスを まって います。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "わたしは バスで いえへ かえります。"
+            "text": "わたしは バスで ゆうがた いえへ かえります。"
           }
         ],
         "correctOptionKey": "option-1"
@@ -1533,15 +1533,15 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "わたしは りょうりが じょうずです。"
+            "text": "わたしは りょうりが ほんとうに じょうずです。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "わたしは りょうりが すきです。"
+            "text": "わたしは りょうりを するのが すきです。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "わたしは りょうりが きらいです。"
+            "text": "わたしは りょうりを するのが きらいです。"
           },
           {
             "clientOptionKey": "option-4",
@@ -1599,11 +1599,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ははは ねる へやに います。"
+            "text": "ははは ねる ときに つかう へやに います。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ははは そとに います。"
+            "text": "ははは いえの そとの にわに います。"
           },
           {
             "clientOptionKey": "option-3",
@@ -1611,7 +1611,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "ははは おふろに 入って います。"
+            "text": "ははは いま おふろに 入って います。"
           }
         ],
         "correctOptionKey": "option-3"

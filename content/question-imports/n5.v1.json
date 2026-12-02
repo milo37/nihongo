@@ -1368,11 +1368,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "駅の 東口を 出て すぐ 右"
+            "text": "東口から 出て すぐ 右"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "駅の 東口の 中"
+            "text": "駅の 東口の 中に ある"
           },
           {
             "clientOptionKey": "option-3",
@@ -1566,7 +1566,7 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ひとりで ともだちの うちへ あそびに いきます。"
+            "text": "ともだちの うちへ あそびに いきます。"
           },
           {
             "clientOptionKey": "option-2",
@@ -1574,11 +1574,11 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "ともだちと かんこくの りょうりを つくります。"
+            "text": "ともだちと 国の りょうりを つくります。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "大学で えいがを べんきょうします。"
+            "text": "大学で 日本の えいがを べんきょうします。"
           }
         ],
         "correctOptionKey": "option-3"

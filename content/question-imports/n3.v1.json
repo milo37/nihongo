@@ -1401,11 +1401,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "バス代をはらいたくなかったから"
+            "text": "バス代をはらうのがいやだったから"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "医者に運動が足りないと言われたから"
+            "text": "医者から体を動かすように言われたから"
           },
           {
             "clientOptionKey": "option-3",
@@ -1413,7 +1413,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "体が軽く感じられたから"
+            "text": "一か月歩いて体が軽く感じられたから"
           }
         ],
         "correctOptionKey": "option-2"

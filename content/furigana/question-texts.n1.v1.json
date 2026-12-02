@@ -1886,8 +1886,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d66745e525fa7eba31605afe64ef19f9",
-      "ruby": "1{日|にち}パスを{交通|こうつう}{系|けい}ICカードで{買|か}い、1{回|かい}2{時間|じかん}{以内|いない}で{利用|りよう}する",
+      "textMd5": "8f45d5da5c4f5fd1caf88f4132d39be3",
+      "ruby": "1{日|にち}パスをICカードで{買|か}い、1{回|かい}2{時間|じかん}{以内|いない}で{使|つか}う",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6126,16 +6126,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "feee55c1d5fb25759dee8905547e7bb3",
-      "ruby": "{申|もう}し{込|こ}みが{多|おお}い{場合|ばあい}は、{先|さき}に{申|もう}し{込|こ}んだ{人|ひと}から{決|き}まる。",
+      "textMd5": "378c646feaa65d032b91139894ec212d",
+      "ruby": "{応募|おうぼ}が{多|おお}いときは、{早|はや}く{申|もう}し{込|こ}んだ{人|ひと}に{決|き}まる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e5c5a4dca05461c91a30e811212bb285",
-      "ruby": "{区画|くかく}は、{家族|かぞく}{以外|いがい}の{人|ひと}になら{貸|か}してもよい。",
+      "textMd5": "8484d0547a3eda41bfeac36c21f5ed9c",
+      "ruby": "{区画|くかく}は、{家族|かぞく}{以外|いがい}の{人|ひと}になら{貸|か}しても{構|かま}わない。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -6150,8 +6150,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e3eee716ab0f9ea4aa92b909a9639a6d",
-      "ruby": "{花壇|かだん}{型|がた}の{区画|くかく}は、{車|くるま}いすを{利用|りよう}している{人|ひと}が{優先|ゆうせん}される。",
+      "textMd5": "644c605fcecc4a347f240e3031eab244",
+      "ruby": "{車|くるま}いすの{人|ひと}の{申|もう}し{込|こ}みは、{花壇|かだん}{型|がた}で{優先|ゆうせん}される。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8230,32 +8230,32 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "1c9a53581ae8de68355256d0e89fe69c",
-      "ruby": "{静|しず}かに{進|すす}んだ",
+      "textMd5": "8adc3ecba5e32adbe61309ada90d14b8",
+      "ruby": "{静|しず}かに{予定|よてい}どおり{進|すす}んだ",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "b191267d688d1d91724e954a46290f93",
-      "ruby": "{延期|えんき}された",
+      "textMd5": "4be597fdf330490e300f3d78d969712b",
+      "ruby": "{別|べつ}の{日|ひ}に{延期|えんき}されてしまった",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
-      "textMd5": "b36f69dfb077f6cf648e290d87db1d87",
-      "ruby": "ポイント：{紛糾|ふんきゅう}する＝もめてまとまらない\n「{静|しず}かに{進|すす}んだ」は{反対|はんたい}で、ほかは{意味|いみ}がちがいます。",
+      "textMd5": "fb1c65e0c3292b2fb366cc5be9b0026a",
+      "ruby": "ポイント：{紛糾|ふんきゅう}する＝もめてまとまらない\n「{静|しず}かに{予定|よてい}どおり{進|すす}んだ」は{反対|はんたい}で、ほかは{意味|いみ}がちがいます。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
-      "textMd5": "7c5fcedb9b409b503570f15e22529e51",
-      "ruby": "핵심: {紛糾|ふんきゅう}する ≒ もめてまとまらない(분규, 옥신각신하다)\n{静|しず}かに{進|すす}んだ는 반대이고, 나머지는 뜻이 다릅니다.",
+      "textMd5": "8468cfbe23c8f3597829417fb7dd2a93",
+      "ruby": "핵심: {紛糾|ふんきゅう}する ≒ もめてまとまらない(분규, 옥신각신하다)\n{静|しず}かに{予定|よてい}どおり{進|すす}んだ는 반대이고, 나머지는 뜻이 다릅니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8278,24 +8278,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "f18602a9ee091938167ca4b2b7ee87d7",
-      "ruby": "{時間|じかん}のかかる",
+      "textMd5": "4c73ba77c6a6a7f483fed3d8267246d9",
+      "ruby": "{何|なに}をするにも{時間|じかん}のかかる",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "f2f13bd4a80eabd902c8411c81d75d45",
-      "ruby": "{冷|つめ}たくそっけない",
+      "textMd5": "7d01baad1e7b4ae6305ec1af4a0dd24f",
+      "ruby": "{相手|あいて}に{冷|つめ}たくそっけない",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "63fde1e46ebe6a557e9e8f01c46cbdfa",
-      "ruby": "{大|おお}げさな",
+      "textMd5": "4d49f7744b13a91d998fb8f38fee6772",
+      "ruby": "いつも{大|おお}げさで{派手|はで}な",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8326,16 +8326,16 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "26a5591a555c02ce3883eac3332236d1",
-      "ruby": "{予定|よてい}どおり{進|すす}んだ",
+      "textMd5": "7095ad5768ac83680f6166e02083a8df",
+      "ruby": "{予定|よてい}どおり{順調|じゅんちょう}に{進|すす}んでいった",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "ddd04e3ab64dd1843d547a8e8a7690fa",
-      "ruby": "{規模|きぼ}が{小|ちい}さくなった",
+      "textMd5": "c77375118cb6ecdf0216651ef22de75c",
+      "ruby": "{計画|けいかく}の{規模|きぼ}が{少|すこ}し{小|ちい}さくなった",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8350,24 +8350,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "4f0cb7ae4b3a3ee3e6bf1279dae4b64d",
-      "ruby": "{別|べつ}の{部署|ぶしょ}に{移|うつ}った",
+      "textMd5": "3d111b42962def2d92f82ee460ee41bd",
+      "ruby": "{別|べつ}の{部署|ぶしょ}が{担当|たんとう}することになった",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
-      "textMd5": "f1b601cae981ae93620dfb02c03d0b96",
-      "ruby": "ポイント：{白紙|はくし}に{戻|もど}る＝{何|なに}も{決|き}まっていない{状態|じょうたい}になる\n「{予定|よてい}どおり{進|すす}んだ」は{反対|はんたい}で、ほかは{意味|いみ}がちがいます。",
+      "textMd5": "1291db044915b0b4e4ab29c37ee4855b",
+      "ruby": "ポイント：{白紙|はくし}に{戻|もど}る＝{何|なに}も{決|き}まっていない{状態|じょうたい}になる\n「{予定|よてい}どおり{順調|じゅんちょう}に{進|すす}んでいった」は{反対|はんたい}で、ほかは{意味|いみ}がちがいます。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
-      "textMd5": "7fc7fa3c7b4b0d37140f0f12618e0aa3",
-      "ruby": "핵심: {白紙|はくし}に{戻|もど}る ≒ 아무것도 정해지지 않은 상태가 되다(백지화)\n{予定|よてい}どおり{進|すす}んだ는 반대이고, 나머지는 뜻이 다릅니다.",
+      "textMd5": "fc7f1a990a814cafb363dcdbdc6447f0",
+      "ruby": "핵심: {白紙|はくし}に{戻|もど}る ≒ 아무것도 정해지지 않은 상태가 되다(백지화)\n{予定|よてい}どおり{順調|じゅんちょう}に{進|すす}んでいった는 반대이고, 나머지는 뜻이 다릅니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8590,24 +8590,24 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "dac5886b8dd78db5f3b1ee868796eb2d",
-      "ruby": "{詳|くわ}しく{調|しら}べる",
+      "textMd5": "5791d2ceb94a7f7d1227064b31b5c4f1",
+      "ruby": "{原因|げんいん}を{詳|くわ}しく{調|しら}べる",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "791d8bd0b63cb2ec51cbb3bf4c3642fd",
-      "ruby": "あとで{話|はな}し{合|あ}う",
+      "textMd5": "689c525d0cd854d5fa4d1b8e380a48a8",
+      "ruby": "あとでもう{一度|いちど}{話|はな}し{合|あ}う",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "88fe6af4772a172e983d974c3b3ddbbf",
-      "ruby": "みんなに{公表|こうひょう}する",
+      "textMd5": "cb0982369e46150f349276f3e3755f31",
+      "ruby": "みんなに{広|ひろ}く{公表|こうひょう}する",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8622,8 +8622,8 @@
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
-      "textMd5": "7e14b4f45e855be111f5ec56808ba688",
-      "ruby": "핵심: {不問|ふもん}に{付|ふ}す ≒ 문제 삼지 않다(불문에 부치다)\n{詳|くわ}しく{調|しら}べる·{公表|こうひょう}する는 반대 방향이고, あとで{話|はな}し{合|あ}う는 뜻이 다릅니다.",
+      "textMd5": "2b8e1774258e411c16b963a7cf853f5b",
+      "ruby": "핵심: {不問|ふもん}に{付|ふ}す ≒ 문제 삼지 않다(불문에 부치다)\n{原因|げんいん}を{詳|くわ}しく{調|しら}べる·みんなに{広|ひろ}く{公表|こうひょう}する는 반대 방향이고, あとでもう{一度|いちど}{話|はな}し{合|あ}う는 뜻이 다릅니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8742,8 +8742,8 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "fcaac6a9860812c35c1cc257b45b2a8b",
-      "ruby": "{急|いそ}いで{簡単|かんたん}に",
+      "textMd5": "f01c451ebf38e32e5e82ead60207a208",
+      "ruby": "{急|いそ}いで{簡単|かんたん}に{済|す}ませて",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -8758,32 +8758,32 @@
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "4a9443ea812c1e19a515b104fce68633",
-      "ruby": "{何|なん}{度|ど}もくり{返|かえ}し",
+      "textMd5": "bea5bdee4af945546d07780ccac390fd",
+      "ruby": "{同|おな}じ{所|ところ}を{何|なん}{度|ど}もくり{返|かえ}し",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "OPTION",
-      "textMd5": "3045fc61929cc84d07fac943ca57e8e4",
-      "ruby": "{人|ひと}に{頼|たの}んで",
+      "textMd5": "d49a4533164295c53c3e437ccd3c5cb6",
+      "ruby": "ほかの{専門|せんもん}{家|か}に{頼|たの}んで",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
-      "textMd5": "c18d4a770899274ee0f3807cdd5b14a4",
-      "ruby": "ポイント：つぶさに＝{細|こま}かいところまで{詳|くわ}しく\n「{急|いそ}いで{簡単|かんたん}に」は{反対|はんたい}で、ほかは{意味|いみ}がちがいます。",
+      "textMd5": "fdfbb4af5da8de8972dc1860ffcc39ab",
+      "ruby": "ポイント：つぶさに＝{細|こま}かいところまで{詳|くわ}しく\n「{急|いそ}いで{簡単|かんたん}に{済|す}ませて」は{反対|はんたい}で、ほかは{意味|いみ}がちがいます。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "VOCABULARY",
       "target": "EXPLANATION_KO",
-      "textMd5": "2bdca650288307ab33123541efc58fc7",
-      "ruby": "핵심: つぶさに ≒ {細|こま}かいところまで{詳|くわ}しく(자세히)\n{急|いそ}いで{簡単|かんたん}に는 반대이고, 나머지는 뜻이 다릅니다.",
+      "textMd5": "6e9eaae57bc18b991e037626ec9df2a1",
+      "ruby": "핵심: つぶさに ≒ {細|こま}かいところまで{詳|くわ}しく(자세히)\n{急|いそ}いで{簡単|かんたん}に{済|す}ませて는 반대이고, 나머지는 뜻이 다릅니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -11582,8 +11582,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0b99bf8578f41cde64e7e827598b7da2",
-      "ruby": "{利用|りよう}{日|び}の{前日|ぜんじつ}にキャンセルすると、{料金|りょうきん}は{全額|ぜんがく}かかる。",
+      "textMd5": "4660084afe2dda0a77239bbf6916342f",
+      "ruby": "{前日|ぜんじつ}にキャンセルすると、{料金|りょうきん}は{全額|ぜんがく}かかる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -11598,16 +11598,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "9698da3c4a1825c1fc1da515c95aa108",
-      "ruby": "ペットを{連|つ}れて{行|い}く{場合|ばあい}は、テントサイトを{予約|よやく}する{必要|ひつよう}がある。",
+      "textMd5": "f7f512baf8d870268672227e5bd2242d",
+      "ruby": "ペット{連|づ}れなら、テントサイトを{選|えら}ぶことになる。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "66f533ade6ec20c276b5a96eec46b958",
-      "ruby": "{火曜日|かようび}でも、{祝日|しゅくじつ}であれば{営業|えいぎょう}する。",
+      "textMd5": "8a4e149f3dd32a1716605ce6109b24ff",
+      "ruby": "{火曜日|かようび}でも、{祝日|しゅくじつ}であれば{通常|つうじょう}どおり{営業|えいぎょう}する。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -11822,8 +11822,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c0e86b65b04e394b4bd994326a48fcdf",
-      "ruby": "2025{年|ねん}{夏|なつ}に{市内|しない}の{花火|はなび}{大会|たいかい}の{花火|はなび}をスマートフォンで{撮影|さつえい}し、どこにも{出|だ}していない{写真|しゃしん}",
+      "textMd5": "75cf1c0b35f8339386f023a5382503f5",
+      "ruby": "2025{年|ねん}{夏|なつ}に{市内|しない}の{花火|はなび}{大会|たいかい}をスマートフォンで{撮|と}った、{未|み}{発表|はっぴょう}の{写真|しゃしん}",
       "reviewedBy": null,
       "reviewedAt": null
     },
