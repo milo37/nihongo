@@ -100,6 +100,16 @@ describe('Toast (U12 §3)', () => {
     expect(screen.queryByRole('region', { name: '알림' })).toBeNull()
   })
 
+  it('같은 키를 그리기 전에 두 번 넣어도 하나만 둔다 (JLP-1001)', () => {
+    renderToasts()
+    // An effect run twice on mount (StrictMode) adds before any render.
+    act(() => {
+      add({ key: 'sign-in', title: '로그인에 실패했어요.' })
+      add({ key: 'sign-in', title: '로그인에 실패했어요.' })
+    })
+    expect(cards()).toHaveLength(1)
+  })
+
   it('최대 3개, 오프라인은 맨 위에 고정되고 오래된 것부터 닫힌다', () => {
     renderToasts()
     act(() => {
