@@ -599,7 +599,7 @@ export const koCoreResources = {
         }
       },
       listeningGate: {
-        cellLabel: '청해, 회원 전용',
+        only: '전용',
         badge: '회원',
         title: '회원이 되면 들을 수 있어요',
         description:

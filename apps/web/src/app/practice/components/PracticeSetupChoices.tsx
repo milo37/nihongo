@@ -75,15 +75,17 @@ export const SubjectChoice = ({
             type="button"
             className="choice-option is-locked"
             aria-disabled="true"
-            aria-label={t('setup.listeningGate.cellLabel')}
             disabled={disabled}
             onClick={() => setGateOpen(true)}
           >
             <span className="choice-surface">
-              <span className="choice-label">{subjectLabel(value)}</span>
+              {/* The name is the visible text plus 「전용」 for screen
+                  readers: 「청해 회원 전용」 (axe label-content-name). */}
+              <span className="choice-label">{subjectLabel(value)}</span>{' '}
               <Badge className="subject-lock-badge">
                 {t('setup.listeningGate.badge')}
-              </Badge>
+              </Badge>{' '}
+              <span className="sr-only">{t('setup.listeningGate.only')}</span>
             </span>
           </button>
         ))}

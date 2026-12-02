@@ -630,7 +630,7 @@ export const jaCoreResources = {
         }
       },
       listeningGate: {
-        cellLabel: '聴解、会員のみ',
+        only: 'のみ',
         badge: '会員',
         title: '会員になると聞けます',
         description:
