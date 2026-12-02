@@ -1863,9 +1863,9 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "1ed85bf65e47969b8e8fd5669a7d1ea4",
-      "ruby": "ポイント：「ひるまで へやの そうじを して」\nひるの まえは へやの そうじを しました。えいがは ごごに みました。7{時|じ}に おきるのは いつもの {日|にち}で、きょう（{日|にち}よう{日|び}）は 9{時|じ}に おきました。",
+      "ruby": "ポイント：「ひるまで へやの そうじを して」\nひるの まえは へやの そうじを しました。えいがは ごごに みました。7{時|じ}に おきるのは いつもの {日|ひ}で、きょう（{日|にち}よう{日|び}）は 9{時|じ}に おきました。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -1968,8 +1968,8 @@
       "target": "OPTION",
       "textMd5": "aa83abe8a4c53c71c61d7aaf7ae0375e",
       "ruby": "あさから ごごまで はれ、よるは {雨|あめ}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -1984,8 +1984,8 @@
       "target": "OPTION",
       "textMd5": "5e513395b336cdf7a8dbb4a3d7e84124",
       "ruby": "ゆうがたまで {雨|あめ}、よるは はれ",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -2031,9 +2031,9 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "9694e417fe85551b4fd1b747dc14b277",
-      "ruby": "ポイント：{土|ど}よう{日|び}は こども 100{円|えん} → 400{円|えん}＋100{円|えん}×2＝600{円|えん}\n800{円|えん}は ふつうの {日|にち}の こどもの ねだん（200{円|えん}）で かぞえた ねだん、500{円|えん}は こどもを {一人|ひとり}だけ かぞえた ねだん、1200{円|えん}は {三|さん}{人|にん} ぜんぶ おとなで かぞえた ねだんです。",
+      "ruby": "ポイント：{土|ど}よう{日|び}は こども 100{円|えん} → 400{円|えん}＋100{円|えん}×2＝600{円|えん}\n800{円|えん}は ふつうの {日|ひ}の こどもの ねだん（200{円|えん}）で かぞえた ねだん、500{円|えん}は こどもを {一人|ひとり}だけ かぞえた ねだん、1200{円|えん}は {三|さん}{人|にん} ぜんぶ おとなで かぞえた ねだんです。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -2087,9 +2087,9 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "39ec71f5c737509a29ed531bc498351b",
-      "ruby": "ポイント：100{円|えん}は {月|げつ}よう{日|び}～{金|きん}よう{日|び}の あさ 7{時|じ}～9{時|じ}だけ\n{火|か}よう{日|び}の あさ 8{時|じ}が あって います。{土|ど}よう{日|び}は 100{円|えん}の {日|にち}では なく、{水|すい}よう{日|び}の ごご 5{時|じ}は 100{円|えん}の じかんでは ありません。{日|にち}よう{日|び}は やすみです。",
+      "ruby": "ポイント：100{円|えん}は {月|げつ}よう{日|び}～{金|きん}よう{日|び}の あさ 7{時|じ}～9{時|じ}だけ\n{火|か}よう{日|び}の あさ 8{時|じ}が あって います。{土|ど}よう{日|び}は 100{円|えん}の {日|ひ}では なく、{水|すい}よう{日|び}の ごご 5{時|じ}は 100{円|えん}の じかんでは ありません。{日|にち}よう{日|び}は やすみです。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "GRAMMAR",
@@ -2223,17 +2223,17 @@
       "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "4e5e5a2b1efafc3b66d394dae6399ca2",
-      "ruby": "わたしは {一|いち}しゅうかん（　）{二|に}かい プールで およぎます。",
+      "ruby": "わたしは {一|いっ}しゅうかん（　）{二|に}かい プールで およぎます。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "GRAMMAR",
       "target": "EXPLANATION_JA",
       "textMd5": "160a75a6b8f3d5668e6f39327698425d",
-      "ruby": "ポイント：きかん＋に＋かいすう\n「{一|いち}しゅうかんに {二|に}かい」は どのくらい するかの いみです。「で」「を」「から」は かいすうの いみに なりません。",
+      "ruby": "ポイント：きかん＋に＋かいすう\n「{一|いっ}しゅうかんに {二|に}かい」は どのくらい するかの いみです。「で」「を」「から」は かいすうの いみに なりません。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "GRAMMAR",
@@ -2599,25 +2599,25 @@
       "subject": "GRAMMAR",
       "target": "OPTION",
       "textMd5": "a92a7c53badc57a081d284bd7c7ade8d",
-      "ruby": "{一|いち}しゅうかんに",
+      "ruby": "{一|いっ}しゅうかんに",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "GRAMMAR",
       "target": "EXPLANATION_JA",
       "textMd5": "c25a328063bffe27d2da729fe11dccd6",
-      "ruby": "ポイント：きかんに＋かいすう＋ぐらい\nただしい {文|ぶん}：わたしは {一|いち}しゅうかんに さんかい ぐらい およぎ ます。 ★は「さんかい」です。",
+      "ruby": "ポイント：きかんに＋かいすう＋ぐらい\nただしい {文|ぶん}：わたしは {一|いっ}しゅうかんに さんかい ぐらい およぎ ます。 ★は「さんかい」です。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "GRAMMAR",
       "target": "EXPLANATION_KO",
       "textMd5": "8625808b447df8efb6187bc43f9b94f3",
-      "ruby": "핵심: 기간に + 횟수 + ぐらい = ~에 ~번 정도\n바른 문장: わたしは {一|いち}しゅうかんに さんかい ぐらい およぎ ます。 ★ 자리는 「さんかい」입니다.",
+      "ruby": "핵심: 기간に + 횟수 + ぐらい = ~에 ~번 정도\n바른 문장: わたしは {一|いっ}しゅうかんに さんかい ぐらい およぎ ます。 ★ 자리는 「さんかい」입니다.",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "GRAMMAR",
@@ -3832,8 +3832,8 @@
       "target": "OPTION",
       "textMd5": "458ef79fbcf37a43dd5ddc6de6be5e9e",
       "ruby": "わたしは まいにち あるいて がっこうへ {行|い}きます。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "VOCABULARY",
@@ -3944,8 +3944,8 @@
       "target": "OPTION",
       "textMd5": "3b69cfcd85231edb7bdcc40951ed38d8",
       "ruby": "ははは いま おふろに {入|はい}って います。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "VOCABULARY",
@@ -4119,9 +4119,9 @@
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "ebf736040cae09719f669b9dfc2deaaf",
-      "ruby": "まいあさ {七|なな}じの でんしゃに すみます。",
+      "ruby": "まいあさ {七|しち}じの でんしゃに すみます。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "VOCABULARY",
@@ -4256,16 +4256,16 @@
       "target": "OPTION",
       "textMd5": "602219039625f29a1865a7b207c6d820",
       "ruby": "へやの {中|なか}を げんきに はしる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "72a0dfb58e21b694d53aaea0d289ff35",
       "ruby": "ベッドの {上|うえ}で ねて いる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4416,8 +4416,8 @@
       "target": "OPTION",
       "textMd5": "2ad8640707bd1a8d34ccd136f1f1eb13",
       "ruby": "あるいて {駅|えき}まで いきました",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4448,40 +4448,40 @@
       "target": "OPTION",
       "textMd5": "1f38fe7935cd5ae4bc48f4d495e3e1a9",
       "ruby": "{駅|えき}の ちかくで かったから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "3b0d38b4afa6b811e16bcd8e171764a2",
       "ruby": "ほかの ことばも {見|み}えるから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "ede840519e38defec373b6d9822b51b7",
       "ruby": "{先生|せんせい}に もらった じしょだから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "8aad6df8d263e0121427066046181bb1",
       "ruby": "ポイント：「ひくと ちかくの ことばも {目|め}に はいります。だから、わたしは かみの じしょが すきです」\nかみの じしょは おもいと {言|い}って います。{駅|えき}の ちかくで かいましたが、だから すきなのでは ありません。{先生|せんせい}の {話|はなし}は ありません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "134e077ba1d9078fe3e59019ee916adc",
       "ruby": "핵심: 「ひくと ちかくの ことばも {目|め}に はいります。だから、わたしは かみの じしょが すきです」\n종이 사전은 무겁다고 했고, 역 근처에서 산 것은 좋아하는 이유가 아닙니다. 선생님 이야기는 없습니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4552,8 +4552,8 @@
       "target": "OPTION",
       "textMd5": "22c4d67963a8211a37b75c0a95afabde",
       "ruby": "{来年|らいねん} {母|はは}と いっしょに ギターを ならう",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4568,56 +4568,56 @@
       "target": "OPTION",
       "textMd5": "f8cdf5556f2cb0e0fcbcaf4fc821b021",
       "ruby": "{来年|らいねん}の {母|はは}の たんじょうびに ギターを かう",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "e544738d654da7f0d7204b2849172bae",
       "ruby": "{母|はは}の すきな うたを つくって うたう",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "de47a05aa846748088afeecd925d36ee",
       "ruby": "ポイント：「{来年|らいねん}の {母|はは}の たんじょうびに、{母|はは}の すきな うたを ひきたいです」\n{母|はは}の たんじょうびに うたを ひきたいです。ギターを かう ことや うたを つくる ことは {書|か}いて ありません。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "c70b1d8f7f2d56eb38e8a71060096cd5",
       "ruby": "핵심: 「{来年|らいねん}の {母|はは}の たんじょうびに、{母|はは}の すきな うたを ひきたいです」\n어머니 생일에 좋아하는 노래를 치고 싶어 합니다. 기타를 사거나 노래를 만든다는 말은 없습니다.",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "ccb1c3c2dac165a3848fc2186d6a6d93",
       "ruby": "あしたの あさ {学校|がっこう}の まえに",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "9c939fa3c62e71599926bed085467861",
       "ruby": "あしたの {学校|がっこう}の あとで すぐ",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "e8c6d34b9acdbc026736ffe909c60a5d",
       "ruby": "あにが {会社|かいしゃ}へ いく まえに",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4640,16 +4640,16 @@
       "target": "OPTION",
       "textMd5": "b0b91565f650bddd8a0a95245e7d31fd",
       "ruby": "うちの テレビで しあいを {見|み}た",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "6f287fbe0a8fd74ded3a46f5b99603e5",
       "ruby": "もう いちど サッカーの しあいを {見|み}た",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4712,8 +4712,8 @@
       "target": "OPTION",
       "textMd5": "b938034ac41b7c8805e74564f5e63e3d",
       "ruby": "{山|やま}の {上|うえ}の {大|おお}きくて {人|ひと}が {多|おお}い おてら",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4736,8 +4736,8 @@
       "target": "OPTION",
       "textMd5": "c7889c7516b972243cf14b08d7084dff",
       "ruby": "{駅|えき}の ちかくの あたらしい おてら",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4880,8 +4880,8 @@
       "target": "OPTION",
       "textMd5": "e8340592569fe61a2715a3dda1ea1bb1",
       "ruby": "{人|ひと}が {少|すく}ない {電車|でんしゃ}に のる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4896,16 +4896,16 @@
       "target": "OPTION",
       "textMd5": "822dfed662eab5abc1868e7b8c64a6ea",
       "ruby": "{人|ひと}が とても {多|おお}い {電車|でんしゃ}に のる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "4cdbbf8918ee1487a259699c71b3c676",
       "ruby": "すこし おそく うちを {出|で}る",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -4936,8 +4936,8 @@
       "target": "OPTION",
       "textMd5": "045c5fc945c52c478550d2bf00a100f5",
       "ruby": "{大|おお}きい のりものが こわかったから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -5024,8 +5024,8 @@
       "target": "OPTION",
       "textMd5": "63f48049d5ab2578239c9531495f9439",
       "ruby": "カタカナは {字|じ}が {多|おお}いから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -5040,8 +5040,8 @@
       "target": "OPTION",
       "textMd5": "9a8aaff39d317c89849fbdcffed68ded",
       "ruby": "おなじような {字|じ}が {多|おお}いから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -5216,16 +5216,16 @@
       "target": "OPTION",
       "textMd5": "2bac5b9c7bf7b675b0efd813e34ef7a8",
       "ruby": "{山田|やまだ}さんの たんじょうびが {近|ちか}いから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "498e1919dd71f29b2c6ad6f42836bf6a",
       "ruby": "{山田|やまだ}さんが おきなわの おかしを すきだから",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -5607,33 +5607,33 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "0c280e4ce3fbbfa1b398650c8c37521a",
-      "ruby": "3{月|つき} 20{日|にち}までに {車|くるま}で もらいに いく",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "3{月|がつ} {20日|はつか}までに {車|くるま}で もらいに いく",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "c1e1a9be855d6a898786654420e210a4",
       "ruby": "{田中|たなか}さんに おかねを はらって かう",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "aa498479344009a5da355063f7323a6a",
       "ruby": "{田中|たなか}さんに うちまで もって きて もらう",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "19ec90891ae40e8e192c4e67772722b8",
-      "ruby": "3{月|つき} 20{日|にち}までに でんしゃで とりに {来|く}る",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "3{月|がつ} {20日|はつか}までに でんしゃで とりに {来|く}る",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -5800,8 +5800,8 @@
       "target": "OPTION",
       "textMd5": "77254a5884c13502479a46845edb2746",
       "ruby": "{母|はは}と うちで にくの カレーを たべた",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -5864,8 +5864,8 @@
       "target": "OPTION",
       "textMd5": "3850ca0e5338283d779e6cb347bbda80",
       "ruby": "{日本語|にほんご}{学校|がっこう}で おしえて いる",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -6240,16 +6240,16 @@
       "target": "OPTION",
       "textMd5": "472c8411b738b792be4497adb6fc10c3",
       "ruby": "あしたの 2{時|じ}から かいぎに {出|で}る",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "415c8bd354555ad664b4544f8122975e",
       "ruby": "4{時|じ}までに さとうさんへ でんわする",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -6376,8 +6376,8 @@
       "target": "OPTION",
       "textMd5": "dab9aedfefa234532eae1e8a669cce8c",
       "ruby": "{山|やま}から {見|み}た まち",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -6408,8 +6408,8 @@
       "target": "OPTION",
       "textMd5": "cfb257215a5060146f42e651238e8e94",
       "ruby": "となりの {人|ひと}に わたす",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -6487,9 +6487,9 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "f6f4bebb940dcf249c84a3a8d64f4b20",
-      "ruby": "じぶんの {休|やす}みの {日|にち}の ぶんを 5つ",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "じぶんの {休|やす}みの {日|ひ}の ぶんを 5つ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -6631,9 +6631,9 @@
       "subject": "READING",
       "target": "QUESTION_TEXT",
       "textMd5": "de60ff8c6dc03ce5091484025d6cfb16",
-      "ruby": "{雨|あめ}の {日|にち}、うちから {学校|がっこう}まで なん{分|ぷん}ぐらい かかりますか。",
+      "ruby": "{雨|あめ}の {日|ひ}、うちから {学校|がっこう}まで なん{分|ぷん}ぐらい かかりますか。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -6920,8 +6920,8 @@
       "target": "OPTION",
       "textMd5": "61d168b7efef84b281a09c89f73d45e9",
       "ruby": "ごはんは 2はいめも お{金|かね}が いらない",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -7063,9 +7063,9 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "c28bd1d43f92171ba03f9042fdcc4ded",
-      "ruby": "その {日|にち}の ごごは うけつけが ない",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "その {日|ひ}の ごごは うけつけが ない",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -7119,9 +7119,9 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "4c3ad57a1d227e5f4736772190bfd936",
-      "ruby": "つぎの {日|にち}の あさに でんわを する",
+      "ruby": "つぎの {日|ひ}の あさに でんわを する",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -7199,17 +7199,17 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "cc4217d39c1b40b576e14553535959eb",
-      "ruby": "4{月|つき}28{日|にち}の あさ みなみ{駅|えき}へ いく",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "4{月|がつ}28{日|にち}の あさ みなみ{駅|えき}へ いく",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "6bbecffe6029e100805911a6260d1a0d",
       "ruby": "28{日|にち}までに メールで {山口|やまぐち}さんに {言|い}う",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -7223,9 +7223,9 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "bc58b04a7082e4a18dc9a377b9878c9f",
-      "ruby": "ポイント：「いきたい {人|ひと}は、4{月|がつ}28{日|にち}までに {山口|やまぐち}に メールを ください」\n5{月|がつ}{3日|みっか}は ハイキングの {日|にち}で、{駅|えき}に あつまるのも その {日|ひ}です。おべんとうは じぶんで たべる ものです。",
+      "ruby": "ポイント：「いきたい {人|ひと}は、4{月|がつ}28{日|にち}までに {山口|やまぐち}に メールを ください」\n5{月|がつ}{3日|みっか}は ハイキングの {日|ひ}で、{駅|えき}に あつまるのも その {日|ひ}です。おべんとうは じぶんで たべる ものです。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -9095,17 +9095,17 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "d24d7cd9bf9f5f13cb2b7b963d2fa401",
-      "ruby": "ポイント：「{雨|あめ}の {日|ひ}は、つぎの {日|にち}の 21{日|にち}（{水|すい}）に します」\n{雨|あめ}なら つぎの {日|にち}の 21{日|にち}に します。",
+      "ruby": "ポイント：「{雨|あめ}の {日|ひ}は、つぎの {日|ひ}の 21{日|にち}（{水|すい}）に します」\n{雨|あめ}なら つぎの {日|ひ}の 21{日|にち}に します。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
       "textMd5": "1bde17ceca3f9b87b9f83ad11fd8b1b5",
-      "ruby": "핵심: 「{雨|あめ}の {日|ひ}は、つぎの {日|にち}の 21{日|にち}（{水|すい}）に します」\n비가 오면 다음 날 21일로 미룹니다.",
+      "ruby": "핵심: 「{雨|あめ}の {日|ひ}は、つぎの {日|ひ}の 21{日|にち}（{水|すい}）に します」\n비가 오면 다음 날 21일로 미룹니다.",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -9751,9 +9751,9 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "30fc214f23bf35fe56e02114975e7a62",
-      "ruby": "ポイント：「{土|ど}よう{日|び}と {日|にち}よう{日|び}は、ドーナツが 1こ 120{円|えん}です」\n120×2＝240{円|えん}です。うちで たべるので のみものは いりません。300{円|えん}は ふつうの {日|にち}の ねだん、490{円|えん}は のみものも {足|た}した ものです。",
+      "ruby": "ポイント：「{土|ど}よう{日|び}と {日|にち}よう{日|び}は、ドーナツが 1こ 120{円|えん}です」\n120×2＝240{円|えん}です。うちで たべるので のみものは いりません。300{円|えん}は ふつうの {日|ひ}の ねだん、490{円|えん}は のみものも {足|た}した ものです。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -10367,9 +10367,9 @@
       "subject": "VOCABULARY",
       "target": "EXPLANATION_JA",
       "textMd5": "5cf9a4d12d824e3417c254ed3e325689",
-      "ruby": "ポイント：おととい＝{二日|ふつか}まえ\n「きのう」は {一|いち}{日|にち}まえ、「あした」は つぎの {日|にち}、「あさって」は {二日|ふつか}あとです。",
+      "ruby": "ポイント：おととい＝{二日|ふつか}まえ\n「きのう」は {一|いち}{日|にち}まえ、「あした」は つぎの {日|ひ}、「あさって」は {二日|ふつか}あとです。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-01"
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "VOCABULARY",
@@ -10752,16 +10752,16 @@
       "target": "OPTION",
       "textMd5": "23be040c8e672f77f249d169a81f4eb0",
       "ruby": "{東口|ひがしぐち}から {出|で}て すぐ {右|みぎ}",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "a217b78efaa393327d1c5c778db102eb",
       "ruby": "{駅|えき}の {東口|ひがしぐち}の {中|なか}に ある",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
@@ -10984,16 +10984,16 @@
       "target": "OPTION",
       "textMd5": "21b6d3a03bfb9b82a2a12b31f827a18e",
       "ruby": "ともだちと {国|くに}の りょうりを つくります。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "75faffa8fd011f5e18dad8f9f84851d9",
-      "ruby": "{大学|だいがく}で {日本|にっぽん}の えいがを べんきょうします。",
-      "reviewedBy": null,
-      "reviewedAt": null
+      "ruby": "{大学|だいがく}で {日本|にほん}の えいがを べんきょうします。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-02"
     },
     {
       "subject": "READING",
