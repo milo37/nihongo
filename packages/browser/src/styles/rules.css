@@ -730,8 +730,7 @@
   font-size: 18px;
   font-weight: 700;
 }
-.practice-guest-limit p:lang(ja),
-.practice-cap p:lang(ja) {
+.practice-guest-limit p:lang(ja) {
   word-break: auto-phrase;
 }
 .practice-guest-limit p {
@@ -2242,17 +2241,10 @@
 .auth-standalone-panel a {
   min-height: 48px;
 }
-.auth-error {
-  color: rgb(var(--color-danger));
-  font-size: 14px;
-}
 .auth-actions {
   display: grid;
   gap: 12px;
   margin-top: 32px;
-}
-.auth-actions-tight {
-  margin-top: 16px;
 }
 .auth-consent {
   margin-top: 12px;
@@ -2286,14 +2278,6 @@ html:lang(ja) .auth-consent {
 .auth-consent:lang(ko) {
   word-break: keep-all;
 }
-.auth-panel .auth-notice {
-  margin-top: 24px;
-}
-.auth-notice.auth-error {
-  border-color: rgb(var(--color-danger));
-  background: rgb(var(--color-danger-soft));
-  color: rgb(var(--color-danger-strong));
-}
 /* The footer sits inside My's column, so it shares its left line. */
 .account-page > .information-footer {
   width: 100%;
@@ -2305,17 +2289,6 @@ html:lang(ja) .auth-consent {
   max-width: 880px;
   margin: 0 auto;
   padding: 48px 0;
-}
-.auth-notice {
-  margin-top: 22px;
-  padding: 14px 16px;
-  border: 1px solid rgb(var(--color-line));
-  border-radius: var(--radius-control);
-  background: rgb(var(--color-surface-muted));
-  font-size: 13px;
-  line-height: 1.65;
-  color: rgb(var(--color-muted));
-  overflow-wrap: anywhere;
 }
 .auth-route-fallback {
   padding: 60px 20px;

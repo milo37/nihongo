@@ -7,10 +7,7 @@ import {
 } from '../common/enum.js'
 import { createApiFailureSchema } from '../common/error.js'
 import { opaqueIdSchema } from '../common/id.js'
-import {
-  questionPreviewFuriganaSchema,
-  wrongNoteQuestionPreviewSchema
-} from '../wrong-note/list-wrong-notes.js'
+import { wrongNoteQuestionPreviewSchema } from '../wrong-note/list-wrong-notes.js'
 
 const DAY_MILLISECONDS = 24 * 60 * 60 * 1_000
 const SUBJECTS = ['VOCABULARY', 'GRAMMAR', 'READING'] as const
@@ -157,7 +154,6 @@ const dashboardRepeatedWrongQuestionSchema = z
   .object({
     questionId: opaqueIdSchema,
     questionPreview: wrongNoteQuestionPreviewSchema,
-    questionPreviewFurigana: questionPreviewFuriganaSchema,
     level: jlptLevelSchema,
     subject: dashboardSubjectSchema,
     wrongCount: safeCountSchema.min(1),

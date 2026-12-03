@@ -1,8 +1,3 @@
-import type { PassageFuriganaRow } from '../question/passageFurigana.js'
-import {
-  findQuestionTextFurigana,
-  toPreviewFurigana
-} from '../question/reviewedFurigana.js'
 import type {
   ListReviewListResponse,
   ParsedListReviewListQuery,
@@ -27,8 +22,6 @@ interface ReviewListRow {
   readonly wrongCount: number
   readonly lastWrongAt: Date
   readonly lastReviewedAt: Date | null
-  /** JLP-1006: the question text's furigana row, if any. */
-  readonly questionTextFurigana?: PassageFuriganaRow
 }
 
 export interface ReviewListResult {
@@ -154,21 +147,10 @@ export const createPrismaWrongNoteReviewListRepository = (
                   OFFSET ${Number(offset)}
                   LIMIT ${query.pageSize}
                 `)
-          const furigana = await findQuestionTextFurigana(
-            transaction,
-            rows.map((row) => row.currentQuestionVersionId)
-          )
           return {
             counts,
             oldestToReview: oldest ?? null,
-            rows: rows.map((row) => {
-              const questionTextFurigana = furigana.get(
-                row.currentQuestionVersionId
-              )
-              return questionTextFurigana
-                ? { ...row, questionTextFurigana }
-                : row
-            }),
+            rows,
             observedAt: clock.observedAt
           }
         },
@@ -206,29 +188,21 @@ export const createWrongNoteReviewListService = (
       throw error
     }
     return {
-      items: result.rows.map((row) => {
-        const questionPreview = createWrongNoteQuestionPreview(
+      items: result.rows.map((row) => ({
+        questionId: row.questionId,
+        currentQuestionVersionId: row.currentQuestionVersionId,
+        level: row.level,
+        subject: row.subject,
+        questionType: row.questionType,
+        questionPreview: createWrongNoteQuestionPreview(
           row.questionText,
           row.listeningScript
-        )
-        return {
-          questionId: row.questionId,
-          currentQuestionVersionId: row.currentQuestionVersionId,
-          level: row.level,
-          subject: row.subject,
-          questionType: row.questionType,
-          questionPreview,
-          questionPreviewFurigana: toPreviewFurigana(
-            row.questionText,
-            questionPreview,
-            row.questionTextFurigana
-          ),
-          reviewState: query.state,
-          wrongCount: row.wrongCount,
-          lastWrongAt: row.lastWrongAt.toISOString(),
-          lastReviewedAt: row.lastReviewedAt?.toISOString() ?? null
-        }
-      }),
+        ),
+        reviewState: query.state,
+        wrongCount: row.wrongCount,
+        lastWrongAt: row.lastWrongAt.toISOString(),
+        lastReviewedAt: row.lastReviewedAt?.toISOString() ?? null
+      })),
       page: query.page,
       pageSize: query.pageSize,
       total:

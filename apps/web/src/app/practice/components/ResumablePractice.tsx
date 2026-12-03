@@ -59,11 +59,8 @@ export const ResumablePractice = ({
       <ResumableStatusNotices query={query} />
 
       {query.isPending ? (
-        query.fetchStatus === 'paused' ? (
-          <p className="practice-resume-status" role="status">
-            {t('setup.resume.offline')}
-          </p>
-        ) : (
+        // JLP-1001: offline is the shared connection toast, not a line.
+        query.fetchStatus === 'paused' ? null : (
           <LoadingState
             className="practice-resume-status"
             density="inline"

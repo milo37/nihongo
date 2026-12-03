@@ -1,10 +1,6 @@
 import { createHash } from 'node:crypto'
 import { describe, expect, it } from 'vitest'
-import {
-  toPreviewFurigana,
-  toReviewedReadings,
-  withReviewedReadings
-} from './reviewedFurigana.js'
+import { toReviewedReadings, withReviewedReadings } from './reviewedFurigana.js'
 
 const md5 = (text: string) =>
   createHash('md5').update(text, 'utf8').digest('hex')
@@ -121,41 +117,5 @@ describe('#1413 reviewed readings after the answer', () => {
       explanationJaFurigana: null,
       explanationKoFurigana: EKI
     })
-  })
-})
-
-describe('JLP-1006 list preview readings', () => {
-  const text = '駅前の銀行で働く'
-  const segments = [
-    { start: 0, length: 2, reading: 'えきまえ' },
-    { start: 3, length: 2, reading: 'ぎんこう' },
-    { start: 6, length: 1, reading: 'はたら' }
-  ]
-  const row = reviewed(text, segments)
-
-  it('미리보기가 글 전체면 모든 읽기를 준다', () => {
-    expect(toPreviewFurigana(text, text, row)).toEqual(segments)
-  })
-
-  it('잘린 미리보기는 보이는 글자 안에 다 들어간 읽기만 준다', () => {
-    // Shows 駅前の銀 + "...": 銀行 crosses the cut, so only 駅前 stays.
-    expect(toPreviewFurigana(text, '駅前の銀...', row)).toEqual([segments[0]])
-    expect(toPreviewFurigana(text, '駅前の銀行で...', row)).toEqual(
-      segments.slice(0, 2)
-    )
-  })
-
-  it('다른 글(청해 대사)·검수본 없음·글자 다름·안에 든 읽기 없음은 null이다', () => {
-    expect(toPreviewFurigana('', 'A: こんにちは', row)).toBeNull()
-    expect(toPreviewFurigana(text, text, null)).toBeNull()
-    expect(toPreviewFurigana(text, text, { ...row, origin: 'AUTO' })).toBeNull()
-    expect(toPreviewFurigana(text, text, reviewed('駅前', EKI))).toBeNull()
-    expect(toPreviewFurigana(text, '駅...', row)).toBeNull()
-  })
-
-  it('고쳐도 원본 읽기 배열을 바꾸지 않는다', () => {
-    const preview = toPreviewFurigana(text, text, row)!
-    preview[0]!.reading = 'x'
-    expect(segments[0]!.reading).toBe('えきまえ')
   })
 })

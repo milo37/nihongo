@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import type { ReactElement, ReactNode } from 'react'
 import type { StudyResultItemView } from '@app/practice/adapters/studyResultView'
 import { Button } from '@nihongo/browser/common/components/Button'
+import { useRetryToast } from '@nihongo/browser/common/components/Toast'
 import type { WrongNoteReviewState } from '@nihongo/contracts/wrong-note/list-review-list'
 import type { useGetWrongNote } from '@app/wrong-note/hooks/useGetWrongNote'
 import { JaText } from '@common/components/JaText'
@@ -45,6 +46,15 @@ export const ReviewFeedback = ({
 }): ReactElement => {
   const { t } = useTranslation('wrongNote')
   const pending = current.isPending || current.isFetching
+  const isPaused = current.fetchStatus === 'paused'
+  // JLP-1001: not knowing whether it reached the wrong notes is a toast that
+  // stays, with the check again in it; offline is the connection toast.
+  const isUnknown = !state && !pending && !isPaused
+  useRetryToast(
+    isUnknown ? t('integration.complete.unknown') : null,
+    'wrong-note-sync',
+    () => void current.refetch()
+  )
   return (
     <div
       className={`review-feedback ${item.isCorrect ? 'review-feedback-correct' : 'review-feedback-wrong'}`}
@@ -62,16 +72,10 @@ export const ReviewFeedback = ({
       </h2>
       {state ? (
         <p>{t(`integration.complete.states.${state}`)}</p>
-      ) : (
-        <p role="status">
-          {t(
-            pending && current.fetchStatus !== 'paused'
-              ? 'integration.complete.checking'
-              : 'integration.complete.unknown'
-          )}
-        </p>
-      )}
-      {!fresh && (!pending || current.fetchStatus === 'paused') ? (
+      ) : pending && !isPaused ? (
+        <p role="status">{t('integration.complete.checking')}</p>
+      ) : null}
+      {state && !fresh && (!pending || isPaused) ? (
         <Button
           variant="outline"
           onClick={() => {

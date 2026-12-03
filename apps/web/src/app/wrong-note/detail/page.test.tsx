@@ -316,9 +316,8 @@ describe('wrong-note restricted account', () => {
     })
     await waitFor(() => expect(start).toBeEnabled())
     await user.click(start)
-    const notice = await screen.findByText(restrictedMessage)
-    expect(notice).toHaveAttribute('role', 'alert')
-    await waitFor(() => expect(notice).toHaveFocus())
+    // JLP-1001: a toast, not a line under the button.
+    expect(await screen.findByText(restrictedMessage)).toBeInTheDocument()
     expect(
       screen.queryByText(appI18n.t('wrongNote:detail.targeted.error'))
     ).toBeNull()

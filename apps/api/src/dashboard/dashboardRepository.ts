@@ -1,4 +1,3 @@
-import type { PassageFuriganaRow } from '../question/passageFurigana.js'
 import type {
   DashboardRepeatedWrongQuestion,
   DashboardSubjectStat
@@ -52,8 +51,6 @@ interface DashboardRepeatedWrongRecord {
   readonly level: DashboardRepeatedWrongQuestion['level']
   readonly questionId: string
   readonly questionText: string
-  /** JLP-1006: the shown version's question text readings. */
-  readonly questionTextFurigana: PassageFuriganaRow | null
   readonly status: DashboardRepeatedWrongQuestion['status']
   readonly subject: DashboardRepeatedWrongQuestion['subject']
   readonly wrongCount: number
@@ -255,14 +252,6 @@ export const createPrismaDashboardRepository = (
           >(Prisma.sql`
             SELECT
               note."questionId",
-              CASE
-                WHEN furigana."id" IS NULL THEN NULL::jsonb
-                ELSE jsonb_build_object(
-                  'origin', furigana."origin",
-                  'textMd5', furigana."textMd5",
-                  'segments', furigana."segments"
-                )
-              END AS "questionTextFurigana",
               version."questionText",
               version."level",
               version."subject",
@@ -273,10 +262,6 @@ export const createPrismaDashboardRepository = (
             JOIN "QuestionVersion" AS version
               ON version."questionId" = note."questionId"
               AND version."id" = note."lastWrongQuestionVersionId"
-            -- JLP-1006: at most one row per version and target (unique index).
-            LEFT JOIN "Furigana" AS furigana
-              ON furigana."questionVersionId" = version."id"
-              AND furigana."target" = 'QUESTION_TEXT'::"FuriganaTarget"
             WHERE note."userId" = ${input.userId}::uuid
               ${noteLevel}
               ${NOTE_SUBJECT}

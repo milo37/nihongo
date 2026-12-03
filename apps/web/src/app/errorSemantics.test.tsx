@@ -8,7 +8,7 @@ import { I18nProvider } from '@nihongo/browser/provider/I18nProvider'
 import { getWrongNoteV1 } from '@api/wrong-note/getWrongNoteV1'
 import { toCanonicalWrongNoteDetailView } from '@app/wrong-note/adapters/wrongNoteView'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { render, screen, waitFor } from '@testing-library/react'
+import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { http, HttpResponse } from 'msw'
 import { createMemoryRouter, RouterProvider } from 'react-router'
@@ -185,14 +185,13 @@ describe('detail page error semantics', () => {
       }
     )
 
-    await screen.findByRole('heading', {
-      name: '최신 내용을 불러오지 못했어요. 보이는 내용은 그대로 있어요.'
-    })
-    await user.click(
-      screen.getByRole('button', {
-        name: '다시 불러오기'
-      })
-    )
+    // JLP-1001: a toast that stays, with the retry in it.
+    const stale = (
+      await screen.findByText(
+        '최신 내용을 불러오지 못했어요. 보이는 내용은 그대로 있어요.'
+      )
+    ).closest('article') as HTMLElement
+    await user.click(within(stale).getByRole('button', { name: '다시 시도' }))
     // The question text is the detail page's title (JLP-812).
     const detailHeading = await screen.findByRole('heading', {
       level: 1,

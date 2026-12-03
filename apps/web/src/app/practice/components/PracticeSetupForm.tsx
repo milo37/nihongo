@@ -27,6 +27,8 @@ export type PracticeSetupFormProps = {
   modes: readonly StudyMode[]
   isReady: boolean
   isGuest: boolean
+  /** JLP-1001: listening has no questions yet; its cell says 「공개 예정」. */
+  isListeningUpcoming: boolean
   /** #1368 v7: where a guest goes to sign in for listening. */
   listeningLoginHref: string
   isCreating: boolean
@@ -54,6 +56,7 @@ export const PracticeSetupForm = ({
   modes,
   isReady,
   isGuest,
+  isListeningUpcoming,
   listeningLoginHref,
   isCreating,
   isGuestDailyLimitReached,
@@ -91,6 +94,7 @@ export const PracticeSetupForm = ({
         subjects={subjects}
         disabled={isCreating}
         isGuest={isGuest}
+        isListeningUpcoming={isListeningUpcoming}
         listeningLoginHref={listeningLoginHref}
         onSubjectChange={onSubjectChange}
       />

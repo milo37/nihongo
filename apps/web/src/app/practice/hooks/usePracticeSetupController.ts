@@ -26,6 +26,7 @@ import {
   asGuestAllowance,
   guestAllowanceQueries
 } from '@app/practice/queries/guestAllowanceQueries'
+import { questionSubjectsQueries } from '@app/practice/queries/questionSubjectsQueries'
 import { GUEST_SESSION_QUESTION_LIMIT } from '@nihongo/contracts/study/guest-limits'
 import { assertCurrentCreateStudySessionAction } from '@app/practice/queries/studySessionQueries'
 import { useAuth } from '@nihongo/browser/provider/ProtectedRouteProvider'
@@ -75,13 +76,22 @@ export const usePracticeSetupController = (
       ? getInitialLevel(urlLevel, defaultLevel)
       : null
   const isGuest = isReady && role === 'GUEST'
+  // JLP-1001: listening opens only once the server says it has questions
+  // (and audio); until then its cell says 「공개 예정」. Loading or failed
+  // counts as not yet, so a tap never starts a set that cannot run.
+  const questionSubjects = useQuery(questionSubjectsQueries.list())
+  const isListeningUpcoming =
+    !questionSubjects.data?.subjects.includes('LISTENING')
   // #1368 v7: listening is for members; a guest's link to it opens the default.
+  // So does anyone's while listening is upcoming.
   const urlSubject = getInitialSubject(
     searchParams.get('subject'),
     defaultSubject
   )
   const subject =
-    isGuest && urlSubject === 'LISTENING' ? defaultSubject : urlSubject
+    (isGuest || isListeningUpcoming) && urlSubject === 'LISTENING'
+      ? defaultSubject
+      : urlSubject
   const requestedMode = getRequestedMode(searchParams.get('mode'))
   // Guests only try short random sessions; a shared link asking for review
   // keeps its level and subject and says why the mode changed (L12).
@@ -258,6 +268,7 @@ export const usePracticeSetupController = (
     resumableSessions,
     sessionCap,
     setCancelSessionId,
-    subject
+    subject,
+    isListeningUpcoming
   }
 }

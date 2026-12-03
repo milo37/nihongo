@@ -258,6 +258,7 @@ export const ToastProvider = ({
   const [toasts, setToasts] = useState<ToastRecord[]>([])
   const [announcement, setAnnouncement] = useState('')
   const toastsRef = useRef(toasts)
+  const keyIdsRef = useRef(new Map<string, string>())
   useLayoutEffect(() => {
     toastsRef.current = toasts
   }, [toasts])
@@ -299,7 +300,13 @@ export const ToastProvider = ({
       const existing = toast.key
         ? toastsRef.current.find((entry) => entry.key === toast.key)
         : undefined
-      const id = existing?.id ?? createToastId()
+      // JLP-1001: two adds with one key before a render (an effect run twice
+      // on mount) find the same id, so they merge instead of stacking.
+      const id =
+        existing?.id ??
+        (toast.key ? keyIdsRef.current.get(toast.key) : undefined) ??
+        createToastId()
+      if (toast.key) keyIdsRef.current.set(toast.key, id)
       const opener =
         typeof document === 'undefined' ? null : document.activeElement
 
@@ -457,4 +464,40 @@ export const useRetryToast = (
     })
     return () => dismissToast(id)
   }, [title, key, retryRef, addToast, dismissToast, t])
+}
+
+/**
+ * JLP-1001: what a press found (nothing to solve, a cap) is news, not an
+ * error: an info toast instead of a box on the screen, carrying the box's
+ * button as its action. Fires each time the title appears.
+ */
+export const useInfoToast = (
+  title: string | null,
+  key: string,
+  options: { description?: string; action?: ToastAction } = {}
+): void => {
+  const { addToast } = useToast()
+  const { description, action } = options
+  const actionRef = useRef(action)
+  useEffect(() => {
+    actionRef.current = action
+  }, [action])
+  const actionLabel = action?.label
+  useEffect(() => {
+    if (!title) return
+    addToast({
+      key,
+      title,
+      description,
+      variant: 'info',
+      ...(actionLabel
+        ? {
+            action: {
+              label: actionLabel,
+              onClick: () => actionRef.current?.onClick()
+            }
+          }
+        : {})
+    })
+  }, [title, description, key, actionLabel, addToast])
 }

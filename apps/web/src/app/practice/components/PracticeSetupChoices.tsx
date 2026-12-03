@@ -21,11 +21,17 @@ export const SubjectChoice = ({
   subjects,
   disabled,
   isGuest,
+  isListeningUpcoming,
   listeningLoginHref,
   onSubjectChange
 }: Pick<
   PracticeSetupFormProps,
-  'subject' | 'subjects' | 'isGuest' | 'listeningLoginHref' | 'onSubjectChange'
+  | 'subject'
+  | 'subjects'
+  | 'isGuest'
+  | 'isListeningUpcoming'
+  | 'listeningLoginHref'
+  | 'onSubjectChange'
 > & {
   disabled: boolean
 }): ReactElement => {
@@ -35,8 +41,10 @@ export const SubjectChoice = ({
   const [isGateOpen, setGateOpen] = useState(false)
   const lockedRef = useRef<HTMLButtonElement>(null)
   // #1368 v7: a guest sees listening locked; a tap opens the member note.
+  // JLP-1001: with no listening questions yet it is locked for everyone as
+  // 「공개 예정」, and a tap does nothing (no note, no toast).
   const isLocked = (value: (typeof subjects)[number]): boolean =>
-    isGuest && value === 'LISTENING'
+    (isGuest || isListeningUpcoming) && value === 'LISTENING'
   const subjectLabel = (value: (typeof subjects)[number]): ReactNode => (
     <>
       <span className="subject-glyph" lang="ja" aria-hidden="true">
@@ -73,19 +81,33 @@ export const SubjectChoice = ({
             key={value}
             ref={lockedRef}
             type="button"
-            className="choice-option is-locked"
+            className={
+              isListeningUpcoming
+                ? 'choice-option is-locked is-upcoming'
+                : 'choice-option is-locked'
+            }
             aria-disabled="true"
             disabled={disabled}
-            onClick={() => setGateOpen(true)}
+            onClick={isListeningUpcoming ? undefined : () => setGateOpen(true)}
           >
             <span className="choice-surface">
               {/* The name is the visible text plus 「전용」 for screen
                   readers: 「청해 회원 전용」 (axe label-content-name). */}
               <span className="choice-label">{subjectLabel(value)}</span>{' '}
-              <Badge className="subject-lock-badge">
-                {t('setup.listeningGate.badge')}
-              </Badge>{' '}
-              <span className="sr-only">{t('setup.listeningGate.only')}</span>
+              {isListeningUpcoming ? (
+                <Badge className="subject-lock-badge">
+                  {t('setup.listeningUpcoming')}
+                </Badge>
+              ) : (
+                <>
+                  <Badge className="subject-lock-badge">
+                    {t('setup.listeningGate.badge')}
+                  </Badge>{' '}
+                  <span className="sr-only">
+                    {t('setup.listeningGate.only')}
+                  </span>
+                </>
+              )}
             </span>
           </button>
         ))}

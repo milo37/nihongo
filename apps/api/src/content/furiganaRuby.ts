@@ -89,9 +89,213 @@ const COUNTER_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/(月\|[ぁ-ゖ]+\}[ \u3000]?)\{一\|いち\}\{日\|にち\}/gu, '$1{一日|ついたち}']
 ]
 
-/** Applies the counter readings to a draft ruby string. */
+// 第三日・第3日 stay さんにち: an ordinal, not a count of days.
+const NOT_ORDINAL = String.raw`(?<!\{第\|だい\})`
+// A number just before: an Arabic digit, or a kanji digit with its reading.
+const NUMBER_BEFORE = String.raw`(?<=[0-9０-９]|\{[一二三四五六七八九十百千]\|[ぁ-ゖ]+\})`
+// No kanji digit before 十 (二十分 is handled above).
+const NO_TENS_BEFORE = String.raw`(?<!\{[一二三四五六七八九]\|[ぁ-ゖ]+\})`
+const TIME_AFTER = String.raw`ほど|ぐらい|くらい|ごと|だけ|\{(?:前|後|以内|以上)\||\{[遅早]`
+
+/**
+ * JLP-1006: readings the N3-N1 reviewers corrected again and again. 十分
+ * じゅっぷん before a time word (ほど・ぐらい・前・後・以内・以上・遅・早・ごと・
+ * だけ), じゅうぶん before に・だ・な・楽; 後 あと (後ほど stays のち), and
+ * 後で・後に あと unless a kanji word is before it (三年後に・閉店後に・締め切り後に ご); a number before
+ * 人・年・歳・名 にん・ねん・さい・めい (1人 ひとり, 2人 ふたり), 10月 がつ; X月1日 ついたち; 二十歳 はたち; 一通り
+ * ひととおり; 洗濯物 もの; 午前中・午後中 ちゅう; 〜する方・〜ている方・以上の方・
+ * 初めての方 かた (not before へ・に: mostly direction there); 二日〜十日 ふつか〜とおか; 一日中・一年中・今日中 じゅう, 日中 にっちゅう, 二十日 はつか; grammar terms 辞書形・ます形・「て形」 けい. No rule turns 行った into いった: 会が行った stays おこなった.
+ */
+const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
+  [
+    new RegExp(String.raw`\{十分\|じゅうぶん\}(?=${TIME_AFTER})`, 'gu'),
+    '{十|じゅっ}{分|ぷん}'
+  ],
+  [
+    new RegExp(
+      String.raw`${NO_TENS_BEFORE}\{十\|じゅう\}\{分\|ふん\}(?=\{[遅早])`,
+      'gu'
+    ),
+    '{十|じゅっ}{分|ぷん}'
+  ],
+  [
+    new RegExp(
+      String.raw`${NO_TENS_BEFORE}\{十\|じゅう\}\{分\|ふん\}(?=\{楽)`,
+      'gu'
+    ),
+    '{十分|じゅうぶん}'
+  ],
+  [/\{後\|のち\}(?!ほど)/gu, '{後|あと}'],
+  [/(?<!\}り?)\{後\|ご\}(?=[でに])/gu, '{後|あと}'],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{一\|いち\}\{人\|ひと\}`, 'gu'),
+    '{一人|ひとり}'
+  ],
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{二\|に\}\{人\|ひと\}`, 'gu'),
+    '{二人|ふたり}'
+  ],
+  [new RegExp(String.raw`${NUMBER_BEFORE}\{人\|ひと\}`, 'gu'), '{人|にん}'],
+  [new RegExp(String.raw`${NUMBER_BEFORE}\{年\|とし\}`, 'gu'), '{年|ねん}'],
+  [new RegExp(String.raw`${NUMBER_BEFORE}\{歳\|とし\}`, 'gu'), '{歳|さい}'],
+  [new RegExp(String.raw`${NUMBER_BEFORE}\{名\|な\}`, 'gu'), '{名|めい}'],
+  [/(?<![0-9０-９])1\{人\|にん\}/gu, '{1人|ひとり}'],
+  [/(?<![0-9０-９])2\{人\|にん\}/gu, '{2人|ふたり}'],
+  [/(?<=[0-9０-９])\{月\|つき\}/gu, '{月|がつ}'],
+  [/(月\|[ぁ-ゖ]+\}[ \u3000]?)1\{日\|にち\}/gu, '$1{1日|ついたち}'],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{二\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{二日|ふつか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])2\{日\|にち\}`, 'gu'),
+    '{2日|ふつか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{三\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{三日|みっか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])3\{日\|にち\}`, 'gu'),
+    '{3日|みっか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{四\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{四日|よっか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])4\{日\|にち\}`, 'gu'),
+    '{4日|よっか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{五\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{五日|いつか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])5\{日\|にち\}`, 'gu'),
+    '{5日|いつか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{六\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{六日|むいか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])6\{日\|にち\}`, 'gu'),
+    '{6日|むいか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{七\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{七日|なのか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])7\{日\|にち\}`, 'gu'),
+    '{7日|なのか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{八\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{八日|ようか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])8\{日\|にち\}`, 'gu'),
+    '{8日|ようか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{九\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{九日|ここのか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])9\{日\|にち\}`, 'gu'),
+    '{9日|ここのか}'
+  ],
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{十\|[ぁ-ゖ]+\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{十日|とおか}'
+  ],
+  [
+    new RegExp(String.raw`${NOT_ORDINAL}(?<![0-9０-９])10\{日\|にち\}`, 'gu'),
+    '{10日|とおか}'
+  ],
+  [/\{二\|に\}\{十\|じゅう\}\{歳\|さい\}/gu, '{二十歳|はたち}'],
+  [/\{一\|いち\}\{通\|とお\}り/gu, '{一|ひと}{通|とお}り'],
+  [/(\{洗濯\|せんたく\})\{物\|ぶつ\}/gu, '$1{物|もの}'],
+  [/(\{午[前後]\|[ぁ-ゖ]+\})\{中\|なか\}/gu, '$1{中|ちゅう}'],
+  [
+    /((?:\{一\|いち\}\{[日年]\|(?:にち|ねん)\}|\{一[日年]\|いち(?:にち|ねん)\}|\{今日\|きょう\}))\{中\|ちゅう\}/gu,
+    '$1{中|じゅう}'
+  ],
+  [/(?<!\})\{日\|にち\}\{中\|ちゅう\}/gu, '{日中|にっちゅう}'],
+  // 百二十日・第二十日 stay にじゅうにち: part of a larger number or an ordinal.
+  [
+    new RegExp(
+      String.raw`${AFTER_DIGIT}${NOT_ORDINAL}\{二\|に\}\{十\|じゅう\}\{日\|にち\}`,
+      'gu'
+    ),
+    '{二十日|はつか}'
+  ],
+  [
+    /(\{(?:辞書|普通|意向|可能|命令|受身|使役|丁寧|基本|連用|終止|否定|過去)\|[ぁ-ゖ]+\}|ます)\{形\|(?:がた|かたち)\}/gu,
+    '$1{形|けい}'
+  ],
+  [
+    /((?:^|[「『（(、。・\s])(?:て|た|ない))\{形\|(?:がた|かたち)\}/gu,
+    '$1{形|けい}'
+  ],
+  [
+    /(する|される|した|いる|てる|ない|\{以上\|いじょう\}の|ての)\{方\|ほう\}(?=[はものでと、。])/gu,
+    '$1{方|かた}'
+  ]
+]
+
+/**
+ * JLP-1006: words the analyzer reads as a person's name. A kanji quoted alone
+ * in an explanation takes its on reading; the rest are the words the texts
+ * mean (一日中畑で → 一日中 + 畑).
+ */
+const NAME_READINGS: ReadonlyMap<string, readonly [string, string]> = new Map([
+  ['章', ['あきら', '{章|しょう}']],
+  ['収', ['おさむ', '{収|しゅう}']],
+  ['幸', ['みゆき', '{幸|こう}']],
+  ['康', ['やすし', '{康|こう}']],
+  ['環', ['たまき', '{環|かん}']],
+  ['諭', ['さとし', '{諭|ゆ}']],
+  ['一生', ['かずお', '{一生|いっしょう}']],
+  ['上下', ['じょうか', '{上下|じょうげ}']],
+  ['日前', ['ひくま', '{日|にち}{前|まえ}']],
+  ['寛和', ['ひろかず', '{寛和|かんわ}']],
+  // Only 一日中畑 in the texts; a real surname 中畑 would be wrong here.
+  ['中畑', ['なかはた', '{中|じゅう}{畑|はたけ}']]
+])
+
+/** Applies the counter and reviewed readings to a draft ruby string. */
 export const fixCounterReadings = (ruby: string): string =>
-  COUNTER_READINGS.reduce(
+  [...COUNTER_READINGS, ...REVIEWED_READINGS].reduce(
     (current, [pattern, replacement]) => current.replace(pattern, replacement),
     ruby
   )
@@ -119,6 +323,11 @@ export const draftRuby = (
     cursor = at + token.surface.length
     if (!hasKanji(token.surface)) {
       ruby += token.surface
+      continue
+    }
+    const named = NAME_READINGS.get(token.surface)
+    if (named && toHiragana(token.reading ?? '') === named[0]) {
+      ruby += named[1]
       continue
     }
     const reading = toHiragana(token.reading ?? '')

@@ -154,7 +154,7 @@ describe('JLP-845 탈퇴 유예 계정 되살리기', () => {
     expect(busy).toHaveFocus()
     release()
     // ③ failure goes back to the sign-in card with an alert.
-    expect(await screen.findByRole('alert')).toHaveTextContent(
+    expect(await screen.findByRole('article')).toHaveTextContent(
       '계정을 되살리지 못했어요. 잠시 뒤 다시 로그인해 주세요.'
     )
     await waitFor(() =>
@@ -179,7 +179,7 @@ describe('JLP-845 탈퇴 유예 계정 되살리기', () => {
     await user.click(
       await screen.findByRole('button', { name: '계정 되살리기' })
     )
-    expect(await screen.findByRole('alert')).toHaveTextContent(
+    expect(await screen.findByRole('article')).toHaveTextContent(
       '이미 삭제가 시작되어 되살릴 수 없어요. 새로 가입해 주세요.'
     )
     expect(document.querySelector('.auth-guest-hint')).not.toBeNull()
@@ -198,7 +198,7 @@ describe('JLP-845 탈퇴 유예 계정 되살리기', () => {
       )
     )
     renderRestore()
-    expect(await screen.findByRole('alert')).toHaveTextContent(
+    expect(await screen.findByRole('article')).toHaveTextContent(
       '계정을 되살리지 못했어요. 잠시 뒤 다시 로그인해 주세요.'
     )
   })

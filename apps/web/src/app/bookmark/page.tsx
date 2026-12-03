@@ -51,7 +51,6 @@ export const BookmarkPage = (): ReactElement => {
             groups={bookmarks.bookmarkGroups}
             accountRestricted={bookmarks.accountRestricted}
             hasStartError={bookmarks.hasCreateSessionError}
-            isOffline={bookmarks.isPracticeSessionPaused}
             isStarting={bookmarks.isPracticeStarting}
             noEligibleQuestions={bookmarks.noEligibleQuestions}
             onRefresh={bookmarks.refreshAfterNoEligible}
@@ -62,7 +61,6 @@ export const BookmarkPage = (): ReactElement => {
       </div>
 
       <BookmarkListNotices
-        isCachedOffline={bookmarks.isBookmarksPaused}
         isStaleError={bookmarksQuery.isError}
         onRetry={() => void bookmarksQuery.refetch()}
       />

@@ -629,6 +629,7 @@ export const jaCoreResources = {
           empty: '復習する問題がありません。ほかの方法で解いてみてください。'
         }
       },
+      listeningUpcoming: '公開予定',
       listeningGate: {
         only: 'のみ',
         badge: '会員',

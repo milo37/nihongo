@@ -13,12 +13,6 @@ import { assertSafeTestDatabase } from '../db/databaseTargetGuard.js'
 import { Prisma } from '../generated/prisma/client.js'
 import { createPrismaQuestionRepository } from '../question/questionRepository.js'
 import { createPrismaWrongNoteRepository } from '../wrong-note/wrongNoteRepository.js'
-import {
-  createPrismaWrongNoteReviewListRepository,
-  createWrongNoteReviewListService
-} from '../wrong-note/wrongNoteReviewList.js'
-import { toBookmarkSummary } from '../bookmark/bookmarkMapper.js'
-import { createPrismaBookmarkRepository } from '../bookmark/bookmarkRepository.js'
 import { createPrismaWrongNoteTargetedReviewRepository } from '../wrong-note/wrongNoteTargetedReviewRepository.js'
 import { createWrongNoteTargetedReviewService } from '../wrong-note/wrongNoteTargetedReviewService.js'
 import {
@@ -785,34 +779,6 @@ describe('Study submission PostgreSQL transaction', () => {
       expect(readings?.optionFurigana.get(firstOption.id)).toEqual(
         readingFor(firstOption.text)
       )
-
-      // JLP-1006: the list previews carry the same question text readings.
-      const reviewList = await createWrongNoteReviewListService(
-        createPrismaWrongNoteReviewListRepository(database.client)
-      ).listReviewList(userId, {
-        state: 'TO_REVIEW',
-        page: 1,
-        pageSize: 20
-      })
-      const listed = reviewList.items.find(
-        (item) => item.questionId === sessionQuestion.question.id
-      )
-      expect(listed?.questionPreviewFurigana).toEqual(
-        readingFor(version.questionText)
-      )
-      const bookmarks = createPrismaBookmarkRepository(database.client)
-      await bookmarks.createOwned({
-        id: randomUUID(),
-        userId,
-        questionId: sessionQuestion.question.id,
-        createdAt: new Date()
-      })
-      const bookmarked = (
-        await bookmarks.listOwned({ userId, page: 1, pageSize: 20 })
-      ).items.map(toBookmarkSummary)
-      expect(bookmarked[0]?.question.questionTextPreviewFurigana).toEqual(
-        readingFor(version.questionText)
-      )
     } finally {
       await fixtureDatabase.client.furigana.deleteMany({
         where: { id: { in: rows.map(({ id }) => id) } }
@@ -831,7 +797,7 @@ describe('Study submission PostgreSQL transaction', () => {
       submissionRepository,
       () => new Date(startedAt.getTime() + 1_000)
     )
-    const submitFive = async (idempotencyKey = randomUUID()) => {
+    const prepareFive = async (idempotencyKey = randomUUID()) => {
       const session = await createSession(owner, 5, startedAt)
       const material = await loadAnswerMaterial(session.id)
       const body = await prepareBody(
@@ -840,14 +806,20 @@ describe('Study submission PostgreSQL transaction', () => {
         createBody(material, ({ correctOptionId }) => correctOptionId),
         startedAt
       )
-      const submitted = await service.submit(
-        session.id,
-        idempotencyKey,
-        body,
+      return { body, idempotencyKey, session }
+    }
+    const submitPrepared = async (
+      prepared: Awaited<ReturnType<typeof prepareFive>>
+    ) => ({
+      ...prepared,
+      submitted: await service.submit(
+        prepared.session.id,
+        prepared.idempotencyKey,
+        prepared.body,
         owner
       )
-      return { body, idempotencyKey, session, submitted }
-    }
+    })
+    const submitFive = async () => submitPrepared(await prepareFive())
 
     // No daily goal yet: answers count, no stamp.
     expect((await submitFive()).submitted.response.stampEarned).toBe(false)
@@ -861,7 +833,15 @@ describe('Study submission PostgreSQL transaction', () => {
     // one stamp (#1110 QA).
     await studyGoals.update(userId, { targetLevel: 'N5', dailyGoal: 20 })
     expect((await submitFive()).submitted.response.stampEarned).toBe(false)
-    const together = await Promise.all([submitFive(), submitFive()])
+    // Sessions one after the other: two session creations at once can use
+    // up their own Serializable retries under CI load; only the submissions
+    // race here.
+    const first = await prepareFive()
+    const second = await prepareFive()
+    const together = await Promise.all([
+      submitPrepared(first),
+      submitPrepared(second)
+    ])
     expect(
       together.map(({ submitted }) => submitted.response.stampEarned).sort()
     ).toEqual([false, true])
