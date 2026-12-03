@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "generator": "lindera-wasm-nodejs-ipadic 2.0.0 (IPADIC)",
+  "level": "N5",
+  "texts": [
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "502c937cfaf49b0ed06dc39f35b3be2f",
+      "ruby": "ポイント：「イルカは たかく とんで、{水|みず}が わたしたちの ほうへ きました」\n{雨|あめ}の はなしは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "772529694dc8f44b72ad3d68bb79501f",
+      "ruby": "ポイント：「かいものの ふくろを もって きて ください」\nくるまで {来|こ}ないで ください と あります。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8b85b992968df5f87c50918bf65cef0d",
+      "ruby": "ポイント：「{本|ほん}だなが ありませんから」が りゆう\nへやが せまいとは {書|か}いて ありますが、くらいとは {書|か}いて ありません。ベッドや まどの {大|おお}きさの {話|はなし}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "b580e23f07806f5245e48a2df9815c1d",
+      "ruby": "ポイント：「みせの {中|なか}で たべる ときは、のみものを 1つ たのんで ください」\n6こ、{土|ど}よう{日|び}、コーヒー 2つは きまりでは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f9d63d3c8629343fc0276f1c9f02f63f",
+      "ruby": "ポイント：{土|ど}よう{日|び}・{日|にち}よう{日|び}は ごご 5{時|じ}まで\n{土|ど}よう{日|び}は ごご 5{時|じ}に しまるので、6{時|じ}には もう しまって います。やすみの {日|ひ}は {月|げつ}よう{日|び}で、よる 7{時|じ}までは {火|か}よう{日|び}から {金|きん}よう{日|び}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "14cfea4f18e75cf2e8fafa4ce4616f70",
+      "ruby": "핵심: 「みせの {中|なか}で たべる ときは、のみものを 1つ たのんで ください」\n6개·토요일·커피 두 잔은 조건이 아닙니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2cc8115bc17885c33c27cb6ec10a3f04",
+      "ruby": "핵심: 「イルカは たかく とんで、{水|みず}が わたしたちの ほうへ きました」\n비 이야기는 없습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "18da6e41b852f283beae2c997d103c4b",
+      "ruby": "{大|おお}きい {山|やま}と トンネル",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "285577d041847cbeb72c600ba1983ce2",
+      "ruby": "ひとりで {下|した}まで すべった",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "52217397f35a8f2cf257f999a14a8df9",
+      "ruby": "{日本|にほん}の えいがを {見|み}る",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "539a49383a73b00f12a51e450ebe2a5d",
+      "ruby": "うちに ピアノが ないと {入|い}れない",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "54b4b0318cb862a022c75175027bd91e",
+      "ruby": "{1日|いちにち} まえに でんわで たのむ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "694876658cd324977aa120069f200c47",
+      "ruby": "{先生|せんせい}が いなかった",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7331ad57bfda85ef46b8a3e053d3b75c",
+      "ruby": "{日本語|にほんご}で はなす れんしゅう",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7498c1e23483c6e16707f80e70dc7ce0",
+      "ruby": "{火|か}よう{日|び}に じゅぎょうが ある",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "788e1e24a105d1a2f3f853edc11133ea",
+      "ruby": "おかねを 500{円|えん} はらう",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "91b35199a35b8b3d742caccc20d27a27",
+      "ruby": "おうちの {人|ひと}と いっしょに {行|い}く",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "aa7ff6d0fff8c9d4dcf94fe28be851b4",
+      "ruby": "{日本|にほん}の うたを うたったり、あそびを したり する",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ba1178669dea60f9ee5bffbcfd3b69e6",
+      "ruby": "イルカが とんで、{水|みず}が きたから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "bcaf3994f1e8d74508ba59338c950a9e",
+      "ruby": "ひろばの {右|みぎ}がわで ボールあそびを する",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "de42ad128b192408e5cac724f0681f38",
+      "ruby": "バラを 5{本|ほん} かう",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "df77582a03748ecce00365ca0412f38f",
+      "ruby": "{日本|にほん}の りょうりを つくる",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3046dce453c0a0bc60f0177648f8643d",
+      "ruby": "ポイント：{聞|き}きました＝ききました\n「{聞|き}く」は「きく」で、「ました」の まえでは「きき」に なります。「もんきました」は「{聞|もん}」を「もん」と よんで います。「きぎました」は にごる おとが まちがいで、「きました」は「{来|き}ました」の よみかたです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "324b2b080b7c063c28a8a46a05dfa2b6",
+      "ruby": "ポイント：{書|か}きます＝かきます\n「{書|か}く」は「かく」で、「ます」の まえでは「かき」に なります。「しょきます」は「{書|しょ}」を「しょ」と よんで います。「がきます」は にごる おとが まちがいで、「かいます」は「{買|か}います」の よみかたです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "422f3df5aece3643ee1694188c80f80a",
+      "ruby": "ポイント：{食|た}べる＝たべる\n「たへます」は にごる おとが なく、「しょくべます」は「{食|しょく}」の「しょく」を まちがえて つかって います。「のべます」は「{述|の}べます」で べつの ことばです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5d0285b60edeb21c8895613436570e24",
+      "ruby": "ポイント：{飲|の}みます＝のみます\n「{飲|の}む」は「のむ」で、「ます」の まえでは「のみ」に なります。「よみます」は「{読|よ}みます」の よみかたです。「いみます」と いう よみかたは なく、「のむます」は「のむ」に「ます」を そのまま つけた まちがいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a9670a481047d84d4bea7d3ac34c72b5",
+      "ruby": "ポイント：{友|とも}だち＝ともだち\n「ともたち」は にごる おとが なく、「どもだち」は「と」を にごらせた まちがいです。「ゆうだち」は べつの ことばです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "12a604196c484991b67149aac83158a7",
+      "ruby": "핵심: {友|とも}だち = ともだち(친구)\nともたち는 「だ」의 탁음을 빠뜨렸고, どもだち는 「と」에 탁음을 잘못 붙였습니다. ゆうだち는 「{夕立|ゆうだち}」(소나기)라는 다른 말입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "354c54559607d2374fe0a088eab15d0c",
+      "ruby": "핵심: {書|か}きます = かきます(씁니다)\n「{書|か}く」는 「かく」이고, 「ます」 앞에서는 「かき」가 됩니다. しょきます는 「{書|しょ}」를 음독 「しょ」로 읽은 것, がきます는 탁음을 잘못 붙인 것, かいます는 「{買|か}います」(삽니다)의 읽기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "57754e3041859e20e28632b545b4fa4e",
+      "ruby": "핵심: {聞|き}きました = ききました(물었습니다)\n「{聞|き}く」는 「きく」이고, 「ました」 앞에서는 「きき」가 됩니다. もんきました는 「{聞|もん}」을 음독 「もん」으로 읽은 것, きぎました는 탁음을 잘못 붙인 것, きました는 「{来|き}ました」(왔습니다)의 읽기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "65adc1e92edc27e1e2638c080a36ab64",
+      "ruby": "핵심: {食|た}べる = たべる(먹다)\nたへます는 탁음을 빠뜨렸고, しょくべます는 「{食|しょく}」의 음독 「しょく」를 잘못 붙인 것, のべます는 「{述|の}べます」(말하다)라는 다른 말입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "d03b386ce1d1ed3e104f60bf1c92b305",
+      "ruby": "핵심: {飲|の}みます = のみます(마십니다)\n「{飲|の}む」는 「のむ」이고, 「ます」 앞에서는 「のみ」가 됩니다. よみます는 「{読|よ}みます」(읽습니다)의 읽기, いみます는 없는 읽기, のむます는 동사 기본형 「のむ」에 「ます」를 그대로 붙인 것입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    }
+  ]
+}

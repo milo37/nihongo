@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "generator": "lindera-wasm-nodejs-ipadic 2.0.0 (IPADIC)",
+  "level": "N4",
+  "texts": [
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1cba08720634e0f4c91b3058d333b19f",
+      "ruby": "ポイント：「ねぎと しょうゆを {入|い}れて、ごはんに のせて くれました」\nにおいが ない {納豆|なっとう}、{何|なん}{回|かい}も {食|た}べて なれた という {話|はなし}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6335c9ba9e88a2d1d8a3398a49a70852",
+      "ruby": "ポイント：「{母|はは}が {好|す}きな {料理|りょうり}を {自分|じぶん}で {作|つく}って、うちへ {持|も}って {行|い}きました」\n{花|はな}は {毎年|まいとし}の ことで、ことしは ちがう ことを しました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d67f60ef4d6904bb886a5845d0ce35aa",
+      "ruby": "ポイント：「わたしの {自転車|じてんしゃ}の タイヤに あなが あいて しまって」\n{自転車|じてんしゃ}{屋|や}さんは {土曜日|どようび}に {行|い}く {予定|よてい}で、{電車|でんしゃ}は お{兄|にい}さんの {行|い}き{方|かた}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e28c601a16fbf48347e0bc93ed5fea28",
+      "ruby": "ポイント：「{前|まえ}の {日|ひ}の {夜|よる}に おにぎりを {作|つく}って おく ことに しました」\n{朝|あさ}は {食|た}べるだけなので {五分|ごふん}で {食|た}べられます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ff43de7a6ff331fded25c3b4ca373684",
+      "ruby": "ポイント：「その {漢字|かんじ}を {使|つか}った ことばと いっしょに おぼえて います」\n{何|なん}{回|かい}も {書|か}くのは {前|まえ}の やり{方|かた}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "1cbdc82f5af854eb3a212b69c8d5e457",
+      "ruby": "핵심: 「ねぎと しょうゆを {入|い}れて、ごはんに のせて くれました」\n냄새 없는 낫토·여러 번 먹어 익숙해졌다는 말은 없습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2ee1dad5191e8d4f2fdc3204b9266fd7",
+      "ruby": "핵심: 「{母|はは}が {好|す}きな {料理|りょうり}を {自分|じぶん}で {作|つく}って、うちへ {持|も}って {行|い}きました」\n꽃은 매년 하던 것이고, 올해는 다른 것을 하고 싶었습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "74d870bd752663fae77c69bc9a69bd97",
+      "ruby": "핵심: 「{前|まえ}の {日|ひ}の {夜|よる}に おにぎりを {作|つく}って おく ことに しました」\n아침에는 먹기만 해서 5분이면 됩니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "7c5ae8e1cf701c642214aad52ebc836a",
+      "ruby": "핵심: 「その {漢字|かんじ}を {使|つか}った ことばと いっしょに おぼえて います」\n여러 번 쓰는 것은 예전 방법입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "f190384c6cfb52dca39cd517c2d48b9c",
+      "ruby": "핵심: 「わたしの {自転車|じてんしゃ}の タイヤに あなが あいて しまって」\n자전거 가게는 토요일에 갈 예정일 뿐이고, 전철 이야기는 오빠의 통근 방법입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0446f77ffdf606d911751b60214d4ee0",
+      "ruby": "{一|ひと}つずつ {何|なん}{回|かい}も {書|か}いて おぼえる",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "10e43972ac07e7d2ac1bada5f086ae3d",
+      "ruby": "お{母|かあ}さんに {食|た}べ{方|かた}を {習|なら}ったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "154c9c305f4fe3fe6a1606bdffeec4da",
+      "ruby": "{電車|でんしゃ}が あした {動|うご}かないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "2248eb2a1e0672633bee673dde192d1b",
+      "ruby": "{前|まえ}の {日|ひ}の {夜|よる}に おにぎりを {作|つく}って おく",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "2744cb4584bd16b87687277ce878d65d",
+      "ruby": "{読|よ}み{方|かた}だけを おぼえる",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "59460f8dfe6c118e9deaa5546b2650f9",
+      "ruby": "{土曜日|どようび}に {自転車|じてんしゃ}{屋|や}さんへ {行|い}くから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "62335b4ea4dfacef216d1687d6c3050b",
+      "ruby": "お{兄|にい}さんの {自転車|じてんしゃ}の ほうが {新|あたら}しいから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6824168dd886cdd09c7ead38325ab20c",
+      "ruby": "{何|なん}{回|かい}も {食|た}べて、なれたから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6997af9189a203804f38695acedd175b",
+      "ruby": "においが ない {納豆|なっとう}を {買|か}ったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6c125518b2965af87cf106d0db69c2dc",
+      "ruby": "{朝|あさ} {早|はや}く {起|お}きて、{朝|あさ}ごはんを {作|つく}る",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6c3f62dad4cd2ec0b225204fc1ea8ff4",
+      "ruby": "{自分|じぶん}の {自転車|じてんしゃ}の タイヤに あなが あいたから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "75ce0c04a2abb629ff25cd03c7f2e84d",
+      "ruby": "{母|はは}に {料理|りょうり}を {教|おし}えて もらった",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7874d78c819b6583429e7307bf443a7c",
+      "ruby": "{結婚式|けっこんしき}が とても {長|なが}かった こと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8a89cc5607049473c1ef8d9341631341",
+      "ruby": "ねぎと しょうゆを {入|い}れて、ごはんに のせて もらったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8c307fa47515d952ae01fd84ad8b75e9",
+      "ruby": "お{客|きゃく}さんが プレゼントを わたした こと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b8b3dfb18fca7ab85e80b14d3b270b7d",
+      "ruby": "その {漢字|かんじ}を {使|つか}った ことばと いっしょに おぼえる",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c303cfb142fb690510f21dcefa308aeb",
+      "ruby": "{会社|かいしゃ}の {近|ちか}くで {朝|あさ}ごはんを {買|か}う",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c7e59ebcde60401e3d567d62d4b9b464",
+      "ruby": "{帰|かえ}る ときに、お{客|きゃく}さんが プレゼントを もらった こと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e1502c009bb56f0f2ceada58e1386c21",
+      "ruby": "{母|はは}が {好|す}きな {料理|りょうり}を {作|つく}って {持|も}って {行|い}った",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "fbc10966821ce2beb060b88f648f3a72",
+      "ruby": "{昼|ひる}ごはんを {早|はや}く {食|た}べる",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "19fd71d4e2c497df52ed17f3560b85ed",
+      "ruby": "ポイント：{起|お}きる＝おきる\n「いきて」は「{生|い}きて」、「きて」は「{来|き}て・{着|き}て」の {読|よ}み{方|かた}で、「たきて」と いう {読|よ}み{方|かた}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "af74052407b344cf3f2720c37db1e58e",
+      "ruby": "ポイント：{考|かんが}えて＝かんがえて\n「{考|かんが}える」は「かんがえる」です。「かんかえて」は にごる {音|おと}が なく、「こうえて」は「{考|こう}」を {音読|おんよ}みの「こう」で {読|よ}んで います。「かんがいて」と いう {読|よ}み{方|かた}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c1000e91f465148f3c0c3456a32b7f54",
+      "ruby": "ポイント：{売|う}る＝うる\n「かって」は「{買|か}って」の {読|よ}み{方|かた}、「ばいって」は「{売|ばい}」の {音|おと}「ばい」を {使|つか}った もの、「うて」は {小|ちい}さい「っ」が ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d38dc5ff927c2612299e616bb42d72fa",
+      "ruby": "ポイント：{習|なら}って＝ならって\n「{習|なら}う」は「ならう」で、「て」の {前|まえ}では「ならっ」に なります。「なろって」と いう {読|よ}み{方|かた}は なく、「しゅうって」は「{習|しゅう}」を {音読|おんよ}みの「しゅう」で {読|よ}んで います。「ならて」は「っ」が ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e61ebea0b7b677157f5a7fafc88bcf01",
+      "ruby": "ポイント：{始|はじ}まります＝はじまります\n「{始|はじ}まる」は「はじまる」です。「しまります」は「{閉|し}まります」の {読|よ}み{方|かた}です。「はじめります」と いう {読|よ}み{方|かた}は なく、「はちまります」は にごる {音|おと}が ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "1cd0df89b5dbd41c84ea1edbfb5141f3",
+      "ruby": "핵심: {起|お}きる = おきる(일어나다)\nいきて는 「{生|い}きて」(살아서), きて는 「{来|き}て·{着|き}て」의 읽기이고, たきて는 없는 읽기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2b5a015e872b84d919afb2a9fa0197e3",
+      "ruby": "핵심: {考|かんが}えて = かんがえて(생각하고)\n「{考|かんが}える」는 「かんがえる」입니다. かんかえて는 탁음을 빠뜨린 것, こうえて는 「{考|こう}」를 음독 「こう」로 읽은 것, かんがいて는 없는 읽기입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "7cf8bfbeccf06ff1ec0d25ba5e9f6c9c",
+      "ruby": "핵심: {習|なら}って = ならって(배우고)\n「{習|なら}う」는 「ならう」이고, 「て」 앞에서는 「ならっ」이 됩니다. なろって는 없는 읽기, しゅうって는 「{習|しゅう}」를 음독 「しゅう」로 읽은 것, ならて는 촉음(っ)을 빠뜨린 것입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "8b0f580b3848ce8daaca9bc47305d38f",
+      "ruby": "핵심: {始|はじ}まります = はじまります(시작됩니다)\n「{始|はじ}まる」는 「はじまる」입니다. しまります는 「{閉|し}まります」(닫힙니다)의 읽기, はじめります는 없는 읽기, はちまります는 탁음을 빠뜨린 것입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "VOCABULARY",
+      "target": "EXPLANATION_KO",
+      "textMd5": "df449715f4839dcb5c49e9f3272d1fdd",
+      "ruby": "핵심: {売|う}る = うる(팔다)\nかって는 「{買|か}って」(사서)의 읽기, ばいって는 「{売|ばい}」의 음독 「ばい」를 붙인 것, うて는 「っ」을 빠뜨린 것입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-03"
+    }
+  ]
+}
