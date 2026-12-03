@@ -49,7 +49,8 @@ export const bundleCeilings = Object.freeze({
   // previews (operator approved 2026-11-25).
   // JLP-984 Vite 8.3.8 (rolldown 1.2.19) emits its shared runtime helpers as
   // their own rolldown-runtime chunk (+1 file). #1346 freed files, so it fits.
-  emittedFileCount: 109,
+  // #1452 list furigana (JLP-1006) on dev with #1449: operator approved 2026-12-03 for this change only.
+  emittedFileCount: 110,
   // The header account menu, with its logout dialog, loads on every page
   // (bundle 1 #734): two more initial chunks, about 5.5 KB gzip.
   // U12 (JLP-791): the shared global error handler now raises offline and
@@ -88,7 +89,8 @@ export const bundleCeilings = Object.freeze({
   // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
   // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
   // #1409 listening in the subject picker on top of #1433: operator approved 2026-12-02 (JLP-1010).
-  javaScriptGzipBytes: 475_000,
+  // #1452 list furigana (JLP-1006) on dev with #1449: operator approved 2026-12-03 for this change only.
+  javaScriptGzipBytes: 476_000,
   javaScriptRawBytes: 1_429_000,
   largestJavaScriptGzipBytes: 131_000,
   largestJavaScriptRawBytes: 439_000,
@@ -116,7 +118,8 @@ export const bundleCeilings = Object.freeze({
   // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
   // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
   // #1409 listening in the subject picker on top of #1433: operator approved 2026-12-02 (JLP-1010).
-  totalGzipBytes: 545_000,
+  // #1452 list furigana (JLP-1006) on dev with #1449: operator approved 2026-12-03 for this change only.
+  totalGzipBytes: 546_500,
   // #761 + U4 (#767 c9af0ed5): 1,482,644 measured (god approved; re-measure after deploy).
   // #1186 CSS unify and the #1182 furigana screen only: +15 KB (operator
   // approved 2026-11-21), then 1,520,000 for C3-C8 (operator approved
@@ -133,7 +136,8 @@ export const bundleCeilings = Object.freeze({
   // #1401 listening screens on top of #1414: operator approved 2026-12-02 (JLP-1010).
   // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
   // #1409 listening in the subject picker on top of #1433: operator approved 2026-12-02 (JLP-1010).
-  totalRawBytes: 1_620_000
+  // #1452 list furigana (JLP-1006) on dev with #1449: operator approved 2026-12-03 for this change only.
+  totalRawBytes: 1_625_000
 })
 
 export const approvedStaticAssetPaths = Object.freeze([
