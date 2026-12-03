@@ -1,4 +1,3 @@
-import { toPreviewFurigana } from '../question/reviewedFurigana.js'
 import {
   dashboardInsightTagLimit,
   dashboardInsightsWindowDays,
@@ -542,11 +541,6 @@ const parseReviewRows = (
           subject,
           questionId,
           questionPreview,
-          questionPreviewFurigana: toPreviewFurigana(
-            questionText,
-            questionPreview,
-            row.questionTextFurigana
-          ),
           wrongCount: safeWrongCount,
           status: row.status as 'NEW' | 'REVIEWING' | 'AGAIN',
           lastWrongAt,
@@ -691,24 +685,14 @@ const toWireRecommendation = (
           earliestDueAt: recommendation.reason.earliestDueAt.toISOString()
         }
       }
-    case 'REPEATED_WRONG': {
-      const { questionPreviewFurigana, ...reason } = recommendation.reason
+    case 'REPEATED_WRONG':
       return {
         ...recommendation,
         reason: {
-          ...reason,
-          ...(questionPreviewFurigana === undefined
-            ? {}
-            : {
-                questionPreviewFurigana:
-                  questionPreviewFurigana?.map((segment) => ({
-                    ...segment
-                  })) ?? null
-              }),
-          lastWrongAt: reason.lastWrongAt.toISOString()
+          ...recommendation.reason,
+          lastWrongAt: recommendation.reason.lastWrongAt.toISOString()
         }
       }
-    }
     case 'TARGET_LEVEL_PRACTICE':
       return {
         ...recommendation,

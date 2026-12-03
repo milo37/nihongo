@@ -6,11 +6,7 @@ import {
 } from '@nihongo/contracts/wrong-note/list-wrong-notes'
 import { listeningScriptSchema } from '@nihongo/contracts/question/listening'
 import { toPublicPracticeQuestion } from '../question/questionMapper.js'
-import {
-  clipPreviewFurigana,
-  withReviewedReadings,
-  type ReviewedReadings
-} from '../question/reviewedFurigana.js'
+import { withReviewedReadings } from '../question/reviewedFurigana.js'
 import type {
   HistoricalQuestionSummaryRecord,
   HistoricalReviewedQuestionRecord,
@@ -94,9 +90,7 @@ const toAvailability = (
 
 const toWrongNoteSummaryFromQuestion = (
   record: WrongNoteReadRecord,
-  question: HistoricalQuestionSummaryRecord & {
-    readonly readings?: ReviewedReadings
-  }
+  question: HistoricalQuestionSummaryRecord
 ): WrongNoteSummary => {
   assertReadableRecord(record)
   if (question.id !== record.questionId) {
@@ -105,20 +99,14 @@ const toWrongNoteSummaryFromQuestion = (
     )
   }
 
-  const questionPreview = createWrongNoteQuestionPreview(
-    question.questionText,
-    question.listeningScript
-  )
   return {
     questionId: record.questionId,
     level: question.level,
     subject: question.subject,
     questionType: question.questionType,
-    questionPreview,
-    questionPreviewFurigana: clipPreviewFurigana(
+    questionPreview: createWrongNoteQuestionPreview(
       question.questionText,
-      questionPreview,
-      question.readings?.questionTextFurigana
+      question.listeningScript
     ),
     wrongCount: record.wrongCount,
     correctStreak: record.correctStreak,
