@@ -68,3 +68,28 @@ export const textRuby = (
   isOn && segments?.length
     ? paragraphRuby({ start: 0, text }, segments)
     : undefined
+
+/**
+ * QA #1452: a list row's readings. A kanji reading question asks the
+ * reading of the word in 「」, and the question screen shows no reading
+ * before the answer, so the row leaves that word bare; a 「 cut by the …
+ * runs to the end.
+ */
+export const listRuby = (
+  text: string,
+  segments: readonly FuriganaSegment[] | null | undefined,
+  isOn: boolean,
+  questionType: string
+): readonly JaRuby[] | undefined => {
+  const ruby = textRuby(text, segments, isOn)
+  if (questionType !== 'KANJI_READING' || !ruby) return ruby
+  const asked = [...text.matchAll(/「[^」]*」?/g)]
+  const kept = ruby.filter(
+    (group) =>
+      !asked.some(
+        (match) =>
+          group.from < match.index + match[0].length && group.to > match.index
+      )
+  )
+  return kept.length ? kept : undefined
+}

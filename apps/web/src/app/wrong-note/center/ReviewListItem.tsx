@@ -5,7 +5,7 @@ import type { ReactElement } from 'react'
 import type { ReviewListItem as ReviewListEntry } from '@nihongo/contracts/wrong-note/list-review-list'
 import { Icon } from '@nihongo/browser/common/components/Icon'
 import { JaText } from '@common/components/JaText'
-import { textRuby } from '@app/practice/session/passageFurigana'
+import { listRuby } from '@app/practice/session/passageFurigana'
 
 type ReviewListItemProps = {
   item: ReviewListEntry
@@ -30,10 +30,11 @@ export const ReviewListItem = ({
   const { t } = useTranslation('wrongNote')
   const { t: commonT } = useTranslation('common')
   const toReview = item.reviewState === 'TO_REVIEW'
-  const ruby = textRuby(
+  const ruby = listRuby(
     item.questionPreview,
     item.questionPreviewFurigana,
-    isFuriganaOn
+    isFuriganaOn,
+    item.questionType
   )
   const reviewedMeta = t('card.reviewedMeta', {
     date: formatDate(item.lastReviewedAt ?? item.lastWrongAt)

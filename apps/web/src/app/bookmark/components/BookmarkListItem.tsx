@@ -9,7 +9,7 @@ import { formatDateTime } from '@nihongo/browser/libs/localeFormatters'
 import { StudyListRow } from '@common/components/StudyList'
 import { getTagLabelInLocale } from '@common/libs/tagLabel'
 import { JaText } from '@common/components/JaText'
-import { textRuby } from '@app/practice/session/passageFurigana'
+import { listRuby } from '@app/practice/session/passageFurigana'
 
 type BookmarkListItemProps = {
   bookmark: BookmarkSummary
@@ -48,10 +48,11 @@ export const BookmarkListItem = ({
     questionTypeLabel,
     ...tagLabels.filter((label) => label !== questionTypeLabel)
   ].slice(0, 2)
-  const ruby = textRuby(
+  const ruby = listRuby(
     question.questionTextPreview,
     question.questionTextPreviewFurigana,
-    isFuriganaOn
+    isFuriganaOn,
+    question.questionType
   )
   // Shown on hover and keyboard focus; Esc hides it (WCAG 1.4.13).
   const [isTipOpen, setIsTipOpen] = useState(false)

@@ -1,5 +1,6 @@
 import {
   hasGradedFurigana,
+  listRuby,
   paragraphRuby
 } from '@app/practice/session/passageFurigana'
 import { passageParagraphs } from '@app/practice/session/passageParagraphs'
@@ -71,5 +72,50 @@ describe('hasGradedFurigana (QA #1433)', () => {
     expect(hasGradedFurigana(furigana, ['o1', 'o2'], false)).toBe(false)
     expect(hasGradedFurigana(furigana, [null, 'o3'], false)).toBe(true)
     expect(hasGradedFurigana(furigana, [], true)).toBe(true)
+  })
+})
+
+describe('listRuby (QA #1452)', () => {
+  const text = '「川」の 読み方は どれですか。'
+  const segments = [
+    { start: 1, length: 1, reading: 'かわ' },
+    { start: 5, length: 1, reading: 'よ' },
+    { start: 7, length: 1, reading: 'かた' }
+  ]
+  const readings = (ruby: ReturnType<typeof listRuby>) =>
+    ruby?.map((group) => group.reading)
+
+  it('leaves the asked word of a kanji reading question bare', () => {
+    expect(readings(listRuby(text, segments, true, 'KANJI_READING'))).toEqual([
+      'よ',
+      'かた'
+    ])
+  })
+
+  it('keeps readings in 「」 of other question types', () => {
+    expect(
+      readings(listRuby(text, segments, true, 'CONTEXT_VOCABULARY'))
+    ).toEqual(['かわ', 'よ', 'かた'])
+  })
+
+  it('treats a 「 cut by the preview as running to the end', () => {
+    expect(
+      listRuby(
+        '物価の上昇を「抑制',
+        [
+          { start: 0, length: 2, reading: 'ぶっか' },
+          { start: 7, length: 2, reading: 'よくせい' }
+        ],
+        true,
+        'KANJI_READING'
+      )?.map((group) => group.reading)
+    ).toEqual(['ぶっか'])
+  })
+
+  it('gives nothing when only the asked word had a reading or it is off', () => {
+    expect(listRuby('「川」', [segments[0]!], true, 'KANJI_READING')).toBe(
+      undefined
+    )
+    expect(listRuby(text, segments, false, 'KANJI_READING')).toBe(undefined)
   })
 })

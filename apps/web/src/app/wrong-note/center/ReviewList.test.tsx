@@ -18,7 +18,7 @@ const item = (
   currentQuestionVersionId: `${questionId}-v1`,
   level: 'N5',
   subject: 'VOCABULARY',
-  questionType: 'KANJI_READING',
+  questionType: 'CONTEXT_VOCABULARY',
   // 母 and 朝 read, counted in code points.
   questionPreview: '母が「朝ですよ。」',
   questionPreviewFurigana,
@@ -44,6 +44,22 @@ const renderList = (items: readonly ReviewListItem[]) =>
   )
 
 describe('list readings (JLP-1006)', () => {
+  it('leaves the asked word of a kanji reading question bare (QA #1452)', () => {
+    const { container } = renderList([
+      {
+        ...item('q2', [
+          { start: 1, length: 1, reading: 'かわ' },
+          { start: 5, length: 1, reading: 'よ' }
+        ]),
+        questionType: 'KANJI_READING',
+        questionPreview: '「川」の 読み方は どれですか。'
+      }
+    ])
+    expect(
+      [...container.querySelectorAll('rt')].map((rt) => rt.textContent)
+    ).toEqual(['よ'])
+  })
+
   const readings = [
     { start: 0, length: 1, reading: 'はは' },
     { start: 3, length: 1, reading: 'あさ' }
