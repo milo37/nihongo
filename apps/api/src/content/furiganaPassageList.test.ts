@@ -134,8 +134,8 @@ describe('furigana passage list (#1182)', () => {
     // #1239 on 2026-11-23, the 36 B3/B4 ones on 2026-11-24, the 9 B9 ones on
     // 2026-11-26, the 60 #1364 N1/N2 B13 ones and the 150 round three ones on
     // 2026-11-29; the 24 grammar round four ones of #1420 on 2026-12-01; the
-    // counter readings corrected after #1436 on 2026-12-02); the reviewer is a
-    // role.
+    // counter readings corrected after #1436 on 2026-12-02, one more on
+    // 2026-12-03); the reviewer is a role.
     const reviewDays = [
       '2026-11-21',
       '2026-11-23',
@@ -143,7 +143,8 @@ describe('furigana passage list (#1182)', () => {
       '2026-11-26',
       '2026-11-29',
       '2026-12-01',
-      '2026-12-02'
+      '2026-12-02',
+      '2026-12-03'
     ]
     expect(
       list.passages.filter(
