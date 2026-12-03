@@ -8485,6 +8485,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "b3caf6a2d50c9b94bfd5574d0779f97d",
+      "ruby": "{三日|みっか}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "c7190428da0f91cca309de3572349b69",
+      "ruby": "{三|みっ}つです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "52c8f43e022a88f6fca8c90973fe8f3b",
+      "ruby": "{三|さん}{時|じ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "01c9898d13d7bda43f1a6b7a2151a034",
       "ruby": "ポイント：「いま {何|なん}{時|じ}ですか」\n{時間|じかん}を きいて いるので、「{三|さん}{時|じ}」です。",
@@ -8501,6 +8525,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "d18774286e3c7db6e4c80071008372b5",
+      "ruby": "ひとつ {百|ひゃく}{円|えん}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "542ad1bd468fab9a3ab22bae93fa95c8",
       "ruby": "ポイント：「いくらですか」\nねだんを きいて いるので、「{百|ひゃく}{円|えん}」です。",
@@ -8509,11 +8541,43 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f90a2b16ca88bb8547966aa20338ba60",
+      "ruby": "{三|さん}がいです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "acdf916f6e2dabb4176a689de9a4644c",
       "ruby": "ポイント：「なんがいですか」\nなんがいか きいて いるので、「{三|さん}がい」です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "db8db776a10abd24b6017cffd6f914af",
+      "ruby": "{八|はち}{時|じ}に きます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "4785ce5b80f77f1402240fdb76a7b1e5",
+      "ruby": "はい。あしたの {九|く}{時|じ}からです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "2682bd2901c9d78154a212ddc6e24606",
+      "ruby": "{五|ご}{時半|じはん}ごろです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",

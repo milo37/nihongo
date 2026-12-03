@@ -799,7 +799,7 @@
       "subject": "VOCABULARY",
       "target": "OPTION",
       "textMd5": "3938f323804435bbb970d180e1da5b31",
-      "ruby": "{昨日|きのう}の{夜|よる}の{間|ま}に、ていねいな{雨|あめ}がたくさん{降|ふ}った。",
+      "ruby": "{昨日|きのう}の{夜|よる}の{間|あいだ}に、ていねいな{雨|あめ}がたくさん{降|ふ}った。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
@@ -2863,7 +2863,7 @@
       "subject": "GRAMMAR",
       "target": "EXPLANATION_JA",
       "textMd5": "e55855f9ec123df2be68fdbb0999b341",
-      "ruby": "ポイント：{名詞|めいし}＋の＋{最中|さいちゅう}に＝ちょうど〜しているときに\n{会議|かいぎ}をしているちょうどそのときに{電話|でんわ}が{鳴|な}ったという{意味|いみ}です。「とたん」「ばかり」は{動詞|どうし}のた{形|けい}につきます。「{会議|かいぎ}のうちに」は「〜の{間|ま}に（その{前|まえ}に）」という{意味|いみ}になり、{合|あ}いません。",
+      "ruby": "ポイント：{名詞|めいし}＋の＋{最中|さいちゅう}に＝ちょうど〜しているときに\n{会議|かいぎ}をしているちょうどそのときに{電話|でんわ}が{鳴|な}ったという{意味|いみ}です。「とたん」「ばかり」は{動詞|どうし}のた{形|けい}につきます。「{会議|かいぎ}のうちに」は「〜の{間|あいだ}に（その{前|まえ}に）」という{意味|いみ}になり、{合|あ}いません。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
@@ -7103,7 +7103,7 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "60258a1108de002f393a6c1dcf77b760",
-      "ruby": "{留守|るす}の{間|ま}に{届|とど}く{荷物|にもつ}を{受|う}け{取|と}ること",
+      "ruby": "{留守|るす}の{間|あいだ}に{届|とど}く{荷物|にもつ}を{受|う}け{取|と}ること",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
@@ -8519,7 +8519,7 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "34c4e81091b70da82812473e3a694ee4",
-      "ruby": "ポイント：「{家族|かぞく}が{母|はは}の{大変|たいへん}さを{知|し}るきっかけにもなったと{思|おも}う」\n{大変|たいへん}だと{分|わ}かったのはふろそうじで、{兄|あに}も{同|おな}じことを{言|い}っていました。{表|ひょう}は、{母|はは}がかぜで{寝|ね}ている{間|ま}に{家|いえ}が{散|ち}らかったことがきっかけで{作|つく}りました。",
+      "ruby": "ポイント：「{家族|かぞく}が{母|はは}の{大変|たいへん}さを{知|し}るきっかけにもなったと{思|おも}う」\n{大変|たいへん}だと{分|わ}かったのはふろそうじで、{兄|あに}も{同|おな}じことを{言|い}っていました。{表|ひょう}は、{母|はは}がかぜで{寝|ね}ている{間|あいだ}に{家|いえ}が{散|ち}らかったことがきっかけで{作|つく}りました。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
@@ -9919,7 +9919,7 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "17da0832e9fc83927c7106ad8451c6bf",
-      "ruby": "{紙|かみ}の{本|ほん}を{一|いち}{晩|ばん}で{読|よ}めるようになった",
+      "ruby": "{紙|かみ}の{本|ほん}を{一晩|ひとばん}で{読|よ}めるようになった",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
@@ -9943,7 +9943,7 @@
       "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "07eb4e10b14d9e0f54888f1fcc5d7af8",
-      "ruby": "ポイント：「{前|まえ}より{早|はや}く{眠|ねむ}れるようになり、{朝|あさ}も{楽|らく}に{起|お}きられるようになった」\nスマートフォンは{台所|だいどころ}に{置|お}き、{本|ほん}は{寝室|しんしつ}で{少|すこ}し{読|よ}んでいます。{一|いち}{晩|ばん}で{読|よ}める{話|はなし}はなく、「{一|いち}{時間|じかん}{以上|いじょう}」は{前|まえ}に{動画|どうが}を{見|み}ていたときの{話|はなし}です。",
+      "ruby": "ポイント：「{前|まえ}より{早|はや}く{眠|ねむ}れるようになり、{朝|あさ}も{楽|らく}に{起|お}きられるようになった」\nスマートフォンは{台所|だいどころ}に{置|お}き、{本|ほん}は{寝室|しんしつ}で{少|すこ}し{読|よ}んでいます。{一晩|ひとばん}で{読|よ}める{話|はなし}はなく、「{一|いち}{時間|じかん}{以上|いじょう}」は{前|まえ}に{動画|どうが}を{見|み}ていたときの{話|はなし}です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
@@ -10823,7 +10823,7 @@
       "subject": "READING",
       "target": "OPTION",
       "textMd5": "80785d8b0757740339331ee7b8e59501",
-      "ruby": "{外|そと}に{出|で}ている{間|ま}に、{部屋|へや}が{冷|ひ}えすぎてしまうから",
+      "ruby": "{外|そと}に{出|で}ている{間|あいだ}に、{部屋|へや}が{冷|ひ}えすぎてしまうから",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
@@ -11527,7 +11527,7 @@
       "subject": "GRAMMAR",
       "target": "EXPLANATION_JA",
       "textMd5": "d3f4136f506f0bfbfd1cf1f7bb5ba616",
-      "ruby": "ポイント：〜とおりに＝〜と{同|おな}じように\n{説明|せつめい}{書|しょ}に{書|か}いてあるのと{同|おな}じように{組|く}み{立|た}てました。「ばかりに」は{悪|わる}い{結果|けっか}の{原因|げんいん}、「うちに」は「〜している{間|ま}に」、「ほどに」は{程度|ていど}です。",
+      "ruby": "ポイント：〜とおりに＝〜と{同|おな}じように\n{説明|せつめい}{書|しょ}に{書|か}いてあるのと{同|おな}じように{組|く}み{立|た}てました。「ばかりに」は{悪|わる}い{結果|けっか}の{原因|げんいん}、「うちに」は「〜している{間|あいだ}に」、「ほどに」は{程度|ていど}です。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
@@ -14877,6 +14877,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "83c922da596ca0d76dcf8dea93d6b59f",
+      "ruby": "{駅|えき}は{大|おお}きいですよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "099e49634cac455a881e29769bdadbbe",
+      "ruby": "{電車|でんしゃ}で{来|き}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "09b174a11ec81dcd215814bcf66849ff",
+      "ruby": "{歩|ある}いて{十分|じゅっぷん}ぐらいですよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "35f32de965b798c8502dd6f6c88ae511",
       "ruby": "ポイント：「{駅|えき}までどのくらいかかりますか」\nかかる{時間|じかん}を{聞|き}いているので、「{歩|ある}いて{十分|じゅっぷん}ぐらい」です。",
@@ -14890,6 +14914,30 @@
       "ruby": "핵심: 「{駅|えき}までどのくらいかかりますか」\n역까지 걸리는 시간을 묻는 말이라 「걸어서 10분쯤」이 맞습니다. 역의 크기나 타고 온 방법을 물은 것이 아닙니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "118ce1bac2c74f30f44c42ebb3952f8e",
+      "ruby": "うん、{一緒|いっしょ}に{入|はい}る？",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "8e75f36c1e30b0c66aaf2f3d63e42255",
+      "ruby": "うん、{雨|あめ}が{好|す}きなんだ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "4daa9f19605bef3ae6de5b9b3532a0c1",
+      "ruby": "ううん、さっき{降|ふ}ってきたよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14909,11 +14957,51 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "d55aa477f370fee8d4cf2e397caa371d",
+      "ruby": "はい、{何|なん}{部|ぶ}ですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "864e18e31ced99b96d35cc32cbd13010",
+      "ruby": "いいえ、{資料|しりょう}はありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "fa079f66c8b8660216e617280be0682d",
       "ruby": "ポイント：「コピーしておいてくれる？」\nコピーを{頼|たの}まれたので、{何|なん}{部|ぶ}か{聞|き}きます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "72689651cb6de64eba4b5a6ad7d703ca",
+      "ruby": "いいよ。{何|なん}{時|じ}ごろにする？",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "44bdf8f83b4b88ab3a86b2a6e5d2ac18",
+      "ruby": "うん、{早|はや}く{行|い}くね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "685955a5dbe2810499c48013d5dd4a6c",
+      "ruby": "{明日|あした}は{約束|やくそく}がないよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14933,6 +15021,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "81b07816f2f2eecd69b63f79ce1ec7e7",
+      "ruby": "うん、もう{六|ろく}{時|じ}だから、まだ{帰|かえ}らないよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "82e3401bd01ad88c2759566317a203ee",
+      "ruby": "じゃあ、{六|ろく}{時|じ}に{帰|かえ}るね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "bde4ee2c4591cbfa2fcc1e0cebbdce5d",
+      "ruby": "うん、{今日|きょう}は{子|こ}どもの{誕生|たんじょう}{日|び}なんだ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "12d965039c6a929dc7556429105e1684",
       "ruby": "ポイント：「もう{帰|かえ}るの？」\nもう{帰|かえ}るのかと{聞|き}かれたので、{帰|かえ}る{理由|りゆう}を{言|い}います。",
@@ -14946,6 +15058,14 @@
       "ruby": "핵심: 「もう{帰|かえ}るの？」\n벌써 가느냐는 말에 이유를 말하는 대답이 맞습니다. 안 간다는 말은 앞뒤가 안 맞고, 이미 6시입니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "3aa3cef4ae92974bfbee84a0b15ea5be",
+      "ruby": "はい、{一|ひと}つあげます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14965,6 +15085,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "e98514cfe33bd520d2a69e6e13142ecd",
+      "ruby": "うん、{今日|きょう}は{休|やす}まないよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "cca04177025de7989efdaa7c9b91154b",
+      "ruby": "じゃあ、{田中|たなか}さんに{聞|き}いてみよう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "a06ef8d44be813480465d506ddd865e7",
+      "ruby": "そうなんだ。{風邪|かぜ}かな。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "887d41bd55116264164257bf2dcaf1a6",
       "ruby": "ポイント：「{今日|きょう}は{休|やす}みなんだって」\n{田中|たなか}さんが{休|やす}みだと{聞|き}いたので、{理由|りゆう}を{考|かんが}えます。{田中|たなか}さんはいないので{聞|き}けません。",
@@ -14978,6 +15122,22 @@
       "ruby": "핵심: 「{今日|きょう}は{休|やす}みなんだって」\n다나카 씨가 오늘 쉰다는 말에 이유를 짐작하는 대답입니다. 자기가 쉬지 않는다는 말은 관계없고, 쉬는 사람에게 지금 물어볼 수는 없습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "aa6f0b3c5d1b05a6f3c20cca1a34bcda",
+      "ruby": "いいえ、{暑|あつ}くないです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "6e40f3eddfaeee9dbea5648c131889a0",
+      "ruby": "はい、{閉|し}めておきました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14997,6 +15157,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "ac3b3b16aee9527443e2aaa25cd6a4e4",
+      "ruby": "ありがとう。じゃあ、お{願|ねが}い。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "4645a73e3887b2484ad15c47ed37656a",
+      "ruby": "うん、{持|も}ってくれてありがとう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "32917dfaef3d88980d21f737290bfafb",
+      "ruby": "ううん、{重|おも}くなりそう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "752b93857b6430fbfbaf9304f582f951",
       "ruby": "ポイント：「{持|も}とうか」\n{持|も}ってあげると{言|い}われたので、お{願|ねが}いします。まだ{持|も}ってもらっていません。",
@@ -15010,6 +15194,30 @@
       "ruby": "핵심: 「{持|も}とうか」\n들어 주겠다는 제안이라 부탁하는 대답이 맞습니다. 아직 들어 주지 않았으니 「{持|も}ってくれてありがとう」는 이르고, 무거워질 것 같다는 말은 맞지 않습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "de15f4bf38f5a188cbf1de5687453e56",
+      "ruby": "うん、これから{読|よ}むよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "68387a4d36a5d5d862012ac87621ddad",
+      "ruby": "ううん、まだ{半分|はんぶん}くらい。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f56eae9e9f7fc5fa2f3df92579dcece3",
+      "ruby": "うん、{本屋|ほんや}で{買|か}ったよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15029,6 +15237,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "2f573cb4c9c1f7e7cad130dfa182dc44",
+      "ruby": "そんなにおいしいんだ。{行|い}ってみたいな。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "4f2a74c76f137b8dfea5986351880924",
+      "ruby": "じゃあ、{並|なら}ばないで{食|た}べよう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "97f2d98ee9b2b3e78dc1a55beee2b316",
+      "ruby": "{高|たか}いから、やめたほうがいいね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "2bc6bc30b215d57adf557a45360f1c59",
       "ruby": "ポイント：「{並|なら}んででも{食|た}べる{価値|かち}があるよ」\nとてもおいしいと{言|い}っているので、{行|い}ってみたいと{答|こた}えます。",
@@ -15042,6 +15274,30 @@
       "ruby": "핵심: 「{並|なら}んででも{食|た}べる{価値|かち}があるよ」\n줄을 서서라도 먹을 가치가 있다는 칭찬이라, 가 보고 싶다는 대답이 맞습니다. 줄을 안 선다는 것도, 그만두자는 것도 맞지 않습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "846f6684dc71ae69eed7259a7275a21b",
+      "ruby": "わかりました。お{大事|だいじ}に。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "9bc385303b16cc05ee4b29fda0f59394",
+      "ruby": "はい、{明日|あした}は{授業|じゅぎょう}がありますよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "dc16170e6cf03a7b122616334fbec32a",
+      "ruby": "じゃあ、{病院|びょういん}で{待|ま}っています。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15061,6 +15317,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "3845ccc8c2b3fb0d9061798bc1c7bfba",
+      "ruby": "うん、{待|ま}たせてごめんね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "0276ae700f7d57db54588f676b02eaed",
+      "ruby": "じゃあ、ここで{待|ま}ってるね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "8fde04842a7fb271c081ffa733b3dd59",
+      "ruby": "ううん、{今|いま}{来|き}たところ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "c63b28e005e7e36c63cea80561301442",
       "ruby": "ポイント：「ごめん、{待|ま}った？」\n{遅|おく}れて{来|き}た{人|ひと}の{言葉|ことば}なので、「{今|いま}{来|き}たところ」と{答|こた}えます。",
@@ -15074,6 +15354,30 @@
       "ruby": "핵심: 「ごめん、{待|ま}った？」\n늦게 와서 미안하다며 기다렸느냐고 묻는 말이라 「방금 왔다」고 답합니다. 「{待|ま}たせてごめん」은 늦게 온 사람이 할 말입니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "b47470361d3424dd66a9365e6877b253",
+      "ruby": "うん、{昨日|きのう}{終|お}わらせたよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "570fcf33a51f022fa1ddbbbad385e072",
+      "ruby": "うーん、あと{少|すこ}しなんだけど、ぎりぎりかな。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "bdcccddd58fc79d5c5c79ffa991b0370",
+      "ruby": "{今日|きょう}は{仕事|しごと}がないよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15093,6 +15397,22 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "cac694a261859b4070cedaf5f958d728",
+      "ruby": "はい、{写真|しゃしん}を{撮|と}ってもらいました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "bd72852b0ca13354b9bf70b5f0934453",
+      "ruby": "いいえ、{写真|しゃしん}は{好|す}きではありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "051cd33554a39f04eca7286eefa0e745",
       "ruby": "ポイント：「{写真|しゃしん}を{撮|と}っていただけませんか」\n{写真|しゃしん}を{頼|たの}まれたので、{引|ひ}き{受|う}けてボタンを{確|たし}かめます。",
@@ -15106,6 +15426,30 @@
       "ruby": "핵심: 「{写真|しゃしん}を{撮|と}っていただけませんか」\n사진을 찍어 달라는 부탁이라 받아들이고 버튼을 확인하는 대답이 맞습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "33ed16cf21d4a8f61625ccbd44f7296a",
+      "ruby": "よかった、{開|ひら}いてて。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "8b2a22fe429f200dada3e1e2a1cb6592",
+      "ruby": "じゃあ、{早|はや}く{入|はい}ろう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "6f5993f48a51131819e9d9fbc33b4626",
+      "ruby": "{残念|ざんねん}だね。また{今度|こんど}{来|こ}よう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15125,6 +15469,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "439aee24335c7d650d41f0de36b5aac1",
+      "ruby": "うん、{漢字|かんじ}で{書|か}いたよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "0b914859b80ed11c995fc134c2c0781f",
+      "ruby": "ごめん、{私|わたし}もわからない。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "ec89b545ad27e199a2974562e3db7c2b",
+      "ruby": "{読|よ}んでもらって、よかった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "e4af52544afd7bbf71bae96f076e1d4c",
       "ruby": "ポイント：「なんて{読|よ}むか{知|し}ってる？」\n{読|よ}み{方|かた}を{知|し}っているか{聞|き}いているので、わからないと{答|こた}えます。",
@@ -15141,11 +15509,43 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "a1a13ea3f7dfee7986f9da239253a28b",
+      "ruby": "うん、{風邪|かぜ}をひきそう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f1012c6dfc4fa5582014876fbbcbceb5",
+      "ruby": "ううん、{熱|ねつ}が{出|で}たことはないよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "47d419c9dbd0be1a14dd8b3431de3f58",
       "ruby": "ポイント：「もうよくなった？」\nよくなったか{聞|き}いているので、「おかげさまで」と{答|こた}えます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "971ad0526658dbd602f3179fc7749451",
+      "ruby": "よかった、{一緒|いっしょ}に{行|い}けるね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "b3491ed3fbc48246a048939adeff2896",
+      "ruby": "じゃあ、{来週|らいしゅう}{行|い}こう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15165,6 +15565,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "d83f1e1957dc1ead6e3a5dffbe3d1a30",
+      "ruby": "じゃあ、{焼|や}いてください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "d75570e667d1e9af57a94d67e57c6e72",
+      "ruby": "いいにおいですね。{二|ふた}つください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "85bc1cb3d32191cfa727cbf22c6db3db",
+      "ruby": "{冷|つめ}たくておいしそうですね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "e8c489a3acd5fda46cc4415275c1e1a1",
       "ruby": "ポイント：「{焼|や}きたてですよ」\n{焼|や}いたばかりなので、{買|か}うと{答|こた}えます。",
@@ -15178,6 +15602,46 @@
       "ruby": "핵심: 「{焼|や}きたてですよ」\n갓 구운 빵이라는 말에 사겠다는 대답이 맞습니다. 이미 구운 것이고, 차갑지 않습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "545fa9bddfa1ce249d627eabf61cc2d4",
+      "ruby": "{男|おとこ}の{人|ひと}はどうして{引|ひ}っ{越|こ}すことにしましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "9295a0695e4da63e31cd5565934f509a",
+      "ruby": "{家賃|やちん}が{高|たか}くなったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "5a33135722248099e683f12d87e72b4e",
+      "ruby": "{今|いま}のアパートが{駅|えき}から{遠|とお}いから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "b992c622456cb84ec89552caf2e78c8e",
+      "ruby": "{夜|よる}、となりの{音|おと}で{眠|ねむ}れないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "c89e301c9d2ad4fa7e7139bfe1cf98a0",
+      "ruby": "{公園|こうえん}の{近|ちか}くに{住|す}みたいから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15197,6 +15661,38 @@
     },
     {
       "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "60ed4971fe5105f37a2e1b35a2159c3a",
+      "ruby": "{女|おんな}の{人|ひと}はどうして{朝|あさ}{早|はや}く{起|お}きるようになりましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "32616c0e191d3dbf97cab3df8f00d96e",
+      "ruby": "{健康|けんこう}のため",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "1d625a66a84ae96f65c674d3ed5e8ecf",
+      "ruby": "{仕事|しごと}が{朝|あさ}{早|はや}く{始|はじ}まるため",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "1695ad01e84befb2ef8939fd9ad13463",
+      "ruby": "{試験|しけん}の{勉強|べんきょう}をするため",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "89a11d2456680bb97c2f582fa9643aa1",
       "ruby": "ポイント：「{来年|らいねん}の{春|はる}に{資格|しかく}の{試験|しけん}を{受|う}けることにしたんだ」\n{試験|しけん}の{勉強|べんきょう}をするためです。{運動|うんどう}はしていないと{言|い}っています。",
@@ -15210,6 +15706,46 @@
       "ruby": "핵심: 「{来年|らいねん}の{春|はる}に{資格|しかく}の{試験|しけん}を{受|う}けることにしたんだ」\n밤에는 피곤해서 자격 시험 공부를 아침에 하려고 일찍 일어납니다. 운동은 안 한다고 했습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "808fc3752eae9c7635bab5b7e0e2a56e",
+      "ruby": "{女|おんな}の{人|ひと}はどうしてこのセーターを{買|か}わないことにしましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "2c8ca9d1fa16122b214b797dd58cc149",
+      "ruby": "{色|いろ}が{気|き}に{入|い}らないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f23a8489b0209e671b6e91bc6a31b964",
+      "ruby": "{家|いえ}で{洗|あら}うことができないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "1950d28393b9962d88305d5ebfea08b8",
+      "ruby": "サイズが{合|あ}わないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "717e59a0a194dd0f46e0b56c9cdc2eb5",
+      "ruby": "{値段|ねだん}が{高|たか}いから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15229,6 +15765,46 @@
     },
     {
       "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "4de5ca0978743904373f9ab98cf2ff90",
+      "ruby": "{女|おんな}の{学生|がくせい}はどうして{部活|ぶかつ}をやめたいのですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "ea761f2baf8195f2c4a1e26ab84f558d",
+      "ruby": "{部|ぶ}の{友|とも}だちと{仲|なか}が{悪|わる}いから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "35475e70509254b54b1466aaab13b139",
+      "ruby": "{家|いえ}で{弟|おとうと}の{世話|せわ}をしなければならないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "fb9c4156570a16c26b39edb4a654ebdc",
+      "ruby": "テニスが{好|す}きではなくなったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "4b4f2f376e656336c495b8b1b42ae5f6",
+      "ruby": "{勉強|べんきょう}が{忙|いそが}しくなったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "967dffe86fd6a1723598e2573c1b8748",
       "ruby": "ポイント：「{夕方|ゆうがた}は{弟|おとうと}の{面倒|めんどう}を{見|み}なければならなくなったんです」\n{弟|おとうと}の{世話|せわ}があるからです。{友|とも}だちとは{仲|なか}がよく、テニスも{好|す}きで、{勉強|べんきょう}も{大丈夫|だいじょうぶ}です。",
@@ -15242,6 +15818,46 @@
       "ruby": "핵심: 「{夕方|ゆうがた}は{弟|おとうと}の{面倒|めんどう}を{見|み}なければならなくなったんです」\n어머니가 입원해서 저녁에 동생을 돌봐야 해서입니다. 친구와 사이가 좋고, 테니스도 좋아하며, 공부는 괜찮다고 했습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "589842bf57f769b73ec84c198425590f",
+      "ruby": "{男|おとこ}の{人|ひと}は{旅行|りょこう}で{何|なに}が{一番|いちばん}よかったと{言|い}っていますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "313530da9d5bf10e06d1fae72dd1dc0d",
+      "ruby": "{食|た}べ{物|もの}がおいしかったこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "98a52e05b6461d08f024b815b8ae04bf",
+      "ruby": "{景色|けしき}がきれいだったこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "8bf59612c99f261a955a4c9a754ac319",
+      "ruby": "{宿|やど}の{人|ひと}が{親切|しんせつ}だったこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "88686078164f7aff5375ddea237248eb",
+      "ruby": "{車|くるま}で{旅行|りょこう}できたこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15261,6 +15877,38 @@
     },
     {
       "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "e478b8edfacd2dcd1ab765ad21c83ebb",
+      "ruby": "{男|おとこ}の{人|ひと}はどうして{昼|ひる}ご{飯|はん}を{食|た}べないのですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "1f7e2307cfc2d3a9d96cd45906161e47",
+      "ruby": "{仕事|しごと}が{忙|いそが}しいから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "34b40e4a66eebd54673326896e37e231",
+      "ruby": "お{金|かね}がないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "51a9112103b41d0c390137cb5a4fc74f",
+      "ruby": "お{菓子|かし}を{食|た}べすぎたから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "54e2210ec5099d7a85382fcf7733ec68",
       "ruby": "ポイント：「お{菓子|かし}をたくさん{食|た}べちゃって」\nケーキを{食|た}べすぎておなかがいっぱいだからです。ダイエットではありません。",
@@ -15274,6 +15922,46 @@
       "ruby": "핵심: 「お{菓子|かし}をたくさん{食|た}べちゃって」\n손님이 가져온 케이크를 세 개나 먹어서 배가 부르기 때문입니다. 다이어트는 아니라고 했습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "1b093764f1e538fd5c52aeda1fd03bec",
+      "ruby": "{男|おとこ}の{学生|がくせい}はどうしてレポートを{書|か}き{直|なお}すことにしましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "6931b0ec04fb2f2f8f0d4381f3e8c3b5",
+      "ruby": "{使|つか}った{資料|しりょう}の{数字|すうじ}が{古|ふる}かったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "88f4daaad1f02fee00bd18fb2902ea91",
+      "ruby": "{先生|せんせい}に{書|か}き{直|なお}すように{言|い}われたから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f17fac543171d6f8dea03448d1deb369",
+      "ruby": "{字数|じすう}が{足|た}りなかったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "91deaf03c63e8bd07849b36fe5dd0dbe",
+      "ruby": "{友|とも}だちのレポートをまねしたかったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15293,6 +15981,46 @@
     },
     {
       "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "87c6e4b08b064a4d0a1ef57862cbfb83",
+      "ruby": "{女|おんな}の{人|ひと}はどうして{約束|やくそく}の{時間|じかん}に{遅|おく}れますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "88e228d442d418f7637ba50f401b1c8a",
+      "ruby": "{電車|でんしゃ}が{止|と}まっているから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "dfd9d1ea898824df256eb00307672703",
+      "ruby": "{荷物|にもつ}を{受|う}け{取|と}らなければならないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "1ffeecfc6b54921e41750ddd47d30681",
+      "ruby": "{家|いえ}の{鍵|かぎ}が{見|み}つからないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f3aa59a0caae6b3ca0d4359c89493bf0",
+      "ruby": "{仕事|しごと}が{終|お}わらないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "8e61e89348433cceb9ebd20b62880df8",
       "ruby": "ポイント：「{宅配|たくはい}{便|びん}が{来|く}ることを{思|おも}い{出|だ}して」\n{宅配|たくはい}{便|びん}を{受|う}け{取|と}るためです。{電車|でんしゃ}は{大丈夫|だいじょうぶ}です。",
@@ -15306,6 +16034,46 @@
       "ruby": "핵심: 「{宅配|たくはい}{便|びん}が{来|く}ることを{思|おも}い{出|だ}して」\n오늘 중에 받아야 하는 택배가 와서 늦습니다. 전철은 괜찮다고 했습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "fe8fb66b21f40b5a3459694af5b046e1",
+      "ruby": "{女|おんな}の{人|ひと}は{新|あたら}しい{部屋|へや}のどこが{一番|いちばん}{気|き}に{入|い}っていますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "09642c1312ecbd0818fded487c37958a",
+      "ruby": "{台所|だいどころ}が{広|ひろ}くて{明|あか}るいこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "fa54344ea398e993bd10606f60249b0e",
+      "ruby": "{部屋|へや}が{広|ひろ}いこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "51251b45801ca6b8a7d3e63c652af215",
+      "ruby": "{駅|えき}から{近|ちか}いこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "ca5a7f8b5df263a4db0f287e25434fed",
+      "ruby": "{家賃|やちん}が{安|やす}いこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15325,6 +16093,46 @@
     },
     {
       "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "5bd7deaaaf76eb91b24c64936f2a9a66",
+      "ruby": "{女|おんな}の{学生|がくせい}は、どうして{図書館|としょかん}で{勉強|べんきょう}するのですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "8ab9b86e157f29ef06d7a550355bcde8",
+      "ruby": "ほかの{人|ひと}が{勉強|べんきょう}しているのを{見|み}ると、やる{気|き}が{出|で}るから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "1a76687bd5568d44ee7710000d8d1c04",
+      "ruby": "{家|いえ}がうるさいから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "b7f3d406624bab4c45036edd3950b91b",
+      "ruby": "{図書館|としょかん}には{本|ほん}がたくさんあるから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "2b6d88308d4515e4ce30bab1e9c08351",
+      "ruby": "{家|いえ}にテレビがないから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "7752f2aa58dbb3c9ec3eac8cfbfd4ef5",
       "ruby": "ポイント：「{周|まわ}りの{人|ひと}がみんな{勉強|べんきょう}してるのを{見|み}ると、{私|わたし}もがんばろうって{思|おも}えるの」\nほかの{人|ひと}を{見|み}るとやる{気|き}が{出|で}るからです。{家|いえ}も{静|しず}かで、テレビもあります。",
@@ -15338,6 +16146,46 @@
       "ruby": "핵심: 「{周|まわ}りの{人|ひと}がみんな{勉強|べんきょう}してるのを{見|み}ると、{私|わたし}もがんばろうって{思|おも}えるの」\n주변 사람이 공부하는 모습을 보면 의욕이 생기기 때문입니다. 혼자 살아서 집도 조용하다고 했고, 집에는 TV가 있습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "8a535408fd9ca365001693131d634af6",
+      "ruby": "{女|おんな}の{人|ひと}は{何|なに}について{話|はな}していますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "5787481ed0a3ba299c2eed8b0328451c",
+      "ruby": "{冬|ふゆ}に{汗|あせ}をかく{方法|ほうほう}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "a29ab42459e273f5e1e0aaeae7309ad2",
+      "ruby": "{朝|あさ}ご{飯|はん}を{食|た}べる{大切|たいせつ}さ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "8e1a6dd0f22b39910bae970b4d12df4e",
+      "ruby": "{水|みず}をこまめに{飲|の}むこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "482020c4d3f0ea961fd16dc84764d6f4",
+      "ruby": "{冷|つめ}たい{水|みず}の{体|からだ}への{悪|わる}さ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15357,6 +16205,46 @@
     },
     {
       "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "6eccd8d8169214b474f7354310edb36e",
+      "ruby": "{男|おとこ}の{人|ひと}は{何|なに}について{話|はな}していますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "0b64525489b4156319cc58e692290982",
+      "ruby": "{新|あたら}しいおもちゃの{選|えら}び{方|かた}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "3ea17f0993dae997cedc59fb214ba686",
+      "ruby": "おもちゃを{直|なお}してあげる{町|まち}の{活動|かつどう}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "9b9831febdad62b6b381ff336fb93550",
+      "ruby": "お{年寄|としよ}りの{趣味|しゅみ}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "06bda67bb2d0d51a6db713d52d784c08",
+      "ruby": "{子|こ}どもの{遊|あそ}び{方|かた}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "70758e8ec949bf34d0756bab7e80199a",
       "ruby": "ポイント：「{使|つか}わなくなったおもちゃを{集|あつ}めて、{直|なお}してから、ほしい{人|ひと}にあげる{活動|かつどう}をしています」\nおもちゃを{直|なお}してあげる{町|まち}の{活動|かつどう}の{話|はなし}です。",
@@ -15370,6 +16258,46 @@
       "ruby": "핵심: 「{使|つか}わなくなったおもちゃを{集|あつ}めて、{直|なお}してから、ほしい{人|ひと}にあげる{活動|かつどう}をしています」\n안 쓰는 장난감을 노인들이 고쳐 필요한 사람에게 주는 동네 활동 이야기입니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "475fa4af5163143c3f22345178085d44",
+      "ruby": "{先生|せんせい}は{何|なに}について{話|はな}していますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "599fad9e245a026a4904cf2d82a30c66",
+      "ruby": "{部活|ぶかつ}の{練習|れんしゅう}の{方法|ほうほう}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "5b319ddfae76454f74eab1bf049e05db",
+      "ruby": "テスト{前|まえ}の{過|す}ごし{方|かた}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "1fe05a9ff225b424b6ebdb883e2f7587",
+      "ruby": "ゲームの{悪|わる}いところ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "69a956405b4509c4d6666fe4a595a113",
+      "ruby": "{職員|しょくいん}{室|しつ}の{場所|ばしょ}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15389,6 +16317,38 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "6440a8dfe81114bb3165602f9ee4e65d",
+      "ruby": "{町|まち}に{小|ちい}さなバスが{走|はし}るようになったこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "452e711b6abf990c7bf8df25d12e9038",
+      "ruby": "バスの{料金|りょうきん}が{上|あ}がったこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f8e87f76647fa80e4f37348be92f4c9b",
+      "ruby": "お{年寄|としよ}りの{病院|びょういん}の{選|えら}び{方|かた}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f469e69bc5a4a12607e7c6aa2b49707d",
+      "ruby": "{駅|えき}までの{道|みち}が{新|あたら}しくなったこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "6c00cb52ad5f43d0c2e09d642c795d04",
       "ruby": "ポイント：「{小|ちい}さなバスが{走|はし}り{始|はじ}めました」\n{小|ちい}さなバスが{走|はし}るようになった{話|はなし}です。{料金|りょうきん}は{百|ひゃく}{円|えん}で、{病院|びょういん}の{選|えら}び{方|かた}や{新|あたら}しい{道|みち}の{話|はなし}はありません。",
@@ -15402,6 +16362,46 @@
       "ruby": "핵심: 「{小|ちい}さなバスが{走|はし}り{始|はじ}めました」\n좁은 길도 다니는 작은 버스가 생겨 노인들이 외출하기 쉬워졌다는 이야기입니다. 요금은 100엔으로 싸고, 병원 고르기나 새 길 이야기는 없습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "6b2cd40c17a0dceb541840d7cc9b19b6",
+      "ruby": "{課長|かちょう}は{何|なに}について{話|はな}していますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "a6b4a24267bc30527da9e17b1305dcba",
+      "ruby": "{早|はや}く{帰|かえ}る{日|ひ}を{作|つく}ること",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "ef73f1f10c87b08e1f2dcc93dad785b8",
+      "ruby": "{仕事|しごと}を{早|はや}く{終|お}わらせる{方法|ほうほう}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "16f8975fd752176b2d840f1f6efcd575",
+      "ruby": "{体|からだ}の{具合|ぐあい}が{悪|わる}い{人|ひと}のこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "d3f80ac386f17ee8908167f1d8c59391",
+      "ruby": "{家族|かぞく}と{過|す}ごす{時間|じかん}の{使|つか}い{方|かた}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -15421,6 +16421,38 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "d66c022d975e9411a8fa1060afe34006",
+      "ruby": "スーパーの{野菜|やさい}の{値段|ねだん}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "bc899e140eccb74ed9846498a2e9dc7c",
+      "ruby": "{珍|めずら}しい{野菜|やさい}の{作|つく}り{方|かた}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "305480d2f96f9a133b13997633d081d4",
+      "ruby": "{農家|のうか}の{仕事|しごと}の{大変|たいへん}さ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "6e0394f792f5373e5cd9deba10de1513",
+      "ruby": "{駅前|えきまえ}で{開|ひら}かれる{朝|あさ}の{市場|いちば}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "a0042ec668f434c85d8ee9234848d189",
       "ruby": "ポイント：「この{町|まち}の{駅前|えきまえ}には、{毎週|まいしゅう}{土曜日|どようび}の{朝|あさ}、{小|ちい}さな{市場|しじょう}が{開|ひら}かれます」\n{駅前|えきまえ}の{朝|あさ}の{市場|しじょう}の{話|はなし}です。",
@@ -15437,6 +16469,38 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "c4a4573d04f2a7694da42b3742ce2be6",
+      "ruby": "おもしろい{動画|どうが}の{探|さが}し{方|かた}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "fe05c8cd023a4327d7832094964502c1",
+      "ruby": "{本|ほん}を{速|はや}く{読|よ}む{方法|ほうほう}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "43c3d9910e80400f3c2d07f2786bd85d",
+      "ruby": "{朝|あさ}{早|はや}く{起|お}きて{仕事|しごと}をすること",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "7c5b5fc5b0f82438c75c7aca77e61383",
+      "ruby": "{寝|ね}る{前|まえ}に{携帯|けいたい}{電話|でんわ}を{使|つか}わないようにしたこと",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "2e95b2dac7e08ba6d8f87a0dad038b2c",
       "ruby": "ポイント：「{携帯|けいたい}{電話|でんわ}を{寝室|しんしつ}に{持|も}って{入|はい}らないことにしたんです」\n{寝|ね}る{前|まえ}に{携帯|けいたい}{電話|でんわ}を{使|つか}わないようにした{話|はなし}です。{本|ほん}は{代|か}わりにしていることです。",
@@ -15450,6 +16514,38 @@
       "ruby": "핵심: 「{携帯|けいたい}{電話|でんわ}を{寝室|しんしつ}に{持|も}って{入|はい}らないことにしたんです」\n자기 전 한 시간 휴대폰을 보지 않게 된 이야기입니다. 책은 그 대신 하는 일이고, 동영상 찾는 법이나 빨리 읽는 법 이야기는 없습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "0e31a0131738ae11db3241a0744b6d25",
+      "ruby": "{図書館|としょかん}が{開|ひら}いている{時間|じかん}の{変更|へんこう}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "aed6dda2db456c3fe98b7b15499b2ea9",
+      "ruby": "{駅前|えきまえ}に{新|あたら}しい{図書館|としょかん}ができること",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "12a3215b8627da90366b85ebe7adcce2",
+      "ruby": "{本|ほん}の{新|あたら}しい{借|か}り{方|かた}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "4d6f8267f658a5df9a3b5f433496e196",
+      "ruby": "{本|ほん}を{返|かえ}さない{人|ひと}への{注意|ちゅうい}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -19047,7 +20143,7 @@
       "subject": "GRAMMAR",
       "target": "QUESTION_TEXT",
       "textMd5": "644a04d1544915d0cac75e69a4901736",
-      "ruby": "{朝|あさ}{起|お}きたら、{道|みち}がぬれていた。{夜|よる}の{間|ま}に{雨|あめ}が{降|ふ}った（　）。",
+      "ruby": "{朝|あさ}{起|お}きたら、{道|みち}がぬれていた。{夜|よる}の{間|あいだ}に{雨|あめ}が{降|ふ}った（　）。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-03"
     },
