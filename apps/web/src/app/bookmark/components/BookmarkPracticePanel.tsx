@@ -5,8 +5,11 @@ import {
   Button,
   getButtonClassName
 } from '@nihongo/browser/common/components/Button'
-import { useErrorToast } from '@nihongo/browser/common/components/Toast'
-import { AccountRestrictedNotice } from '@common/components/AccountRestrictedNotice'
+import {
+  useErrorToast,
+  useInfoToast
+} from '@nihongo/browser/common/components/Toast'
+import { useAccountRestrictedToast } from '@common/components/AccountRestrictedNotice'
 import type { BookmarkPracticeGroup } from '@app/bookmark/hooks/useBookmarkPageController'
 import { BOOKMARK_PRACTICE_COUNT } from '@app/bookmark/hooks/useBookmarkPageController'
 
@@ -15,7 +18,6 @@ type BookmarkPracticePanelProps = {
   formatCount: (value: number) => string
   groups: BookmarkPracticeGroup[]
   hasStartError: boolean
-  isOffline: boolean
   isStarting: boolean
   noEligibleQuestions: boolean
   onRefresh: () => void
@@ -28,7 +30,6 @@ export const BookmarkPracticePanel = ({
   formatCount,
   groups,
   hasStartError,
-  isOffline,
   isStarting,
   noEligibleQuestions,
   onRefresh,
@@ -38,6 +39,13 @@ export const BookmarkPracticePanel = ({
   const { t } = useTranslation('bookmark')
   const { t: commonT } = useTranslation('common')
   useErrorToast(hasStartError ? t('practice.startError') : null, 'set-create')
+  // JLP-1001: toasts, not lines; offline is the shared connection toast.
+  useAccountRestrictedToast(accountRestricted)
+  useInfoToast(
+    noEligibleQuestions ? t('practice.noneAvailable') : null,
+    'set-create',
+    { action: { label: t('practice.refresh'), onClick: onRefresh } }
+  )
   return (
     <details className="bookmark-practice">
       <summary
@@ -71,28 +79,6 @@ export const BookmarkPracticePanel = ({
             </Button>
           ))}
         </div>
-        {isOffline ? (
-          <p className="bookmark-offline" role="status">
-            {t('practice.offline')}
-          </p>
-        ) : null}
-        {accountRestricted ? (
-          <AccountRestrictedNotice className="bookmark-restricted" />
-        ) : null}
-        {noEligibleQuestions ? (
-          <div className="bookmark-changed" role="alert">
-            <p className="bookmark-changed-title">
-              {t('practice.noneAvailable')}
-            </p>
-            <Button
-              className="bookmark-retry"
-              variant="outline"
-              onClick={onRefresh}
-            >
-              {t('practice.refresh')}
-            </Button>
-          </div>
-        ) : null}
       </div>
     </details>
   )

@@ -36,7 +36,8 @@ const renderPractice = (search: string, { globalErrors = false } = {}) => {
         path: '/practice/session/:sessionId',
         element: <h1>학습 세션 도착</h1>
       },
-      { path: '/forbidden', element: <h1>접근 금지 도착</h1> }
+      { path: '/forbidden', element: <h1>접근 금지 도착</h1> },
+      { path: '/wrong-notes', element: <h1>오답노트 도착</h1> }
     ],
     { initialEntries: [`/practice${search}`] }
   )
@@ -172,6 +173,91 @@ describe('PracticePage setup', () => {
     expect(
       screen.queryByRole('button', { name: /^청해 .*회원 전용$/ })
     ).toBeNull()
+  })
+
+  it('청해 문항이 없으면 게스트에게도 청해 칸은 「공개 예정」이고, 눌러도 아무 일 없다 (JLP-1001)', async () => {
+    mockServer.use(
+      http.get('*/api/v1/question-subjects', () =>
+        HttpResponse.json({ subjects: ['VOCABULARY', 'GRAMMAR', 'READING'] })
+      )
+    )
+    renderPractice('?subject=LISTENING')
+    expect(
+      await screen.findByRole('button', {
+        name: `N5 문자·어휘 ${GUEST_SESSION_QUESTION_LIMIT}문제 시작`
+      })
+    ).toBeInTheDocument()
+    const upcoming = await screen.findByRole('button', {
+      name: /^청해 .*공개 예정$/u
+    })
+    expect(upcoming).toHaveAttribute('aria-disabled', 'true')
+    expect(
+      screen.queryByRole('button', { name: /^청해 .*회원 전용$/u })
+    ).toBeNull()
+    // 2×2 stays: three choices plus the upcoming cell.
+    expect(
+      screen.getAllByRole('radio', { name: /문자·어휘|문법|독해/u })
+    ).toHaveLength(3)
+    await userEvent.setup().click(upcoming)
+    expect(screen.queryByRole('dialog')).toBeNull()
+    expect(screen.queryByRole('status')).toBeNull()
+  })
+
+  it('청해 문항이 없으면 회원의 청해 주소도 기본 과목으로 열고 청해 칸은 「공개 예정」이다 (JLP-1001)', async () => {
+    let created = false
+    mockServer.use(
+      http.get('*/api/v1/question-subjects', () =>
+        HttpResponse.json({ subjects: ['VOCABULARY', 'GRAMMAR', 'READING'] })
+      ),
+      http.post('*/api/v1/study-sessions', () => {
+        created = true
+        return HttpResponse.json({}, { status: 500 })
+      })
+    )
+    mockDatabase.loginAs('USER')
+    renderPractice('?level=N3&subject=LISTENING')
+    // Signing in clears the cache, so wait for the list read after it.
+    await waitFor(() => {
+      expect(
+        screen.getByRole('button', { name: 'N3 문자·어휘 10문제 시작' })
+      ).toBeInTheDocument()
+      expect(
+        screen.getByRole('button', { name: /^청해 .*공개 예정$/u })
+      ).toBeInTheDocument()
+    })
+    expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
+    await userEvent
+      .setup()
+      .click(screen.getByRole('button', { name: /^청해 .*공개 예정$/u }))
+    expect(screen.queryByRole('dialog')).toBeNull()
+    expect(created).toBe(false)
+  })
+
+  it('과목 목록을 못 받으면 청해 칸을 「공개 예정」으로 둔다 (JLP-1001)', async () => {
+    mockServer.use(
+      http.get('*/api/v1/question-subjects', () =>
+        HttpResponse.json(
+          {
+            code: 'SERVICE_UNAVAILABLE',
+            message: 'synthetic',
+            requestId: crypto.randomUUID(),
+            retryable: true
+          },
+          { status: 503 }
+        )
+      )
+    )
+    mockDatabase.loginAs('USER')
+    renderPractice('?level=N3&subject=LISTENING')
+    await waitFor(() =>
+      expect(
+        screen.getByRole('button', { name: 'N3 문자·어휘 10문제 시작' })
+      ).toBeInTheDocument()
+    )
+    expect(
+      screen.getByRole('button', { name: /^청해 .*공개 예정$/u })
+    ).toBeInTheDocument()
+    expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
   })
 
   it('독해 10을 고르고 어휘에 갔다 독해로 돌아오면 기본 5로 돌아온다 (#1244)', async () => {
@@ -526,10 +612,14 @@ describe('PracticePage setup', () => {
     })
     await waitFor(() => expect(start).toBeEnabled())
     await user.click(start)
-    expect(await screen.findByRole('alert')).toHaveTextContent(
-      "지금 조건으로는 '랜덤'에서 풀 수 있는 문제가 없어요."
-    )
-    // #1001: the notice says why; no "check your internet" toast with it.
+    // JLP-1001: an info toast, not a box on the screen.
+    expect(
+      await screen.findByText(
+        "지금 조건으로는 '랜덤'에서 풀 수 있는 문제가 없어요."
+      )
+    ).toBeInTheDocument()
+    expect(screen.queryByRole('alert')).toBeNull()
+    // #1001: no "check your internet" toast with it.
     expect(
       screen.queryByText('학습을 시작하지 못했어요', { exact: false })
     ).toBeNull()
@@ -600,7 +690,7 @@ describe('PracticePage setup', () => {
       )
     )
 
-  it('한 시간 세트 상한이면 다시 풀 시각과 오답노트를 안내 상자로 알린다 (#1006)', async () => {
+  it('한 시간 세트 상한이면 다시 풀 시각과 오답노트를 토스트로 알린다 (#1006, JLP-1001)', async () => {
     mockDatabase.loginAs('USER')
     const resetsAt = new Date(Date.now() + 3_600_000).toISOString()
     refuseWithSessionCap('STUDY_HOURLY_LIMIT_REACHED', resetsAt)
@@ -611,9 +701,10 @@ describe('PracticePage setup', () => {
     const start = await screen.findByRole('button', { name })
     await waitFor(() => expect(start).toBeEnabled())
     await userEvent.setup().click(start)
-    const notice = await screen.findByRole('alert')
-    const title = within(notice).getByText('잠깐 쉬었다 풀어요')
-    await waitFor(() => expect(title).toHaveFocus())
+    // JLP-1001: an info toast, not a box on the screen.
+    const notice = (await screen.findByText('잠깐 쉬었다 풀어요')).closest(
+      'article'
+    ) as HTMLElement
     const time = new Intl.DateTimeFormat('ko-KR', {
       hour: '2-digit',
       minute: '2-digit',
@@ -622,15 +713,18 @@ describe('PracticePage setup', () => {
     expect(notice).toHaveTextContent(
       `한 시간에 풀 수 있는 새 세트를 다 풀었어요. ${time}부터 다시 풀 수 있어요. 오답노트 복습은 지금도 할 수 있어요.`
     )
-    expect(
-      within(notice).getByRole('link', { name: '오답노트' })
-    ).toHaveAttribute('href', '/wrong-notes')
     // No cap numbers (the reset time itself may hold them, so it is cut
-    // out first), and only this notice: no shared error banner.
+    // out first), and no box or shared error banner.
     expect(notice.textContent?.replace(time, '')).not.toMatch(/20|60/u)
-    expect(screen.getAllByRole('alert')).toHaveLength(1)
+    expect(screen.queryByRole('alert')).toBeNull()
     expect(screen.getByRole('button', { name })).toBeInTheDocument()
     expect(router.state.location.pathname).toBe('/practice')
+    await userEvent
+      .setup()
+      .click(within(notice).getByRole('button', { name: '오답노트' }))
+    await waitFor(() =>
+      expect(router.state.location.pathname).toBe('/wrong-notes')
+    )
   })
 
   it('하루 세트 상한이면 내일 또 풀자고 안내한다 (#1006)', async () => {
@@ -645,12 +739,16 @@ describe('PracticePage setup', () => {
     })
     await waitFor(() => expect(start).toBeEnabled())
     await userEvent.setup().click(start)
-    const notice = await screen.findByRole('alert')
+    const notice = (
+      await screen.findByText('오늘은 여기까지 풀었어요')
+    ).closest('article') as HTMLElement
     expect(notice).toHaveTextContent(
-      '오늘은 여기까지 풀었어요오늘 풀 수 있는 새 세트를 다 풀었어요. 내일 또 풀어요. 오답노트 복습은 지금도 할 수 있어요.'
+      '오늘 풀 수 있는 새 세트를 다 풀었어요. 내일 또 풀어요. 오답노트 복습은 지금도 할 수 있어요.'
     )
-    expect(within(notice).getByRole('link', { name: '오답노트' })).toBeVisible()
-    expect(screen.getAllByRole('alert')).toHaveLength(1)
+    expect(
+      within(notice).getByRole('button', { name: '오답노트' })
+    ).toBeVisible()
+    expect(screen.queryByRole('alert')).toBeNull()
   })
 
   it('이용이 제한된 계정이면 일반 오류 대신 제한 안내를 보여 준다', async () => {
@@ -664,9 +762,12 @@ describe('PracticePage setup', () => {
     })
     await waitFor(() => expect(start).toBeEnabled())
     await userEvent.setup().click(start)
-    expect(await screen.findByRole('alert')).toHaveTextContent(
-      '지금은 이용이 잠시 제한된 계정이에요. 제한이 풀리면 다시 학습하고 신고할 수 있어요.'
-    )
+    // JLP-1001: a toast, not a box.
+    expect(
+      await screen.findByText(
+        '지금은 이용이 잠시 제한된 계정이에요. 제한이 풀리면 다시 학습하고 신고할 수 있어요.'
+      )
+    ).toBeInTheDocument()
     expect(screen.queryByText('처리하지 못했어요')).toBeNull()
     // The global 403 handler must keep the restricted member on this screen.
     await new Promise((resolve) => setTimeout(resolve, 50))

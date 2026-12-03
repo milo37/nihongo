@@ -598,6 +598,7 @@ export const koCoreResources = {
           empty: '복습할 문제가 없어요. 다른 방식으로 풀어 보세요.'
         }
       },
+      listeningUpcoming: '공개 예정',
       listeningGate: {
         only: '전용',
         badge: '회원',

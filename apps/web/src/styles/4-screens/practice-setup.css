@@ -25,6 +25,12 @@ section.practice-guest-limit,
 }
 /* B4 learn screen (HANDOFF §4, §6, §9). */
 
+/* JLP-1001: room to scroll the start button above a start refusal toast
+   (useStartAboveToasts; #1262 --toast-stack-height). */
+.practice-setup-page {
+  padding-bottom: var(--toast-stack-height, 0px);
+}
+
 /* No card: the page sits on the paper-white canvas. */
 .practice-setup-page .practice-selection {
   padding: 0;
@@ -136,6 +142,10 @@ section.practice-guest-limit,
   font: inherit;
   text-align: start;
   cursor: not-allowed;
+}
+/* JLP-1001: 「공개 예정」 does nothing on a tap, so no tap flash either. */
+.choice-option.is-upcoming {
+  -webkit-tap-highlight-color: transparent;
 }
 .choice-option.is-locked:focus-visible {
   outline: var(--focus-width) solid rgb(var(--focus-color));
@@ -263,27 +273,5 @@ section.practice-guest-limit,
     overflow: visible;
     clip-path: none;
     white-space: normal;
-  }
-  /* Setup notices: session cap, nothing to study, and the cancel dialog's error. */
-  .practice-alert-body {
-    margin-top: var(--spacing);
-    line-height: 1.5rem;
-  }
-  .practice-alert-action {
-    margin-top: 0.75rem;
-  }
-  .practice-alert {
-    border-radius: var(--radius-lg);
-    border-style: solid;
-    border-width: var(--border-width-default);
-    border-color: var(--color-amber-200);
-    background-color: var(--color-amber-50);
-    padding: 1rem;
-    font-size: var(--text-sm);
-    line-height: var(--text-sm--line-height);
-    color: var(--color-amber-950);
-  }
-  .practice-alert-title {
-    font-weight: var(--font-weight-bold);
   }
 }

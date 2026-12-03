@@ -246,7 +246,9 @@ describe('wrong note in two states', () => {
     mount()
     await screen.findByText(toReviewItem.questionPreview)
     await user.click(screen.getAllByRole('button', { name: t('start') })[0]!)
-    expect(await screen.findByRole('alert')).toHaveTextContent(t('startEmpty'))
+    // JLP-1001: an info toast, not a line.
+    expect(await screen.findByText(t('startEmpty'))).toBeInTheDocument()
+    expect(screen.queryByRole('alert')).toBeNull()
     expect(bodies).toEqual([
       { level: 'N4', subject: 'GRAMMAR', mode: 'DAILY_REVIEW', count: 10 }
     ])
@@ -265,7 +267,11 @@ describe('wrong note in two states', () => {
   it('shows the offline state instead of a perpetual skeleton', async () => {
     act(() => onlineManager.setOnline(false))
     mount()
-    expect(await screen.findByText(t('center.states.offline'))).toBeVisible()
+    // JLP-1001: offline is the shared connection toast, not a line here.
+    await waitFor(() =>
+      expect(screen.queryByText(t('center.states.loading'))).toBeNull()
+    )
+    expect(screen.queryByText(t('center.states.offline'))).toBeNull()
   })
 
   it('offers a guest login without making member list requests', () => {

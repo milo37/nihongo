@@ -7,16 +7,15 @@ import { ErrorState } from '@nihongo/browser/common/components/ErrorState'
 import { AppErrorReportButton } from '@app/question-report/components/AppErrorReportDialog'
 
 type BookmarkListNoticesProps = {
-  isCachedOffline: boolean
   isStaleError: boolean
   onRetry: () => void
 }
 
+/** Renders nothing: offline is the shared connection toast (JLP-1001). */
 export const BookmarkListNotices = ({
-  isCachedOffline,
   isStaleError,
   onRetry
-}: BookmarkListNoticesProps): ReactElement => {
+}: BookmarkListNoticesProps): null => {
   const { t } = useTranslation('bookmark')
   const { t: commonT } = useTranslation('common')
   // #1262: a list that could not be refreshed is a toast that stays, with
@@ -40,15 +39,7 @@ export const BookmarkListNotices = ({
     })
     return () => dismissToast(id)
   }, [retryRef, isStaleError, addToast, dismissToast, t, commonT])
-  return (
-    <>
-      {isCachedOffline ? (
-        <p className="bookmark-warn" role="status">
-          {t('error.cachedOffline')}
-        </p>
-      ) : null}
-    </>
-  )
+  return null
 }
 
 /** No list could be read: offline with nothing kept, or a failed read. */

@@ -82,62 +82,16 @@
     line-height: 1.5rem;
     color: rgb(var(--color-muted));
   }
-  .bookmark-retry {
-    margin-top: 0.75rem;
-  }
   .bookmark-practice-groups {
     margin-top: 1.25rem;
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
   }
-  .bookmark-offline {
-    margin-top: 1.25rem;
-    border-radius: var(--radius-lg);
-    border-style: solid;
-    border-width: var(--border-width-default);
-    border-color: var(--color-amber-200);
-    background-color: var(--color-amber-50);
-    padding: 1rem;
-    font-size: var(--text-sm);
-    line-height: var(--text-sm--line-height);
-    font-weight: var(--font-weight-bold);
-    color: var(--color-amber-900);
-  }
-  .bookmark-restricted {
-    margin-top: 1.25rem;
-  }
-  .bookmark-changed {
-    margin-top: 1.25rem;
-    border-radius: var(--radius-lg);
-    border-style: solid;
-    border-width: var(--border-width-default);
-    border-color: var(--color-amber-300);
-    background-color: var(--color-amber-50);
-    padding: 1rem;
-  }
   .bookmark-practice-start {
     height: 3rem;
   }
-  .bookmark-changed-title {
-    font-weight: var(--font-weight-bold);
-    color: var(--color-amber-900);
-  }
   /* Page notices and the load error. */
-  .bookmark-warn {
-    margin-top: 1.5rem;
-    border-radius: var(--radius-lg);
-    border-style: solid;
-    border-width: var(--border-width-default);
-    border-color: var(--color-amber-200);
-    background-color: var(--color-amber-50);
-    padding-inline: 1rem;
-    padding-block: 0.75rem;
-    font-size: var(--text-sm);
-    line-height: var(--text-sm--line-height);
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-amber-900);
-  }
   .bookmark-stale {
     margin-top: 1.5rem;
     border-radius: var(--radius-lg);

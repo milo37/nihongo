@@ -1,4 +1,6 @@
 import { useEffect } from 'react'
+import { useTranslation } from 'react-i18next'
+import { useRetryToast } from '@nihongo/browser/common/components/Toast'
 import { useInfiniteQuery } from '@tanstack/react-query'
 import { wrongNoteQueries } from '@app/wrong-note/queries/wrongNoteQueries'
 import { matchWrongNotePreviousAnswer } from '@app/wrong-note/adapters/wrongNotePreviousAnswer'
@@ -42,6 +44,15 @@ export const useWrongNotePreviousAnswer = (
       void fetchNextPage()
     }
   }, [needsMore, hasNextPage, isFetching, isError, fetchStatus, fetchNextPage])
+
+  // JLP-1001: a failed read of the earlier answer is a toast that stays, with
+  // the retry in it, not a line under the question.
+  const { t } = useTranslation('wrongNote')
+  useRetryToast(
+    needsMore && isError ? t('detail.previousAnswer.error') : null,
+    'previous-answer',
+    () => void history.refetch()
+  )
 
   if (!enabled) return { status: 'unavailable' }
   if (match.status !== 'needsMore') return match

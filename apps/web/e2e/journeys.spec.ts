@@ -307,6 +307,13 @@ const userJourneyRequestContract = [
   studyGoalReads(3),
   // #1043: the learn tab's rush row reads the member's best scores once.
   { method: 'GET', path: '/api/v1/me/rush-best', statuses: [200] },
+  // JLP-1001: the practice setup reads which subjects have questions, once
+  // per page load that reaches it.
+  {
+    method: 'GET',
+    path: '/api/v1/question-subjects',
+    statuses: successfulStatuses(3)
+  },
   {
     method: 'GET',
     path: '/api/v1/me',
@@ -372,6 +379,8 @@ const resilienceRequestContract = [
   ...accountPageRequestContract,
   // My page once.
   studyGoalReads(1),
+  // JLP-1001: the practice setup reads which subjects have questions.
+  { method: 'GET', path: '/api/v1/question-subjects', statuses: [200] },
   {
     method: 'GET',
     path: '/api/v1/me',
@@ -1325,6 +1334,13 @@ test('guest SSO boundary and authenticated practice transition match the active 
     studyGoalReads(0),
     // #1043: the learn tab's rush row reads the member's best scores once.
     { method: 'GET', path: '/api/v1/me/rush-best', statuses: [200] },
+    // JLP-1001: the practice setup reads which subjects have questions, as a
+    // guest and again after sign-in.
+    {
+      method: 'GET',
+      path: '/api/v1/question-subjects',
+      statuses: successfulStatuses(2)
+    },
     {
       method: 'GET',
       path: '/api/v1/me',
