@@ -85,7 +85,8 @@ const COUNTER_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/\{六\|ろく\}(?=こ)/gu, '{六|ろっ}'],
   [/\{何\|なに\}(?=\{曜)/gu, '{何|なん}'],
   [/(\{十\|じゅう\})\{七\|なな\}(?=\{日\|にち\})/gu, '$1{七|しち}'],
-  [/の\{日\|にち\}/gu, 'の{日|ひ}'],
+  // の日よう日 stays にち: 日よう日 is 日曜日 written in kana.
+  [/の\{日\|にち\}(?!よう\{日)/gu, 'の{日|ひ}'],
   [/(月\|[ぁ-ゖ]+\}[ \u3000]?)\{一\|いち\}\{日\|にち\}/gu, '$1{一日|ついたち}']
 ]
 
@@ -95,7 +96,36 @@ const NOT_ORDINAL = String.raw`(?<!\{第\|だい\})`
 const NUMBER_BEFORE = String.raw`(?<=[0-9０-９]|\{[一二三四五六七八九十百千]\|[ぁ-ゖ]+\})`
 // No kanji digit before 十 (二十分 is handled above).
 const NO_TENS_BEFORE = String.raw`(?<!\{[一二三四五六七八九]\|[ぁ-ゖ]+\})`
-const TIME_AFTER = String.raw`ほど|ぐらい|くらい|ごと|だけ|\{(?:前|後|以内|以上)\||\{[遅早]`
+const TIME_AFTER = String.raw`ほど|ぐらい|くらい|ごと|だけ|かか|\{(?:前|後|以内|以上)\||\{[遅早]`
+const TEN_MINUTES = String.raw`(?:\{十分\|じゅうぶん\}|\{十\|じゅう\}\{分\|ふん\})`
+
+/**
+ * JLP-1006: readings the reviewers of the retired and listening texts
+ * corrected again and again (2026-12-04): 一晩 ひとばん, 料理人 にん, 大怪我
+ * おおけが, 港町 みなとまち, 三千 さんぜん, 八千 はっせん, 歩いて・バスで十分
+ * じゅっぷん, 番号札 ふだ, の間に・いる間・ない間 あいだ, 雨で・雨が・雨の・雨に あめ.
+ * 行った・入れる・市場・辛い・原・開いて need the sentence and stay with the reviewer.
+ */
+const RETIRED_REVIEW_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
+  [
+    new RegExp(String.raw`${AFTER_DIGIT}\{一\|いち\}\{晩\|ばん\}`, 'gu'),
+    '{一晩|ひとばん}'
+  ],
+  [/(\{料理\|りょうり\})\{人\|じん\}/gu, '$1{人|にん}'],
+  [/\{大\|だい\}\{怪我\|けが\}/gu, '{大|おお}{怪我|けが}'],
+  [/\{港町\|みなとちょう\}/gu, '{港町|みなとまち}'],
+  [/(\{三\|さん\})\{千\|せん\}/gu, '$1{千|ぜん}'],
+  [/\{八\|はち\}(?=\{千\|せん\})/gu, '{八|はっ}'],
+  [
+    new RegExp(String.raw`(\{歩\|ある\}いて|バスで)${TEN_MINUTES}`, 'gu'),
+    '$1{十|じゅっ}{分|ぷん}'
+  ],
+  [/(\{番号\|ばんごう\})\{札\|さつ\}/gu, '$1{札|ふだ}'],
+  // 茶の間 ちゃのま, いつの間にか いつのまにか and 間に合う まにあう stay ま.
+  [/(?<!\{茶\|ちゃ\}|いつ)の\{間\|ま\}(?=に(?!か|\{?合))/gu, 'の{間|あいだ}'],
+  [/(いる|ない)\{間\|ま\}/gu, '$1{間|あいだ}'],
+  [/\{雨\|う\}(?=[でがのに])/gu, '{雨|あめ}']
+]
 
 /**
  * JLP-1006: readings the N3-N1 reviewers corrected again and again. 十分
@@ -246,8 +276,12 @@ const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/\{一\|いち\}\{通\|とお\}り/gu, '{一|ひと}{通|とお}り'],
   [/(\{洗濯\|せんたく\})\{物\|ぶつ\}/gu, '$1{物|もの}'],
   [/(\{午[前後]\|[ぁ-ゖ]+\})\{中\|なか\}/gu, '$1{中|ちゅう}'],
+  // 十一年中・二十一年中 stay ちゅう: a year number, not "all year".
   [
-    /((?:\{一\|いち\}\{[日年]\|(?:にち|ねん)\}|\{一[日年]\|いち(?:にち|ねん)\}|\{今日\|きょう\}))\{中\|ちゅう\}/gu,
+    new RegExp(
+      String.raw`((?:${AFTER_DIGIT}\{一\|いち\}\{[日年]\|(?:にち|ねん)\}|\{一[日年]\|いち(?:にち|ねん)\}|\{今日\|きょう\}))\{中\|(?:ちゅう|なか)\}`,
+      'gu'
+    ),
     '$1{中|じゅう}'
   ],
   [/(?<!\})\{日\|にち\}\{中\|ちゅう\}/gu, '{日中|にっちゅう}'],
@@ -270,7 +304,8 @@ const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [
     /(する|される|した|いる|てる|ない|\{以上\|いじょう\}の|ての)\{方\|ほう\}(?=[はものでと、。])/gu,
     '$1{方|かた}'
-  ]
+  ],
+  ...RETIRED_REVIEW_READINGS
 ]
 
 /**
