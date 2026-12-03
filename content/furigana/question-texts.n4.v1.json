@@ -14565,11 +14565,43 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "eb1098b494ceebbd1e284b6ac5ee9843",
+      "ruby": "あそこの かいだんの {横|よこ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "646d14745051473c3b4d592b682447db",
       "ruby": "ポイント：「トイレは どこですか」\n{場所|ばしょ}を {聞|き}いて いるので、{場所|ばしょ}を {教|おし}えます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "6831bce2ac6ba31b8c6bfbcf3dd340be",
+      "ruby": "はい、もう {食|た}べに {行|い}きました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "ecb623701bbb7fd328c222736d97599a",
+      "ruby": "いいですね。{行|い}きましょう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "ae284676aaa53c6f7bb5487ff2ac8264",
+      "ruby": "いいえ、お{昼|ひる}ご{飯|はん}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14589,6 +14621,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "5f898224c13e6bdb60b1dd49dd6e43fc",
+      "ruby": "うん、{借|か}りたよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "99b6db424a0f3e48d16a03cbb058d64d",
       "ruby": "ポイント：「{借|か}りても いい？」\n{借|か}りて いいか {聞|き}いて いるので、「どうぞ」と {答|こた}えます。",
@@ -14602,6 +14642,22 @@
       "ruby": "핵심: 「{借|か}りても いい？」\n펜을 빌려도 되느냐는 말이라 「응, 써」가 맞습니다. 「{借|か}りたよ」는 내가 빌렸다는 뜻입니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "75470c378688957f5c590ce6801d32d7",
+      "ruby": "{十|じゅう}{時|じ}からです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "7e3b6c825f39b53d0a0ff33d20d64c75",
+      "ruby": "{会議|かいぎ}{室|しつ}で します。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14621,6 +14677,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f287421a348cfe545245f5c7f9a122f7",
+      "ruby": "{駅|えき}の {前|まえ}の {店|みせ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "05a29e1a5d42605efc6b37aa62546e76",
+      "ruby": "きのう {買|か}いました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "3aec328ee5ea73eae3ffb567c4dc935c",
+      "ruby": "{三|さん}{千|ぜん}{円|えん}でした。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "3e0d74deb124e4ec242c0ca6bc31550b",
       "ruby": "ポイント：「どこで {買|か}ったんですか」\n{場所|ばしょ}を {聞|き}いて いるので、{店|みせ}を {答|こた}えます。",
@@ -14637,11 +14717,51 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f483ead18a8065bcb13d8322a77d8e93",
+      "ruby": "だいじょうぶですよ。わたしも {今|いま} {来|き}た ところです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "ca57959ad12f9347bb84cd5d26ad0e0d",
+      "ruby": "いいえ、はやく {来|き}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "8184cb02184a949c6df8668cc327313d",
       "ruby": "ポイント：「おそく なって、すみません」\nあやまって いるので、「だいじょうぶ」と {答|こた}えます。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "06bb383a12633d1a8bf3f7e8ffb35314",
+      "ruby": "はい、{駅|えき}から {来|き}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "95284dc49669c43b05910fb412796745",
+      "ruby": "まっすぐ {来|き}て ください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "3f4b535f5f416d7cc9a6b90aa8ec3d39",
+      "ruby": "いいえ、つぎの かどを {右|みぎ}に まがって ください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14661,6 +14781,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "07ce4e8f3b545ef6f46915ed0e54b992",
+      "ruby": "ううん、まだ {半分|はんぶん}ぐらい。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "0803fb565303917a4beb51f4b5bee351",
       "ruby": "ポイント：「もう しゅくだい、{終|お}わった？」\n{終|お}わったか {聞|き}いて いるので、「まだ {半分|はんぶん}」と {答|こた}えます。",
@@ -14674,6 +14802,22 @@
       "ruby": "핵심: 「もう しゅくだい、{終|お}わった？」\n숙제를 끝냈느냐는 질문이라 「아직 절반쯤」이 맞습니다. 「응, 이제 할게」는 앞뒤가 안 맞습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "c3abade4109c79a46c5478191dd50f8c",
+      "ruby": "いいえ、{作|つく}って ください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "97246869146e62abdf6b4cb882ed8822",
+      "ruby": "おいしく {作|つく}りましたね。わたしが。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14693,6 +14837,22 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "d6304f017209063d758bcb6000b1f461",
+      "ruby": "まどが {大|おお}きいですね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "657953f27923a37ebdda3c7b732dd950",
+      "ruby": "ええ、お{願|ねが}いします。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "f7eaf4f445dac58f655aab9bcc722a31",
       "ruby": "ポイント：「まどを {開|あ}けましょうか」\n{開|あ}けるか {聞|き}いて いるので、「お{願|ねが}いします」と {答|こた}えます。",
@@ -14706,6 +14866,30 @@
       "ruby": "핵심: 「まどを {開|あ}けましょうか」\n창문을 열어 줄지 묻는 제안이라 「부탁해요」가 맞습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "cfffd4198a4e3719ca361cde0c4669bd",
+      "ruby": "{山田|やまだ}さんは {先生|せんせい}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "454bb2c8833b6e11026e5821d6921f62",
+      "ruby": "あの めがねを かけて いる {人|ひと}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f5f7fd97b53058292b6be69ddcbf973b",
+      "ruby": "はい、{山田|やまだ}さんです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14725,6 +14909,22 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "382350f82e9d7661b82c07ac1e1b027f",
+      "ruby": "ええ、お{大事|だいじ}に。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "193f3c026b6dc12314ce2d6883099487",
+      "ruby": "じゃあ、おそく {帰|かえ}って ください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "0641062b00d239912e15b377addb8777",
       "ruby": "ポイント：「{早|はや}く {帰|かえ}っても いいですか」\n{帰|かえ}って いいか {聞|き}いて いるので、{許|ゆる}して 「お{大事|だいじ}に」と {言|い}います。",
@@ -14738,6 +14938,30 @@
       "ruby": "핵심: 「{早|はや}く {帰|かえ}っても いいですか」\n감기로 일찍 가도 되느냐는 허락 요청이라 「お{大事|だいじ}に」와 함께 허락합니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f9e9f4923f06656b390569db84940b77",
+      "ruby": "{友|とも}だちと えいがを {見|み}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "f0220c11d197919978db26ac7b736690",
+      "ruby": "{日曜日|にちようび}に します。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "67fcda892b04237051620159d31f0c64",
+      "ruby": "{日曜日|にちようび}は {休|やす}みです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14757,6 +14981,22 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "d7684c8e4dd616f2c2ee90a858c9bc4a",
+      "ruby": "はい、{教|おし}えて もらいました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "cc3e366cb7065b47d7a9410bdbb33de3",
+      "ruby": "{読|よ}み{方|かた}が わかりません。{漢字|かんじ}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "553806ade111bb04a8827676171c9c42",
       "ruby": "ポイント：「{教|おし}えて くれませんか」\nたのまれたので、どれか {聞|き}きます。",
@@ -14770,6 +15010,14 @@
       "ruby": "핵심: 「{教|おし}えて くれませんか」\n읽는 법을 가르쳐 달라는 부탁이라 받아들이며 어느 것인지 묻습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "57ed3d6d7ca8dc503d9d8578273a3f9b",
+      "ruby": "うん、まどを {開|あ}けよう。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14797,6 +15045,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "38405e105d3cab572f7f12bc7e9db501",
+      "ruby": "はい、{東京|とうきょう}{駅|えき}から {来|き}ました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "2312efab777cc6b532095a5b0eccfd97",
+      "ruby": "いいえ、つぎの {電車|でんしゃ}に {乗|の}って ください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "6d6ce165f382e32ecdfbcc59545f7f7e",
+      "ruby": "{電車|でんしゃ}は {止|と}まりました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "a3aee8089914975b54a227656cdae0b7",
       "ruby": "ポイント：「{東京|とうきょう}{駅|えき}に {止|と}まりますか」\n{止|と}まるか {聞|き}いて いるので、{止|と}まらないと {教|おし}えます。",
@@ -14810,6 +15082,30 @@
       "ruby": "핵심: 「{東京|とうきょう}{駅|えき}に {止|と}まりますか」\n이 전철이 도쿄역에 서는지 묻고 있어, 서지 않으니 다음 전철을 타라는 대답이 맞습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "2fb139c2f9d5871774a83982c5b50d8b",
+      "ruby": "はい、はやく {話|はな}します。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "767732f4d7ce71deccb39303d2aa338e",
+      "ruby": "ゆっくり {話|はな}して ください。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "092b70289b3e8b41a756a47bd84dfcf2",
+      "ruby": "あ、すみません。じゃあ、もう {一度|いちど} {言|い}いますね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
@@ -14829,6 +15125,30 @@
     },
     {
       "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "694eb7f8cb12e33e0845fa23c509f620",
+      "ruby": "うーん、{海|うみ}に {行|い}きたいな。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "8e25cc40cef561c158225afee95bd64f",
+      "ruby": "うん、きのう {行|い}ったよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "65e63cb170fc77a8a4c61b17aa78160e",
+      "ruby": "{休|やす}みは {長|なが}かったよ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
       "target": "EXPLANATION_JA",
       "textMd5": "9cee0b452c4977f88129198515d5d558",
       "ruby": "ポイント：「{行|い}きたい ところは ある？」\n{行|い}きたい {場所|ばしょ}を {聞|き}いて いるので、「{海|うみ}」と {答|こた}えます。",
@@ -14842,6 +15162,14 @@
       "ruby": "핵심: 「{行|い}きたい ところは ある？」\n가고 싶은 곳이 있느냐는 질문이라 「바다에 가고 싶다」가 맞습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "OPTION",
+      "textMd5": "aeffd5f312d8a7c7cfb86adf2a48c736",
+      "ruby": "はい、きのう {会|あ}いましたね。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-04"
     },
     {
       "subject": "LISTENING",
