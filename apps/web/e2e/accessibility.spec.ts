@@ -2509,9 +2509,12 @@ test('learner routes pass KO/JA axe, state, viewport, motion, and forced-colors 
     has: removeBookmarkTrigger
   })
   await expect(bookmarkedRow).toHaveCount(1)
-  await expect(
-    bookmarkedRow.getByText(savedQuestion.question.questionTextPreview.trim())
-  ).toBeVisible()
+  // JLP-1006: the bookmark list shows readings by default; compare the text
+  // with the <rt> readings left out.
+  await expectTextWithoutRuby(
+    bookmarkedRow.locator('.study-list-text'),
+    savedQuestion.question.questionTextPreview.trim()
+  )
   const deleteBookmarkResponsePromise = page.waitForResponse((response) => {
     const request = response.request()
     return (
