@@ -12,10 +12,7 @@ import {
   createPageResponseSchema,
   pageRequestSchema
 } from '../common/pagination.js'
-import {
-  questionPreviewFuriganaSchema,
-  wrongNoteQuestionPreviewSchema
-} from './list-wrong-notes.js'
+import { wrongNoteQuestionPreviewSchema } from './list-wrong-notes.js'
 
 /**
  * Wrong notes in two states (JLP-812): wrong answers wait in TO_REVIEW; one
@@ -56,7 +53,6 @@ export const reviewListItemSchema = z
     subject: questionSubjectSchema,
     questionType: questionTypeSchema,
     questionPreview: wrongNoteQuestionPreviewSchema,
-    questionPreviewFurigana: questionPreviewFuriganaSchema,
     reviewState: wrongNoteReviewStateSchema,
     wrongCount: z.number().int().positive().max(Number.MAX_SAFE_INTEGER),
     lastWrongAt: isoDateTimeSchema,

@@ -2,7 +2,6 @@ import type { ParsedListBookmarksQuery } from '@nihongo/contracts/bookmark/list-
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import type { PublishedQuestionSummaryRecord } from '../question/questionRepository.js'
 import type { MigrationCompatibilityProfile } from '../db/readiness.js'
-import { findQuestionTextFurigana } from '../question/reviewedFurigana.js'
 
 export interface BookmarkReadRecord {
   readonly availability: 'AVAILABLE' | 'ARCHIVED'
@@ -301,26 +300,7 @@ export const createPrismaBookmarkRepository = (
                     take: input.pageSize,
                     select: createBookmarkReadSelect(options.migrationProfile)
                   })
-            const items = rows.map(toBookmarkRecord)
-            // JLP-1006: the question text's readings for the list preview, in
-            // their own query after the list. A nested relation beside tags
-            // made the engine run two queries at once on this transaction.
-            const furigana = await findQuestionTextFurigana(
-              transaction,
-              items.map((item) => item.question.questionVersionId)
-            )
-            return {
-              total,
-              items: items.map((item) => {
-                const row = furigana.get(item.question.questionVersionId)
-                return row
-                  ? {
-                      ...item,
-                      question: { ...item.question, questionTextFurigana: row }
-                    }
-                  : item
-              })
-            }
+            return { total, items: rows.map(toBookmarkRecord) }
           },
           { isolationLevel: Prisma.TransactionIsolationLevel.RepeatableRead }
         )

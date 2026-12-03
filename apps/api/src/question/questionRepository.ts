@@ -7,10 +7,7 @@ import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
 import type { PassageAudioRef } from '@nihongo/contracts/question/passage-audio'
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import type { MigrationCompatibilityProfile } from '../db/readiness.js'
-import {
-  toPassageFurigana,
-  type PassageFuriganaRow
-} from './passageFurigana.js'
+import { toPassageFurigana } from './passageFurigana.js'
 
 export interface QuestionTagRecord {
   id: string
@@ -32,8 +29,6 @@ export interface PublishedQuestionSummaryRecord {
   questionType: QuestionType
   difficulty: 'EASY' | 'NORMAL' | 'HARD'
   questionText: string
-  /** JLP-1006: the question text's furigana row, for a list preview. */
-  questionTextFurigana?: PassageFuriganaRow
   tags: readonly QuestionTagRecord[]
 }
 
