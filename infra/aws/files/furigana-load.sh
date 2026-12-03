@@ -10,6 +10,10 @@
 #   list), readable by the container user, and mounts it read-only.
 # - The operator container connects as the migration login from migrate.env,
 #   like the deploy's loadFurigana step; no URL is passed or printed.
+# - A level list also fetches that level's retired list
+#   (question-texts.<level>.retired.v1.json, JLP-1006) into the same folder:
+#   the load command adds it to the level list, because a list deletes every
+#   row it leaves out. The retired list alone is refused here and in the command.
 # - load adds FURIGANA_LOAD_CONFIRM; dry-run writes nothing.
 # - Prints only the command's one JSON line.
 set -euo pipefail
@@ -31,6 +35,12 @@ install -d -m 755 "$dir"
 curl -fsS "https://raw.githubusercontent.com/milo37/nihongo/$release/content/furigana/$FURIGANA_FILE" \
   -o "$dir/$FURIGANA_FILE"
 chmod 644 "$dir/$FURIGANA_FILE"
+if [[ "$FURIGANA_FILE" == question-texts.n[1-5].v1.json ]]; then
+  retired="${FURIGANA_FILE%.v1.json}.retired.v1.json"
+  curl -fsS "https://raw.githubusercontent.com/milo37/nihongo/$release/content/furigana/$retired" \
+    -o "$dir/$retired"
+  chmod 644 "$dir/$retired"
+fi
 /opt/harumaru/bin/render-env.sh
 docker compose --profile operator run --rm --no-deps -T \
   -v "$dir:/run/furigana:ro" -e "FURIGANA_LIST_FILE=/run/furigana/$FURIGANA_FILE" \
