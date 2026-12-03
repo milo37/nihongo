@@ -64,11 +64,6 @@
       "durationMs": 14136
     },
     {
-      "textMd5": "04f42fcf324d667e39a33c4bf6aafbd5",
-      "key": "7e06a25aab5098578a8c4dd482c72564fe80eaf0b74f37195a999f952cf23cf7",
-      "durationMs": 24720
-    },
-    {
       "textMd5": "04fd2bc7919fe078e6304ab6502e8d77",
       "key": "9a7aa99ca212e67dbbb9d81ea2f48578ed4261ddc27dba05fd257bd91291067a",
       "durationMs": 53688
@@ -132,11 +127,6 @@
       "textMd5": "0bd986c7561ee316f23d4e858fc835d1",
       "key": "7928a042083d9946b901af17b0accc6aa8a469ab93bd50358fc6621d4e157cf7",
       "durationMs": 14304
-    },
-    {
-      "textMd5": "0c0bda73deb7d6364c45de5e440b4b05",
-      "key": "386e28ade2875d230235a38636b7b2d06e714dc48333b17cd8c040ce60b77f05",
-      "durationMs": 20304
     },
     {
       "textMd5": "0c319cda3ad886f2bdd1497d623de555",
@@ -439,11 +429,6 @@
       "durationMs": 15528
     },
     {
-      "textMd5": "2981123d3fd78c7392e24cb7753903ed",
-      "key": "70529bf79effc65af04f4420f91de83498afe107c8f32b6c4b814dbf68cb22ea",
-      "durationMs": 23928
-    },
-    {
       "textMd5": "29ae8bb02813cf7147e3c09c5bf107f3",
       "key": "be05cd25566691bfb3f545fbec2a1ec4726552dbbbfba72cfb49c73e7e40b6be",
       "durationMs": 57984
@@ -452,11 +437,6 @@
       "textMd5": "29b478f5ec63c43701d0b865bda23bb5",
       "key": "9c0572c2fe7ef61515e75f472d1d3fed4ea6a81ec6116a99d9ce9bc25535773a",
       "durationMs": 14568
-    },
-    {
-      "textMd5": "2a0340d827a2a89e39139c8e94546112",
-      "key": "53cf20dd0f3edef3d5ea3887f8fb2d538b2fb223d2838d318680fbfe9023354c",
-      "durationMs": 28632
     },
     {
       "textMd5": "2a57fdde066ff042c69f388c50b1e7e3",
@@ -477,11 +457,6 @@
       "textMd5": "2ca709b8a105387f3b915b4df57a08e0",
       "key": "b2b099a664134aaffcfcf2187d298f41c040fb319b5541c17e86c862a18ddb0a",
       "durationMs": 9264
-    },
-    {
-      "textMd5": "2d400895ece1336ab5acbe3619e963f3",
-      "key": "a74e94e6b764634ba8b7387099ce4ef26948b4fcf875f3511dc3a62ed842a7b7",
-      "durationMs": 25464
     },
     {
       "textMd5": "2e3b2dfa4a29f436e52f99096163f561",
@@ -879,11 +854,6 @@
       "durationMs": 47880
     },
     {
-      "textMd5": "4a138faa550abec0974de9efd3249380",
-      "key": "ff59417a2d5b0d7c06f1c2ad22e156456e5d7f51b0d117f8432e20c18abba1cc",
-      "durationMs": 25992
-    },
-    {
       "textMd5": "4a5a796a14d3e61a502f646bca67056d",
       "key": "e8f29c7122cfbed975825313d008ddae843c0e935fcab1a94e4e475fbac7f5b0",
       "durationMs": 59640
@@ -1134,19 +1104,9 @@
       "durationMs": 24744
     },
     {
-      "textMd5": "622a81dd9573143c9e68a6030e361add",
-      "key": "16a9b4850432eaf5ec5d2754fddef4a93e39309b57039fb31d219d94d9a70494",
-      "durationMs": 51360
-    },
-    {
       "textMd5": "62c490a17c5308f909d4513784ba6f91",
       "key": "0a2b449145a6a3ed4559fb5e9a99897230fd198cb9421f7c38aac3ee6656b80e",
       "durationMs": 18168
-    },
-    {
-      "textMd5": "6329d752cfce7ef274be88d66e1615af",
-      "key": "b8520132b4c34d7b9130bf95cb470e153ea8107d75f1fe087e085cb8229238bd",
-      "durationMs": 23784
     },
     {
       "textMd5": "641f5efab47c6784d8484995573a5b42",
@@ -1419,11 +1379,6 @@
       "durationMs": 51336
     },
     {
-      "textMd5": "79937d7c16b7d711e72bfb915ca2465e",
-      "key": "325549da9c122a50b474e3dcb3ec879bd992ee3baf5dfafc03d8b4e1491a16b9",
-      "durationMs": 20928
-    },
-    {
       "textMd5": "79e7460a2484e37f8d6871457fc190b0",
       "key": "ce118945c6e223a1573d0624bda86dbba402ff6202faf972dcac3c5e2289c82b",
       "durationMs": 62640
@@ -1447,11 +1402,6 @@
       "textMd5": "7cb797eea6bbcbcb1a9d90324c21314c",
       "key": "74835ed556eb87447fbc466d83c6a9b7603a7c1674f72f42149102767798749c",
       "durationMs": 25032
-    },
-    {
-      "textMd5": "7cef17a4ef17245695ae8ce97f0572bb",
-      "key": "18cd1cd0562f4908b83e64a6ef912e27719c52f5ec41a7a0a5afd9b8bb775bf8",
-      "durationMs": 126840
     },
     {
       "textMd5": "7d45055b7c47078818551c89b85a79fd",
@@ -1522,11 +1472,6 @@
       "textMd5": "82665c23dce021c6f859c4e6f0816fc2",
       "key": "e86065f2e9bb0501682b13c47e3b366758e04c2998701407cadc5e9fbe103390",
       "durationMs": 127992
-    },
-    {
-      "textMd5": "82af167f5ce7a8636faa6d212c8ea8f8",
-      "key": "46d1bd6d75354ce901d6eae88ac1cabfed2a6051a65e571725bb409d514e8348",
-      "durationMs": 25248
     },
     {
       "textMd5": "8396c3818bbe1503116918aa8a3a0d9f",
@@ -2279,11 +2224,6 @@
       "durationMs": 8472
     },
     {
-      "textMd5": "c7bcac144d2f7adb80db42d010e47e95",
-      "key": "ce1c432eed08b25e512d92e2db992233ce200ff352419908aedb22b22fee7936",
-      "durationMs": 23904
-    },
-    {
       "textMd5": "c85c6d6c46791bc0bbe03ed0e97590ac",
       "key": "b7db3e9f86463846fef01017abd46bd1b23c685de7212846c169338e64dda4a9",
       "durationMs": 47880
@@ -2297,11 +2237,6 @@
       "textMd5": "ca5b6b18dc4a1e593c4a4c99e18a2d2e",
       "key": "4d341538c21ee6120e3268c0c55239d1aa7d436dd4ddd9f48f961182051c1130",
       "durationMs": 23184
-    },
-    {
-      "textMd5": "caf95cb2725d1ebd93e361f9ebf10f28",
-      "key": "415e73521de3cb4770651b2ed39fc8189068447825d7876b3401f45dd268133e",
-      "durationMs": 26304
     },
     {
       "textMd5": "cb87d37198cd8bca0f342a171a9aa25f",
@@ -2387,11 +2322,6 @@
       "textMd5": "d2868d78582c46b107721c7209834219",
       "key": "76002f9fd0c949fcc947cc89554e6163566476802f1fa2b4b7347228adb081bf",
       "durationMs": 12288
-    },
-    {
-      "textMd5": "d2a1934b293e9bfd1faa05216450a07c",
-      "key": "46e9bd6d715f72c9dc1d87f8b0baf314c5a2352f6d503fb06d46b75aa4e29fb8",
-      "durationMs": 28176
     },
     {
       "textMd5": "d2c67013dc1118623fad9dd9f0183a55",
@@ -2699,11 +2629,6 @@
       "durationMs": 22560
     },
     {
-      "textMd5": "e71f1d4b04ab4e0f6482b420963123ef",
-      "key": "0f140d717b5593fb3ba59c08fc32d8253321fe8400ac812651ced027b1655ffc",
-      "durationMs": 18600
-    },
-    {
       "textMd5": "e72342b2791ad50317c574417eea51f7",
       "key": "ff7c1aeebda0c152444ddebc586c3fe2b930924acd9cef2bcea46f4910f83cb9",
       "durationMs": 21648
@@ -2829,11 +2754,6 @@
       "durationMs": 18336
     },
     {
-      "textMd5": "f0e77b059eb3993078232575cc2072ac",
-      "key": "063a150c10221e8fb1e14dbdf08a1097fa4b7a60bad7783615d3c36abf913d98",
-      "durationMs": 22824
-    },
-    {
       "textMd5": "f16318a0579d5c541335383c63db5db3",
       "key": "e4c2f6507ba94e77b3edfc6e2bd08acbb4a2f9435c54cc14efa2a463c73dfea3",
       "durationMs": 17400
@@ -2872,11 +2792,6 @@
       "textMd5": "f2df25fc1c113bd493227a04305a2557",
       "key": "fd91736a4a5d41cf33dbef155a9f9730fb130b3fcf9a5b853ff379d4414a4ab1",
       "durationMs": 50016
-    },
-    {
-      "textMd5": "f3828641a3ddfc49b4a5bd72676a953f",
-      "key": "30cedf4e78c5a90e60166006c5aad8496237d8d0d92e257c0fa40382c059f8ac",
-      "durationMs": 24072
     },
     {
       "textMd5": "f3f36389d567eaa7a50635539876889b",
