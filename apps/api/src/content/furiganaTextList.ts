@@ -111,6 +111,35 @@ export const parseFuriganaTextList = (
   return list
 }
 
+const RETIRED_SUFFIX = '.retired.v1.json'
+
+/**
+ * JLP-1006: reviewed texts that only retired versions still show live beside
+ * a level's list, in question-texts.<level>.retired.v1.json. The generator
+ * never writes that file, so its texts survive a rerun.
+ */
+export const isRetiredTextListPath = (path: string): boolean =>
+  path.endsWith(RETIRED_SUFFIX)
+
+export const retiredTextListPath = (path: string): string =>
+  path.replace(/\.v1\.json$/u, RETIRED_SUFFIX)
+
+/**
+ * A level's list with its retired texts added. A load deletes every row its
+ * list leaves out, so the two files always load together.
+ */
+export const withRetiredTexts = (
+  list: FuriganaTextList,
+  retired: FuriganaTextList
+): FuriganaTextList => {
+  if (retired.level !== list.level) {
+    throw new Error(`Retired list is ${retired.level}, expected ${list.level}.`)
+  }
+  return parseFuriganaTextList(
+    JSON.stringify({ ...list, texts: [...list.texts, ...retired.texts] })
+  )
+}
+
 /** A published explanation that replaced the one of its import file. */
 export interface PublishedExplanation {
   readonly explanationJa: string | null
