@@ -46,7 +46,7 @@ const entry = (
 })
 
 describe('#1413 question text furigana list', () => {
-  it('글자마다 한 번, 한자가 있는 글만, 청해는 해설만 모은다', () => {
+  it('글자마다 한 번, 한자가 있는 글만, 청해도 문제·보기·해설을 모은다', () => {
     const texts = collectImportedTexts([
       {
         items: [
@@ -73,6 +73,8 @@ describe('#1413 question text furigana list', () => {
       ['N5', 'VOCABULARY', 'OPTION', '本'],
       ['N5', 'VOCABULARY', 'EXPLANATION_KO', '駅은 えき로 읽습니다.'],
       ['N5', 'VOCABULARY', 'EXPLANATION_JA', '駅の前です。'],
+      ['N5', 'LISTENING', 'QUESTION_TEXT', '駅で何をしますか。'],
+      ['N5', 'LISTENING', 'OPTION', '本'],
       ['N5', 'LISTENING', 'EXPLANATION_KO', '本을 삽니다.'],
       ['N4', 'VOCABULARY', 'QUESTION_TEXT', '駅はどこですか。'],
       ['N4', 'VOCABULARY', 'OPTION', '本'],
@@ -152,7 +154,7 @@ describe('#1413 question text furigana list', () => {
     expect(parseFuriganaTextList(JSON.stringify(next))).toEqual(next)
   })
 
-  it('글자 불일치·중복·청해 문제 문장·검수 표시 짝을 거부한다', () => {
+  it('글자 불일치·중복·검수 표시 짝을 거부하고, 청해 보기는 받는다', () => {
     const list = (texts: unknown[]) =>
       JSON.stringify({ schemaVersion: 1, generator: 't', level: 'N5', texts })
     const good = entry('OPTION', '{本|ほん}', '本')
@@ -165,7 +167,7 @@ describe('#1413 question text furigana list', () => {
     )
     expect(() =>
       parseFuriganaTextList(list([{ ...good, subject: 'LISTENING' }]))
-    ).toThrow()
+    ).not.toThrow()
     expect(() =>
       parseFuriganaTextList(list([{ ...good, reviewedBy: 'content' }]))
     ).toThrow()

@@ -9,8 +9,9 @@ import { md5 } from './furiganaPassageList.js'
  * target and the md5 of the text); the load gives it to every question
  * version or option with that text. Like the passage list, the generator
  * writes AUTO entries and a reviewer corrects the ruby and fills reviewedBy
- * and reviewedAt. A listening question brings its explanations only; its
- * script, question text and options come with the listening script list.
+ * and reviewedAt. A listening question brings its question text, options
+ * and explanations too (the planned script list never came); its script has
+ * no readings yet.
  */
 export const FURIGANA_TEXT_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
 const SUBJECTS = ['VOCABULARY', 'GRAMMAR', 'READING', 'LISTENING'] as const
@@ -39,15 +40,6 @@ const entrySchema = z
       context.addIssue({
         code: 'custom',
         message: 'reviewedBy and reviewedAt go together.'
-      })
-    }
-    if (
-      entry.subject === 'LISTENING' &&
-      (entry.target === 'QUESTION_TEXT' || entry.target === 'OPTION')
-    ) {
-      context.addIssue({
-        code: 'custom',
-        message: 'A listening question text or option is in the script list.'
       })
     }
     try {
@@ -186,11 +178,9 @@ export const collectImportedTexts = (
     for (const { clientItemId, content } of fileSchema.parse(file).items) {
       const shown =
         clientItemId === undefined ? undefined : published.get(clientItemId)
-      if (content.subject !== 'LISTENING') {
-        add(content, 'QUESTION_TEXT', content.questionText)
-        for (const option of content.options ?? []) {
-          add(content, 'OPTION', option.text)
-        }
+      add(content, 'QUESTION_TEXT', content.questionText)
+      for (const option of content.options ?? []) {
+        add(content, 'OPTION', option.text)
       }
       add(
         content,
