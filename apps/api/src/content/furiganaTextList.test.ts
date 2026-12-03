@@ -1,10 +1,16 @@
+import { readdir, readFile } from 'node:fs/promises'
+import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { md5 } from './furiganaPassageList.js'
 import {
   collectImportedTexts,
   draftKoreanRuby,
+  isRetiredTextListPath,
   parseFuriganaTextList,
   planFuriganaTextList,
+  retiredTextListPath,
+  withRetiredTexts,
   type FuriganaTextEntry
 } from './furiganaTextList.js'
 
@@ -163,5 +169,54 @@ describe('#1413 question text furigana list', () => {
     expect(() =>
       parseFuriganaTextList(list([{ ...good, reviewedBy: 'content' }]))
     ).toThrow()
+  })
+})
+
+describe('JLP-1006 retired version texts', () => {
+  const list = (level: 'N5' | 'N4', texts: FuriganaTextEntry[]) => ({
+    schemaVersion: 1 as const,
+    generator: 't',
+    level,
+    texts
+  })
+  const current = entry('OPTION', '{本|ほん}', '本', true)
+  const retired = entry('OPTION', '{駅|えき}', '駅', true)
+
+  it('급수 파일 옆의 퇴역 파일 경로를 알아본다', () => {
+    const path = 'content/furigana/question-texts.n5.v1.json'
+    expect(retiredTextListPath(path)).toBe(
+      'content/furigana/question-texts.n5.retired.v1.json'
+    )
+    expect(isRetiredTextListPath(path)).toBe(false)
+    expect(isRetiredTextListPath(retiredTextListPath(path))).toBe(true)
+  })
+
+  it('퇴역 글을 더하고, 같은 글이나 다른 급수는 거부한다', () => {
+    expect(
+      withRetiredTexts(list('N5', [current]), list('N5', [retired])).texts
+    ).toEqual([current, retired])
+    expect(() =>
+      withRetiredTexts(list('N5', [current]), list('N5', [current]))
+    ).toThrow(/Duplicate/u)
+    expect(() =>
+      withRetiredTexts(list('N5', [current]), list('N4', [retired]))
+    ).toThrow(/N4/u)
+  })
+
+  it('저장소의 퇴역 파일은 모두 검수본이고 급수 파일과 겹치지 않는다', async () => {
+    const directory = fileURLToPath(
+      new URL('../../../../content/furigana/', import.meta.url)
+    )
+    const names = (await readdir(directory)).filter(isRetiredTextListPath)
+    for (const name of names) {
+      const extra = parseFuriganaTextList(await readFile(join(directory, name)))
+      expect(extra.texts.every((text) => text.reviewedBy !== null)).toBe(true)
+      const main = parseFuriganaTextList(
+        await readFile(
+          join(directory, name.replace('.retired.v1.json', '.v1.json'))
+        )
+      )
+      expect(() => withRetiredTexts(main, extra)).not.toThrow()
+    }
   })
 })

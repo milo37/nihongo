@@ -19,7 +19,10 @@ import {
 import { parseFuriganaPassageList } from './furiganaPassageList.js'
 import {
   isFuriganaTextList,
+  isRetiredTextListPath,
   parseFuriganaTextList,
+  retiredTextListPath,
+  withRetiredTexts,
   type FuriganaTextList
 } from './furiganaTextList.js'
 import {
@@ -34,6 +37,16 @@ const inputSchema = z.object({
   FURIGANA_LIST_FILE: z.string().min(1),
   FURIGANA_LOAD_CONFIRM: z.literal('LOAD_FURIGANA').optional()
 })
+
+/** The file's bytes, or null when there is no such file. */
+const readOptional = async (path: string): Promise<Buffer | null> => {
+  try {
+    return await readFile(path)
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return null
+    throw error
+  }
+}
 
 const write = (
   stream: NodeJS.WriteStream,
@@ -77,6 +90,7 @@ const loadTexts = async (database: Client, list: FuriganaTextList) => {
  * reports what would change. Prints one JSON line as the audit record.
  * #1413: a question text list (question-texts.<level>.v1.json) loads the
  * same way, one level per run.
+ * JLP-1006: together with question-texts.<level>.retired.v1.json, if any.
  */
 export const runFuriganaLoadCommand = async (
   source: NodeJS.ProcessEnv
@@ -85,11 +99,24 @@ export const runFuriganaLoadCommand = async (
     const input = inputSchema.parse(source)
     const execute = input.FURIGANA_LOAD_CONFIRM !== undefined
     const bytes = await readFile(input.FURIGANA_LIST_FILE)
-    const texts = isFuriganaTextList(
+    const isTextList = isFuriganaTextList(
       JSON.parse(Buffer.from(bytes).toString('utf8'))
     )
-      ? parseFuriganaTextList(bytes)
+    // JLP-1006: alone, a retired list would delete the level's other rows.
+    if (isTextList && isRetiredTextListPath(input.FURIGANA_LIST_FILE)) {
+      throw new Error('Load the level list; its retired list comes with it.')
+    }
+    const retiredBytes = isTextList
+      ? await readOptional(retiredTextListPath(input.FURIGANA_LIST_FILE))
       : null
+    const texts = !isTextList
+      ? null
+      : retiredBytes === null
+        ? parseFuriganaTextList(bytes)
+        : withRetiredTexts(
+            parseFuriganaTextList(bytes),
+            parseFuriganaTextList(retiredBytes)
+          )
     const list = texts === null ? parseFuriganaPassageList(bytes) : null
     // STAGING rehearses the PRODUCTION load, like the rush words (#1043).
     const { client, environment } = createOperatorDatabaseClient(source, {
@@ -112,7 +139,11 @@ export const runFuriganaLoadCommand = async (
         let apply: () => Promise<void>
         if (texts !== null) {
           const load = await loadTexts(database, texts)
-          summary = { environment, fileSha256, ...load.summary }
+          const retiredSha256 =
+            retiredBytes === null
+              ? null
+              : createHash('sha256').update(retiredBytes).digest('hex')
+          summary = { environment, fileSha256, retiredSha256, ...load.summary }
           apply = load.apply
         } else {
           const passages = list ?? parseFuriganaPassageList(bytes)
