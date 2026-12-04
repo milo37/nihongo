@@ -218,17 +218,28 @@ export const isApplicableQuestionContentType = (
     }
     return false
   }
+  // JLP-1018 reading round 4: N5-N4 add medium, N3 long, N2-N1 short and
+  // integrated comprehension (texts A and B inside the one passage).
   if (['N5', 'N4'].includes(level)) {
-    return ['SHORT_READING', 'INFO_RETRIEVAL'].includes(questionType)
-  }
-  if (level === 'N3') {
     return ['SHORT_READING', 'MEDIUM_READING', 'INFO_RETRIEVAL'].includes(
       questionType
     )
   }
-  return ['MEDIUM_READING', 'LONG_READING', 'INFO_RETRIEVAL'].includes(
-    questionType
-  )
+  if (level === 'N3') {
+    return [
+      'SHORT_READING',
+      'MEDIUM_READING',
+      'LONG_READING',
+      'INFO_RETRIEVAL'
+    ].includes(questionType)
+  }
+  return [
+    'SHORT_READING',
+    'MEDIUM_READING',
+    'LONG_READING',
+    'INTEGRATED_COMPREHENSION',
+    'INFO_RETRIEVAL'
+  ].includes(questionType)
 }
 
 /**
