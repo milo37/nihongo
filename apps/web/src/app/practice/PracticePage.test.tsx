@@ -20,6 +20,23 @@ import { ProtectedRouteProvider } from '@nihongo/browser/provider/ProtectedRoute
 import { AuthErrorHandlerProvider } from '@nihongo/browser/provider/AuthErrorHandlerProvider'
 import { GUEST_SESSION_QUESTION_LIMIT } from '@nihongo/contracts/study/guest-limits'
 
+// Listening is closed until its launch; the #1368 v7 tests open it as if it
+// had launched.
+const listeningRelease = vi.hoisted(() => ({ open: false }))
+vi.mock('@app/practice/practiceSetupOptions', async (importOriginal) => {
+  const actual =
+    await importOriginal<typeof import('@app/practice/practiceSetupOptions')>()
+  return {
+    ...actual,
+    get isListeningReleased() {
+      return listeningRelease.open
+    }
+  }
+})
+afterEach(() => {
+  listeningRelease.open = false
+})
+
 const renderPractice = (search: string, { globalErrors = false } = {}) => {
   const router = createMemoryRouter(
     [
@@ -127,6 +144,7 @@ describe('PracticePage setup', () => {
   })
 
   it('게스트에게 청해는 잠긴 칸이고 누르면 회원 안내가 열리며, 독해 풀러 가기는 독해를 고른다 (#1368 v7)', async () => {
+    listeningRelease.open = true
     const user = userEvent.setup()
     renderPractice('?subject=LISTENING')
     // A guest's link to listening opens the default subject.
@@ -163,6 +181,7 @@ describe('PracticePage setup', () => {
   })
 
   it('회원은 청해를 고를 수 있고 청해 세트는 5문제다 (#1368 v7)', async () => {
+    listeningRelease.open = true
     mockDatabase.loginAs('USER')
     const user = userEvent.setup()
     renderPractice('?level=N3')
@@ -173,6 +192,32 @@ describe('PracticePage setup', () => {
     expect(
       screen.queryByRole('button', { name: /^청해 .*회원 전용$/ })
     ).toBeNull()
+  })
+
+  it('청해 공개 전에는 서버가 청해를 주더라도 회원·게스트 모두 「공개 예정」이고 눌러도 아무 일 없다', async () => {
+    const user = userEvent.setup()
+    renderPractice('?subject=LISTENING')
+    const guestCell = await screen.findByRole('button', {
+      name: /^청해 .*공개 예정$/u
+    })
+    expect(guestCell).toHaveAttribute('aria-disabled', 'true')
+    await user.click(guestCell)
+    expect(screen.queryByRole('dialog')).toBeNull()
+    expect(screen.queryByRole('status')).toBeNull()
+    cleanup()
+
+    mockDatabase.loginAs('USER')
+    renderPractice('?level=N3&subject=LISTENING')
+    await waitFor(() => {
+      expect(
+        screen.getByRole('button', { name: 'N3 문자·어휘 10문제 시작' })
+      ).toBeInTheDocument()
+    })
+    expect(screen.queryByRole('radio', { name: /청해/u })).toBeNull()
+    await user.click(
+      screen.getByRole('button', { name: /^청해 .*공개 예정$/u })
+    )
+    expect(screen.queryByRole('dialog')).toBeNull()
   })
 
   it('청해 문항이 없으면 게스트에게도 청해 칸은 「공개 예정」이고, 눌러도 아무 일 없다 (JLP-1001)', async () => {

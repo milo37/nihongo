@@ -15,6 +15,7 @@ import {
   getInitialLevel,
   getInitialSubject,
   getRequestedMode,
+  isListeningReleased,
   levels
 } from '@app/practice/practiceSetupOptions'
 import {
@@ -78,9 +79,11 @@ export const usePracticeSetupController = (
   const isGuest = isReady && role === 'GUEST'
   // JLP-1001: listening opens only once the server says it has questions
   // (and audio); until then its cell says 「공개 예정」. Loading or failed
-  // counts as not yet, so a tap never starts a set that cannot run.
+  // counts as not yet, so a tap never starts a set that cannot run. Before the
+  // launch it stays upcoming whatever the server says.
   const questionSubjects = useQuery(questionSubjectsQueries.list())
   const isListeningUpcoming =
+    !isListeningReleased ||
     !questionSubjects.data?.subjects.includes('LISTENING')
   // #1368 v7: listening is for members; a guest's link to it opens the default.
   // So does anyone's while listening is upcoming.
