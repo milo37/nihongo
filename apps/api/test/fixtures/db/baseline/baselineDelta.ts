@@ -602,6 +602,26 @@ const withoutListeningChecks = (
     ? { ...row, definition: PASSAGE_FREE_NONBLANK_CHECK }
     : row
 }
+/**
+ * JLP-1018: reading round 4 widens the READING branch of the content type
+ * check. Only this exact branch maps back to the one before it.
+ */
+const READING_ROUND3_BRANCH = `level=ANYARRAY['N5'::"JlptLevel",'N4'::"JlptLevel"]AND"questionType"=ANYARRAY['SHORT_READING'::"QuestionType",'INFO_RETRIEVAL'::"QuestionType"]ORlevel='N3'::"JlptLevel"AND"questionType"=ANYARRAY['SHORT_READING'::"QuestionType",'MEDIUM_READING'::"QuestionType",'INFO_RETRIEVAL'::"QuestionType"]ORlevel=ANYARRAY['N2'::"JlptLevel",'N1'::"JlptLevel"]AND"questionType"=ANYARRAY['MEDIUM_READING'::"QuestionType",'LONG_READING'::"QuestionType",'INFO_RETRIEVAL'::"QuestionType"]`
+const READING_ROUND4_BRANCH = `level=ANYARRAY['N5'::"JlptLevel",'N4'::"JlptLevel"]AND"questionType"=ANYARRAY['SHORT_READING'::"QuestionType",'MEDIUM_READING'::"QuestionType",'INFO_RETRIEVAL'::"QuestionType"]ORlevel='N3'::"JlptLevel"AND"questionType"=ANYARRAY['SHORT_READING'::"QuestionType",'MEDIUM_READING'::"QuestionType",'LONG_READING'::"QuestionType",'INFO_RETRIEVAL'::"QuestionType"]ORlevel=ANYARRAY['N2'::"JlptLevel",'N1'::"JlptLevel"]AND"questionType"=ANYARRAY['SHORT_READING'::"QuestionType",'MEDIUM_READING'::"QuestionType",'LONG_READING'::"QuestionType",'INTEGRATED_COMPREHENSION'::"QuestionType",'INFO_RETRIEVAL'::"QuestionType"]`
+const withoutReadingRound4 = (
+  row: Record<string, unknown>
+): Record<string, unknown> =>
+  row.table === 'QuestionVersion' &&
+  row.name === CONTENT_TYPE_CHECK &&
+  String(row.definition).includes(READING_ROUND4_BRANCH)
+    ? {
+        ...row,
+        definition: String(row.definition).replace(
+          READING_ROUND4_BRANCH,
+          READING_ROUND3_BRANCH
+        )
+      }
+    : row
 const withoutListeningTrigger = (
   row: Record<string, unknown>
 ): Record<string, unknown> =>
@@ -659,7 +679,7 @@ const withBaselineErasureStatus = (
  * #1094 stamp ledger, the #1043 rush best table, the #986 reading passage
  * objects, the #1182 furigana table, the #1046 push subscription table,
  * the #702 re-apply function, the JLP-715 CHECK function search_path and
- * the #1368 listening objects.
+ * the #1368 listening objects and the JLP-1018 reading round 4 branch.
  */
 export const withoutForwardChanges = (
   catalog: SchemaCatalog
@@ -747,6 +767,7 @@ export const withoutForwardChanges = (
     )
     .map(withBaselineProofBound)
     .map(withBaselineErasureStatus)
+    .map(withoutReadingRound4)
     .map(withoutListeningChecks)
     .map(withBaselinePassageChecks),
   indexes: catalog.indexes.filter(

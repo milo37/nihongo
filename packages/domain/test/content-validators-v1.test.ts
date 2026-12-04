@@ -113,6 +113,21 @@ describe('Content validator v1 domain', () => {
     )
     expect(isApplicableContentType('N5', 'READING', 'LONG_READING')).toBe(false)
     expect(isApplicableContentType('N2', 'READING', 'LONG_READING')).toBe(true)
+    // JLP-1018 reading round 4.
+    expect(isApplicableContentType('N5', 'READING', 'MEDIUM_READING')).toBe(
+      true
+    )
+    expect(isApplicableContentType('N3', 'READING', 'LONG_READING')).toBe(true)
+    expect(isApplicableContentType('N1', 'READING', 'SHORT_READING')).toBe(true)
+    expect(
+      isApplicableContentType('N2', 'READING', 'INTEGRATED_COMPREHENSION')
+    ).toBe(true)
+    expect(
+      isApplicableContentType('N3', 'READING', 'INTEGRATED_COMPREHENSION')
+    ).toBe(false)
+    expect(
+      isApplicableContentType('N2', 'VOCABULARY', 'INTEGRATED_COMPREHENSION')
+    ).toBe(false)
   })
 
   it('detects exact and symmetric near duplicate bundle pairs', () => {
@@ -154,6 +169,6 @@ describe('Content validator v1 domain', () => {
         ({ level, subject }) => level === 'N5' && subject === 'VOCABULARY'
       )?.count
     ).toBe(1)
-    expect(summary.byLevelSubjectType).toHaveLength(5 * 3 * 12)
+    expect(summary.byLevelSubjectType).toHaveLength(5 * 3 * 13)
   })
 })

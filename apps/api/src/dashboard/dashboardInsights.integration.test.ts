@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto'
 import { getDashboardInsightsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-insights'
 import { getDashboardStatsResponseSchema } from '@nihongo/contracts/dashboard/get-dashboard-stats'
+import type { QuestionType } from '@nihongo/contracts/common/enum'
 import { getWrongNoteResponseSchema } from '@nihongo/contracts/wrong-note/get-wrong-note'
 import {
   listReviewListQuerySchema,
@@ -130,19 +131,23 @@ const createUser = async (
 
 const submitRandomSession = async ({
   correctPattern,
+  level = 'N5',
   owner,
   requestedCount,
+  subject = 'VOCABULARY',
   submittedAt
 }: {
   readonly correctPattern: readonly boolean[]
+  readonly level?: 'N5' | 'N1'
   readonly owner: Extract<ExistingStudyOwner, { kind: 'USER' }>
   readonly requestedCount: number
+  readonly subject?: 'VOCABULARY' | 'READING'
   readonly submittedAt: Date
 }): Promise<SubmittedFixture> => {
   const startedAt = new Date(submittedAt.getTime() - 1_000)
   const created = await sessionRepository.createRandom({
-    level: 'N5',
-    subject: 'VOCABULARY',
+    level,
+    subject,
     owner,
     requestedCount,
     startedAt,
@@ -697,5 +702,70 @@ describe.sequential('Dashboard insights PostgreSQL projection', () => {
     expect(await studyGoals.read(userId)).toMatchObject({
       todayAnsweredCount: 2
     })
+  })
+
+  it('JLP-1018 a reading round 4 type stays off the insights; stats still count it', async () => {
+    const { userId, sessionToken } = await createUser('reading-round4')
+    const owner = { kind: 'USER' as const, userId }
+    const readInsights = async () =>
+      getDashboardInsightsResponseSchema.parse(
+        await insightsService.getDashboardInsights({ sessionToken, userId })
+      )
+    const empty = await readInsights()
+    const submitted = await submitRandomSession({
+      owner,
+      level: 'N1',
+      subject: 'READING',
+      requestedCount: 2,
+      correctPattern: [false, true],
+      submittedAt: new Date(Date.now() - 2 * DAY_MILLISECONDS)
+    })
+    const versions = await adminDatabase.client.studySessionQuestion.findMany({
+      where: { studySessionId: submitted.sessionId },
+      select: {
+        questionVersion: { select: { id: true, questionType: true } }
+      }
+    })
+    expect(versions.length).toBeGreaterThan(0)
+    // Before the change the answers show as N1 reading.
+    expect(JSON.stringify((await readInsights()).stats)).toContain('READING')
+    // Turn the versions into N1 integrated comprehension in place (triggers
+    // off, checks on: the widened check accepts the pair).
+    const setTypes = async (
+      types: ReadonlyArray<readonly [string, QuestionType]>
+    ) =>
+      await adminDatabase.client.$transaction(async (transaction) => {
+        await transaction.$executeRawUnsafe(
+          'SET LOCAL session_replication_role = replica'
+        )
+        for (const [id, questionType] of types) {
+          await transaction.questionVersion.update({
+            where: { id },
+            data: { questionType }
+          })
+        }
+      })
+    try {
+      await setTypes(
+        versions.map(({ questionVersion }) => [
+          questionVersion.id,
+          'INTEGRATED_COMPREHENSION'
+        ])
+      )
+      const insights = await readInsights()
+      expect(JSON.stringify(insights)).not.toContain('INTEGRATED_COMPREHENSION')
+      expect(insights.stats).toEqual(empty.stats)
+      const stats = getDashboardStatsResponseSchema.parse(
+        await statsService.getDashboardStats(userId, {})
+      )
+      expect(stats.totalAnsweredCount).toBe(versions.length)
+    } finally {
+      await setTypes(
+        versions.map(({ questionVersion }) => [
+          questionVersion.id,
+          questionVersion.questionType
+        ])
+      )
+    }
   })
 })

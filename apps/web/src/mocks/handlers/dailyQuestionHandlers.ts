@@ -33,7 +33,10 @@ export const dailyQuestionHandlers = [
       const date = new Date(day * DAY_MS).toISOString().slice(0, 10)
       const candidates = mockDatabase
         .listCanonicalPublicQuestionRecords({ level })
-        .filter((question) => question.subject !== 'READING')
+        .filter(
+          (question) =>
+            question.subject === 'VOCABULARY' || question.subject === 'GRAMMAR'
+        )
         .toSorted((left, right) => left.id.localeCompare(right.id))
       const source = candidates[day % Math.max(1, candidates.length)]
       if (!source) {
