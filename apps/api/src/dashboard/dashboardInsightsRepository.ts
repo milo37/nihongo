@@ -7,7 +7,7 @@ import type {
 import { Prisma, type PrismaClient } from '../generated/prisma/client.js'
 import { createCurrentReviewCandidatePredicate } from '../review/currentReviewCandidateQuery.js'
 import { v1PrincipalSql } from '../auth/ownedSessionAuthority.js'
-import { dashboardSubjectIn } from './dashboardSubjects.js'
+import { dashboardInsightVersionIn } from './dashboardSubjects.js'
 
 interface DashboardInsightsClockRecord {
   readonly futureAnswerCount: bigint
@@ -15,7 +15,7 @@ interface DashboardInsightsClockRecord {
   readonly targetLevel: JlptLevel | null
 }
 
-const DASHBOARD_SUBJECT = dashboardSubjectIn('version."subject"')
+const DASHBOARD_SUBJECT = dashboardInsightVersionIn('version')
 
 type DashboardInsightsNonTagRowKind =
   | 'OVERALL'
