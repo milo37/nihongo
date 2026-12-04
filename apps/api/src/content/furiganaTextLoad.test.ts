@@ -95,16 +95,19 @@ describe('#1413 question text furigana load', () => {
         texts: [
           ...list(true).texts,
           { ...list(true).texts[0]!, target: 'OPTION' },
-          { ...list(true).texts[0]!, target: 'EXPLANATION_JA' }
+          { ...list(true).texts[0]!, target: 'EXPLANATION_JA' },
+          // JLP-1019: a listening dialogue takes the version key too.
+          { ...list(true).texts[0]!, target: 'LISTENING_SCRIPT' }
         ]
       },
       [
         row('v-1'),
         row('o-1', { target: 'OPTION' }),
-        row('v-1', { target: 'EXPLANATION_JA' })
+        row('v-1', { target: 'EXPLANATION_JA' }),
+        row('v-2', { target: 'LISTENING_SCRIPT' })
       ]
     )
-    expect(countFuriganaTextSteps(plan, 'create')).toBe(3)
+    expect(countFuriganaTextSteps(plan, 'create')).toBe(4)
     await applyFuriganaTextLoad(async (sql, values) => {
       calls.push([sql, values])
       return 1
@@ -118,7 +121,8 @@ describe('#1413 question text furigana load', () => {
     ).toEqual([
       ['version', 'QUESTION_TEXT', 'v-1'],
       ['option', 'OPTION', 'o-1'],
-      ['version', 'EXPLANATION_JA', 'v-1']
+      ['version', 'EXPLANATION_JA', 'v-1'],
+      ['version', 'LISTENING_SCRIPT', 'v-2']
     ])
     await expect(applyFuriganaTextLoad(async () => 0, plan)).rejects.toThrow(
       'FURIGANA_LOAD_RESULT_INVALID'

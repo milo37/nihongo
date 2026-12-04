@@ -652,6 +652,8 @@ enum FuriganaTarget {
   /// #1413
   EXPLANATION_JA
   EXPLANATION_KO
+  /// JLP-1019: a listening question's dialogue
+  LISTENING_SCRIPT
 }
 
 enum FuriganaOrigin {
