@@ -30,6 +30,8 @@ trap 'rm -rf "$work"' EXIT
 mkdir -p "$work/bin" "$work/run" "$work/etc" "$work/opt"
 # - option-bias-p2-publish.sh (#1436) does the same with the second group: twenty-eight
 #   files at the release SHA and at 0a0bf6dc, and the group file.
+# - option-bias-p3-publish.sh (#1405) does the same with the third group: three N3
+#   files at the release SHA and at 66e7a0cc, and the group file.
 
 copy() {
   sed -e "s|/run/harumaru|$work/run|g" -e "s|/var/lib/harumaru|$work/var|g" -e "s|/etc/harumaru|$work/etc|g" \
@@ -436,6 +438,40 @@ ob2 confirm
 grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
 if ob2 other 2>/dev/null; then echo "option-bias-p2-publish accepted an unknown mode" >&2; exit 1; fi
 echo "ok option-bias-p2-publish: group file and twenty-eight files at the release SHA, previous set at 0a0bf6dc, group input, URL by environment, confirm only on confirm"
+
+# 10c. option-bias-p3-publish.sh (#1405): the group file and the three N3 files at the
+# deployed SHA, the same three at 66e7a0cc as the previous set, the group input,
+# the app URL by environment (never argv), confirm only in confirm mode.
+mkdir -p "$work/ob3/opt" "$work/ob3/run"
+sed -e "s|/opt/harumaru/bin/render-env.sh|true|" -e "s|/run/harumaru|$work/ob3/run|g" \
+  -e "s|/opt/harumaru|$work/ob3/opt|g" files/option-bias-p3-publish.sh > "$work/ob3/run.sh"
+printf '%s\n' "$sha" > "$work/ob3/opt/current-release"
+printf 'DATABASE_URL=%s\n' "$app_url" > "$work/ob3/run/api.env"
+: > "$work/qs/urls"
+ob3() { PATH="$work/qs/path:$PATH" EXPLANATION_JA_MODE="$1" bash "$work/ob3/run.sh"; }
+ob3_files='n3.add.v1.json n3.add2.v1.json n3.b5.v1.json'
+ob3 dry-run
+expected_urls="$(printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/translations/option-bias-p3.v1.json\n' "$sha"
+for f in $ob3_files; do printf 'https://raw.githubusercontent.com/milo37/nihongo/%s/content/question-imports/%s\n' "$sha" "$f"
+  printf 'https://raw.githubusercontent.com/milo37/nihongo/66e7a0cce96e07d23ad7c2616c019664902d1a99/content/question-imports/%s\n' "$f"; done)"
+[[ "$(cat "$work/qs/urls")" == "$expected_urls" ]] \
+  || { echo "p3 fix files not the group file and the three files at the release SHA and 66e7a0cc" >&2; exit 1; }
+ob3_dir="$work/ob3/opt/content/option-bias-p3-$sha"
+[[ "$(ls "$ob3_dir/set" | sort)" == "$(printf '%s\n' $ob3_files | sort)" ]] \
+  && [[ "$(ls "$ob3_dir/previous" | sort)" == "$(printf '%s\n' $ob3_files | sort)" ]] \
+  || { echo "p3 fix set or previous dir is not exactly the three files" >&2; exit 1; }
+[[ "$(ls "$ob3_dir")" == "$(printf 'option-bias-p3.v1.json\nprevious\nset')" ]] \
+  || { echo "p3 fix dir has more than the set, the previous set and the group file" >&2; exit 1; }
+[[ "$(cat "$work/qs/env")" == "$app_url" ]] || { echo "DATABASE_URL did not reach docker literally" >&2; exit 1; }
+grep -q -- "-v $ob3_dir:/run/option-bias-p3:ro" "$work/qs/argv" || { echo "p3 fix dir not mounted read-only" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE_GROUP=option-bias-p3' "$work/qs/argv" || { echo "p3 fix group not passed" >&2; exit 1; }
+grep -q -- '-e EXPLANATION_JA_FILE=/run/option-bias-p3/option-bias-p3.v1.json' "$work/qs/argv" || { echo "p3 fix file not passed" >&2; exit 1; }
+grep -q 'api/dist/content/explanationJaPublishCommand.js' "$work/qs/argv" || { echo "not the explanation command" >&2; exit 1; }
+! grep -qE 'p\$\(id\)w|EXPLANATION_JA_CONFIRM' "$work/qs/argv" || { echo "dry run argv has the URL or the confirm" >&2; exit 1; }
+ob3 confirm
+grep -q -- '-e EXPLANATION_JA_CONFIRM=PUBLISH_EXPLANATION_JA' "$work/qs/argv" || { echo "confirm mode without the confirm" >&2; exit 1; }
+if ob3 other 2>/dev/null; then echo "option-bias-p3-publish accepted an unknown mode" >&2; exit 1; fi
+echo "ok option-bias-p3-publish: group file and three files at the release SHA, previous set at 66e7a0cc, group input, URL by environment, confirm only on confirm"
 
 # 11. furigana-load.sh (#1413): one allowed list at the deployed SHA, mounted
 # read-only, no URL on argv, the confirm only in load mode, anything else refused.

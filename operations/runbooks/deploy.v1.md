@@ -126,7 +126,7 @@ bash scripts/question-set-publish.sh confirm   # 가져오기 → 검수 요청 
 - 스크립트는 SSM 상태를 최대 31분(서버 쪽 제한 30분 + 1분) 기다리고, 넘으면 command id를 찍고 실패로 끝납니다. 그때는 같은 id로 `aws ssm get-command-invocation`을 확인합니다.
 - 스크립트는 `files/question-set-publish.sh`를 `AWS-RunShellScript`로 보냅니다(cloud-init이 설치하지 않으므로 terraform 변경 없음). 서버에서 배포된 SHA(`/opt/harumaru/current-release`)의 `content/question-imports/` 55개 파일(`n5~n1.v1`·`.add.v1`·`.add2.v1`, #1081·`.kanji.v1`, #1043·`b1`~`b11`, #1239·`b13`, #1364·`r3`, #1368·`listening`·`g4`(4차))을 내려받아(이미지에는 `content/`가 없음) 읽기 전용으로 붙이고, 관리자 화면과 같은 앱 로그인(`api.env`의 `DATABASE_URL`, 명령줄이 아닌 환경으로 전달)으로 실행합니다.
 - 출력은 `status …`와 JSON 한 줄뿐입니다(이메일·비밀값·URL 없음). dry run 기대: `"event":"question_set_dry_run"`, 빈 `conflicts`·`issues`. confirm 기대: `"event":"question_set_published"`, 처음이면 `published` 2490. 이미 공개된 문제는 `skippedPublished`로 세고 새 문제만 공개합니다(예: 1948이 공개된 환경이면 N1~N5 R3 225와 청해 178만).
-- 청해 없이(JLP-1001): `bash scripts/question-set-publish.sh dry-run without-listening`(confirm도 같음)은 청해 5개 파일을 뺀 50개 파일(2312문제)만 별도 폴더로 받아 `QUESTION_SET_FILE_GROUP=without-listening`으로 돌립니다. 청해 화면·음성이 없는 환경용입니다. 그 release에 보기 치우침 2차(#1436)가 들어 있으면 **`option-bias-p2` 115 공개 뒤에** 돌립니다(먼저 돌리면 바뀐 115가 새 문제로 중복 IMPORT). 1948이 공개되고 p1·p2가 끝난 PROD 기대: IMPORT 364(R3 225 + G4 139), `conflicts` 0. 크게 다르면(479 근처면 p2 미공개) confirm하지 않습니다.
+- 청해 없이(JLP-1001): `bash scripts/question-set-publish.sh dry-run without-listening`(confirm도 같음)은 청해 5개 파일을 뺀 50개 파일(2312문제)만 별도 폴더로 받아 `QUESTION_SET_FILE_GROUP=without-listening`으로 돌립니다. 청해 화면·음성이 없는 환경용입니다. 그 release에 보기 치우침 2차(#1436)·3차가 들어 있으면 **`option-bias-p2` 115·`option-bias-p3` 8 공개 뒤에** 돌립니다(먼저 돌리면 바뀐 115가 새 문제로 중복 IMPORT). 1948이 공개되고 p1·p2가 끝난 PROD 기대: IMPORT 364(R3 225 + G4 139), `conflicts` 0. 크게 다르면(479 근처면 p2 미공개) confirm하지 않습니다.
 - 다시 돌려도 안전합니다: 이미 공개된 문제는 `skippedPublished`로 세고, 중간에 끊겼으면 남은 단계부터 이어 갑니다. 내용이 다른 같은 문제가 있으면 `conflicts`로 멈춥니다.
 - `question_set_publish_failed`면 `code`를 보고 고친 뒤 dry run부터 다시 합니다. 확인은 [question-import.v1.md](question-import.v1.md) "Check"와 같습니다(공개본 2490, Tag 23).
 
@@ -195,6 +195,18 @@ bash scripts/explanation-ja-publish.sh confirm option-bias-p2   # 115개 새 버
 
 - 서버에서 배포된 SHA의 28개 파일(`OPTION_BIAS_P2_FILE_NAMES`)과 묶음 파일, 그리고 #1436 직전 dev(0a0bf6dc, p1·#1429 포함)의 같은 28개(지금 공개된 보기 글로 문제 찾기용)를 받습니다. SSM comment `option-bias-p2-publish <mode>`.
 - 기대: dry run에서 items 115, CREATE 115, conflicts 0. 다르면 confirm하지 말고 JSON 한 줄을 BE에 보냅니다. confirm 뒤 다시 돌리면 0건입니다.
+
+### C-3c. 보기 치우침 3차 정정 N3 8문항 (#1405)
+
+C-3b 다음, 문제 세트(부록 B) 적재 전에 `EXPLANATION_JA_FILE_GROUP=option-bias-p3`로 돌려 N3 문법·문장 만들기 8문항에 새 버전(보기·해설만 새 글, 정답 번호·문제 문장 그대로)을 만듭니다. 세트를 먼저 돌리면 바뀐 보기 문항이 새 문제로 중복 IMPORT됩니다. 전제: 3차 정정 이후 release 배포.
+
+```sh
+bash scripts/explanation-ja-publish.sh dry-run option-bias-p3   # 쓰기 없음
+bash scripts/explanation-ja-publish.sh confirm option-bias-p3   # 8개 새 버전 → 검수 요청 → 승인 → 공개
+```
+
+- 서버에서 배포된 SHA의 3개 파일(`OPTION_BIAS_P3_FILE_NAMES`)과 묶음 파일, 그리고 3차 정정 직전 dev(66e7a0cc, p1·p2 포함)의 같은 3개(지금 공개된 보기 글로 문제 찾기용)를 받습니다. SSM comment `option-bias-p3-publish <mode>`.
+- 기대: dry run에서 items 8, CREATE 8, conflicts 0. 다르면 confirm하지 말고 JSON 한 줄을 BE에 보냅니다. confirm 뒤 다시 돌리면 0건입니다.
 
 ### C-4. 후리가나 목록 적재 (#1182, #1413, 팀 실행)
 
