@@ -53,11 +53,6 @@ export const OPTION_BIAS_MIN_QUESTIONS = 15
  * An empty list checks every file.
  */
 export const OPTION_BIAS_EXEMPT_FILE_NAMES: readonly string[] = [
-  // Third fix still to come: N3 grammar (L) and sentence building (S).
-  'n3.v1.json',
-  'n3.add.v1.json',
-  'n3.add2.v1.json',
-  'n3.b5.v1.json',
   'n1.listening.v1.json',
   'n2.listening.v1.json',
   'n3.listening.v1.json',

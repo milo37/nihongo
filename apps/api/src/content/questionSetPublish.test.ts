@@ -14,6 +14,7 @@ import {
   KANJI_READING_KANA_FILE_NAMES,
   OPTION_BIAS_P1_FILE_NAMES,
   OPTION_BIAS_P2_FILE_NAMES,
+  OPTION_BIAS_P3_FILE_NAMES,
   QUESTION_SET_FILE_GROUPS,
   QUESTION_SET_FILE_NAMES,
   QUESTION_SET_WITHOUT_LISTENING_FILE_NAMES,
@@ -77,6 +78,9 @@ describe('question set files (JLP-828)', () => {
     ])
     expect(hostScriptFileLists('option-bias-p2-publish.sh')).toEqual([
       [...OPTION_BIAS_P2_FILE_NAMES]
+    ])
+    expect(hostScriptFileLists('option-bias-p3-publish.sh')).toEqual([
+      [...OPTION_BIAS_P3_FILE_NAMES]
     ])
   })
 
