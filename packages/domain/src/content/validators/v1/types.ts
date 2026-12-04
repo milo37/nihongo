@@ -16,7 +16,9 @@ export const CONTENT_QUESTION_TYPES = [
   'SHORT_READING',
   'MEDIUM_READING',
   'LONG_READING',
-  'INFO_RETRIEVAL'
+  'INFO_RETRIEVAL',
+  // JLP-1018: reading integrated comprehension reuses the listening label.
+  'INTEGRATED_COMPREHENSION'
 ] as const
 export type ContentQuestionType = (typeof CONTENT_QUESTION_TYPES)[number]
 

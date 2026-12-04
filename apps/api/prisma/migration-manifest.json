@@ -123,6 +123,10 @@
     {
       "name": "20261206090000_furigana_question_texts",
       "checksum": "2d874fe2e63f51f93a9a2df21d213decb2df4744c36346840d42a6261150b9ff"
+    },
+    {
+      "name": "20261207090000_reading_round4_types",
+      "checksum": "80673dc335b0641dbda2fc36a511e2a191521b8f0bb0806d66123b0ace29508e"
     }
   ]
 }
