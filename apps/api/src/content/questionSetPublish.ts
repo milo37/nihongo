@@ -136,6 +136,17 @@ export const OPTION_BIAS_P2_FILE_NAMES = [
 ] as const
 
 /**
+ * The three files of the third option bias fix (#1405): eight N3 grammar and
+ * sentence building questions whose options still gave the answer away.
+ * Their published questions get a new version with the rewritten options.
+ */
+export const OPTION_BIAS_P3_FILE_NAMES = [
+  'n3.add.v1.json',
+  'n3.add2.v1.json',
+  'n3.b5.v1.json'
+] as const
+
+/**
  * The files the Japanese explanation file points into: the 888 questions
  * published without a Japanese explanation (#976, #1243: the 500 above plus
  * the add2 and kanji files) and B1 to B8 of #1239, whose explanations the
