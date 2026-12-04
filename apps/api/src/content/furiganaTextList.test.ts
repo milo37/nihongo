@@ -3,10 +3,12 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { md5 } from './furiganaPassageList.js'
+import { listeningAudioKey } from './listeningAudio.js'
 import {
   collectImportedTexts,
   draftKoreanRuby,
   isRetiredTextListPath,
+  listeningScriptText,
   parseFuriganaTextList,
   planFuriganaTextList,
   retiredTextListPath,
@@ -220,5 +222,142 @@ describe('JLP-1006 retired version texts', () => {
       )
       expect(() => withRetiredTexts(main, extra)).not.toThrow()
     }
+  })
+})
+
+describe('JLP-1019 listening dialogue readings', () => {
+  const script = [
+    { speaker: 'F', text: '駅はどこですか。' },
+    { speaker: 'M', text: 'あそこです。' },
+    { speaker: 'F', text: '本屋の前ですね。' }
+  ]
+
+  it('대화는 줄을 줄바꿈으로 이은 글 하나로 모으고, 줄마다 따로 초안을 만든다', () => {
+    const imported = collectImportedTexts([
+      { items: [item({ subject: 'LISTENING', script })] },
+      // No kanji in the dialogue: nothing to read.
+      {
+        items: [
+          item({
+            subject: 'LISTENING',
+            script: [{ speaker: 'N', text: 'はい。' }]
+          })
+        ]
+      }
+    ]).filter(({ target }) => target === 'LISTENING_SCRIPT')
+    expect(imported).toEqual([
+      {
+        level: 'N5',
+        subject: 'LISTENING',
+        target: 'LISTENING_SCRIPT',
+        text: '駅はどこですか。\nあそこです。\n本屋の前ですね。'
+      }
+    ])
+    const lines: string[] = []
+    const next = planFuriganaTextList(
+      'N5',
+      imported,
+      null,
+      (text) => {
+        lines.push(text)
+        return draft(text)
+      },
+      'test'
+    )
+    expect(lines).toEqual(script.map(({ text }) => text))
+    expect(next.texts).toEqual([
+      {
+        ...entry(
+          'LISTENING_SCRIPT',
+          '{駅|えき}はどこですか。\nあそこです。\n{本|ほん}屋の{前|まえ}ですね。',
+          listeningScriptText(script)
+        ),
+        subject: 'LISTENING'
+      }
+    ])
+    expect(parseFuriganaTextList(JSON.stringify(next))).toEqual(next)
+  })
+
+  it('저장소의 대화 읽기는 청해 문제의 대화 글자로 만들었고, 음성 키는 읽기와 상관없다', async () => {
+    const root = new URL('../../../../content/', import.meta.url)
+    const imports = await readdir(
+      fileURLToPath(new URL('question-imports/', root))
+    )
+    const scripts = new Map<
+      string,
+      {
+        level: string
+        script: typeof script
+        questionType: string
+        options: { text: string }[]
+      }
+    >()
+    for (const name of imports.filter((file) => file.endsWith('.json'))) {
+      const file = JSON.parse(
+        await readFile(
+          fileURLToPath(new URL(`question-imports/${name}`, root)),
+          'utf8'
+        )
+      ) as {
+        items: Array<{
+          content: {
+            level: string
+            questionType: string
+            script?: typeof script | null
+            options: { text: string }[]
+          }
+        }>
+      }
+      for (const { content } of file.items) {
+        if (!content.script) continue
+        scripts.set(
+          `${content.level}/${md5(listeningScriptText(content.script))}`,
+          {
+            level: content.level,
+            script: content.script,
+            questionType: content.questionType,
+            options: content.options
+          }
+        )
+      }
+    }
+    let dialogues = 0
+    for (const level of ['n5', 'n4', 'n3', 'n2', 'n1']) {
+      const list = parseFuriganaTextList(
+        await readFile(
+          fileURLToPath(
+            new URL(`furigana/question-texts.${level}.v1.json`, root)
+          )
+        )
+      )
+      for (const text of list.texts.filter(
+        ({ target }) => target === 'LISTENING_SCRIPT'
+      )) {
+        dialogues += 1
+        const source = scripts.get(`${list.level}/${text.textMd5}`)
+        expect(source, text.textMd5).toBeDefined()
+        // One ruby line per dialogue line.
+        expect(text.ruby.split('\n')).toHaveLength(source!.script.length)
+        // The audio key reads each line's speaker and text only: the same
+        // lines with their readings beside them make the same key.
+        const key = {
+          questionType: source!.questionType as 'QUICK_RESPONSE',
+          optionTexts: source!.options.map(({ text: option }) => option),
+          engine: 'polly-neural',
+          voices: { M: 'Takumi', F: 'Kazuha', N: 'Tomoko' }
+        }
+        const rubyLines = text.ruby.split('\n')
+        expect(
+          listeningAudioKey({
+            ...key,
+            script: source!.script.map((line, index) => ({
+              ...line,
+              ruby: rubyLines[index]
+            })) as never
+          })
+        ).toBe(listeningAudioKey({ ...key, script: source!.script as never }))
+      }
+    }
+    expect(dialogues).toBe(156)
   })
 })

@@ -40,10 +40,24 @@ const historicalReviewedQuestionSchema = z
     explanationKoFurigana: reviewedQuestionSchema.shape.explanationKoFurigana,
     // #1368: a listening question's audio and dialogue, as on the result.
     listeningAudio: reviewedQuestionSchema.shape.listeningAudio,
-    listeningScript: reviewedQuestionSchema.shape.listeningScript
+    listeningScript: reviewedQuestionSchema.shape.listeningScript,
+    // JLP-1019: the dialogue's readings, as on the result.
+    listeningScriptFurigana:
+      reviewedQuestionSchema.shape.listeningScriptFurigana
   })
   .strict()
   .superRefine((question, context) => {
+    if (
+      question.listeningScriptFurigana != null &&
+      question.listeningScriptFurigana.length !==
+        (question.listeningScript?.length ?? 0)
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['listeningScriptFurigana'],
+        message: '대화 읽기는 대화 줄마다 하나여야 합니다.'
+      })
+    }
     if (
       question.subject === 'READING' &&
       (question.passage === null || question.passage.trim().length === 0)

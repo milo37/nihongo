@@ -43,9 +43,26 @@ export const reviewedQuestionSchema = publicPracticeQuestionSchema
     explanationKo: nonBlankTextSchema,
     explanationJa: nonBlankTextSchema.nullable(),
     // #1368: a listening question's dialogue, shown after the answer.
-    listeningScript: listeningScriptSchema.nullable().optional()
+    listeningScript: listeningScriptSchema.nullable().optional(),
+    // JLP-1019: its reviewed readings, one list per line (starts inside the
+    // line); null without readings, absent without a dialogue.
+    listeningScriptFurigana: z
+      .array(z.array(furiganaSegmentSchema))
+      .nullable()
+      .optional()
   })
   .superRefine((question, context) => {
+    if (
+      question.listeningScriptFurigana != null &&
+      question.listeningScriptFurigana.length !==
+        (question.listeningScript?.length ?? 0)
+    ) {
+      context.addIssue({
+        code: 'custom',
+        path: ['listeningScriptFurigana'],
+        message: '대화 읽기는 대화 줄마다 하나여야 합니다.'
+      })
+    }
     if (
       !question.options.some((option) => option.id === question.correctOptionId)
     ) {

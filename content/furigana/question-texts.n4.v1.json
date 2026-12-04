@@ -14621,6 +14621,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "83d90e46f52211a7cf72879bde73d566",
+      "ruby": "いっしょに お{昼|ひる}ご{飯|はん}を {食|た}べに {行|い}きませんか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "5f898224c13e6bdb60b1dd49dd6e43fc",
       "ruby": "うん、{借|か}りたよ。",
@@ -14642,6 +14650,14 @@
       "ruby": "핵심: 「{借|か}りても いい？」\n펜을 빌려도 되느냐는 말이라 「응, 써」가 맞습니다. 「{借|か}りたよ」는 내가 빌렸다는 뜻입니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "657a08fbb6f0cbb2257b745f0c451cb2",
+      "ruby": "この ペン、ちょっと {借|か}りても いい？",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",
@@ -14674,6 +14690,14 @@
       "ruby": "핵심: 「{何|なん}{時|じ}からですか」\n회의 시작 시간을 묻고 있어 시간을 말하는 대답이 맞습니다. 장소나 어제 이야기가 아닙니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "ab07e368bdff7c1381c256dd90a11468",
+      "ruby": "あしたの {会議|かいぎ}は {何|なん}{時|じ}からですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",
@@ -14714,6 +14738,14 @@
       "ruby": "핵심: 「どこで {買|か}ったんですか」\n어디서 샀는지 묻고 있어 가게를 말합니다. 언제·얼마를 물은 것이 아닙니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "04dfea71166a9c2a22815158088ea69c",
+      "ruby": "その かばん、すてきですね。どこで {買|か}ったんですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",
@@ -14781,6 +14813,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "012379bfd4bb5a4af976b53aa77ebaa2",
+      "ruby": "この {道|みち}を まっすぐ {行|い}くと、{駅|えき}に {着|つ}きますか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "07ce4e8f3b545ef6f46915ed0e54b992",
       "ruby": "ううん、まだ {半分|はんぶん}ぐらい。",
@@ -14802,6 +14842,14 @@
       "ruby": "핵심: 「もう しゅくだい、{終|お}わった？」\n숙제를 끝냈느냐는 질문이라 「아직 절반쯤」이 맞습니다. 「응, 이제 할게」는 앞뒤가 안 맞습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "f264ac8b1ff19d2aae6952387e36ea57",
+      "ruby": "もう しゅくだい、{終|お}わった？",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",
@@ -14837,6 +14885,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "77b6406aab81b13f9259005754c96ed7",
+      "ruby": "わたしが {作|つく}った ケーキ、どうぞ {食|た}べて みて ください。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "d6304f017209063d758bcb6000b1f461",
       "ruby": "まどが {大|おお}きいですね。",
@@ -14866,6 +14922,14 @@
       "ruby": "핵심: 「まどを {開|あ}けましょうか」\n창문을 열어 줄지 묻는 제안이라 「부탁해요」가 맞습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "d28e6de98e65dfb39e390cf4ebbd9ab5",
+      "ruby": "あついですね。まどを {開|あ}けましょうか。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",
@@ -14909,6 +14973,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "897ccc79e55720a7f75e098e4d2e6787",
+      "ruby": "{山田|やまだ}さんは どの {人|ひと}ですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "382350f82e9d7661b82c07ac1e1b027f",
       "ruby": "ええ、お{大事|だいじ}に。",
@@ -14938,6 +15010,14 @@
       "ruby": "핵심: 「{早|はや}く {帰|かえ}っても いいですか」\n감기로 일찍 가도 되느냐는 허락 요청이라 「お{大事|だいじ}に」와 함께 허락합니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "9217796c543387c71fa532195252a178",
+      "ruby": "かぜを ひいたので、きょうは {早|はや}く {帰|かえ}っても いいですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",
@@ -14981,6 +15061,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "bd85b834276b601b07cd9d1ddd44038b",
+      "ruby": "{日曜日|にちようび}は {何|なに}を しましたか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "d7684c8e4dd616f2c2ee90a858c9bc4a",
       "ruby": "はい、{教|おし}えて もらいました。",
@@ -15013,6 +15101,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "655a36a76586a3f6c1dc5a9a7d18645c",
+      "ruby": "この {漢字|かんじ}の {読|よ}み{方|かた}を {教|おし}えて くれませんか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "57ed3d6d7ca8dc503d9d8578273a3f9b",
       "ruby": "うん、まどを {開|あ}けよう。",
@@ -15042,6 +15138,14 @@
       "ruby": "핵심: 「お{国|くに}は どちらですか」\n어느 나라 사람인지 묻는 정중한 표현이라 나라 이름으로 답합니다. 「どちら」는 방향을 묻는 것이 아닙니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "adb38bdc5db5256f7796e99c363c3eba",
+      "ruby": "お{国|くに}は どちらですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",
@@ -15085,6 +15189,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "738c69617b1850747e7f14bb1fbcc104",
+      "ruby": "この {電車|でんしゃ}は {東京|とうきょう}{駅|えき}に {止|と}まりますか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "2fb139c2f9d5871774a83982c5b50d8b",
       "ruby": "はい、はやく {話|はな}します。",
@@ -15125,6 +15237,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "e06ed82daaba1119233bb045afb1fb2e",
+      "ruby": "すみません、もう {少|すこ}し ゆっくり {話|はな}して いただけますか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "694eb7f8cb12e33e0845fa23c509f620",
       "ruby": "うーん、{海|うみ}に {行|い}きたいな。",
@@ -15162,6 +15282,14 @@
       "ruby": "핵심: 「{行|い}きたい ところは ある？」\n가고 싶은 곳이 있느냐는 질문이라 「바다에 가고 싶다」가 맞습니다.",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-01"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "36861e10f8d2edd416aef279e62cd773",
+      "ruby": "つぎの {休|やす}みに、どこか {行|い}きたい ところは ある？",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",

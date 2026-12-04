@@ -1,4 +1,6 @@
 import type { FuriganaSegment } from '@nihongo/contracts/question/get-question'
+import { listeningScriptSchema } from '@nihongo/contracts/question/listening'
+import { listeningScriptText } from '../content/furiganaTextList.js'
 import {
   toPassageFurigana,
   type PassageFuriganaRow
@@ -19,6 +21,14 @@ export interface ReviewedReadings {
   readonly explanationKoFurigana: Readings
   /** By option id. */
   readonly optionFurigana: ReadonlyMap<string, Readings>
+  /**
+   * JLP-1019: a listening dialogue's readings, one list per line with starts
+   * inside that line; null without reviewed readings. Absent for a question
+   * without a dialogue.
+   */
+  readonly listeningScriptFurigana?: ReadonlyArray<
+    readonly FuriganaSegment[]
+  > | null
 }
 
 export interface TextFuriganaRow extends PassageFuriganaRow {
@@ -86,12 +96,35 @@ export const findTextFurigana = async (
         }
       })
 
+/**
+ * JLP-1019: the dialogue's readings split into its lines. The row is made for
+ * the lines joined with a line break and no group holds a line break, so each
+ * group falls inside one line.
+ */
+const toScriptReadings = (
+  script: ReadonlyArray<{ readonly text: string }>,
+  row: TextFuriganaRow | undefined
+): FuriganaSegment[][] | null => {
+  const readings = toPassageFurigana(listeningScriptText(script), row)
+  if (readings === null) return null
+  let lineStart = 0
+  return script.map(({ text }) => {
+    const lineEnd = lineStart + Array.from(text).length
+    const line = readings
+      .filter(({ start }) => start >= lineStart && start < lineEnd)
+      .map((segment) => ({ ...segment, start: segment.start - lineStart }))
+    lineStart = lineEnd + 1
+    return line
+  })
+}
+
 export const toReviewedReadings = (
   version: {
     readonly id: string
     readonly questionText: string
     readonly explanationJa: string | null
     readonly explanationKo: string
+    readonly listeningScript?: unknown
   },
   options: ReadonlyArray<{ readonly id: string; readonly text: string }>,
   rows: readonly TextFuriganaRow[]
@@ -121,7 +154,15 @@ export const toReviewedReadings = (
           rows.find((row) => row.questionOptionId === option.id)
         )
       ])
-    )
+    ),
+    ...(version.listeningScript == null
+      ? {}
+      : {
+          listeningScriptFurigana: toScriptReadings(
+            listeningScriptSchema.parse(version.listeningScript),
+            rowFor('LISTENING_SCRIPT')
+          )
+        })
   }
 }
 
@@ -147,5 +188,12 @@ export const withReviewedReadings = <
           textFurigana: copy(readings.optionFurigana.get(option.id))
         })),
         explanationJaFurigana: copy(readings.explanationJaFurigana),
-        explanationKoFurigana: copy(readings.explanationKoFurigana)
+        explanationKoFurigana: copy(readings.explanationKoFurigana),
+        ...(readings.listeningScriptFurigana === undefined
+          ? {}
+          : {
+              listeningScriptFurigana:
+                readings.listeningScriptFurigana?.map((line) => copy(line)!) ??
+                null
+            })
       }

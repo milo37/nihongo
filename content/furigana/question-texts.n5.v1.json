@@ -8525,6 +8525,14 @@
     },
     {
       "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "f99edd7e2ee1e067c6292be604123785",
+      "ruby": "いま {何|なん}{時|じ}ですか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "d18774286e3c7db6e4c80071008372b5",
       "ruby": "ひとつ {百|ひゃく}{円|えん}です。",
@@ -8570,6 +8578,14 @@
       "ruby": "はい。あしたの {九|く}{時|じ}からです。",
       "reviewedBy": "content",
       "reviewedAt": "2026-12-04"
+    },
+    {
+      "subject": "LISTENING",
+      "target": "LISTENING_SCRIPT",
+      "textMd5": "a085ab3cb7f56d5143cf73ce5cb0bd7f",
+      "ruby": "すみません、しけんの {時間|じかん}、もう いちど いって ください。",
+      "reviewedBy": null,
+      "reviewedAt": null
     },
     {
       "subject": "LISTENING",
