@@ -801,17 +801,17 @@
         "difficulty": "NORMAL",
         "questionText": "日本料理が嫌いな（　）が、今日はあまり食べたくない。",
         "passage": null,
-        "explanationKo": "핵심: ~わけではない = ~인 것은 아니다(부분 부정)\n싫어하는 것은 아니지만 오늘은 먹고 싶지 않다는 뜻입니다. はずだ(~일 것이다)·ものだ(~인 법이다)·ことにする(~하기로 하다)는 뒤의 「が、…」와 뜻이 이어지지 않습니다.",
+        "explanationKo": "핵심: ~わけではない = ~인 것은 아니다(부분 부정)\n싫어하는 것은 아니지만 오늘은 먹고 싶지 않다는 뜻입니다. はずだった(~일 예정이었다)·ものではない(~해서는 안 된다)·ことにする(~하기로 하다)는 뒤의 「が、…」와 뜻이 이어지지 않습니다.",
         "explanationJa": null,
         "tagNames": ["grammar.scope-emphasis"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "はずだ"
+            "text": "はずだった"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "ものだ"
+            "text": "ものではない"
           },
           {
             "clientOptionKey": "option-3",
@@ -1164,17 +1164,17 @@
         "difficulty": "HARD",
         "questionText": "母に ＿＿ ★ ＿＿ ＿＿ わすれてしまった。　★に入るものはどれですか。",
         "passage": null,
-        "explanationKo": "핵심: 頼まれて いた + 명사 = 부탁받았던 ~\n바른 문장: 母に頼まれていた買い物をすっかりわすれてしまった。 「頼まれて いた」가 「買い物」를 꾸미고, 「すっかり」는 「わすれて しまった」 앞에 옵니다. ★ 자리(두 번째)는 「いた」입니다.",
+        "explanationKo": "핵심: 頼まれて いた + 명사 = 부탁받았던 ~\n바른 문장: 母に頼まれていた買い物をすっかりわすれてしまった。 「頼まれ」+「ていた」가 「買い物」를 꾸미고, 「すっかり」는 「わすれて しまった」 앞에 옵니다. ★ 자리(두 번째)는 「ていた」입니다.",
         "explanationJa": null,
         "tagNames": ["grammar.conjugation"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "頼まれて"
+            "text": "頼まれ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "いた"
+            "text": "ていた"
           },
           {
             "clientOptionKey": "option-3",

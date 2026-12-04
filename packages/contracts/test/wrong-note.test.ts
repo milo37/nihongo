@@ -287,7 +287,22 @@ describe('wrong-note contracts', () => {
         question: { ...listening, listeningAudio: null }
       }).question.listeningAudio
     ).toBeNull()
+    // JLP-1019: the dialogue's readings, one list per line.
+    const readings = [[{ start: 6, length: 1, reading: 'えき' }], []]
+    expect(
+      getWrongNoteResponseSchema.parse({
+        ...detail,
+        question: { ...listening, listeningScriptFurigana: readings }
+      }).question.listeningScriptFurigana
+    ).toEqual(readings)
+    expect(
+      getWrongNoteResponseSchema.parse({
+        ...detail,
+        question: { ...listening, listeningScriptFurigana: null }
+      }).question.listeningScriptFurigana
+    ).toBeNull()
     for (const question of [
+      { ...listening, listeningScriptFurigana: readings.slice(1) },
       { ...listening, listeningScript: [] },
       { ...listening, listeningScript: [{ speaker: 'X', text: 'はい' }] },
       { ...listening, listeningAudio: { key: 'short', durationMs: 1 } }

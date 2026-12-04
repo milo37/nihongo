@@ -119,3 +119,73 @@ describe('#1413 reviewed readings after the answer', () => {
     })
   })
 })
+
+describe('JLP-1019 listening dialogue readings', () => {
+  const version = {
+    id: 'v-1',
+    questionText: '',
+    explanationJa: null,
+    explanationKo: '설명',
+    listeningScript: [
+      { speaker: 'F', text: '駅は？' },
+      { speaker: 'M', text: 'あの駅です。' }
+    ]
+  }
+  const dialogue = '駅は？\nあの駅です。'
+  const scriptRow = (value: ReturnType<typeof reviewed>) => ({
+    target: 'LISTENING_SCRIPT',
+    questionVersionId: 'v-1',
+    questionOptionId: null,
+    ...value
+  })
+
+  it('검수된 대화 읽기를 줄마다 나누고, 시작 위치는 그 줄 안에서 센다', () => {
+    const readings = toReviewedReadings(
+      version,
+      [],
+      [
+        scriptRow(
+          reviewed(dialogue, [
+            { start: 0, length: 1, reading: 'えき' },
+            { start: 6, length: 1, reading: 'えき' }
+          ])
+        )
+      ]
+    )
+    expect(readings.listeningScriptFurigana).toEqual([
+      [{ start: 0, length: 1, reading: 'えき' }],
+      [{ start: 2, length: 1, reading: 'えき' }]
+    ])
+    expect(withReviewedReadings({ options: [] }, readings)).toMatchObject({
+      listeningScriptFurigana: [
+        [{ start: 0, length: 1, reading: 'えき' }],
+        [{ start: 2, length: 1, reading: 'えき' }]
+      ]
+    })
+  })
+
+  it('다른 글자·초안·줄바꿈을 넘는 묶음은 null, 대화가 없는 문제엔 필드가 없다', () => {
+    const readingsFor = (value: ReturnType<typeof reviewed>) =>
+      toReviewedReadings(version, [], [scriptRow(value)])
+        .listeningScriptFurigana
+    expect(readingsFor(reviewed('駅は？', EKI))).toBeNull()
+    expect(
+      readingsFor({ ...reviewed(dialogue, EKI), origin: 'AUTO' })
+    ).toBeNull()
+    expect(
+      readingsFor(reviewed(dialogue, [{ start: 2, length: 3, reading: 'x' }]))
+    ).toBeNull()
+    expect(
+      toReviewedReadings(version, [], []).listeningScriptFurigana
+    ).toBeNull()
+    const plain = toReviewedReadings(
+      { ...version, listeningScript: null },
+      [],
+      []
+    )
+    expect(plain).not.toHaveProperty('listeningScriptFurigana')
+    expect(withReviewedReadings({ options: [] }, plain)).not.toHaveProperty(
+      'listeningScriptFurigana'
+    )
+  })
+})

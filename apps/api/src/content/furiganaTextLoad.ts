@@ -10,7 +10,7 @@ import {
 /**
  * #1413: loads the reviewed entries of one level's text list into "Furigana"
  * as REVIEWED rows: one row for every question version (question text,
- * explanations) or option of that level whose text is the entry's text, so
+ * explanations, JLP-1019 listening dialogue) or option of that level whose text is the entry's text, so
  * every version that kept the text keeps its readings. The file is the whole
  * list of its level: a row of that level whose text left the file or is no
  * longer reviewed is deleted. Passage rows are not touched.
@@ -132,24 +132,46 @@ const furiganaColumns = `furigana."id"::text AS "furiganaId",
     to_char(furigana."reviewedAt" AT TIME ZONE 'UTC', 'YYYY-MM-DD')
       AS "reviewedAt"`
 
-const versionText = (target: FuriganaTextTarget, column: string): string =>
+const versionText = (
+  target: FuriganaTextTarget,
+  text: string,
+  where: string
+): string =>
   `SELECT '${target}' AS "target", version."id"::text AS "keyId",
     version."subject"::text AS "subject",
-    md5(version."${column}") AS "textMd5", ${furiganaColumns}
+    md5(${text}) AS "textMd5", ${furiganaColumns}
   FROM "QuestionVersion" AS version
   LEFT JOIN "Furigana" AS furigana
     ON furigana."questionVersionId" = version."id"
     AND furigana."target" = '${target}'
   WHERE version."level" = $1::"JlptLevel"
-    AND version."${column}" IS NOT NULL`
+    AND ${where}`
+
+const versionColumn = (target: FuriganaTextTarget, column: string): string =>
+  versionText(target, `version."${column}"`, `version."${column}" IS NOT NULL`)
+
+/**
+ * JLP-1019: a listening dialogue's text, as listeningScriptText makes it: the
+ * "text" of every line in order, joined with a line break.
+ */
+export const listeningScriptTextSql = (script: string): string =>
+  `(SELECT string_agg(line."value" ->> 'text', E'\\n'
+      ORDER BY line."ordinality")
+    FROM jsonb_array_elements(${script})
+      WITH ORDINALITY AS line("value", "ordinality"))`
 
 /**
  * Every question text, explanation and option of one level ($1) with its
  * furigana row, if any.
  */
-export const FURIGANA_TEXT_ROWS_SQL = `${versionText('QUESTION_TEXT', 'questionText')}
-  UNION ALL ${versionText('EXPLANATION_JA', 'explanationJa')}
-  UNION ALL ${versionText('EXPLANATION_KO', 'explanationKo')}
+export const FURIGANA_TEXT_ROWS_SQL = `${versionColumn('QUESTION_TEXT', 'questionText')}
+  UNION ALL ${versionColumn('EXPLANATION_JA', 'explanationJa')}
+  UNION ALL ${versionColumn('EXPLANATION_KO', 'explanationKo')}
+  UNION ALL ${versionText(
+    'LISTENING_SCRIPT',
+    listeningScriptTextSql('version."listeningScript"'),
+    'version."listeningScript" IS NOT NULL'
+  )}
   UNION ALL SELECT 'OPTION' AS "target", question_option."id"::text AS "keyId",
     version."subject"::text AS "subject",
     md5(question_option."text") AS "textMd5", ${furiganaColumns}

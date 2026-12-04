@@ -36,6 +36,11 @@ import {
   type RushWordRow
 } from '../content/rushWordList.js'
 import {
+  FURIGANA_TEXT_ROWS_SQL,
+  listeningScriptTextSql
+} from '../content/furiganaTextLoad.js'
+import { listeningScriptText } from '../content/furiganaTextList.js'
+import {
   FURIGANA_PASSAGE_ROWS_SQL,
   applyFuriganaLoad,
   planFuriganaLoad,
@@ -823,10 +828,12 @@ describe('question catalog PostgreSQL integration', () => {
           VALUES (${target}::"FuriganaTarget", ${version?.id}::uuid,
             md5(${text}), '[]', 'AUTO')
         `
+        // JLP-1019: a listening dialogue's readings take the version key too.
         for (const target of [
           'QUESTION_TEXT',
           'EXPLANATION_JA',
-          'EXPLANATION_KO'
+          'EXPLANATION_KO',
+          'LISTENING_SCRIPT'
         ]) {
           expect(await insertVersion(target)).toBe(1)
         }
@@ -839,6 +846,10 @@ describe('question catalog PostgreSQL integration', () => {
           () => insert('EXPLANATION_KO', 'AUTO', null),
           'Furigana_target_check'
         )
+        await refuses(
+          () => insert('LISTENING_SCRIPT', 'AUTO', null),
+          'Furigana_target_check'
+        )
         throw rollback
       })
     ).rejects.toBe(rollback)
@@ -848,6 +859,48 @@ describe('question catalog PostgreSQL integration', () => {
         SELECT count(*) FROM "Furigana"
       `
     ).toEqual([{ count: 0n }])
+  })
+
+  it('JLP-1019 the load reads a listening dialogue as the same text the list keys', async () => {
+    if (!isCurrentSourceIntegration) return
+    const script = [
+      { speaker: 'F', text: '駅はどこですか。' },
+      { speaker: 'M', text: 'あの　角を　右です。' },
+      { speaker: 'N', text: '女の人は　どこへ　行きますか。' }
+    ]
+    const [row] = await fixtureDatabase.client.$queryRawUnsafe<
+      { text: string; textMd5: string }[]
+    >(
+      `SELECT ${listeningScriptTextSql('$1::jsonb')} AS "text",
+        md5(${listeningScriptTextSql('$1::jsonb')}) AS "textMd5"`,
+      JSON.stringify(script)
+    )
+    expect(row).toEqual({
+      text: listeningScriptText(script),
+      textMd5: md5(listeningScriptText(script))
+    })
+    // The whole row query runs; every dialogue row is keyed by its version.
+    for (const level of ['N5', 'N1']) {
+      const rows = await fixtureDatabase.client.$queryRawUnsafe<
+        { target: string; keyId: string; textMd5: string }[]
+      >(FURIGANA_TEXT_ROWS_SQL, level)
+      for (const scriptRow of rows.filter(
+        ({ target }) => target === 'LISTENING_SCRIPT'
+      )) {
+        const version =
+          await fixtureDatabase.client.questionVersion.findUniqueOrThrow({
+            where: { id: scriptRow.keyId },
+            select: { listeningScript: true }
+          })
+        expect(scriptRow.textMd5).toBe(
+          md5(
+            listeningScriptText(
+              version.listeningScript as Array<{ text: string }>
+            )
+          )
+        )
+      }
+    }
   })
 
   it('검수된 지문 후리가나만 넣고, 학습 문제 읽기는 그 글자에 맞는 검수본만 돌려준다 (#1182)', async () => {

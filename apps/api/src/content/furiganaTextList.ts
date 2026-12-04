@@ -10,8 +10,8 @@ import { md5 } from './furiganaPassageList.js'
  * version or option with that text. Like the passage list, the generator
  * writes AUTO entries and a reviewer corrects the ruby and fills reviewedBy
  * and reviewedAt. A listening question brings its question text, options
- * and explanations too (the planned script list never came); its script has
- * no readings yet.
+ * and explanations too, and (JLP-1019) its dialogue as LISTENING_SCRIPT: the
+ * text of every line in order, joined with a line break (listeningScriptText).
  */
 export const FURIGANA_TEXT_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
 const SUBJECTS = ['VOCABULARY', 'GRAMMAR', 'READING', 'LISTENING'] as const
@@ -19,8 +19,18 @@ export const FURIGANA_TEXT_TARGETS = [
   'QUESTION_TEXT',
   'OPTION',
   'EXPLANATION_JA',
-  'EXPLANATION_KO'
+  'EXPLANATION_KO',
+  'LISTENING_SCRIPT'
 ] as const
+
+/**
+ * JLP-1019: the one text a listening dialogue's readings are made for. The
+ * load computes the same text in SQL; the audio key reads the lines, never
+ * this text or its readings.
+ */
+export const listeningScriptText = (
+  script: ReadonlyArray<{ readonly text: string }>
+): string => script.map(({ text }) => text).join('\n')
 
 const entrySchema = z
   .object({
@@ -157,7 +167,11 @@ export const collectImportedTexts = (
       questionText: textSchema,
       explanationJa: textSchema,
       explanationKo: textSchema,
-      options: z.array(z.object({ text: z.string() })).optional()
+      options: z.array(z.object({ text: z.string() })).optional(),
+      script: z
+        .array(z.object({ text: z.string() }))
+        .nullable()
+        .optional()
     })
   })
   const fileSchema = z.object({ items: z.array(itemSchema) })
@@ -192,6 +206,9 @@ export const collectImportedTexts = (
         'EXPLANATION_KO',
         shown?.explanationKo ?? content.explanationKo
       )
+      if (content.script) {
+        add(content, 'LISTENING_SCRIPT', listeningScriptText(content.script))
+      }
     }
   }
   return texts
@@ -243,7 +260,10 @@ export const planFuriganaTextList = (
           reviewedRuby.get(textMd5) ??
           (text.target === 'EXPLANATION_KO'
             ? draftKoreanRuby(text.text, draft)
-            : draft(text.text)),
+            : text.target === 'LISTENING_SCRIPT'
+              ? // One draft per line, so no reading spans two lines.
+                text.text.split('\n').map(draft).join('\n')
+              : draft(text.text)),
         reviewedBy: null,
         reviewedAt: null
       }

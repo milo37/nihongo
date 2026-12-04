@@ -6,18 +6,20 @@
 #   bash scripts/explanation-ja-publish.sh dry-run reading-r3-bias      # reading round 3 options, 137 questions (#1405)
 #   bash scripts/explanation-ja-publish.sh dry-run option-bias-p1       # option bias first fix, 329 questions (#1405)
 #   bash scripts/explanation-ja-publish.sh dry-run option-bias-p2       # option bias second fix, 115 questions (#1436)
+#   bash scripts/explanation-ja-publish.sh dry-run option-bias-p3       # option bias third fix, 8 N3 questions (#1405)
 # Sends files/explanation-ja-publish.sh (or files/<group>-publish.sh) to the host (SSM AWS-RunShellScript),
 # waits (at most 31 minutes), and prints the status and the command's JSON line only.
 set -euo pipefail
 mode="${1:-}"
-case "$mode" in dry-run|confirm) ;; *) echo "usage: $0 dry-run|confirm [kanji-reading-kana|reading-r3-bias|option-bias-p1|option-bias-p2]" >&2; exit 2 ;; esac
+case "$mode" in dry-run|confirm) ;; *) echo "usage: $0 dry-run|confirm [kanji-reading-kana|reading-r3-bias|option-bias-p1|option-bias-p2|option-bias-p3]" >&2; exit 2 ;; esac
 case "${2:-}" in
   "") host=files/explanation-ja-publish.sh; label=explanation-ja-publish ;;
   kanji-reading-kana) host=files/kanji-reading-kana-publish.sh; label=kanji-reading-kana-publish ;;
   reading-r3-bias) host=files/reading-r3-bias-publish.sh; label=reading-r3-bias-publish ;;
   option-bias-p1) host=files/option-bias-p1-publish.sh; label=option-bias-p1-publish ;;
   option-bias-p2) host=files/option-bias-p2-publish.sh; label=option-bias-p2-publish ;;
-  *) echo "usage: $0 dry-run|confirm [kanji-reading-kana|reading-r3-bias|option-bias-p1|option-bias-p2]" >&2; exit 2 ;;
+  option-bias-p3) host=files/option-bias-p3-publish.sh; label=option-bias-p3-publish ;;
+  *) echo "usage: $0 dry-run|confirm [kanji-reading-kana|reading-r3-bias|option-bias-p1|option-bias-p2|option-bias-p3]" >&2; exit 2 ;;
 esac
 iid="${INSTANCE_ID:-$(terraform output -raw instance_id)}"
 params="$(python3 - "$mode" "$host" <<'PY'
