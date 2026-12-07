@@ -3,6 +3,8 @@
  * text can echo request bodies, tokens or connection strings, so only the
  * first line of the first failure is kept, every environment value and every
  * secret-shaped value is masked, and the result is cut to 200 characters.
+ * The assertion difference (summarizeFailureDiff) gets the same masking per
+ * line.
  */
 export const FAILURE_SUMMARY_MAX_LENGTH = 200
 
@@ -70,18 +72,9 @@ const maskEnvironmentValues = (
     value
   )
 
-export const summarizeFailureMessage = (
-  message: string | undefined,
-  environment: NodeJS.ProcessEnv
-): string => {
-  const firstLine =
-    stripInvisible(stripAnsi(message ?? ''))
-      .split(/\r?\n/u)
-      .map((line) => line.trim())
-      .find((line) => line.length > 0) ?? ''
-  if (firstLine.length === 0) return 'no failure message'
+const environmentValuesOf = (environment: NodeJS.ProcessEnv) =>
   // Longest first so a value that contains another is masked whole.
-  const environmentValues = [
+  [
     ...new Set(
       Object.values(environment)
         .filter((value): value is string => typeof value === 'string')
@@ -90,8 +83,10 @@ export const summarizeFailureMessage = (
   ]
     .filter((value) => value.length >= MINIMUM_MASKED_ENVIRONMENT_VALUE_LENGTH)
     .toSorted((left, right) => right.length - left.length)
+
+const maskLine = (line: string, environmentValues: readonly string[]) => {
   let masked = maskEnvironmentValues(
-    percentDecode(maskEnvironmentValues(firstLine, environmentValues)),
+    percentDecode(maskEnvironmentValues(line, environmentValues)),
     environmentValues
   )
   for (const [pattern, replacement] of SECRET_PATTERNS)
@@ -102,4 +97,40 @@ export const summarizeFailureMessage = (
   return masked.length > FAILURE_SUMMARY_MAX_LENGTH
     ? `${masked.slice(0, FAILURE_SUMMARY_MAX_LENGTH - 1)}…`
     : masked
+}
+
+export const summarizeFailureMessage = (
+  message: string | undefined,
+  environment: NodeJS.ProcessEnv
+): string => {
+  const firstLine =
+    stripInvisible(stripAnsi(message ?? ''))
+      .split(/\r?\n/u)
+      .map((line) => line.trim())
+      .find((line) => line.length > 0) ?? ''
+  if (firstLine.length === 0) return 'no failure message'
+  return maskLine(firstLine, environmentValuesOf(environment))
+}
+
+export const FAILURE_DIFF_MAX_LINES = 60
+
+/**
+ * The expected/received difference of a failed assertion, which the first
+ * line leaves out (an object is printed as "{ …(13) }"), so a flaky failure
+ * names the value that differed. Each line is masked like the summary line;
+ * blank lines go and at most FAILURE_DIFF_MAX_LINES lines are kept.
+ */
+export const summarizeFailureDiff = (
+  diff: string | undefined,
+  environment: NodeJS.ProcessEnv
+): string[] => {
+  const environmentValues = environmentValuesOf(environment)
+  const lines = stripInvisible(stripAnsi(diff ?? ''))
+    .split(/\r?\n/u)
+    .map((line) => line.trimEnd())
+    .filter((line) => line.trim().length > 0)
+  const kept = lines
+    .slice(0, FAILURE_DIFF_MAX_LINES)
+    .map((line) => maskLine(line, environmentValues))
+  return lines.length > FAILURE_DIFF_MAX_LINES ? [...kept, '…'] : kept
 }

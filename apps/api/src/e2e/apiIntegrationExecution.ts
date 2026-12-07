@@ -9,7 +9,45 @@ import os from 'node:os'
 import path from 'node:path'
 import { PINNED_MIGRATIONS } from '../db/migrationManifest.js'
 import { apiIntegrationManifest } from './apiIntegrationManifest.js'
-import { summarizeFailureMessage } from './failureSummary.js'
+import { fileURLToPath } from 'node:url'
+import { failureDiffFileOf, type FailureDiff } from './failureDiffReporter.js'
+import {
+  summarizeFailureDiff,
+  summarizeFailureMessage
+} from './failureSummary.js'
+
+const failureDiffReporter = fileURLToPath(
+  new URL('./failureDiffReporter.ts', import.meta.url)
+)
+
+/** Masked assertion differences of one failed file, for the CI log. */
+export interface FailureDetail {
+  readonly test: string
+  readonly lines: readonly string[]
+}
+
+const readFailureDetails = async (
+  outputFile: string,
+  environment: NodeJS.ProcessEnv
+): Promise<FailureDetail[]> => {
+  let diffs: unknown
+  try {
+    diffs = JSON.parse(await readFile(failureDiffFileOf(outputFile), 'utf8'))
+  } catch {
+    return []
+  }
+  if (!Array.isArray(diffs)) return []
+  return (diffs as Partial<FailureDiff>[])
+    .filter(
+      (entry): entry is FailureDiff =>
+        typeof entry?.test === 'string' && typeof entry.diff === 'string'
+    )
+    .map(({ test, diff }) => ({
+      test,
+      lines: summarizeFailureDiff(diff, environment)
+    }))
+    .filter(({ lines }) => lines.length > 0)
+}
 
 export const assertSsoBootstrapMigrationHistory = (
   expected: readonly { name: string; checksum: string }[],
@@ -674,6 +712,10 @@ export const runApiIntegrationManifestVitestFile = async ({
             ? ['--testNamePattern', ssoCases[selectedSsoCase].pattern]
             : []),
           '--reporter=json',
+          // Sanitized SSO reports keep their fixed output.
+          ...(preserveSanitizedReport
+            ? []
+            : [`--reporter=${failureDiffReporter}`]),
           `--outputFile=${outputFile}`
         ],
         environment
@@ -735,6 +777,12 @@ export const runApiIntegrationManifestVitestFile = async ({
                 )}`
             )
       )
+      const failureDetails = preserveSanitizedReport
+        ? []
+        : await readFailureDetails(outputFile, {
+            ...process.env,
+            ...environment
+          })
       throw Object.assign(
         new Error(
           `Integration process failed: ${testFile}; ` +
@@ -746,7 +794,12 @@ export const runApiIntegrationManifestVitestFile = async ({
         ),
         // Test names come from the test source, never from a failure, so the
         // database runner can print them (JLP-833).
-        preserveSanitizedReport ? {} : { failedTests }
+        preserveSanitizedReport
+          ? {}
+          : {
+              failedTests,
+              ...(failureDetails.length > 0 ? { failureDetails } : {})
+            }
       )
     }
     const result = JSON.parse(
@@ -786,6 +839,7 @@ export const runApiIntegrationManifestVitestFile = async ({
       }
     } finally {
       await rm(outputFile, { force: true })
+      await rm(failureDiffFileOf(outputFile), { force: true })
     }
   }
 }
