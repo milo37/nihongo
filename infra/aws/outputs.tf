@@ -60,3 +60,13 @@ output "push_parameter_names" {
   description = "SecureString names for the daily web push key pair (#1046)."
   value       = [for name in local.push_parameter_names : "${local.param_path}/${name}"]
 }
+
+# GitHub variable PRODUCTION_CONTENT_PREVIEW_ROLE_ARN (.github/workflows/prod-content.yml).
+output "content_preview_role_arn" {
+  value = aws_iam_role.github_content_preview.arn
+}
+
+# GitHub variable PRODUCTION_CONTENT_AUDIO_COPY_ROLE_ARN (.github/workflows/prod-content.yml).
+output "content_audio_copy_role_arn" {
+  value = aws_iam_role.github_content_audio_copy.arn
+}
