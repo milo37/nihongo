@@ -99,14 +99,16 @@ export const koCoreResources = {
     login: '로그인',
     routeChanged: '{{route}} 화면이에요.',
     documentTitle: '{{route}} | 하루마루',
+    // #1268: the home page's description (search plan, final).
     metaDescription:
-      'JLPT N5~N1 문제를 풀고, 틀린 문제는 다시 풀어 보는 하루마루',
+      '짧게 풀고 틀린 문제만 다시 보는 JLPT 공부. N5~N1 문자·어휘, 문법, 독해, 청해를 풀어 보세요.',
     // #981: the public pages describe themselves; the rest use metaDescription.
     metaDescriptions: {
       practiceSetup:
         'JLPT 급수와 과목만 고르면 문제 한 세트를 바로 풀 수 있어요.',
       legal: '하루마루 이용약관과 개인정보 처리방침을 안내해요.',
-      support: '하루마루 문제 오류 신고와 문의 방법을 안내해요.'
+      support: '하루마루 문제 오류 신고와 문의 방법을 안내해요.',
+      subjects: '문자·어휘, 문법, 독해, 청해에서 어떤 문제가 나오는지 안내해요.'
     },
     routes: {
       home: '홈',
@@ -125,6 +127,7 @@ export const koCoreResources = {
       account: '마이페이지',
       accountData: '계정·데이터',
       support: '신고·문의',
+      subjects: '과목 소개',
       adminQuestionNew: '문제 등록',
       adminQuestionImport: '문제 가져오기',
       adminQuestionDetail: '문제 상세',
@@ -318,6 +321,10 @@ export const koCoreResources = {
     }
   },
   home: {
+    // #1268: the subjects page (/subjects); its title follows the search plan.
+    subjectsPage: {
+      title: 'JLPT 과목별 문제 유형'
+    },
     today: {
       guestGreeting:
         '로그인 없이 하루 {{total}}번, {{count}}문제씩 풀 수 있어요',

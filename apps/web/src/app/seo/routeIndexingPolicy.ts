@@ -5,11 +5,11 @@
 // lists equal.
 export const INDEXED_PATHS: readonly string[] = [
   '/',
-  '/practice',
+  '/subjects',
   '/legal',
   '/support',
   '/ja',
-  '/ja/practice',
+  '/ja/subjects',
   '/ja/legal',
   '/ja/support'
 ]

@@ -34,14 +34,14 @@ const indexHtml = `<!doctype html>
 `
 
 const alternates = [
-  { hreflang: 'ko', href: 'https://harumaru.app/practice' },
-  { hreflang: 'ja', href: 'https://harumaru.app/ja/practice' },
-  { hreflang: 'x-default', href: 'https://harumaru.app/practice' }
+  { hreflang: 'ko', href: 'https://harumaru.app/subjects' },
+  { hreflang: 'ja', href: 'https://harumaru.app/ja/subjects' },
+  { hreflang: 'x-default', href: 'https://harumaru.app/subjects' }
 ]
 
 describe('renderPublicPageHtml (#981, #1268)', () => {
   const html = renderPublicPageHtml(indexHtml, {
-    path: '/ja/practice',
+    path: '/ja/subjects',
     locale: 'ja',
     title: '練習 | ハルまる',
     description: 'レベルと"科目" & セット',
@@ -52,13 +52,13 @@ describe('renderPublicPageHtml (#981, #1268)', () => {
   it('writes the page title, description, share text and canonical', () => {
     expect(html).toContain('<title>練習 | ハルまる</title>')
     expect(html).toContain(
-      '<link rel="canonical" href="https://harumaru.app/ja/practice" />'
+      '<link rel="canonical" href="https://harumaru.app/ja/subjects" />'
     )
     expect(html).toContain(
       '<meta property="og:title" content="練習 | ハルまる" />'
     )
     expect(html).toContain(
-      '<meta property="og:url" content="https://harumaru.app/ja/practice" />'
+      '<meta property="og:url" content="https://harumaru.app/ja/subjects" />'
     )
     expect(html).toContain('<meta property="og:locale" content="ja_JP" />')
     expect(html.match(/レベルと&quot;科目&quot; &amp; セット/gu)).toHaveLength(
@@ -69,16 +69,16 @@ describe('renderPublicPageHtml (#981, #1268)', () => {
   it('names the page language and its language alternates', () => {
     expect(html).toContain('<html lang="ja">')
     expect(html).toContain(
-      '<link rel="alternate" data-prerender hreflang="ko" href="https://harumaru.app/practice" />'
+      '<link rel="alternate" data-prerender hreflang="ko" href="https://harumaru.app/subjects" />'
     )
     expect(html).toContain(
-      '<link rel="alternate" data-prerender hreflang="ja" href="https://harumaru.app/ja/practice" />'
+      '<link rel="alternate" data-prerender hreflang="ja" href="https://harumaru.app/ja/subjects" />'
     )
     expect(html).toContain(
-      '<link rel="alternate" data-prerender hreflang="x-default" href="https://harumaru.app/practice" />'
+      '<link rel="alternate" data-prerender hreflang="x-default" href="https://harumaru.app/subjects" />'
     )
     expect(html).toContain(
-      '<meta data-prerender name="nihongo-prerender" content="ja:/ja/practice" />'
+      '<meta data-prerender name="nihongo-prerender" content="ja:/ja/subjects" />'
     )
   })
 
@@ -150,11 +150,11 @@ describe('publicPageHtmlList (#1268)', () => {
   it('lists the 8 public pages, Korean then Japanese', () => {
     expect(pages.map(({ path }) => path)).toEqual([
       '/',
-      '/practice',
+      '/subjects',
       '/legal',
       '/support',
       '/ja',
-      '/ja/practice',
+      '/ja/subjects',
       '/ja/legal',
       '/ja/support'
     ])
@@ -176,22 +176,35 @@ describe('publicPageHtmlList (#1268)', () => {
     expect(ko?.alternates).toEqual(alternates)
   })
 
-  it('has real text for the page, and no listening or past-exam claims', () => {
+  it('has real text for the page, and no past-exam or price claims', () => {
     for (const page of pages) {
       expect(page.bodyHtml).toMatch(/^<h1>.+<\/h1><p>.+<\/p>/u)
       // The legal page's own sentence says the questions are not past exams.
       const text = `${page.title}${page.description}`
-      expect(text).not.toMatch(/청해|聴解|기출|過去問/u)
+      expect(text).not.toMatch(/기출|過去問|무료|無料/u)
     }
-    expect(pages[0]?.bodyHtml).toContain(
-      '<li>JLPT N3: 문자·어휘 · 문법 · 독해</li>'
+    // Home: the plan's title and a way to start.
+    expect(pages[0]?.title).toBe('JLPT 문제 풀이와 오답노트 | 하루마루')
+    expect(pages[4]?.title).toBe('JLPTの問題練習と間違いノート | ハルまる')
+    expect(pages[0]?.bodyHtml).toContain('<a href="/practice">문제 풀기</a>')
+    // Subjects: the four subjects with the app's own one-line descriptions.
+    expect(pages[1]?.title).toBe('JLPT 과목별 문제 유형 | 하루마루')
+    expect(pages[1]?.bodyHtml).toContain(
+      '<h2>청해</h2><p>대화·설명 듣고 답하기</p>'
     )
-    expect(pages[4]?.bodyHtml).toContain(
-      '<li>JLPT N3: 文字・語彙・文法・読解</li>'
-    )
+    expect(pages[5]?.bodyHtml.match(/<h2>/gu)).toHaveLength(4)
+    // The information pages: the app's own title and description.
+    expect(pages[2]).toMatchObject({
+      title: '이용 안내 | 하루마루',
+      description: '하루마루 이용약관과 개인정보 처리방침을 안내해요.'
+    })
+    expect(pages[7]).toMatchObject({
+      title: '報告・お問い合わせ | ハルまる',
+      description: 'ハルまるの問題の誤りの報告とお問い合わせ方法のご案内です。'
+    })
   })
-  // #982
-  it("writes WebSite JSON-LD in each home page's language, with one shared Organization", () => {
+  // #982 #1268: WebSite only, on the two home pages.
+  it("writes WebSite JSON-LD in each home page's language, and nothing else", () => {
     const expected = {
       ko: { name: '하루마루', home: 'https://harumaru.app/' },
       ja: { name: 'ハルまる', home: 'https://harumaru.app/ja' }
@@ -208,29 +221,14 @@ describe('publicPageHtmlList (#1268)', () => {
         )
       ]
       expect(blocks).toHaveLength(1)
-      const data = JSON.parse(blocks[0]?.[1] ?? '{}') as {
-        '@context': string
-        '@graph': Record<string, unknown>[]
-      }
-      expect(data['@context']).toBe('https://schema.org')
-      const [site, organization] = data['@graph']
       const { name, home } = expected[page.locale]
-      expect(site).toMatchObject({
+      expect(JSON.parse(blocks[0]?.[1] ?? '{}')).toEqual({
+        '@context': 'https://schema.org',
         '@type': 'WebSite',
         name,
         url: home,
         inLanguage: page.locale
       })
-      // One Organization, the same on both pages.
-      expect(organization).toEqual({
-        '@type': 'Organization',
-        '@id': 'https://harumaru.app/#organization',
-        name: '하루마루',
-        alternateName: 'ハルまる',
-        url: 'https://harumaru.app/',
-        logo: 'https://harumaru.app/icons/icon-512.png'
-      })
-      expect(blocks[0]?.[1]).not.toMatch(/@[a-z0-9-]+\.[a-z]|mailto|email/iu)
     }
   })
 

@@ -24,11 +24,11 @@ describe('route indexing policy', () => {
 
   it.each([
     '/',
-    '/practice',
+    '/subjects',
     '/legal',
     '/support',
     '/ja',
-    '/ja/practice',
+    '/ja/subjects',
     '/ja/legal',
     '/ja/support'
   ])('indexes the public pages listed in the sitemap: %s', (pathname) => {
@@ -36,6 +36,9 @@ describe('route indexing policy', () => {
   })
 
   it.each([
+    // #1268: practice stays a screen, without its own page text.
+    '/practice',
+    '/ja/practice',
     '/practice/',
     '/ja/',
     '/ja/login',

@@ -11,7 +11,8 @@ import type { RouteLabelKey } from '../../i18n/routePresentation'
 const pageDescriptionKeys = {
   'routes.practiceSetup': 'metaDescriptions.practiceSetup',
   'routes.legal': 'metaDescriptions.legal',
-  'routes.support': 'metaDescriptions.support'
+  'routes.support': 'metaDescriptions.support',
+  'routes.subjects': 'metaDescriptions.subjects'
 } as const
 
 type DocumentMetadataOptions = {

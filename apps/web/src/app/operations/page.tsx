@@ -7,6 +7,9 @@ import type { OperationsInformationPageKind } from '@app/operations/operationsCo
 import { useGetLegalSettings } from '@app/operations/hooks/useGetLegalSettings'
 import { legalEffectiveDate } from '@app/operations/legalSettings'
 import type { LegalSettings } from '@app/operations/legalSettings'
+// #1268: the subjects page shares this file (and its loading) with the
+// information pages it looks like.
+export { SubjectsPage } from '@app/operations/SubjectsPage'
 
 type OperationsInformationPageProps = {
   page: OperationsInformationPageKind

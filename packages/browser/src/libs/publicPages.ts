@@ -1,9 +1,11 @@
 // #1268: the public pages a visitor can open without signing in, in Korean and
 // (under /ja) in Japanese. The router, the indexing policy, the build's page
 // copies and public/sitemap.xml all follow this one list.
+// #1268 step 2: the subjects page replaces /practice, which stays a working
+// screen but is no longer indexed (no text of its own to read).
 export const PUBLIC_PAGE_PATHS = [
   '/',
-  '/practice',
+  '/subjects',
   '/legal',
   '/support'
 ] as const
