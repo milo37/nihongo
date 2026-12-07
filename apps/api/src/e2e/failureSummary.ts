@@ -72,13 +72,21 @@ const maskEnvironmentValues = (
     value
   )
 
+// A value is also masked as a failure prints it: JSON-escaped (\" and \\),
+// and line by line when it spans lines (a diff shows each line apart).
+const printedForms = (value: string): string[] => {
+  const forms = [value, percentDecode(value)]
+  for (const line of value.split(/\r?\n/u)) forms.push(line)
+  return forms.flatMap((form) => [form, JSON.stringify(form).slice(1, -1)])
+}
+
 const environmentValuesOf = (environment: NodeJS.ProcessEnv) =>
   // Longest first so a value that contains another is masked whole.
   [
     ...new Set(
       Object.values(environment)
         .filter((value): value is string => typeof value === 'string')
-        .flatMap((value) => [value, percentDecode(value)])
+        .flatMap(printedForms)
     )
   ]
     .filter((value) => value.length >= MINIMUM_MASKED_ENVIRONMENT_VALUE_LENGTH)
@@ -117,7 +125,8 @@ export const FAILURE_DIFF_MAX_LINES = 60
 /**
  * The expected/received difference of a failed assertion, which the first
  * line leaves out (an object is printed as "{ …(13) }"), so a flaky failure
- * names the value that differed. Each line is masked like the summary line;
+ * names the value that differed. Environment values are masked in the whole
+ * text first, then each line is masked like the summary line;
  * blank lines go and at most FAILURE_DIFF_MAX_LINES lines are kept.
  */
 export const summarizeFailureDiff = (
@@ -125,7 +134,12 @@ export const summarizeFailureDiff = (
   environment: NodeJS.ProcessEnv
 ): string[] => {
   const environmentValues = environmentValuesOf(environment)
-  const lines = stripInvisible(stripAnsi(diff ?? ''))
+  // The whole text first, so a value that spans lines is masked whole.
+  const text = stripInvisible(stripAnsi(diff ?? ''))
+  const lines = maskEnvironmentValues(
+    percentDecode(maskEnvironmentValues(text, environmentValues)),
+    environmentValues
+  )
     .split(/\r?\n/u)
     .map((line) => line.trimEnd())
     .filter((line) => line.trim().length > 0)

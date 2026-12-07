@@ -73,6 +73,38 @@ describe('masked failure difference (flaky integration diagnosis)', () => {
       expect(lines).not.toContain(secret)
   })
 
+  it('masks an environment value that spans lines, whole and line by line', () => {
+    const multiLine = {
+      ...environment,
+      PRIVATE_BLOCK: 'qaLine1SECRETpart11\nqaLine2SECRETpart99'
+    }
+    const whole = summarizeFailureDiff(
+      `+   "a": before${multiLine.PRIVATE_BLOCK}after,`,
+      multiLine
+    ).join('\n')
+    // vitest prints a multi-line string with each line on its own diff line.
+    const split = summarizeFailureDiff(
+      ['+   "a": "qaLine1SECRETpart11', '+ qaLine2SECRETpart99",'].join('\n'),
+      multiLine
+    ).join('\n')
+    for (const output of [whole, split]) {
+      expect(output).not.toContain('qaLine1SECRETpart11')
+      expect(output).not.toContain('qaLine2SECRETpart99')
+    }
+  })
+
+  it('masks an environment value printed JSON-escaped', () => {
+    const quoted = { ...environment, QUOTED_VALUE: 'ab"cd\\efghij' }
+    const escaped = JSON.stringify(quoted.QUOTED_VALUE).slice(1, -1)
+    expect(escaped).toBe('ab\\"cd\\\\efghij')
+    const output = summarizeFailureDiff(
+      `+   "value": "${escaped}",`,
+      quoted
+    ).join('\n')
+    expect(output).not.toContain('efghij')
+    expect(output).toContain('<env>')
+  })
+
   it(`keeps at most ${FAILURE_DIFF_MAX_LINES} lines`, () => {
     const lines = summarizeFailureDiff(
       Array.from({ length: 100 }, (_, index) => `+ line ${index}`).join('\n'),
