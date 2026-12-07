@@ -113,9 +113,12 @@ data "aws_iam_policy_document" "github_content_preview" {
       aws_ssm_document.content["preview"].arn,
     ]
   }
+  # GetCommandInvocation has no resource-level permissions (IAM service
+  # authorization reference: no resource types, no condition keys), so "*" is
+  # the only form. The job reads the result of the command it just sent.
   statement {
     sid       = "ReadCommandResult"
-    actions   = ["ssm:GetCommandInvocation", "ssm:ListCommandInvocations"]
+    actions   = ["ssm:GetCommandInvocation"]
     resources = ["*"]
   }
   statement {
@@ -154,4 +157,33 @@ resource "aws_iam_role_policy" "github_content_apply" {
   name   = "content-apply"
   role   = aws_iam_role.github_deploy.id
   policy = data.aws_iam_policy_document.github_content_apply.json
+}
+
+# Passage audio STAGING -> PROD copy (approved job, environment production):
+# its own role, so the IAM policy itself allows new keys only. A PutObject
+# without If-None-Match: * is refused; with it, S3 refuses an existing key.
+# The audio generator role (audio.tf) stays as it is.
+resource "aws_iam_role" "github_content_audio_copy" {
+  name                 = "${local.name}-github-content-audio-copy"
+  assume_role_policy   = data.aws_iam_policy_document.github_assume.json
+  max_session_duration = 3600
+}
+
+data "aws_iam_policy_document" "github_content_audio_copy" {
+  statement {
+    sid       = "PutNewPassageAudioOnly"
+    actions   = ["s3:PutObject"]
+    resources = ["${aws_s3_bucket.audio.arn}/audio/passages/*"]
+    condition {
+      test     = "StringEquals"
+      variable = "s3:if-none-match"
+      values   = ["*"]
+    }
+  }
+}
+
+resource "aws_iam_role_policy" "github_content_audio_copy" {
+  name   = "content-audio-copy"
+  role   = aws_iam_role.github_content_audio_copy.id
+  policy = data.aws_iam_policy_document.github_content_audio_copy.json
 }

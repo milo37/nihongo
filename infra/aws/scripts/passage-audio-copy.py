@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Passage audio STAGING -> PROD copy for .github/workflows/prod-content.yml.
 
-  passage-audio-copy.py missing BUCKET OUT     keys of the audio list that BUCKET
-                                               lacks (.mp3 or .marks.json) -> OUT
-  passage-audio-copy.py fetch BUCKET KEYS DIR  download both files of each key,
+  passage-audio-copy.py missing BUCKET OUT     files of the audio list (.mp3 and
+                                               .marks.json per key) BUCKET lacks -> OUT
+  passage-audio-copy.py fetch BUCKET FILES DIR download those files,
                                                write DIR/manifest.txt (sha256)
   passage-audio-copy.py put BUCKET DIR         check the manifest, then upload
                                                each file only if the key is new
@@ -38,15 +38,17 @@ def listed_keys():
 
 
 def missing(bucket, out):
-    names = set()
     raw = aws("s3api", "list-objects-v2", "--bucket", bucket, "--prefix", PREFIX,
               "--query", "Contents[].Key", "--output", "json")
-    names.update(json.loads(raw) or [])
+    names = set(json.loads(raw) or [])
     keys = listed_keys()
-    lack = [k for k in keys if any(f"{PREFIX}{k}{ext}" not in names for ext in TYPES)]
+    # Only the files that are missing: a key with one of its two files gets
+    # the other one, and nothing that exists is ever written again.
+    lack = [f"{k}{ext}" for k in keys for ext in TYPES if f"{PREFIX}{k}{ext}" not in names]
     with open(out, "w") as handle:
-        handle.write("".join(f"{k}\n" for k in lack))
-    print(json.dumps({"keys": len(keys), "missingKeys": len(lack), "objects": 2 * len(lack)}))
+        handle.write("".join(f"{name}\n" for name in lack))
+    lacking_keys = {name.split(".", 1)[0] for name in lack}
+    print(json.dumps({"keys": len(keys), "missingKeys": len(lacking_keys), "objects": len(lack)}))
 
 
 def sha256(path):
@@ -54,22 +56,20 @@ def sha256(path):
         return hashlib.sha256(handle.read()).hexdigest()
 
 
-def fetch(bucket, keys_file, directory):
-    keys = open(keys_file).read().split()
+def fetch(bucket, files_list, directory):
+    names = open(files_list).read().split()
     os.makedirs(directory, exist_ok=True)
     lines = []
-    for key in keys:
-        for ext in TYPES:
-            name = f"{key}{ext}"
-            path = os.path.join(directory, name)
-            try:
-                aws("s3api", "get-object", "--bucket", bucket, "--key", f"{PREFIX}{name}", path)
-            except subprocess.CalledProcessError:
-                fail(f"STAGING has no {name}")
-            lines.append(f"{sha256(path)}  {name}\n")
+    for name in names:
+        path = os.path.join(directory, name)
+        try:
+            aws("s3api", "get-object", "--bucket", bucket, "--key", f"{PREFIX}{name}", path)
+        except subprocess.CalledProcessError:
+            fail(f"STAGING has no {name}")
+        lines.append(f"{sha256(path)}  {name}\n")
     with open(os.path.join(directory, "manifest.txt"), "w") as handle:
         handle.writelines(lines)
-    print(json.dumps({"keys": len(keys), "objects": len(lines)}))
+    print(json.dumps({"objects": len(lines)}))
 
 
 def put(bucket, directory):
