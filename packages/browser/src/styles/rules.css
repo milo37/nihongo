@@ -128,18 +128,31 @@
   --shell-gutter: 20px;
 }
 
+/* #1407: iOS 26 blurs a home screen app's top edge unless an opaque, full
+   width sticky or fixed box sits there (WebKit fixedContainerEdges), so the
+   shared header sticks on every screen that has it. The solve screen has no
+   shared header and sticks its own bar (session.css). Focus and anchor
+   jumps stop below the header. */
 .app-shell-header {
+  position: sticky;
+  top: 0;
   background: rgb(var(--color-surface));
   border-bottom: 1px solid rgb(var(--color-line));
   z-index: var(--z-header);
 }
+html:has(.app-shell-header) {
+  scroll-padding-top: calc(var(--app-shell-header-height) + 1px);
+}
 
+:root {
+  --app-shell-header-height: 64px;
+}
 .app-shell-header-inner {
   display: flex;
   align-items: center;
   gap: 32px;
   max-width: 1120px;
-  min-height: 64px;
+  min-height: var(--app-shell-header-height);
   margin-inline: auto;
   padding-inline: 40px;
 }
@@ -820,8 +833,8 @@
       var(--mobile-navigation-height) + env(safe-area-inset-bottom)
     );
   }
-  .app-shell-header-inner {
-    min-height: 56px;
+  :root {
+    --app-shell-header-height: 56px;
   }
   .app-primary-navigation {
     display: none;
