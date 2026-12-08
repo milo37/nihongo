@@ -1595,7 +1595,7 @@ describe('StudySession PostgreSQL vertical slice', () => {
       await captured
       expect(firstValues).toContain(1_000n)
       now = 1_001
-      await expect(later.consume(input)).resolves.toBeUndefined()
+      await expect(later.consume(input)).resolves.toBe(1)
       expect(await readRows()).toEqual([{ count: 1, lastRequest: 1_001n }])
     } finally {
       releaseFirst()
@@ -1619,7 +1619,7 @@ describe('StudySession PostgreSQL vertical slice', () => {
     })
     expect(await readRows()).toEqual([{ count: 20, lastRequest: 1_001n }])
     now = 61_001
-    await expect(cold.consume(input)).resolves.toBeUndefined()
+    await expect(cold.consume(input)).resolves.toBe(1)
     expect(await readRows()).toEqual([{ count: 1, lastRequest: 61_001n }])
   })
 
