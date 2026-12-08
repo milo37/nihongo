@@ -11,7 +11,8 @@ interface ApplicationRateLimitInput {
 }
 
 export interface ApplicationRateLimiter {
-  consume: (input: ApplicationRateLimitInput) => Promise<void>
+  /** Counts one request; the real limiter gives the count after it. */
+  consume: (input: ApplicationRateLimitInput) => Promise<number | void>
 }
 
 interface CreateApplicationRateLimiterDependencies {
@@ -165,6 +166,7 @@ export const createApplicationRateLimiter = ({
         if (row.count === max) {
           rememberDenial(cacheKey, row.lastRequest + windowMilliseconds)
         }
+        return row.count
       } catch (error: unknown) {
         if (
           error instanceof Prisma.PrismaClientInitializationError ||

@@ -31,6 +31,10 @@ import {
 } from './question/questionSubjects.js'
 import { createApplicationRateLimiter } from './middleware/applicationRateLimiter.js'
 import { createPrismaStudySessionRepository } from './study/studySessionRepository.js'
+import {
+  createDailySessionsAlert,
+  createPrismaDailySessionsSource
+} from './study/dailySessionsAlert.js'
 import { createStudySessionService } from './study/studySessionService.js'
 import { createPrismaGuestAllowanceReader } from './study/guestAllowance.js'
 import { createGuestIpDailyCounter } from './study/guestIpDailyCounter.js'
@@ -169,7 +173,11 @@ const questionSubjectsReader = createQuestionSubjectsService(
 const studySessionService = createStudySessionService(
   createPrismaStudySessionRepository(database.client),
   undefined,
-  logger
+  logger,
+  createDailySessionsAlert({
+    source: createPrismaDailySessionsSource(database.client),
+    logger
+  })
 )
 const studySubmissionService = createStudySubmissionService(
   createPrismaStudySubmissionRepository(database.client)
@@ -355,7 +363,8 @@ const app = createApiApp({
     guestIpDailyCounter: createGuestIpDailyCounter({
       client: database.client,
       keySecret: environment.GUEST_COOKIE_SECRET,
-      rateLimiter: applicationRateLimiter
+      rateLimiter: applicationRateLimiter,
+      logger
     }),
     guestResultImportService: createGuestResultImportService(
       createPrismaGuestResultImportRepository(database.client)
