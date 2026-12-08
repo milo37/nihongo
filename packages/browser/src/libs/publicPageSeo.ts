@@ -37,8 +37,13 @@ const seoFor = (
         description: navigation.metaDescription
       }
     case '/practice':
+      // The title dev already used: it names the levels, which search reads
+      // better than the screen's own short name (the app shows that after JS).
       return {
-        title: documentTitle(navigation.routes.practiceSetup),
+        title:
+          locale === 'ja'
+            ? 'JLPTレベル別 問題演習（N5〜N1）｜ハルまる'
+            : 'JLPT 급수별 문제 풀기 (N5~N1) | 하루마루',
         description: navigation.metaDescriptions.practiceSetup
       }
     case '/legal':

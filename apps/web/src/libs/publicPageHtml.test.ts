@@ -188,8 +188,9 @@ describe('publicPageHtmlList (#1268)', () => {
     expect(pages[4]?.title).toBe('JLPTの問題練習と間違いノート | ハルまる')
     expect(pages[0]?.bodyHtml).toContain('<a href="/practice">문제 풀기</a>')
     // Practice: the app's own title and description.
+    expect(pages[5]?.title).toBe('JLPTレベル別 問題演習（N5〜N1）｜ハルまる')
     expect(pages[1]).toMatchObject({
-      title: '학습 | 하루마루',
+      title: 'JLPT 급수별 문제 풀기 (N5~N1) | 하루마루',
       description: 'JLPT 급수와 과목만 고르면 문제 한 세트를 바로 풀 수 있어요.'
     })
     // The information pages: the app's own title and description.
