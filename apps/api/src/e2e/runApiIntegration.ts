@@ -11,7 +11,10 @@ import {
   shouldDetachOwnedProcess,
   stopOwnedProcesses
 } from './ownedProcessGroup.js'
-import { runApiIntegrationManifestVitestFile } from './apiIntegrationExecution.js'
+import {
+  runApiIntegrationManifestVitestFile,
+  type FailureDetail
+} from './apiIntegrationExecution.js'
 import {
   getApiIntegrationEntriesByOwner,
   type ApiIntegrationManifestEntry
@@ -418,6 +421,22 @@ void execute().catch(async (error: unknown) => {
           cleanupError instanceof Error ? cleanupError.name : 'UnknownError'
       })}\n`
     )
+  }
+  // The masked assertion difference of each failed test, so a flaky
+  // failure names the value that differed.
+  const failureDetails =
+    error instanceof Error && 'failureDetails' in error
+      ? (error as { failureDetails?: unknown }).failureDetails
+      : undefined
+  if (Array.isArray(failureDetails)) {
+    for (const detail of failureDetails as readonly FailureDetail[])
+      process.stderr.write(
+        `${JSON.stringify({
+          event: 'api_integration.failure_detail',
+          test: detail.test,
+          lines: detail.lines
+        })}\n`
+      )
   }
   process.stderr.write(
     `${JSON.stringify({

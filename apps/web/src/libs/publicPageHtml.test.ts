@@ -176,22 +176,35 @@ describe('publicPageHtmlList (#1268)', () => {
     expect(ko?.alternates).toEqual(alternates)
   })
 
-  it('has real text for the page, and no listening or past-exam claims', () => {
+  it('has real text for the page, and no past-exam or price claims', () => {
     for (const page of pages) {
       expect(page.bodyHtml).toMatch(/^<h1>.+<\/h1><p>.+<\/p>/u)
       // The legal page's own sentence says the questions are not past exams.
       const text = `${page.title}${page.description}`
-      expect(text).not.toMatch(/청해|聴解|기출|過去問/u)
+      expect(text).not.toMatch(/기출|過去問|무료|無料/u)
     }
-    expect(pages[0]?.bodyHtml).toContain(
-      '<li>JLPT N3: 문자·어휘 · 문법 · 독해</li>'
-    )
-    expect(pages[4]?.bodyHtml).toContain(
-      '<li>JLPT N3: 文字・語彙・文法・読解</li>'
-    )
+    // Home: the plan's title and a way to start.
+    expect(pages[0]?.title).toBe('JLPT 문제 풀이와 오답노트 | 하루마루')
+    expect(pages[4]?.title).toBe('JLPTの問題練習と間違いノート | ハルまる')
+    expect(pages[0]?.bodyHtml).toContain('<a href="/practice">문제 풀기</a>')
+    // Practice: the app's own title and description.
+    expect(pages[5]?.title).toBe('JLPTレベル別 問題演習（N5〜N1）｜ハルまる')
+    expect(pages[1]).toMatchObject({
+      title: 'JLPT 급수별 문제 풀기 (N5~N1) | 하루마루',
+      description: 'JLPT 급수와 과목만 고르면 문제 한 세트를 바로 풀 수 있어요.'
+    })
+    // The information pages: the app's own title and description.
+    expect(pages[2]).toMatchObject({
+      title: '이용 안내 | 하루마루',
+      description: '하루마루 이용약관과 개인정보 처리방침을 안내해요.'
+    })
+    expect(pages[7]).toMatchObject({
+      title: '報告・お問い合わせ | ハルまる',
+      description: 'ハルまるの問題の誤りの報告とお問い合わせ方法のご案内です。'
+    })
   })
-  // #982
-  it("writes WebSite JSON-LD in each home page's language, with one shared Organization", () => {
+  // #982 #1268: WebSite only, on the two home pages.
+  it("writes WebSite JSON-LD in each home page's language, and nothing else", () => {
     const expected = {
       ko: { name: '하루마루', home: 'https://harumaru.app/' },
       ja: { name: 'ハルまる', home: 'https://harumaru.app/ja' }
@@ -208,29 +221,14 @@ describe('publicPageHtmlList (#1268)', () => {
         )
       ]
       expect(blocks).toHaveLength(1)
-      const data = JSON.parse(blocks[0]?.[1] ?? '{}') as {
-        '@context': string
-        '@graph': Record<string, unknown>[]
-      }
-      expect(data['@context']).toBe('https://schema.org')
-      const [site, organization] = data['@graph']
       const { name, home } = expected[page.locale]
-      expect(site).toMatchObject({
+      expect(JSON.parse(blocks[0]?.[1] ?? '{}')).toEqual({
+        '@context': 'https://schema.org',
         '@type': 'WebSite',
         name,
         url: home,
         inLanguage: page.locale
       })
-      // One Organization, the same on both pages.
-      expect(organization).toEqual({
-        '@type': 'Organization',
-        '@id': 'https://harumaru.app/#organization',
-        name: '하루마루',
-        alternateName: 'ハルまる',
-        url: 'https://harumaru.app/',
-        logo: 'https://harumaru.app/icons/icon-512.png'
-      })
-      expect(blocks[0]?.[1]).not.toMatch(/@[a-z0-9-]+\.[a-z]|mailto|email/iu)
     }
   })
 

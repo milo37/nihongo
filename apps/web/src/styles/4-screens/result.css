@@ -202,19 +202,9 @@
     column-gap: clamp(64px, 7.5vw, 96px);
   }
 }
-/* Japanese lines break between phrases, never inside a word (B4 §8). */
-.study-result [lang='ja'],
-.study-result :lang(ja) {
-  word-break: normal;
-  line-break: strict;
-}
-/* #1389: text written with spaces (passage, question, answers) breaks
-   only at its spaces, as on the solve screen (JLP-864). The rule above
-   would reach its lines and JaText pieces, and WebKit breaks there. */
-.study-result [data-ja-spaced] * {
-  word-break: inherit;
-  overflow-wrap: inherit;
-}
+/* #1394: Japanese follows the shared rules in typography.css, as on the
+   solve screen (JLP-864): text written with spaces breaks only at them,
+   other Japanese breaks strictly. No result-only override. */
 
 /* JLP-878: the bookmark's pressed look is .ui-button-toggle-icon (styles). */
 
