@@ -99,8 +99,9 @@ export const koCoreResources = {
     login: '로그인',
     routeChanged: '{{route}} 화면이에요.',
     documentTitle: '{{route}} | 하루마루',
+    // #1268: the home page's description (search plan, final).
     metaDescription:
-      'JLPT N5~N1 문제를 풀고, 틀린 문제는 다시 풀어 보는 하루마루',
+      '짧게 풀고 틀린 문제만 다시 보는 JLPT 공부. N5~N1 문자·어휘, 문법, 독해, 청해를 풀어 보세요.',
     // #981: the public pages describe themselves; the rest use metaDescription.
     metaDescriptions: {
       practiceSetup:

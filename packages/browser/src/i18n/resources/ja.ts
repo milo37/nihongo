@@ -121,8 +121,9 @@ export const jaCoreResources = {
     login: 'ログイン',
     routeChanged: '{{route}}の画面です。',
     documentTitle: '{{route}} | ハルまる',
+    // #1268: the home page's description (search plan, final).
     metaDescription:
-      'JLPT N5〜N1の問題を解いて、間違えた問題はもう一度解いてみるハルまる',
+      '短く解いて、間違えた問題だけ復習するJLPT学習。N5〜N1の文字・語彙、文法、読解、聴解を解いてみましょう。',
     metaDescriptions: {
       practiceSetup:
         'JLPTのレベルと科目を選ぶだけで、問題1セットをすぐに解けます。',
