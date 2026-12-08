@@ -107,8 +107,7 @@ export const koCoreResources = {
       practiceSetup:
         'JLPT 급수와 과목만 고르면 문제 한 세트를 바로 풀 수 있어요.',
       legal: '하루마루 이용약관과 개인정보 처리방침을 안내해요.',
-      support: '하루마루 문제 오류 신고와 문의 방법을 안내해요.',
-      subjects: '문자·어휘, 문법, 독해, 청해에서 어떤 문제가 나오는지 안내해요.'
+      support: '하루마루 문제 오류 신고와 문의 방법을 안내해요.'
     },
     routes: {
       home: '홈',
@@ -127,7 +126,6 @@ export const koCoreResources = {
       account: '마이페이지',
       accountData: '계정·데이터',
       support: '신고·문의',
-      subjects: '과목 소개',
       adminQuestionNew: '문제 등록',
       adminQuestionImport: '문제 가져오기',
       adminQuestionDetail: '문제 상세',
@@ -321,10 +319,6 @@ export const koCoreResources = {
     }
   },
   home: {
-    // #1268: the subjects page (/subjects); its title follows the search plan.
-    subjectsPage: {
-      title: 'JLPT 과목별 문제 유형'
-    },
     today: {
       guestGreeting:
         '로그인 없이 하루 {{total}}번, {{count}}문제씩 풀 수 있어요',

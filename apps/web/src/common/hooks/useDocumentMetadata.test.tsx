@@ -136,10 +136,9 @@ describe('document robots metadata', () => {
   it('names an indexed page as canonical without its query, and drops it elsewhere (#980)', async () => {
     const canonical = () =>
       document.head.querySelectorAll<HTMLLinkElement>('link[rel="canonical"]')
-    // #1268: /subjects is indexed; /practice no longer is.
-    const router = renderApp('/subjects?from=home#vocabulary')
+    const router = renderApp('/practice?level=N3#start')
     expect(canonical()).toHaveLength(1)
-    expect(canonical()[0]?.href).toBe(`${window.location.origin}/subjects`)
+    expect(canonical()[0]?.href).toBe(`${window.location.origin}/practice`)
     await act(async () => {
       await router.navigate('/login')
     })

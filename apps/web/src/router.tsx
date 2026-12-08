@@ -15,7 +15,6 @@ import { NotFoundPage } from '@nihongo/browser/app/not-found/page'
 import { RouteErrorPage } from '@nihongo/browser/app/not-found/route-error'
 import { operationsRoutes } from '@app/operations/router'
 import { practiceRoutes } from '@app/practice/router'
-import { subjectsRoutes } from '@app/subjects/router'
 import { wrongNoteRoutes } from '@app/wrong-note/router'
 import { AuthErrorHandlerProvider } from '@nihongo/browser/provider/AuthErrorHandlerProvider'
 import {
@@ -32,13 +31,11 @@ const developmentRoutes: RouteObject[] = import.meta.env.DEV
   ? (await import('@app/development/router')).developmentRoutes
   : []
 
-// #1268: /ja, /ja/subjects, /ja/legal and /ja/support open the same screens
-// as /, /subjects, /legal and /support (the first visit shows Japanese).
-// /ja/practice still opens practice for links already shared. Links inside
-// the screens keep their usual addresses.
+// #1268: /ja, /ja/practice, /ja/legal and /ja/support open the same screens
+// as /, /practice, /legal and /support (the first visit shows Japanese). Links
+// inside the screens keep their usual addresses.
 const publicRoutes: RouteObject[] = [
   ...homeRoutes,
-  ...subjectsRoutes,
   ...practiceRoutes.filter((route) => route.path === 'practice'),
   ...operationsRoutes
 ]
@@ -68,7 +65,6 @@ export const appRoutes: RouteObject[] = [
       ...accountRoutes,
       ...loginRoutes,
       ...operationsRoutes,
-      ...subjectsRoutes,
       ...practiceRoutes,
       ...japanesePublicRoutes,
       ...wrongNoteRoutes.filter((route) => route.path === 'wrong-notes'),

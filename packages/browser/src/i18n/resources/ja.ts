@@ -128,9 +128,7 @@ export const jaCoreResources = {
       practiceSetup:
         'JLPTのレベルと科目を選ぶだけで、問題1セットをすぐに解けます。',
       legal: 'ハルまるの利用規約とプライバシーポリシーのご案内です。',
-      support: 'ハルまるの問題の誤りの報告とお問い合わせ方法のご案内です。',
-      subjects:
-        '文字・語彙、文法、読解、聴解でどんな問題が出るかをご案内します。'
+      support: 'ハルまるの問題の誤りの報告とお問い合わせ方法のご案内です。'
     },
     routes: {
       home: 'ホーム',
@@ -149,7 +147,6 @@ export const jaCoreResources = {
       account: 'マイページ',
       accountData: 'アカウント・データ',
       support: '報告・お問い合わせ',
-      subjects: '科目紹介',
       adminQuestionNew: '問題登録',
       adminQuestionImport: '問題インポート',
       adminQuestionDetail: '問題詳細',
@@ -343,10 +340,6 @@ export const jaCoreResources = {
     }
   },
   home: {
-    // #1268: the subjects page (/subjects); its title follows the search plan.
-    subjectsPage: {
-      title: 'JLPTの科目と問題形式'
-    },
     today: {
       guestGreeting: 'ログインなしで1日{{total}}回、{{count}}問ずつ解けます',
       dueLabel: '復習する問題も{{count}}問残っています',

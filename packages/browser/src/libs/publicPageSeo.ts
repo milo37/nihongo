@@ -1,5 +1,5 @@
 // #1268: what the build writes into the HTML of each public page (8 pages:
-// /, /subjects, /legal, /support and the same four under /ja). Build only:
+// /, /practice, /legal, /support and the same four under /ja). Build only:
 // the app never imports this file, so it adds nothing to the bundle.
 import { jaCoreResources } from '../i18n/resources/ja.ts'
 import { koCoreResources } from '../i18n/resources/ko.ts'
@@ -16,16 +16,14 @@ const resources: Record<UiLocale, Resources> = {
   ja: jaCoreResources
 }
 
-const subjectKeys = ['vocabulary', 'grammar', 'reading', 'listening'] as const
-
-// #1268 step 2 (search plan, final): the home and subjects pages have their
-// own title; the information pages use the app's own title and description,
-// so the first view and a later visit read the same.
+// #1268 (search plan, final): the home page has its own title; the other
+// pages use the app's own title and description, so the first view and a
+// later visit read the same.
 const seoFor = (
   locale: UiLocale,
   path: PublicPagePath
 ): { title: string; description: string } => {
-  const { navigation, home } = resources[locale]
+  const { navigation } = resources[locale]
   const documentTitle = (route: string): string =>
     navigation.documentTitle.replace('{{route}}', route)
   switch (path) {
@@ -38,10 +36,10 @@ const seoFor = (
         ),
         description: navigation.metaDescription
       }
-    case '/subjects':
+    case '/practice':
       return {
-        title: documentTitle(home.subjectsPage.title),
-        description: navigation.metaDescriptions.subjects
+        title: documentTitle(navigation.routes.practiceSetup),
+        description: navigation.metaDescriptions.practiceSetup
       }
     case '/legal':
       return {
@@ -71,16 +69,6 @@ const pageBody = (locale: UiLocale, path: PublicPagePath): string => {
   ]
   if (path === '/') {
     parts.push(
-      `<p><a href="/practice">${escapeText(text.navigation.practice)}</a></p>`
-    )
-  }
-  if (path === '/subjects') {
-    const { subjects } = text.home
-    parts.push(
-      ...subjectKeys.map(
-        (key) =>
-          `<h2>${escapeText(subjects[key].label)}</h2><p>${escapeText(subjects[key].description)}</p>`
-      ),
       `<p><a href="/practice">${escapeText(text.navigation.practice)}</a></p>`
     )
   }

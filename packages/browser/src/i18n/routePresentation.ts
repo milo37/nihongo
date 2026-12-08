@@ -15,7 +15,6 @@ export const routeLabelKeys = [
   'routes.account',
   'routes.accountData',
   'routes.support',
-  'routes.subjects',
   'routes.adminQuestionNew',
   'routes.adminQuestionImport',
   'routes.adminQuestionDetail',
@@ -47,7 +46,6 @@ export const getRouteLabelKey = (pathname: string): RouteLabelKey => {
   if (pathname === '/account') return 'routes.account'
   if (pathname === '/account/data') return 'routes.accountData'
   if (pathname === '/support') return 'routes.support'
-  if (pathname === '/subjects') return 'routes.subjects'
   if (pathname === '/admin/questions/new') return 'routes.adminQuestionNew'
   if (pathname === '/admin/questions/import') {
     return 'routes.adminQuestionImport'

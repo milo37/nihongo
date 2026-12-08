@@ -34,14 +34,14 @@ const indexHtml = `<!doctype html>
 `
 
 const alternates = [
-  { hreflang: 'ko', href: 'https://harumaru.app/subjects' },
-  { hreflang: 'ja', href: 'https://harumaru.app/ja/subjects' },
-  { hreflang: 'x-default', href: 'https://harumaru.app/subjects' }
+  { hreflang: 'ko', href: 'https://harumaru.app/practice' },
+  { hreflang: 'ja', href: 'https://harumaru.app/ja/practice' },
+  { hreflang: 'x-default', href: 'https://harumaru.app/practice' }
 ]
 
 describe('renderPublicPageHtml (#981, #1268)', () => {
   const html = renderPublicPageHtml(indexHtml, {
-    path: '/ja/subjects',
+    path: '/ja/practice',
     locale: 'ja',
     title: '練習 | ハルまる',
     description: 'レベルと"科目" & セット',
@@ -52,13 +52,13 @@ describe('renderPublicPageHtml (#981, #1268)', () => {
   it('writes the page title, description, share text and canonical', () => {
     expect(html).toContain('<title>練習 | ハルまる</title>')
     expect(html).toContain(
-      '<link rel="canonical" href="https://harumaru.app/ja/subjects" />'
+      '<link rel="canonical" href="https://harumaru.app/ja/practice" />'
     )
     expect(html).toContain(
       '<meta property="og:title" content="練習 | ハルまる" />'
     )
     expect(html).toContain(
-      '<meta property="og:url" content="https://harumaru.app/ja/subjects" />'
+      '<meta property="og:url" content="https://harumaru.app/ja/practice" />'
     )
     expect(html).toContain('<meta property="og:locale" content="ja_JP" />')
     expect(html.match(/レベルと&quot;科目&quot; &amp; セット/gu)).toHaveLength(
@@ -69,16 +69,16 @@ describe('renderPublicPageHtml (#981, #1268)', () => {
   it('names the page language and its language alternates', () => {
     expect(html).toContain('<html lang="ja">')
     expect(html).toContain(
-      '<link rel="alternate" data-prerender hreflang="ko" href="https://harumaru.app/subjects" />'
+      '<link rel="alternate" data-prerender hreflang="ko" href="https://harumaru.app/practice" />'
     )
     expect(html).toContain(
-      '<link rel="alternate" data-prerender hreflang="ja" href="https://harumaru.app/ja/subjects" />'
+      '<link rel="alternate" data-prerender hreflang="ja" href="https://harumaru.app/ja/practice" />'
     )
     expect(html).toContain(
-      '<link rel="alternate" data-prerender hreflang="x-default" href="https://harumaru.app/subjects" />'
+      '<link rel="alternate" data-prerender hreflang="x-default" href="https://harumaru.app/practice" />'
     )
     expect(html).toContain(
-      '<meta data-prerender name="nihongo-prerender" content="ja:/ja/subjects" />'
+      '<meta data-prerender name="nihongo-prerender" content="ja:/ja/practice" />'
     )
   })
 
@@ -150,11 +150,11 @@ describe('publicPageHtmlList (#1268)', () => {
   it('lists the 8 public pages, Korean then Japanese', () => {
     expect(pages.map(({ path }) => path)).toEqual([
       '/',
-      '/subjects',
+      '/practice',
       '/legal',
       '/support',
       '/ja',
-      '/ja/subjects',
+      '/ja/practice',
       '/ja/legal',
       '/ja/support'
     ])
@@ -187,12 +187,11 @@ describe('publicPageHtmlList (#1268)', () => {
     expect(pages[0]?.title).toBe('JLPT 문제 풀이와 오답노트 | 하루마루')
     expect(pages[4]?.title).toBe('JLPTの問題練習と間違いノート | ハルまる')
     expect(pages[0]?.bodyHtml).toContain('<a href="/practice">문제 풀기</a>')
-    // Subjects: the four subjects with the app's own one-line descriptions.
-    expect(pages[1]?.title).toBe('JLPT 과목별 문제 유형 | 하루마루')
-    expect(pages[1]?.bodyHtml).toContain(
-      '<h2>청해</h2><p>대화·설명 듣고 답하기</p>'
-    )
-    expect(pages[5]?.bodyHtml.match(/<h2>/gu)).toHaveLength(4)
+    // Practice: the app's own title and description.
+    expect(pages[1]).toMatchObject({
+      title: '학습 | 하루마루',
+      description: 'JLPT 급수와 과목만 고르면 문제 한 세트를 바로 풀 수 있어요.'
+    })
     // The information pages: the app's own title and description.
     expect(pages[2]).toMatchObject({
       title: '이용 안내 | 하루마루',
