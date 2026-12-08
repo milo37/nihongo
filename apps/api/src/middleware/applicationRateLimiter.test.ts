@@ -50,8 +50,9 @@ describe('application limiter denial cost without changing admission budgets', (
       .mockResolvedValue([{ count: 3, lastRequest: 1_000n }])
       .mockResolvedValueOnce([{ count: 1, lastRequest: 1_000n }])
       .mockResolvedValueOnce([{ count: 2, lastRequest: 1_000n }])
-    await f.limiter.consume(f.input)
-    await f.limiter.consume(f.input)
+    await expect(f.limiter.consume(f.input)).resolves.toBe(1)
+    // The count after the request, so a caller can tell the final permit.
+    await expect(f.limiter.consume(f.input)).resolves.toBe(2)
     f.at(12_345)
     await expect(f.limiter.consume(f.input)).rejects.toMatchObject({
       code: 'RATE_LIMITED',
@@ -98,7 +99,9 @@ describe('application limiter denial cost without changing admission budgets', (
       code: 'RATE_LIMITED'
     })
     f.at(61_000)
-    await expect(f.limiter.consume(f.input)).resolves.toBeUndefined()
+    await expect(f.limiter.consume(f.input)).resolves.toEqual(
+      expect.any(Number)
+    )
     expect(f.query).toHaveBeenCalledTimes(2)
     expect(f.read).not.toHaveBeenCalled()
   })
@@ -152,10 +155,12 @@ describe('application limiter denial cost without changing admission budgets', (
 
       const first = f.limiter.consume(input)
       f.at(1_001)
-      await expect(f.limiter.consume(input)).resolves.toBeUndefined()
+      await expect(f.limiter.consume(input)).resolves.toEqual(
+        expect.any(Number)
+      )
       f.at(completionTime)
       completeFirst([{ count: 2, lastRequest: 1_001n }])
-      await expect(first).resolves.toBeUndefined()
+      await expect(first).resolves.toEqual(expect.any(Number))
 
       expect(f.query.mock.calls[0]![0].values).toContain(1_000n)
       expect(f.query.mock.calls[1]![0].values).toContain(1_001n)
@@ -182,7 +187,9 @@ describe('application limiter denial cost without changing admission budgets', (
     expect(f.read).toHaveBeenCalledTimes(1)
 
     peer.at(60_001)
-    await expect(peer.limiter.consume(input)).resolves.toBeUndefined()
+    await expect(peer.limiter.consume(input)).resolves.toEqual(
+      expect.any(Number)
+    )
     f.at(60_001)
     completeRead({ count: 1, lastRequest: 60_001n })
     await expect(first).rejects.toMatchObject({
@@ -261,7 +268,9 @@ describe('application limiter denial cost without changing admission budgets', (
         code: 'SERVICE_UNAVAILABLE',
         retryAfterSeconds: 5
       })
-      await expect(f.limiter.consume(f.input)).resolves.toBeUndefined()
+      await expect(f.limiter.consume(f.input)).resolves.toEqual(
+        expect.any(Number)
+      )
       expect(f.query).toHaveBeenCalledTimes(2)
     }
   )

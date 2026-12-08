@@ -15,6 +15,8 @@ type OperationalLogEvent =
   | 'auth.sso.grant_revoke'
   | 'client.error.reported'
   | 'study.member_daily_volume_high'
+  | 'study.guest_ip_daily_limit_reached'
+  | 'study.daily_sessions_high'
 
 interface LogContext {
   readonly [key: string]: unknown
@@ -131,6 +133,24 @@ const contextSchemaByEvent = {
       crossed: z.enum(['SESSIONS', 'QUESTIONS']),
       sessionsToday: z.number().int().min(1),
       questionsToday: z.number().int().min(1)
+    })
+    .strict(),
+  // JLP-1020: one guest IP reached its daily limit. ipKey is the start of the
+  // keyed hash the limit already stores, never the IP itself.
+  'study.guest_ip_daily_limit_reached': z
+    .object({
+      ipKey: z.string().regex(/^[0-9a-f]{16}$/u),
+      sessionsToday: z.number().int().min(1),
+      day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/u)
+    })
+    .strict(),
+  // JLP-1020: all sets started today reached 3 × the usual day (or 150).
+  'study.daily_sessions_high': z
+    .object({
+      sessionsToday: z.number().int().min(1),
+      usualSessions: z.number().min(0),
+      threshold: z.number().int().min(1),
+      day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/u)
     })
     .strict()
 } as const
