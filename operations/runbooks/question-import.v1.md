@@ -41,10 +41,14 @@ docker compose --profile operator run --rm --no-deps -T \
   --entrypoint node capability api/dist/content/tagLoadCommand.js
 ```
 
-- Dry run first: expect `"tagCount":18`, `"created":18` on an empty database,
-  `"conflicts":[]`.
+- Dry run first: expect `"tagCount":23` and `"conflicts":[]`. On an empty
+  database expect `"created":23`. On a database loaded before the five
+  listening tags were added (#1385, 18 tags) expect `"created":5` and
+  `"unchanged":18`; without them every listening question fails with
+  `UNKNOWN_TAG`.
 - Then the same command with `-e TAG_LOAD_CONFIRM=LOAD_TAG_LIST`: expect
-  `tag_list_loaded` with `"created":18`.
+  `tag_list_loaded` with the same `created` count. A second run gives
+  `"created":0`, `"updated":0` and `"unchanged":23`.
 - Run it through `aws ssm send-command --document-name AWS-RunShellScript`
   as in `first-admin.v1.md`, and read the line with
   `aws ssm get-command-invocation`.
