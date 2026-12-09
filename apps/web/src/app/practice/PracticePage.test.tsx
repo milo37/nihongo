@@ -20,8 +20,8 @@ import { ProtectedRouteProvider } from '@nihongo/browser/provider/ProtectedRoute
 import { AuthErrorHandlerProvider } from '@nihongo/browser/provider/AuthErrorHandlerProvider'
 import { GUEST_SESSION_QUESTION_LIMIT } from '@nihongo/contracts/study/guest-limits'
 
-// Listening is closed until its launch; the #1368 v7 tests open it as if it
-// had launched.
+// #1368: listening is open in the app; these tests start with the switch off
+// (the closed case stays covered) and the #1368 v7 tests turn it on.
 const listeningRelease = vi.hoisted(() => ({ open: false }))
 vi.mock('@app/practice/practiceSetupOptions', async (importOriginal) => {
   const actual =
