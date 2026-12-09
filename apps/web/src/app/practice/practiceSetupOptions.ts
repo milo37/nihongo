@@ -20,10 +20,10 @@ export const subjects: QuestionSubject[] = [
 ]
 // Random or the wrong answers due for review (subtract table 3). Bookmarks
 // start from the bookmark screen. For guests DAILY_REVIEW is locked.
-// Listening stays closed until its launch, even where the server already lists
-// it (audio and published questions): the cell says 「공개 예정」 and a tap does
-// nothing for members and guests alike. Open it by setting this to true.
-export const isListeningReleased = false
+// #1368: listening is open. It still counts only where the server lists it
+// (audio and published questions); elsewhere the cell says 「공개 예정」 and a
+// tap does nothing. Setting this to false closes it again for everyone.
+export const isListeningReleased = true
 export const modes: readonly StudyMode[] = ['RANDOM', 'DAILY_REVIEW']
 
 /** Level when the URL names none and there is no target or last level. */
