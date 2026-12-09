@@ -10,6 +10,7 @@ import {
 } from '@nihongo/contracts/study/guest-limits'
 import { ApplicationError } from '../errors/applicationError.js'
 import type { StructuredLogger } from '../observability/logger.js'
+import type { DailySessionsAlert } from './dailySessionsAlert.js'
 import {
   crossedMemberDailyAlert,
   MemberSessionCapReachedError
@@ -104,7 +105,8 @@ const withRepositoryErrors = async <Result>(
 export const createStudySessionService = (
   repository: StudySessionRepository,
   now: () => Date = () => new Date(),
-  logger?: Pick<StructuredLogger, 'warn'>
+  logger?: Pick<StructuredLogger, 'warn'>,
+  dailySessionsAlert?: Pick<DailySessionsAlert, 'check'>
 ): StudySessionService => ({
   create: async (input, owner) => {
     // #1368: listening is for members; a guest is asked to sign in.
@@ -193,6 +195,8 @@ export const createStudySessionService = (
             created.memberDailyVolume!.questions + created.session.actualCount
         })
       }
+      // A day far busier than usual is only logged too (JLP-1020).
+      await dailySessionsAlert?.check()
       return {
         payload: toVersionedStudySessionPayload(created.session),
         practiceContractVersion: 2,
