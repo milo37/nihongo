@@ -19,3 +19,7 @@ AGENTS.md
 CLAUDE.md
 CLAUDE.local.md
 team/
+
+# Python bytecode (#1495: py_compile left one in a commit)
+__pycache__/
+*.pyc
