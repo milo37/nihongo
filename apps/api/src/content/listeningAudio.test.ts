@@ -65,9 +65,15 @@ describe('listening audio (#1368)', () => {
     expect(createListeningAudioLookup(null).refFor(base)).toBeNull()
   })
 
-  it('reads the release list, which starts empty', async () => {
+  it('reads the release list: one file per question, made on STAGING', async () => {
     const { loadListeningAudioList } = await import('./listeningAudio.js')
-    expect(loadListeningAudioList()?.items).toEqual([])
+    const items = loadListeningAudioList()?.items ?? []
+    expect(items.length).toBeGreaterThan(0)
+    expect(new Set(items.map((item) => item.key)).size).toBe(items.length)
+    for (const item of items) {
+      expect(item.key).toMatch(/^[0-9a-f]{64}$/u)
+      expect(item.durationMs).toBeGreaterThan(0)
+    }
     expect(() =>
       parseListeningAudioList(
         JSON.stringify({
