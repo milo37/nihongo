@@ -200,6 +200,22 @@ describe('query-plan failure diagnostics', () => {
     expect(text).toContain('"locations":[]')
   })
 
+  it('keeps only the code of a Prisma error the test throws again', async () => {
+    const text = await failedRun(
+      report(`Error: PRISMA_ERROR P2028\n ❯ ${testFile}:40:5`)
+    )
+    expect(text).toContain('"diagnosticId":"PRISMA_P2028"')
+    expect(text).toContain('"locations":[40]')
+    for (const first of [
+      `Error: PRISMA_ERROR P2028 ${secret}`,
+      `Error: PRISMA_ERROR ${secret}`,
+      `PrismaClientKnownRequestError: ${secret} P2028`
+    ]) {
+      const other = await failedRun(report(first))
+      expect(other).toContain('"diagnosticId":"UNKNOWN_REDACTED"')
+    }
+  })
+
   it('fails closed for mismatched paths, malformed results and untrusted errors', async () => {
     const wrong = report(`AssertionError: ${secret}`)
     wrong.testResults[0]!.name = 'src/private/other.integration.test.ts'

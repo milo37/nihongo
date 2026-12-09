@@ -11,7 +11,11 @@ import {
   listeningSsml,
   planListeningAudio
 } from './listeningAudioPlan.js'
-import { pollyListeningSynthesizer } from './listeningAudioPolly.js'
+import {
+  joinMp3Pieces,
+  pollyListeningSynthesizer
+} from './listeningAudioPolly.js'
+import { mp3DurationMs } from './passageAudio.js'
 
 const voices = { M: 'Takumi', F: 'Kazuha', N: 'Tomoko' }
 
@@ -227,5 +231,77 @@ describe('listening audio command (#1368)', () => {
     )
     expect(result.audio.length).toBe(96 * 8)
     expect(result.durationMs).toBe(8 * 24)
+  })
+
+  describe('joining Polly mp3 pieces (#1368)', () => {
+    /** MPEG-2 Layer III, 24 kHz, 48 kbps, as Polly neural sends: 144-byte frames of 24 ms. */
+    const frames = (count: number): Buffer => {
+      const frame = new Uint8Array(144)
+      frame.set([0xff, 0xf3, 0x64, 0xc4])
+      return Buffer.concat(Array.from({ length: count }, () => frame))
+    }
+    /** A whole mp3 file: an ID3v2.4 tag with one text frame, then frames. */
+    const tagged = (count: number): Buffer => {
+      const body = Buffer.concat([
+        Buffer.from('TSSE'),
+        Buffer.from([0, 0, 0, 15, 0, 0, 3]),
+        Buffer.from('Lavf58.76.100\0')
+      ])
+      return Buffer.concat([
+        Buffer.from([0x49, 0x44, 0x33, 4, 0, 0, 0, 0, 0, body.length]),
+        body,
+        frames(count)
+      ])
+    }
+
+    it('measuring the joined bytes fails at the second tag', () => {
+      const first = tagged(10)
+      expect(() => mp3DurationMs(Buffer.concat([first, tagged(10)]))).toThrow(
+        `Not an MPEG Layer III frame at byte ${first.length}.`
+      )
+    })
+
+    it('drops every tag and adds up each piece', () => {
+      const ending = Buffer.concat([
+        frames(3),
+        Buffer.from('TAG'),
+        Buffer.alloc(125)
+      ])
+      const footed = Buffer.concat([
+        Buffer.from([0x49, 0x44, 0x33, 4, 0, 0x10, 0, 0, 0, 0]),
+        Buffer.from([0x33, 0x44, 0x49, 4, 0, 0x10, 0, 0, 0, 0]),
+        frames(2)
+      ])
+      const joined = joinMp3Pieces([
+        tagged(10),
+        frames(5),
+        tagged(4),
+        ending,
+        footed
+      ])
+      expect(joined.durationMs).toBe((10 + 5 + 4 + 3 + 2) * 24)
+      expect(Buffer.from(joined.audio).equals(frames(24))).toBe(true)
+      expect(mp3DurationMs(joined.audio)).toBe(joined.durationMs)
+    })
+
+    it('still refuses a piece that is not mp3', () => {
+      expect(() =>
+        joinMp3Pieces([frames(2), Buffer.from('not audio')])
+      ).toThrow('Not an MPEG Layer III frame')
+    })
+
+    it('gives one clean mp3 from tagged Polly answers', async () => {
+      const client = {
+        send: async () => ({
+          AudioStream: { transformToByteArray: async () => tagged(3) }
+        })
+      }
+      const [question] = collectListeningQuestions([file([quickResponse])])
+      const result = await pollyListeningSynthesizer(
+        client as never
+      ).synthesize(listeningSpeech(question!, voices))
+      expect(result.durationMs).toBe(4 * 3 * 24)
+      expect(mp3DurationMs(result.audio)).toBe(result.durationMs)
+    })
   })
 })

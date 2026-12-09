@@ -552,11 +552,16 @@ export const sanitizeQueryPlanFailure = (
   const sourceLineCount = source
     ? source.split('\n').length - Number(source.endsWith('\n'))
     : 0
+  // The test throws a Prisma error again as "PRISMA_ERROR <code>" (#1485);
+  // only that exact form is kept, never the text of another error.
+  const prismaCode = /^Error: PRISMA_ERROR (P\d{4})$/u.exec(first)?.[1]
   const diagnosticId = /^AssertionError(?::|$)/u.test(first)
     ? 'ASSERTION_FAILED'
     : /^Error: Test timed out in \d+ms\./u.test(first)
       ? 'TEST_TIMEOUT'
-      : 'UNKNOWN_REDACTED'
+      : prismaCode
+        ? `PRISMA_${prismaCode}`
+        : 'UNKNOWN_REDACTED'
   const locations = lines
     .slice(1)
     .flatMap((line) => {

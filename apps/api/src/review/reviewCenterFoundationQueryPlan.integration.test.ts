@@ -24,6 +24,24 @@ import {
 } from '../wrong-note/wrongNoteTargetedReviewRepository.js'
 import { eraseTestUser } from '../../test/fixtures/db/accountErasure.js'
 
+/**
+ * The plan transactions do a lot of work (ANALYZE, decoy rows, ten EXPLAIN
+ * ANALYZE runs), so a slow CI runner can pass Prisma's 5 second default (#1485).
+ */
+const PLAN_TRANSACTION_OPTIONS = { maxWait: 60_000, timeout: 60_000 } as const
+
+/**
+ * The failure report of this file keeps no error text, so a Prisma error is
+ * thrown again with only its code (P2028, ...) for the report to keep.
+ */
+const rethrowPrismaCode = (error: unknown): never => {
+  const code = (error as { code?: unknown } | null)?.code
+  if (typeof code === 'string' && /^P\d{4}$/u.test(code)) {
+    throw new Error(`PRISMA_ERROR ${code}`)
+  }
+  throw error
+}
+
 interface ExplainRow {
   'QUERY PLAN': unknown
 }
@@ -395,7 +413,7 @@ const createTargetWrongNote = async (userId: string) => {
       WHERE "id" = ${idempotencyRecordId}::uuid
     `
     await transaction.$executeRaw`SET CONSTRAINTS ALL IMMEDIATE`
-  })
+  }, PLAN_TRANSACTION_OPTIONS)
   const wrongNote = await database.client.wrongNote.findFirstOrThrow({
     where: { id: wrongNoteId },
     select: {
@@ -439,7 +457,7 @@ const createPlanFixture = async (): Promise<ReviewCenterPlanFixture> => {
         userId
       }))
     })
-  })
+  }, PLAN_TRANSACTION_OPTIONS)
 
   const { sessionId, wrongNote } = await createTargetWrongNote(targetUserId)
   const currentVersion =
@@ -806,7 +824,7 @@ afterAll(async () => {
 
 describe('Review-center populated query plans', () => {
   it('memo/history/targeted cleanup이 bounded index plan을 선택한다', async () => {
-    const fixture = await createPlanFixture()
+    const fixture = await createPlanFixture().catch(rethrowPrismaCode)
     const rollbackSentinel = new Error('ROLLBACK_REVIEW_CENTER_PLANS')
     let plans: ReviewCenterPlans | undefined
 
@@ -962,10 +980,10 @@ describe('Review-center populated query plans', () => {
           targetedWrongNoteLock
         }
         throw rollbackSentinel
-      })
+      }, PLAN_TRANSACTION_OPTIONS)
     } catch (error) {
       if (error !== rollbackSentinel) {
-        throw error
+        rethrowPrismaCode(error)
       }
     }
     if (!plans) {
@@ -1130,5 +1148,5 @@ describe('Review-center populated query plans', () => {
     }
 
     expect(fixture.sessionId).toMatch(/^[0-9a-f-]{36}$/u)
-  }, 15_000)
+  }, 180_000)
 })

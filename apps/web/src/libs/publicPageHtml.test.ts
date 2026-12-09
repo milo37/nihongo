@@ -176,12 +176,12 @@ describe('publicPageHtmlList (#1268)', () => {
     expect(ko?.alternates).toEqual(alternates)
   })
 
-  it('has real text for the page, and no past-exam or price claims', () => {
+  it('has real text for the page, and no listening, past-exam or price claims', () => {
     for (const page of pages) {
       expect(page.bodyHtml).toMatch(/^<h1>.+<\/h1><p>.+<\/p>/u)
       // The legal page's own sentence says the questions are not past exams.
       const text = `${page.title}${page.description}`
-      expect(text).not.toMatch(/기출|過去問|무료|無料/u)
+      expect(text).not.toMatch(/청해|聴解|기출|過去問|무료|無料/u)
     }
     // Home: the plan's title and a way to start.
     expect(pages[0]?.title).toBe('JLPT 문제 풀이와 오답노트 | 하루마루')

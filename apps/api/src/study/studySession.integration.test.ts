@@ -32,6 +32,7 @@ import { createApplicationRateLimiter } from '../middleware/applicationRateLimit
 import type { ApplicationRateLimiter } from '../middleware/applicationRateLimiter.js'
 import { createJsonLogger } from '../observability/logger.js'
 import { GUEST_COOKIE_NAME } from '../routes/principal.js'
+import { createPrismaDailySessionsSource } from './dailySessionsAlert.js'
 import { createPrismaGuestAllowanceReader } from './guestAllowance.js'
 import { startOfGuestDay } from './guestDay.js'
 import {
@@ -1467,6 +1468,39 @@ describe('StudySession PostgreSQL vertical slice', () => {
     ).toBe(MEMBER_DAILY_RANDOM_SESSION_LIMIT)
   })
 
+  it('counts all sets of a Korea-time day for the busy-day alert (JLP-1020)', async () => {
+    const userId = await createFixtureUser('daily-sessions-alert')
+    const start = (startedAt: Date) =>
+      repository.createRandom({
+        owner: { kind: 'USER' as const, userId },
+        level: 'N5',
+        subject: 'VOCABULARY',
+        requestedCount: 1,
+        practiceContractVersion: 2,
+        startedAt,
+        expiresAt: new Date(startedAt.getTime() + 86_400_000)
+      })
+    // Two sets on 2031-03-01 and one on 2031-03-02, Korea time.
+    await start(new Date('2031-03-01T14:00:00.000Z'))
+    await start(new Date('2031-03-01T14:59:59.999Z'))
+    await start(new Date('2031-03-01T15:00:00.000Z'))
+    const source = createPrismaDailySessionsSource(database.client)
+    expect(
+      (
+        await source.countPerDay(
+          new Date('2031-02-28T15:00:00.000Z'),
+          new Date('2031-03-02T15:00:00.000Z')
+        )
+      ).toSorted((left, right) => left - right)
+    ).toEqual([1, 2])
+    await expect(
+      source.count(
+        new Date('2031-03-01T15:00:00.000Z'),
+        new Date('2031-03-02T15:00:00.000Z')
+      )
+    ).resolves.toBe(1)
+  })
+
   it('owner scoped GET에서 만료 상태를 영속하고 foreign user는 404다', async () => {
     const [ownerUserId, foreignUserId] = await Promise.all([
       createFixtureUser('owner'),
@@ -1561,7 +1595,7 @@ describe('StudySession PostgreSQL vertical slice', () => {
       await captured
       expect(firstValues).toContain(1_000n)
       now = 1_001
-      await expect(later.consume(input)).resolves.toBeUndefined()
+      await expect(later.consume(input)).resolves.toBe(1)
       expect(await readRows()).toEqual([{ count: 1, lastRequest: 1_001n }])
     } finally {
       releaseFirst()
@@ -1585,7 +1619,7 @@ describe('StudySession PostgreSQL vertical slice', () => {
     })
     expect(await readRows()).toEqual([{ count: 20, lastRequest: 1_001n }])
     now = 61_001
-    await expect(cold.consume(input)).resolves.toBeUndefined()
+    await expect(cold.consume(input)).resolves.toBe(1)
     expect(await readRows()).toEqual([{ count: 1, lastRequest: 61_001n }])
   })
 
