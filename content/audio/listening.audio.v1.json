@@ -1,6 +1,723 @@
 {
   "schemaVersion": 1,
   "engine": "polly-neural",
-  "voices": { "M": "Takumi", "F": "Kazuha", "N": "Tomoko" },
-  "items": []
+  "voices": {
+    "M": "Takumi",
+    "F": "Kazuha",
+    "N": "Tomoko"
+  },
+  "items": [
+    {
+      "key": "8cf960573d3a85ffeea9df4f588b98dd6d3b49edbed940be6bebbe82cce2f488",
+      "durationMs": 18264
+    },
+    {
+      "key": "48bc4282f9d6e76a21fdad6df460689286ddea4c9fdb9cbee2b81339c1ad8d68",
+      "durationMs": 19896
+    },
+    {
+      "key": "9501521b41a4364353809aba41d0b3ae11985b3293313ffd63568a1049330965",
+      "durationMs": 18840
+    },
+    {
+      "key": "e369a6a5108d3c60b3a0d75672d03cfd478330de48d95f2c737e4928487a204b",
+      "durationMs": 18960
+    },
+    {
+      "key": "d5ce52b8465b85387620ae07d74cd72dd41190c92396b8d96efefe2790c00b77",
+      "durationMs": 16248
+    },
+    {
+      "key": "c0f35eedf758335d4e5cffa0e33041b936300b38bc1e832cf646ff8731cde10e",
+      "durationMs": 18672
+    },
+    {
+      "key": "64e42e5af732f2747b6efd565c1bba70b25efdcef94cb33458f3ea925f5e8013",
+      "durationMs": 18312
+    },
+    {
+      "key": "e539b39ebcb12ddedf6831133a6aba6ba9f5de3fa1ef1c736b706b59ad45dba9",
+      "durationMs": 18912
+    },
+    {
+      "key": "0e260db47110b73af0cde2c39a5f27781ffce65b49ddba58e8193372299b7b4f",
+      "durationMs": 17832
+    },
+    {
+      "key": "d1141f7e634b5711650400f921f729c08e6d90dd931e63d5273f24b0177f8b00",
+      "durationMs": 17880
+    },
+    {
+      "key": "5f55f0e98e79282b3f655530ff8e95620d3a5a4f416dc19237d17e9f32d198aa",
+      "durationMs": 18648
+    },
+    {
+      "key": "241fc660014ba2be0b4a681e7d70abeb98b96f47c2edd2cc5db3e6775c9686fd",
+      "durationMs": 17688
+    },
+    {
+      "key": "175218404c73c57d5ae81c776312599f5b238586dbc5132dc3aa7ed3b6ab3043",
+      "durationMs": 16824
+    },
+    {
+      "key": "a7b86711156d0305f3b4b6e9c04c76482036be2d0193f14ff15e1b05e297f50c",
+      "durationMs": 19992
+    },
+    {
+      "key": "75e0dec2ebf3983c25e722f23b30a558d50338874871777d0bbe36f3a2313869",
+      "durationMs": 17424
+    },
+    {
+      "key": "9d7e6675733472fd1736359135288272a823f057fbe735a3aa59b8c26aa3f3d5",
+      "durationMs": 16488
+    },
+    {
+      "key": "85361f06892f5d4fdbe4f73957104aaf2caa4eff25e5ac978ac6c4e36f7c37c9",
+      "durationMs": 19080
+    },
+    {
+      "key": "39fd1718c0c4495b4c52289c6d9f4b01b66c874745ff423d8a5160fffb807bca",
+      "durationMs": 18192
+    },
+    {
+      "key": "6150a74ed7373f746b30bf8e998fdfd4610dc101f29d1a06565705eba94e42f5",
+      "durationMs": 18168
+    },
+    {
+      "key": "ee34f30f93ed202d47760de670a63812d42d12552b1c2595297b42b3cb6da6c3",
+      "durationMs": 19848
+    },
+    {
+      "key": "bd4577535413c9943e2726ba239017ee37439974c86f1b6d5a45ab9ac8f2a90c",
+      "durationMs": 65616
+    },
+    {
+      "key": "287d27d133d05d2f52ae4e6d17ff4230b72206ffcb53dfa06b3f4712a4d8a07f",
+      "durationMs": 58632
+    },
+    {
+      "key": "f9016f1911e40ccd834b0aeb9522a73ec59348f4eb3a6e8747a2c97058372d6b",
+      "durationMs": 66624
+    },
+    {
+      "key": "3003325cf31d126f8bf0c156f088fe8919a549c010f80027dab4e90989436b06",
+      "durationMs": 58272
+    },
+    {
+      "key": "9198765eb55c63e36af93525d453183d25a663e00791da13366d239932d3607f",
+      "durationMs": 53904
+    },
+    {
+      "key": "d17743ecbe526af3dedafd0176f77816298813a24587278b37d0a9b5dfdcb832",
+      "durationMs": 53208
+    },
+    {
+      "key": "da6786754458c48006561ebbcedca55c41e3d4df8ec62cde5334c8b6a0e34a98",
+      "durationMs": 66336
+    },
+    {
+      "key": "f7b09c86f67ddfc5f4abaf49a0112a4b8e924f3d52e9646f2737d7e0d6b7d25f",
+      "durationMs": 55080
+    },
+    {
+      "key": "407aee88683668772aefff5f57d93b5e2e97e844fd9caf8a2be0eed34d8b613f",
+      "durationMs": 53232
+    },
+    {
+      "key": "05e2142272441bc3c2eec7b0894dbef18261e0d386c733783e5cf90a9b918038",
+      "durationMs": 51720
+    },
+    {
+      "key": "7478d34154e68a25f4858b02c4240dbb01a0728c15c8b6924e46ff3678c224b7",
+      "durationMs": 65760
+    },
+    {
+      "key": "cea30cbf95c204ed1e6a7116e1d640d98f32c757f26af6d9584d4ee20c9b1233",
+      "durationMs": 61848
+    },
+    {
+      "key": "2eb3e860c819a4e78d4d3774d82556dbe877319c3e977ce5c45be6d96cf8aff2",
+      "durationMs": 64512
+    },
+    {
+      "key": "74ddc12afa73fa746a6b877613658f3bdbdc82a50b920c93a5f9760c2bf04c92",
+      "durationMs": 63480
+    },
+    {
+      "key": "43621fced462dcc15580aac5372258abd42f2dc965be0d2738546a971b4ff9c0",
+      "durationMs": 59448
+    },
+    {
+      "key": "0d210008df5e2093f05f355403de9746a615e92c7269cbc4633fe71c98ee7d9d",
+      "durationMs": 60888
+    },
+    {
+      "key": "0c37a56af8d80859008f329d0b0a32e301cda84a5a5e3f26f6b6779e14fe7a52",
+      "durationMs": 58344
+    },
+    {
+      "key": "af8770502f00bafd5013c32a34a1baf829df67016990eff56b0a03cd9908b9e5",
+      "durationMs": 64224
+    },
+    {
+      "key": "294a72fd3de532844be735917670ffeaba0af81eadc925f13b06a3579008aba6",
+      "durationMs": 64872
+    },
+    {
+      "key": "6e946bd354eddd39b121e0bef5b9cd6d38ac67247cf3dcdf1cad736e8b56399c",
+      "durationMs": 72144
+    },
+    {
+      "key": "68dd50162333c654e5389a2c1eb02c6c6c4f3ba23a2906ee5732ae9fcbd1ca8d",
+      "durationMs": 71184
+    },
+    {
+      "key": "f7d60a82ba993f5fced1f998f2b96b0a00cb75076eebf38a09fb05fc57f815ed",
+      "durationMs": 69456
+    },
+    {
+      "key": "d942d84bc6e7b4f05a176b3d3fd388269f9fabe2f69e337c1f69e39d15eecf8d",
+      "durationMs": 60792
+    },
+    {
+      "key": "8b346ee3857409b62b7652b31d8582b91d9db5e9797a1c9ce2fd9366b365efa9",
+      "durationMs": 72528
+    },
+    {
+      "key": "9e67f991c071360e545c96ffae11d4b1ecaad5ea295f98eccac48789d8161fea",
+      "durationMs": 58272
+    },
+    {
+      "key": "8975be23a1dcc26549061fc02cd93d29eb66aba6d8835b982a02f8cd890ea502",
+      "durationMs": 66264
+    },
+    {
+      "key": "99c4ea15d2ca8ae0a76575248665d78f9311e2f201e4a638b8d969a39cc91dd8",
+      "durationMs": 129216
+    },
+    {
+      "key": "4eee3e02e560473d5d52485a117bc145b274399c1a2b40bc04fe7f66026d8e39",
+      "durationMs": 107712
+    },
+    {
+      "key": "397a30786290ebbd2663a21ad0f6e81194859bd817b5060178138d532d1a9c30",
+      "durationMs": 100176
+    },
+    {
+      "key": "e61b8a7aacecf5c04fe1f72c98703d3a94f82f2f0cfd28740a557bf49cdf2c12",
+      "durationMs": 111576
+    },
+    {
+      "key": "cba503af8be08ba42996382f6de4dc9dfc8716b0805cc5c947ad3abfac01b2d3",
+      "durationMs": 15456
+    },
+    {
+      "key": "7a24f2104d00a23ea44d60f1a05d79f2579e27ae9ca426d6fe38df9f118c6457",
+      "durationMs": 16512
+    },
+    {
+      "key": "82cec42f410c03a4f95db34561f2122019be67cd42663c87cd44ebbf9d3fabe5",
+      "durationMs": 17640
+    },
+    {
+      "key": "34aa4dc5411ba7779112aa68f2ec417ca454d4e6bc60c3c690bbb7e24169655f",
+      "durationMs": 14664
+    },
+    {
+      "key": "df68d193457bf134c4917b72e136538ea00d898edc3424c7aa8072d4403bd85e",
+      "durationMs": 16368
+    },
+    {
+      "key": "fd1280f9671265c3e4afaa78fa6cd19680ef96d09620516a325e790e33564f2d",
+      "durationMs": 15096
+    },
+    {
+      "key": "d2266167db181c23f76a1de323e9a563a661a9d9b08d19499f43d9c23591d0e7",
+      "durationMs": 18120
+    },
+    {
+      "key": "1b9e117067f307e54f67d26abb6a7e8a20db87448f9842a02a77934e52eb415d",
+      "durationMs": 17136
+    },
+    {
+      "key": "d2c0f5d15e6b8dc5cd1dbfb849171a3fbad4bfdbfa335de9500588dde4f61d4f",
+      "durationMs": 16272
+    },
+    {
+      "key": "7c37e8124c495d5132710920374c55952561f64a37245adcecad3c0f2488e7dc",
+      "durationMs": 15792
+    },
+    {
+      "key": "87ec3097d5ee46657cd73e211c9831de80f2d99711da10606498a113f61ec57b",
+      "durationMs": 13584
+    },
+    {
+      "key": "1c5d78fe5efe5bc5e2055fb9a7565c9217b9569d920b1c6ec96b6109230bd57a",
+      "durationMs": 16608
+    },
+    {
+      "key": "194e91306a3a1230c9b616bc215c96b22dfca2ef9fa80fe3346d45722471b4f2",
+      "durationMs": 19032
+    },
+    {
+      "key": "209376074f789e8fd0b5e4a53a83c29452f131cf7f030e02afba26160c7cc6cb",
+      "durationMs": 16848
+    },
+    {
+      "key": "4679a7072492bc71223febf9f1ada15501065e969cf5bed443ebde0a8fdcfc9e",
+      "durationMs": 14568
+    },
+    {
+      "key": "ef5485a5f4f6bca3b408df51842ee7a53127d0a933d0c2d2a3c31928dc34e5d8",
+      "durationMs": 17736
+    },
+    {
+      "key": "30573dc6177b7a5742f2380632e9155eafb57df6903c12d374d6d98df75b07ab",
+      "durationMs": 16968
+    },
+    {
+      "key": "091b5eba643754a6cf7df43e8c5e5cc60b385696814bbd0352b28718df79a38b",
+      "durationMs": 17496
+    },
+    {
+      "key": "ef20b56dfb8fb9df2d2953c8e5d1f2c10765818d63666189853c9a668209fc3e",
+      "durationMs": 15600
+    },
+    {
+      "key": "d40c86e42977cb8bfa7f151035c4961d6c0cb4b80e9eb83e5389eae8126b0f9a",
+      "durationMs": 15864
+    },
+    {
+      "key": "d3bf2c1161244e2d24367e1ca24abb31314f83e79e450cf5e0cab8527bb959de",
+      "durationMs": 48096
+    },
+    {
+      "key": "19942ebf7525c8e8e739f24b9fc3ce75628cbea93fee979a4fe55caaea1416f1",
+      "durationMs": 56208
+    },
+    {
+      "key": "be77de6d1751a8d9ac812997381581ce5aecd21465bec02d0d0753cb7e396d2f",
+      "durationMs": 53760
+    },
+    {
+      "key": "bd1c1bdf1173605188ed817695a16904d606d570bdd9adfa8145534f6ef1076c",
+      "durationMs": 55464
+    },
+    {
+      "key": "c830a945c70533f54b8874c23f9acceae356757c7560408af80eec9c27156d64",
+      "durationMs": 53088
+    },
+    {
+      "key": "cbf7800c23134742432fdeb3cd4206035a41e55b63c893e72a6b8ecd0566c0cb",
+      "durationMs": 59328
+    },
+    {
+      "key": "db8e27bab551837e9c0d91505ef442815ccbe802efdabbc3dbf56872cfc3e944",
+      "durationMs": 48216
+    },
+    {
+      "key": "ce2f2159457d8e72b9a0975ec7ca2a70243dd91630762200bb02306475beac07",
+      "durationMs": 53472
+    },
+    {
+      "key": "d469a45994b188da24c4cca18993c711f4a000c21f6eb23937361847e2e8854d",
+      "durationMs": 51360
+    },
+    {
+      "key": "90bd6885d507c25a6ef000415552a1815bc7d7ee6690aa7251924508e782ae9d",
+      "durationMs": 53424
+    },
+    {
+      "key": "50c8e10f96c880ea33b06c447d3f5c5d5e6ed0893ac551db46bbde72edf4a658",
+      "durationMs": 66576
+    },
+    {
+      "key": "6e50e24538fd1b8a299606da6918245c3ea7a4416991e564f614ba7fbd03f1b5",
+      "durationMs": 62424
+    },
+    {
+      "key": "339a0e73d9bf9e6869814fba671252395680ade01a7b5b8f10758a440c8ceabb",
+      "durationMs": 56040
+    },
+    {
+      "key": "d2aa35df399dbee5cbf560e3469f3d7c7fe72693a7dc609a6f54792ab911c4d4",
+      "durationMs": 57720
+    },
+    {
+      "key": "e9958e6c15666a648b1febadfa46d3cfd58d79758bf11355436091f22541603f",
+      "durationMs": 55752
+    },
+    {
+      "key": "be1eb9f620dcdd5cbbfb152cf0ce5e7a1d7e9059c930f0b4613b98ea72857d7c",
+      "durationMs": 63936
+    },
+    {
+      "key": "5735e88cbf871612e642851d2ae4a9bcd9d40c304c2f3e1df010a9ff479e988b",
+      "durationMs": 56376
+    },
+    {
+      "key": "bebcf656473f1c36cb34a02074155e0e0355c87e5af7a6454705b5f5da602a6e",
+      "durationMs": 57240
+    },
+    {
+      "key": "dcdc79cb35e76ac1579647fdb0fc6a041a08789146145f190d8fee9071f80229",
+      "durationMs": 66720
+    },
+    {
+      "key": "27f97b8efd27e615ced64bdae02e9aed53c8f68bd8bc25f732e558982ccb254f",
+      "durationMs": 50472
+    },
+    {
+      "key": "7d3ea3baed82c4fa31a44ce2080f1e50131caf55211a31dff03c30eaa150b98c",
+      "durationMs": 58176
+    },
+    {
+      "key": "5dc7b6911a8546095ae4d618902684bba2541f6618314a04e93af48c882f2859",
+      "durationMs": 49152
+    },
+    {
+      "key": "41ab163db1aa7833c24b2b5c1bb891a9f04c07c9ad0476f7830e76032f981b2b",
+      "durationMs": 53232
+    },
+    {
+      "key": "6c83885f3427814a6970120fd18c70d99c96f25da931673d83987d84b7c18d94",
+      "durationMs": 53400
+    },
+    {
+      "key": "55944bb27ec3cd731820fce5f9d7845ec2932704a55cc386261840f826d3f931",
+      "durationMs": 46920
+    },
+    {
+      "key": "5479a70afc41963d4700f56819ce89599471d236a0b26db599545e2e4474f82e",
+      "durationMs": 60216
+    },
+    {
+      "key": "f92be906c54fad168195ab3d57b0337489172216f66943e7c2c0ee94a4b766ff",
+      "durationMs": 77688
+    },
+    {
+      "key": "2bdc73e95a0ebdf78d2a6ed254df67139fcfea513fb5280bd32b36687a4ad9c3",
+      "durationMs": 86592
+    },
+    {
+      "key": "dd770c36f05b4101ca818f5906bbb3e946a018d3a13d1969865365275db87fe9",
+      "durationMs": 80640
+    },
+    {
+      "key": "36857e0e559303885abb0f70d2bde8bb2848fe1b5c98cc3e302c8af84c3860bb",
+      "durationMs": 90216
+    },
+    {
+      "key": "37755a1696647e5f630ff772ed2f00faba5ee53fb1ae5e32b0adac3e48a194b6",
+      "durationMs": 12888
+    },
+    {
+      "key": "864694fcebf7da491bcfd6a495f983b04ced6a07c418d6a5aa150325e3d26eff",
+      "durationMs": 14592
+    },
+    {
+      "key": "e6bb4de0f8d4cf12e76d771e542dc76a26c7b926612472a271ee0260c5612cfb",
+      "durationMs": 12984
+    },
+    {
+      "key": "725de3f6a62d083729545d5450d9db70078add056e65cb5667c71cd0b7a95814",
+      "durationMs": 14400
+    },
+    {
+      "key": "08f9387538faa28288a4003974d141c5c0b949369b483af54199969df28658c9",
+      "durationMs": 15768
+    },
+    {
+      "key": "d7d0eaf7eb1bf373f5a0583c4e291279d259ab2ccac85a734d3effc98d33c1c6",
+      "durationMs": 13272
+    },
+    {
+      "key": "88a9cdc91ccf95273d7d00cc9380be8186ca42928032d322776db09040f0c58f",
+      "durationMs": 14208
+    },
+    {
+      "key": "040559eb1dc51284eee090e39d203e017452cbd88b3071247bf734fbcc4a9a19",
+      "durationMs": 13800
+    },
+    {
+      "key": "4308d9a25ae617ea2bb8b677fbd7899742932c0d66195f52ecae411af7edd556",
+      "durationMs": 14568
+    },
+    {
+      "key": "b567833c2163727045a9735a5ccf32fa44b6df640e8ec3324061f802cac17f66",
+      "durationMs": 13248
+    },
+    {
+      "key": "994aeebf2c19d282b2b953598f761b9297013f2ac2f71c680d7ace8f8042618b",
+      "durationMs": 15864
+    },
+    {
+      "key": "d5f4333fff94752f08ae65841c6458489810875a4e2071dbe9ea6b6b89cede39",
+      "durationMs": 17880
+    },
+    {
+      "key": "dcef13ebd5ba92d12dc02d695b0bc78d2623c42a93eeba5a21718a77f4e4a254",
+      "durationMs": 11904
+    },
+    {
+      "key": "aaf6dc4150353327ec287ff06170b0155ab309efe2be2f87922b5f5a0f8b0f8c",
+      "durationMs": 15360
+    },
+    {
+      "key": "1814eb0ee0e799b4eea8ac6ae83019132d928d856c42052f9169aa46879a453a",
+      "durationMs": 15360
+    },
+    {
+      "key": "3804cdb7faa6884bc6639df52bde2405c65f7299a20fffe79a1894532c596bf9",
+      "durationMs": 15072
+    },
+    {
+      "key": "ceeaea372477fd76a85ec4e4cb16957850426bec81905d6a7e5c19f080fdae06",
+      "durationMs": 13200
+    },
+    {
+      "key": "ee6c5ebecd8486d2b1aef8eb744f839c50d51298386ae58e001401166a224832",
+      "durationMs": 13176
+    },
+    {
+      "key": "20d1417829834220643d6c945a07f460decd5e38bd86965fc05f9337cdaef499",
+      "durationMs": 13224
+    },
+    {
+      "key": "b0b25066b195b1ff6ff5c537c456932ac2eb0a22bb77e582c05a753044d1ba32",
+      "durationMs": 13848
+    },
+    {
+      "key": "8c5daacdde8d8a4a0e84a9956d104d5099f84ae1510b3583325e597cb04c0253",
+      "durationMs": 50472
+    },
+    {
+      "key": "0a1bf9c91722c37f6a7e4b96c422449c55db000a754b833ead7e5b6d45759349",
+      "durationMs": 46344
+    },
+    {
+      "key": "fc658d98b4fa7c988da2946489950d16286aecffbf489a447e53df45c7058006",
+      "durationMs": 42792
+    },
+    {
+      "key": "db5ec7168de1f35eb58eabded72b718c9aba8b28aceffea57c258d8e1c487d65",
+      "durationMs": 47448
+    },
+    {
+      "key": "a4293c41c901e0f51fdb0a295e6fabbc3237b17905819c107b365e8384af80bd",
+      "durationMs": 40704
+    },
+    {
+      "key": "d8191a25df174cd3be647f9e4fbd15b32b438d48e68ae45ef58bf0e4fc6dfd51",
+      "durationMs": 35928
+    },
+    {
+      "key": "bf148195e352ade4ea590cf23509b9dbc77db1f7ed07bee8ce12b06f16c64e84",
+      "durationMs": 46776
+    },
+    {
+      "key": "f070d8ae2bf35a2b411dfa3dcd715029dabd6c74166d8cd0bab38436db1039b4",
+      "durationMs": 40776
+    },
+    {
+      "key": "5609cbdaed4e16094e7b4da0ca58a980ba364454377ce4733656af0605e9e3df",
+      "durationMs": 43464
+    },
+    {
+      "key": "4c68710ca8c3544f09b26c488b272abe634ca09e2f1b29bd4582fd52e29cd309",
+      "durationMs": 40656
+    },
+    {
+      "key": "c96b4b4269d2f5d0e03b6ab5cff55de49c3d9750cff6487d221e2f4930a4525c",
+      "durationMs": 52032
+    },
+    {
+      "key": "1ef6f2d13317d45b76398f5cd5549f319af39e045399c2a71c225a1742e77cd7",
+      "durationMs": 56304
+    },
+    {
+      "key": "63949e2dc0d6a0c3b0860dd983bfeb492a3b2d7e6844c0cc4ea065897d8c52c1",
+      "durationMs": 49320
+    },
+    {
+      "key": "478aa346fae0cd75eea19e8f4ce711a8f6b834f80d61ee5b8bf84a5fe3a1505d",
+      "durationMs": 58008
+    },
+    {
+      "key": "546d574463305377a16a38cc040bfefe269b33595262feeeea858ce2021ab403",
+      "durationMs": 53640
+    },
+    {
+      "key": "61d611fc75b9d9af63ca32f7702bb72dedb0645bc1bacaebda1e771366a0868d",
+      "durationMs": 51432
+    },
+    {
+      "key": "584bdc7557678e62266334e037c9a45b3389aa4915dbffbc02fbb33919fb34a1",
+      "durationMs": 54576
+    },
+    {
+      "key": "e76f836608c202a2dbd4378f7c51e6ce0fe30f139b10dade01f760985c301c48",
+      "durationMs": 53112
+    },
+    {
+      "key": "e1575546cdc1d9b989025f88fe5e124f3007cc55201e8e6ce4e8db85575aac32",
+      "durationMs": 12072
+    },
+    {
+      "key": "7cc36d334be3cec07571a25afbed76d9147b7317584266090e94e6c8a8d9ebfc",
+      "durationMs": 14664
+    },
+    {
+      "key": "fab59c4957b4917bc24c1d80ddd84ff5e76d27ca590e1a4005afe46bd8616654",
+      "durationMs": 11400
+    },
+    {
+      "key": "c4a61b7e2f6379b73b8ff908ad3c54c5e096e693b053865f88f89e9b6b1c59f4",
+      "durationMs": 11808
+    },
+    {
+      "key": "190c198247cb84311d3052350a78dbcab98a55ee214a924abc85bd247b04f645",
+      "durationMs": 13224
+    },
+    {
+      "key": "ad3d8f2a79849c84755d18be2ce2cedad0c9830de34f1957fbd026cbbafdcc66",
+      "durationMs": 15120
+    },
+    {
+      "key": "ca72af33943d45792cd436430064884a409539fb51fb6f1ce7344b1bdec5b673",
+      "durationMs": 14304
+    },
+    {
+      "key": "a852cfb61a7c13601c14f20696c4d53e9d2cf78382425ee4b24e17af5654d14c",
+      "durationMs": 13368
+    },
+    {
+      "key": "19adc2714a08e5a5e810d729da6987337019826276dd00c5cf7a4b9c9d71604b",
+      "durationMs": 15984
+    },
+    {
+      "key": "44ac16e34cf3cb890b8c178fa9449acabd28aa9de7a73284fa2d28e5552e39e3",
+      "durationMs": 13488
+    },
+    {
+      "key": "d62f168ed334729004d57fd1afb560e629cab07057f08f4d630493e6245afca9",
+      "durationMs": 13080
+    },
+    {
+      "key": "56bf39352a08b501f5f881995bf5c85916586f29f65859890d5b40277ddb33d3",
+      "durationMs": 14520
+    },
+    {
+      "key": "8c19eadf2677a83604a2e6d264d20563a9918946d56609b0de06f146127df2cb",
+      "durationMs": 12480
+    },
+    {
+      "key": "eef417cd03cbbb9636f191263a49ea7dc6aa6c75200b6a508f180632ede9577b",
+      "durationMs": 15288
+    },
+    {
+      "key": "f5c289a6c15fc5dcf645a076c73fc83384e1023faf83c016f2298636b0dca7f1",
+      "durationMs": 13200
+    },
+    {
+      "key": "abb3391c110c12da242e9ebea3b49ea23f52e81ed22d02191df0e64aa8cf092d",
+      "durationMs": 10944
+    },
+    {
+      "key": "8f84791296d225213f47b41dc49b72cb920f8cdf62412e1d6e28096f5073fd43",
+      "durationMs": 13968
+    },
+    {
+      "key": "6acee7a4a6c2ec092c6f983631d174cdbe7c94db9afdd15252caf8c7c8b8a1c5",
+      "durationMs": 16704
+    },
+    {
+      "key": "74b8ea10af68ecc40bf32ec81ea9cf430d59b48687479710264604c525e76a1f",
+      "durationMs": 13392
+    },
+    {
+      "key": "bf7e75b3643f844a1cefde1367e5b95ec4aec381b083ddd226dc22c1812f7019",
+      "durationMs": 12264
+    },
+    {
+      "key": "7a8e3d8f8e4f03abe1e7f6948bd981d82908584778914cc30ee1ce438687f0ff",
+      "durationMs": 13176
+    },
+    {
+      "key": "484c9e5fd6fb0f7de139e9724ff0b9dc44c1f45d46b734fbab6859e1ff164958",
+      "durationMs": 9840
+    },
+    {
+      "key": "e7c0a02158719879fec23407facdfe07070e1e9ac5a991cac51aabea3a7d9c0e",
+      "durationMs": 11184
+    },
+    {
+      "key": "746607b15249d5c16295b50c0ba39682953977127ccec767217cd6128b3a77f7",
+      "durationMs": 9360
+    },
+    {
+      "key": "164228e231516ae2c40a17b35e0d9baa9fb30694ee28860715e34f0b0934db45",
+      "durationMs": 13128
+    },
+    {
+      "key": "765b565162817480360dcda9937b78d4a158cbc01a0feb9128dc3e12b61431cf",
+      "durationMs": 12552
+    },
+    {
+      "key": "455aea2ca92c633b874a8e3daa4395a0a8c829dcf6b483c1a390aaf7ff69ab17",
+      "durationMs": 11400
+    },
+    {
+      "key": "7019e7ac2ddc84aa755acc7f9c5529307785fba279c8a27e26016a6e43d0eccb",
+      "durationMs": 11040
+    },
+    {
+      "key": "fb8f2d3687fd08ae5a95873940a77ed6106e50707d2ef7e3df244dc029decfe0",
+      "durationMs": 12240
+    },
+    {
+      "key": "d706d6c627964e911b201a0de2575e491ab19d47a608d6f0b56790078f0c1467",
+      "durationMs": 10968
+    },
+    {
+      "key": "63fb81ab584d0996df3b606363fd5d5de7cd0302be41fa6a41404e06936c0d78",
+      "durationMs": 10272
+    },
+    {
+      "key": "a4046890912adba929eb706c54086b920090e547b17044951d79f335c25cf925",
+      "durationMs": 12600
+    },
+    {
+      "key": "c0ecec86d6dbfb149f6e0633fccd671c00c1c875300550613120a0dec5ed9bda",
+      "durationMs": 12120
+    },
+    {
+      "key": "4df1f3fbb6e4fe0a2f5fcccb8a4981c29157a0e706602b681b01c953bf41b8be",
+      "durationMs": 12432
+    },
+    {
+      "key": "7b0924ce5322cd19bd2d56936fe6e58958e321da039823a789cba53ba38ed1f3",
+      "durationMs": 11472
+    },
+    {
+      "key": "6bf7e50e4eb18b2a9c7e9f520d26b4ed2d9e146e12c0aa6e654c8ae7c38ffcf2",
+      "durationMs": 14256
+    },
+    {
+      "key": "0e1fe363471d6bd11d25bdc7820f1d234c8226362623b7983b6301acec18283e",
+      "durationMs": 15600
+    },
+    {
+      "key": "003693bf5bf797a9236efae70a3e765fb4a9ab0322a2c4898738da1ae43aef1d",
+      "durationMs": 10680
+    },
+    {
+      "key": "9d037f03a5cde79adefd322e5e3fa14f38ddb58283471a6fd498844bc2b2a97e",
+      "durationMs": 11448
+    },
+    {
+      "key": "7dd1f0ff0733dee4e2e96dbfe6e05974fb238b0a5ad2a68fafb97e625cc06234",
+      "durationMs": 9984
+    }
+  ]
 }

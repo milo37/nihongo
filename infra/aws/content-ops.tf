@@ -122,13 +122,13 @@ data "aws_iam_policy_document" "github_content_preview" {
     resources = ["*"]
   }
   statement {
-    sid       = "ListPassageAudio"
+    sid       = "ListAudioToCopy"
     actions   = ["s3:ListBucket"]
     resources = [aws_s3_bucket.audio.arn]
     condition {
       test     = "StringLike"
       variable = "s3:prefix"
-      values   = ["audio/passages/*"]
+      values   = ["audio/passages/*", "audio/listening/*"]
     }
   }
 }
@@ -159,7 +159,7 @@ resource "aws_iam_role_policy" "github_content_apply" {
   policy = data.aws_iam_policy_document.github_content_apply.json
 }
 
-# Passage audio STAGING -> PROD copy (approved job, environment production):
+# Passage and listening audio STAGING -> PROD copy (approved job, environment production):
 # its own role, so the IAM policy itself allows new keys only. A PutObject
 # without If-None-Match: * is refused; with it, S3 refuses an existing key.
 # The audio generator role (audio.tf) stays as it is.
@@ -171,9 +171,12 @@ resource "aws_iam_role" "github_content_audio_copy" {
 
 data "aws_iam_policy_document" "github_content_audio_copy" {
   statement {
-    sid       = "PutNewPassageAudioOnly"
-    actions   = ["s3:PutObject"]
-    resources = ["${aws_s3_bucket.audio.arn}/audio/passages/*"]
+    sid     = "PutNewAudioOnly"
+    actions = ["s3:PutObject"]
+    resources = [
+      "${aws_s3_bucket.audio.arn}/audio/passages/*",
+      "${aws_s3_bucket.audio.arn}/audio/listening/*",
+    ]
     condition {
       test     = "StringEquals"
       variable = "s3:if-none-match"
