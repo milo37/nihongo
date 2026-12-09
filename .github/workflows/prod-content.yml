@@ -1,7 +1,8 @@
 name: PROD content
 
 # PROD content work without a laptop session: furigana load, explanation and
-# fix publishes, question set publish, passage audio STAGING -> PROD copy.
+# fix publishes, question set publish, passage and listening audio
+# STAGING -> PROD copy (infra/aws/scripts/audio-copy.py).
 #
 #   1. dry run (no approval, main only): runs the host's dry run through the
 #      content-preview SSM document (infra/aws/content-ops.tf) with a role that
@@ -39,6 +40,7 @@ on:
           - option-bias-p2
           - option-bias-p3
           - passage-audio
+          - listening-audio
       expected:
         description: 'Numbers the dry run must show, e.g. "created=438 updated=0 deleted=0", "IMPORT=364", "CREATE=8", "missingKeys=186"'
         type: string
@@ -63,6 +65,8 @@ env:
   TASK: ${{ inputs.task }}
   EXPECTED: ${{ inputs.expected }}
   INSTANCE_ID: ${{ vars.PRODUCTION_INSTANCE_ID }}
+  # passage-audio -> passage, listening-audio -> listening (audio-copy.py KIND).
+  AUDIO_KIND: ${{ inputs.task == 'listening-audio' && 'listening' || 'passage' }}
 
 jobs:
   dry-run:
@@ -85,20 +89,20 @@ jobs:
           aws-region: ${{ vars.AWS_REGION }}
 
       - name: Dry run on the host
-        if: inputs.task != 'passage-audio'
+        if: ${{ !endsWith(inputs.task, '-audio') }}
         run: |
           mkdir -p "$RUNNER_TEMP/out"
           python3 infra/aws/scripts/content-op.py send harumaru-production-content-preview "$TASK" "$RUNNER_TEMP/out/dry-run.json"
           python3 infra/aws/scripts/content-op.py check "$RUNNER_TEMP/out/dry-run.json" "$EXPECTED"
 
-      - name: List the passage audio PROD lacks
-        if: inputs.task == 'passage-audio'
+      - name: List the audio PROD lacks
+        if: endsWith(inputs.task, '-audio')
         env:
           BUCKET: ${{ vars.PRODUCTION_AUDIO_BUCKET }}
         run: |
           test -n "$BUCKET"
           mkdir -p "$RUNNER_TEMP/out"
-          python3 infra/aws/scripts/passage-audio-copy.py missing "$BUCKET" "$RUNNER_TEMP/out/keys.txt" | tee "$RUNNER_TEMP/out/missing.json"
+          python3 infra/aws/scripts/audio-copy.py "$AUDIO_KIND" missing "$BUCKET" "$RUNNER_TEMP/out/keys.txt" | tee "$RUNNER_TEMP/out/missing.json"
           # Same check as the host tasks: every named number must match.
           for pair in $EXPECTED; do
             key=${pair%%=*} want=${pair#*=}
@@ -108,17 +112,17 @@ jobs:
           grep -q 'missingKeys=' <<<"$EXPECTED" || { echo "::error::expected must name missingKeys"; exit 1; }
 
       - name: Assume the STAGING audio role (read the files to copy)
-        if: inputs.task == 'passage-audio'
+        if: endsWith(inputs.task, '-audio')
         uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
         with:
           role-to-assume: ${{ vars.STAGING_AUDIO_GENERATOR_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
 
       - name: Download them from STAGING
-        if: inputs.task == 'passage-audio'
+        if: endsWith(inputs.task, '-audio')
         env:
           BUCKET: ${{ vars.STAGING_AUDIO_BUCKET }}
-        run: python3 infra/aws/scripts/passage-audio-copy.py fetch "$BUCKET" "$RUNNER_TEMP/out/keys.txt" "$RUNNER_TEMP/out/audio"
+        run: python3 infra/aws/scripts/audio-copy.py "$AUDIO_KIND" fetch "$BUCKET" "$RUNNER_TEMP/out/keys.txt" "$RUNNER_TEMP/out/audio"
 
       - name: Summary
         run: |
@@ -184,14 +188,14 @@ jobs:
           path: ${{ runner.temp }}/approved
 
       - name: Assume the deploy role (environment production)
-        if: inputs.task != 'passage-audio'
+        if: ${{ !endsWith(inputs.task, '-audio') }}
         uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
         with:
           role-to-assume: ${{ vars.PRODUCTION_AWS_DEPLOY_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
 
       - name: Dry run again, then apply
-        if: inputs.task != 'passage-audio'
+        if: ${{ !endsWith(inputs.task, '-audio') }}
         run: |
           op=infra/aws/scripts/content-op.py
           python3 "$op" send harumaru-production-content-preview "$TASK" "$RUNNER_TEMP/again.json"
@@ -207,19 +211,19 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Assume the audio copy role (IAM allows new keys only)
-        if: inputs.task == 'passage-audio'
+        if: endsWith(inputs.task, '-audio')
         uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
         with:
           role-to-assume: ${{ vars.PRODUCTION_CONTENT_AUDIO_COPY_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
 
       - name: Copy the audio
-        if: inputs.task == 'passage-audio'
+        if: endsWith(inputs.task, '-audio')
         env:
           BUCKET: ${{ vars.PRODUCTION_AUDIO_BUCKET }}
         run: |
-          python3 infra/aws/scripts/passage-audio-copy.py put "$BUCKET" "$RUNNER_TEMP/approved/audio" | tee "$RUNNER_TEMP/copied.json"
-          { echo "### Copied passage audio"; echo '```'; cat "$RUNNER_TEMP/copied.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          python3 infra/aws/scripts/audio-copy.py "$AUDIO_KIND" put "$BUCKET" "$RUNNER_TEMP/approved/audio" | tee "$RUNNER_TEMP/copied.json"
+          { echo "### Copied $AUDIO_KIND audio"; echo '```'; cat "$RUNNER_TEMP/copied.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
   check:
     name: Nothing left (${{ inputs.task }})
@@ -240,22 +244,22 @@ jobs:
           aws-region: ${{ vars.AWS_REGION }}
 
       - name: Dry run once more
-        if: inputs.task != 'passage-audio'
+        if: ${{ !endsWith(inputs.task, '-audio') }}
         run: |
           python3 infra/aws/scripts/content-op.py send harumaru-production-content-preview "$TASK" "$RUNNER_TEMP/after.json"
           python3 infra/aws/scripts/content-op.py done "$RUNNER_TEMP/after.json"
 
-      - name: PROD has every listed passage audio
-        if: inputs.task == 'passage-audio'
+      - name: PROD has every listed audio file
+        if: endsWith(inputs.task, '-audio')
         env:
           BUCKET: ${{ vars.PRODUCTION_AUDIO_BUCKET }}
           SITE: ${{ vars.PRODUCTION_SITE_URL }}
         run: |
-          python3 infra/aws/scripts/passage-audio-copy.py missing "$BUCKET" "$RUNNER_TEMP/left.txt" | tee "$RUNNER_TEMP/left.json"
+          python3 infra/aws/scripts/audio-copy.py "$AUDIO_KIND" missing "$BUCKET" "$RUNNER_TEMP/left.txt" | tee "$RUNNER_TEMP/left.json"
           [ "$(jq .missingKeys "$RUNNER_TEMP/left.json")" = 0 ] || { echo "::error::PROD still lacks audio"; exit 1; }
 
       - name: Take the copied key list
-        if: inputs.task == 'passage-audio'
+        if: endsWith(inputs.task, '-audio')
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: prod-content-${{ github.run_id }}
@@ -263,6 +267,7 @@ jobs:
 
       # Three of the new files through the public site, not all: the WAF rate limit.
       - name: New audio plays from the site
+        # Passage audio only: listening audio is members-only, never on CloudFront.
         if: inputs.task == 'passage-audio' && vars.PRODUCTION_SITE_URL != ''
         env:
           SITE: ${{ vars.PRODUCTION_SITE_URL }}
