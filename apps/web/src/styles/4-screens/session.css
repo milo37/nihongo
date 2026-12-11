@@ -161,7 +161,9 @@ label:has(input:checked) .study-option-text {
 }
 .study-session .study-answer-options.study-answer-numbers > div {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  /* As many tiles as options: three for a quick response (#1492 §9). */
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
   gap: 0.5rem;
 }
 .study-session .study-answer-options.study-answer-numbers label,

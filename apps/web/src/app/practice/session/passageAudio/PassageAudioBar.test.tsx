@@ -344,6 +344,11 @@ describe('listening player states (#1492)', () => {
     expect(row).toHaveAttribute('data-state', 'error')
     const button = screen.getByRole('button', { name: '재생' })
     expect(button).toHaveAttribute('aria-disabled', 'true')
+    // Looks like before: the small restart stays, dimmed.
+    expect(screen.getByRole('button', { name: '처음부터' })).toHaveAttribute(
+      'aria-disabled',
+      'true'
+    )
     expect(
       within(screen.getByRole('region', { name: '알림' })).getAllByText(
         '음성을 불러오지 못했어요'

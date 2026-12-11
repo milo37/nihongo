@@ -297,10 +297,9 @@
   border-color: rgb(var(--color-line));
   color: rgb(var(--color-disabled-text));
 }
-/* Ended or failed: the big button is the way back, so the small restart
-   steps aside and keeps its space. */
-.study-audio-row:is([data-state='ended'], [data-state='error'])
-  .study-audio-restart {
+/* Ended: the big button is the way back, so the small restart steps aside
+   and keeps its space. Failed looks like before: restart dimmed. */
+.study-audio-row[data-state='ended'] .study-audio-restart {
   visibility: hidden;
 }
 .study-audio-play:focus-visible,

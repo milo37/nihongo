@@ -108,7 +108,8 @@ export const PassageAudioBar = ({
 
   const shownMs = state === 'ended' ? durationMs : isBusy ? 0 : timeMs
   const totalText = state === 'loading' ? '--:--' : formatAudioTime(durationMs)
-  const isRestartOff = state === 'before' || state === 'loading'
+  const isRestartOff =
+    state === 'before' || state === 'loading' || state === 'error'
 
   return (
     <div
