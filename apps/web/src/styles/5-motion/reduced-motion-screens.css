@@ -3,6 +3,9 @@
   .study-audio-thumb {
     transition: none;
   }
+  .study-audio-spin {
+    animation: none;
+  }
   .omikuji-dialog,
   .omikuji-sheet,
   .omikuji-result,

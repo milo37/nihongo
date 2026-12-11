@@ -13,6 +13,7 @@ import { useFurigana } from '@app/practice/session/useFurigana'
 import type { FuriganaScope } from '@app/practice/session/useFurigana'
 import { usePassageClipped } from '@app/practice/session/usePassageClipped'
 import type { QuestionPush } from '@app/practice/session/components/PracticeQuestionCard'
+import { ListeningAudioBar } from '@app/practice/session/passageAudio/ListeningAudioBar'
 import { PassageAudioBar } from '@app/practice/session/passageAudio/PassageAudioBar'
 import { paragraphMark } from '@app/practice/session/passageAudio/paragraphMark'
 import { usePassageAudio } from '@app/practice/session/passageAudio/usePassageAudio'
@@ -170,7 +171,8 @@ const SPEAKER_NAMES = { M: '男', F: '女', N: 'ナレーション' } as const
 
 /**
  * #1368: a listening question's audio — the passage head named 「음성」 and
- * the same play row, without the speed chip or the furigana switch.
+ * a player without the speed chip or the furigana switch.
+ * #1492: its own large player, there from the start (no [듣기]).
  */
 export const QuestionListening = ({
   isDecorative,
@@ -196,8 +198,7 @@ export const QuestionListening = ({
         variant: 'warning'
       }),
     'listening',
-    // v5: graded, the row and the script are open from the start, paused.
-    script !== null
+    true
   )
   const audioRowId = useId()
   return (
@@ -212,19 +213,14 @@ export const QuestionListening = ({
       <PassageHead
         audio={audio}
         audioRowId={audioRowId}
-        hasAudio={!isDecorative}
+        hasAudio={false}
         hasFurigana={false}
         isFuriganaOn={false}
         label="listening"
         onOpenForAudio={() => undefined}
       />
-      {!isDecorative && audio.isOpen ? (
-        <PassageAudioBar
-          audio={audio}
-          hasRate={false}
-          id={audioRowId}
-          onSeekEnd={() => undefined}
-        />
+      {!isDecorative ? (
+        <ListeningAudioBar audio={audio} id={audioRowId} />
       ) : null}
       {script ? (
         <div className="study-passage-text study-listening-script" lang="ja">

@@ -152,13 +152,26 @@ describe('listening question (#1368)', () => {
 
   beforeEach(() => writeUiLocalePreference('ko'))
 
-  it('shows the audio head with [듣기] and no furigana switch', async () => {
-    renderListening(listening('POINT_COMPREHENSION', '何をしますか。'))
+  it('shows the large player at once, with no [듣기] or furigana switch (#1492)', async () => {
+    const { container } = renderListening(
+      listening('POINT_COMPREHENSION', '何をしますか。')
+    )
     expect(
       await screen.findByRole('article', { name: '음성' })
     ).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: '듣기' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: '듣기' })).toBeNull()
+    expect(screen.getByRole('button', { name: '재생' })).toBeInTheDocument()
+    const row = container.querySelector('.study-listen-row')
+    expect(row).toHaveAttribute('data-state', 'before')
+    // Nothing to go back to yet; no speed choice on listening.
+    expect(screen.getByRole('button', { name: '처음부터' })).toHaveAttribute(
+      'aria-disabled',
+      'true'
+    )
+    expect(screen.queryByRole('button', { name: /속도/ })).toBeNull()
     expect(screen.queryByText('ふりがな')).toBeNull()
+    // Options with their own text need no hint.
+    expect(screen.queryByText(/보기는 음성으로 나와요/)).toBeNull()
   })
 
   it('says what to do when a quick response has no question text, with bare numbers', async () => {
@@ -169,5 +182,8 @@ describe('listening question (#1368)', () => {
     expect(container.querySelector('.study-answer-numbers')).not.toBeNull()
     expect(container.querySelector('.study-option-text')).toBeNull()
     expect(screen.getAllByRole('radio')).toHaveLength(3)
+    expect(
+      screen.getByText('보기는 음성으로 나와요. 듣고 번호를 고르세요.')
+    ).toBeInTheDocument()
   })
 })

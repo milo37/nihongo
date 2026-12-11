@@ -150,12 +150,40 @@ label:has(input:checked) .study-option-text {
   font-size: 22px;
   line-height: 1.6;
 }
-/* #1368: options the audio reads are bare numbers, two to a row on phones
-   too, so the last one is not under the action bar (design v5). */
-.study-session .study-answer-numbers > div {
+/* #1368 #1492: options the audio reads are bare numbers, four tiles in one
+   row on every screen, under a line that says so. A chosen tile keeps its
+   look; the filled number square is the only mark (spec v5 section 3). */
+.study-answer-hint {
+  margin: 0 0 0.5rem;
+  color: rgb(var(--color-muted));
+  font-size: 0.875rem;
+  word-break: keep-all;
+}
+.study-session .study-answer-options.study-answer-numbers > div {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  column-gap: 24px;
+  /* As many tiles as options: three for a quick response (#1492 §9). */
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 0.5rem;
+}
+.study-session .study-answer-options.study-answer-numbers label,
+.study-session
+  .study-answer-options.study-answer-numbers
+  label:has(input:checked) {
+  justify-content: center;
+  min-height: var(--answer-tile-min);
+  padding: 0;
+  border: 1px solid rgb(var(--color-line));
+  border-radius: var(--radius-card);
+  background: rgb(var(--color-surface));
+}
+.study-session .study-answer-numbers .study-option-label {
+  justify-content: center;
+}
+.study-session .study-answer-numbers .study-option-number {
+  width: var(--answer-num);
+  height: var(--answer-num);
+  font-size: 1rem;
 }
 /* Jump window: current = ink 2px square like the strip; the shared 4px
    answered underline is heavy for a 44px square (design-858). */

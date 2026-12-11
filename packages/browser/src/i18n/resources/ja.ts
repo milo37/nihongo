@@ -781,6 +781,9 @@ export const jaCoreResources = {
         passageLabel: '文章',
         listeningLabel: '音声',
         listeningPrompt: 'よく聞いて、正しい答えを選んでください。',
+        // #1492: above the number-only options of a listening question.
+        listeningOptionsHint:
+          '選択肢は音声で流れます。聞いて番号を選んでください。',
         questionLabel: '問題',
         furiganaLabel: 'ふりがなを表示',
         furiganaNone: 'この文章にはまだふりがながありません。',
@@ -795,7 +798,11 @@ export const jaCoreResources = {
           restart: '最初から',
           speed: '速度 {{rate}}倍',
           failedTitle: '音声を読み込めませんでした',
-          failedDescription: '少し待ってからもう一度お試しください。'
+          failedDescription: '少し待ってからもう一度お試しください。',
+          // #1492: the player's state line and button names.
+          stateLoading: '読み込み中',
+          resume: '続きを聞く',
+          replay: 'もう一度聞く'
         },
         numberLabel: '{{ordinal}}番の問題。',
         answerLegend: '選択肢'
