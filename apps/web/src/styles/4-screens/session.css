@@ -169,7 +169,7 @@ label:has(input:checked) .study-option-text {
   .study-answer-options.study-answer-numbers
   label:has(input:checked) {
   justify-content: center;
-  min-height: 4rem;
+  min-height: var(--answer-tile-min);
   padding: 0;
   border: 1px solid rgb(var(--color-line));
   border-radius: var(--radius-card);
@@ -179,8 +179,8 @@ label:has(input:checked) .study-option-text {
   justify-content: center;
 }
 .study-session .study-answer-numbers .study-option-number {
-  width: 2.25rem;
-  height: 2.25rem;
+  width: var(--answer-num);
+  height: var(--answer-num);
   font-size: 1rem;
 }
 /* Jump window: current = ink 2px square like the strip; the shared 4px

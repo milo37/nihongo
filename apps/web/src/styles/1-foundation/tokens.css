@@ -79,29 +79,37 @@
   --text-caption-size: 0.8125rem;
 }
 /* #1492: the audio player, one part in two sizes (listening large, reading
-   read-aloud small). Design spec v5 section 2. */
+   read-aloud small), and the listening number tiles. Design spec v6 section
+   10; the drag thumb (the old 18/22px) is kept as its own token. */
 :root {
-  --tap-target: 44px;
-  --audio-button: 3.5rem;
-  --audio-button-lg: 4rem;
-  --audio-button-sm: 2.75rem;
+  --tap-min: 2.75rem;
+  --radius-pill: 999px;
+  --audio-btn: 3.5rem;
+  --audio-btn-sm: 2.75rem;
   --audio-pad: 1rem;
-  --audio-pad-lg: 1.25rem;
   --audio-pad-sm: 0.5rem;
   --audio-gap: 0.75rem;
-  --audio-gap-lg: 1rem;
   --audio-gap-sm: 0.625rem;
-  --audio-gap-sm-lg: 0.75rem;
-  --audio-line: 6px;
-  --audio-line-sm: 4px;
-  --audio-thumb: 16px;
-  --audio-thumb-sm: 12px;
-  --audio-thumb-drag: 22px;
-  --audio-thumb-ring: 2px;
-  --audio-tool-sm: 36px;
-  --audio-text-gap: 6px;
-  --audio-text-gap-sm: 4px;
-  --audio-icon: 14px;
+  --audio-bar: 0.375rem;
+  --audio-bar-sm: 0.25rem;
+  --audio-thumb: 1rem;
+  --audio-thumb-sm: 0.75rem;
+  --audio-thumb-drag: 1.375rem;
+  --audio-thumb-ring: 0.125rem;
+  --audio-text-gap: 0.375rem;
+  --audio-text-gap-sm: 0.25rem;
+  --audio-tool-sm: 2.25rem;
+  --audio-icon: 0.875rem;
+  --answer-tile-min: 4rem;
+  --answer-num: 2.25rem;
+}
+@media (min-width: 1024px) {
+  :root {
+    --audio-btn: 4rem;
+    --audio-pad: 1.25rem;
+    --audio-gap: 1rem;
+    --audio-gap-sm: 0.75rem;
+  }
 }
 /* #1094 C-3, #1154: design's Maru pictures in one WebP (a plain public file
    copied by vite.config; one file keeps the bundle's file count): the
