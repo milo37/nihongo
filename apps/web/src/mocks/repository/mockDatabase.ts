@@ -3931,9 +3931,12 @@ export class MockDatabase {
     canonical = false
   ): QuestionRecord[] {
     const eligible: QuestionRecord[] = []
-    const questions = canonical
-      ? this.buildLearnerQuestionReadModel().currentBySourceId.values()
-      : this.questionById.values()
+    // #1368: the canonical read model leaves listening out (no CMS script),
+    // so listening sessions read the seed directly.
+    const questions =
+      canonical && subject !== 'LISTENING'
+        ? this.buildLearnerQuestionReadModel().currentBySourceId.values()
+        : this.questionById.values()
     for (const question of questions) {
       if (
         question.status === 'PUBLISHED' &&

@@ -78,6 +78,31 @@
   --shadow-control: none;
   --text-caption-size: 0.8125rem;
 }
+/* #1492: the audio player, one part in two sizes (listening large, reading
+   read-aloud small). Design spec v5 section 2. */
+:root {
+  --tap-target: 44px;
+  --audio-button: 3.5rem;
+  --audio-button-lg: 4rem;
+  --audio-button-sm: 2.75rem;
+  --audio-pad: 1rem;
+  --audio-pad-lg: 1.25rem;
+  --audio-pad-sm: 0.5rem;
+  --audio-gap: 0.75rem;
+  --audio-gap-lg: 1rem;
+  --audio-gap-sm: 0.625rem;
+  --audio-gap-sm-lg: 0.75rem;
+  --audio-line: 6px;
+  --audio-line-sm: 4px;
+  --audio-thumb: 16px;
+  --audio-thumb-sm: 12px;
+  --audio-thumb-drag: 22px;
+  --audio-thumb-ring: 2px;
+  --audio-tool-sm: 36px;
+  --audio-text-gap: 6px;
+  --audio-text-gap-sm: 4px;
+  --audio-icon: 14px;
+}
 /* #1094 C-3, #1154: design's Maru pictures in one WebP (a plain public file
    copied by vite.config; one file keeps the bundle's file count): the
    stamp (252px square, 1.5x of its largest 168px) on the left, the

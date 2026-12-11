@@ -22,38 +22,49 @@ export const QuestionOptions = ({
   // #1368: the audio reads these options; until the result they are numbers.
   const isNumbersOnly = readsOptionsAloud(question.questionType)
   return (
-    <RadioGroup
-      // Whole option is the target: radio hidden, number circle filled when
-      // chosen (direction §6-3). session.css hides the radio with !important
-      // to beat its unlayered input rule.
-      className={
-        isNumbersOnly
-          ? 'study-answer-options study-answer-numbers'
-          : 'study-answer-options'
-      }
-      disabled={isOptionsDisabled}
-      name={`question-${question.id}`}
-      legend={t('session.question.answerLegend')}
-      value={selectedOptionId ?? ''}
-      options={question.options.map((option) => ({
-        value: option.id,
-        label: (
-          <span className="study-option-label">
-            <span aria-hidden="true" className="study-option-number">
-              {option.label}
-            </span>
-            {isNumbersOnly ? (
-              <span className="sr-only">{option.label}</span>
-            ) : (
-              <span className="study-option-text" {...jaTextProps(option.text)}>
-                <span className="sr-only">{option.label}. </span>
-                <JaText text={option.text} />
+    <>
+      {/* #1492: say where the options are. */}
+      {isNumbersOnly ? (
+        <p className="study-answer-hint">
+          {t('session.question.listeningOptionsHint')}
+        </p>
+      ) : null}
+      <RadioGroup
+        // Whole option is the target: radio hidden, number circle filled when
+        // chosen (direction §6-3). session.css hides the radio with !important
+        // to beat its unlayered input rule.
+        className={
+          isNumbersOnly
+            ? 'study-answer-options study-answer-numbers'
+            : 'study-answer-options'
+        }
+        disabled={isOptionsDisabled}
+        name={`question-${question.id}`}
+        legend={t('session.question.answerLegend')}
+        value={selectedOptionId ?? ''}
+        options={question.options.map((option) => ({
+          value: option.id,
+          label: (
+            <span className="study-option-label">
+              <span aria-hidden="true" className="study-option-number">
+                {option.label}
               </span>
-            )}
-          </span>
-        )
-      }))}
-      onValueChange={onSelectOption}
-    />
+              {isNumbersOnly ? (
+                <span className="sr-only">{option.label}</span>
+              ) : (
+                <span
+                  className="study-option-text"
+                  {...jaTextProps(option.text)}
+                >
+                  <span className="sr-only">{option.label}. </span>
+                  <JaText text={option.text} />
+                </span>
+              )}
+            </span>
+          )
+        }))}
+        onValueChange={onSelectOption}
+      />
+    </>
   )
 }
