@@ -1,0 +1,250 @@
+/* #1492 listening player (spec v6). The reading read-aloud keeps its own bar
+   in passage-audio.css (operator). Three columns
+   [button | bar column | tools] on one row; the bar column is [state line /
+   bar / time], stretched to the button's height so the bar sits on its centre
+   line. Colour B: paper card, brand play button and progress. */
+.study-listen-row {
+  --audio-size: var(--audio-btn);
+  --audio-space: var(--audio-pad);
+  --audio-col-gap: var(--audio-gap);
+  --audio-line: var(--audio-bar);
+  --audio-knob: var(--audio-thumb);
+  --audio-text-space: var(--audio-text-gap);
+  display: grid;
+  grid-template-columns: var(--audio-size) minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--audio-col-gap);
+  margin: 0;
+  padding: var(--audio-space);
+  border-radius: var(--radius-card);
+  background: rgb(var(--color-paper));
+  box-shadow: inset 0 0 0 1px rgb(var(--color-line-strong) / 0.45);
+}
+/* Graded listening: the dialogue starts one gap under the card. */
+.study-listen-row + .study-listening-script {
+  margin-top: var(--audio-gap);
+}
+.study-listen-row .study-audio-icon {
+  display: block;
+  width: var(--audio-icon);
+  height: var(--audio-icon);
+}
+
+/* The play button: a brand circle, round, so it never reads as 「다음」. */
+.study-listen-play {
+  display: grid;
+  place-items: center;
+  width: var(--audio-size);
+  height: var(--audio-size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(var(--color-brand));
+  box-shadow: none;
+  color: rgb(var(--color-on-accent));
+}
+.study-listen-play .study-audio-icon {
+  width: 40%;
+  height: 40%;
+}
+.study-listen-play[aria-disabled='true'] {
+  background: rgb(var(--color-brand-soft));
+  color: rgb(var(--color-brand));
+  cursor: default;
+}
+.study-audio-spin {
+  animation: study-audio-spin 0.9s linear infinite;
+}
+
+/* Bar column: state line / bar / time. */
+.study-listen-seek {
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  align-self: stretch;
+  min-width: 0;
+}
+.study-listen-label {
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: var(--audio-text-space);
+  color: rgb(var(--color-ink));
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.study-listen-row:is([data-state='paused'], [data-state='loading'])
+  .study-listen-label {
+  color: rgb(var(--color-muted));
+  font-weight: 600;
+}
+.study-listen-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 0.125rem;
+  height: 0.75em;
+  margin-right: var(--audio-text-space);
+}
+.study-listen-eq > span {
+  width: 0.1875rem;
+  background: rgb(var(--color-brand));
+}
+.study-listen-eq > span:nth-child(1) {
+  height: 55%;
+}
+.study-listen-eq > span:nth-child(2) {
+  height: 100%;
+}
+.study-listen-eq > span:nth-child(3) {
+  height: 75%;
+}
+
+/* The line; its 44px tap strip is drawn around it. */
+.study-listen-track {
+  position: relative;
+  height: var(--audio-line);
+  border-radius: var(--radius-pill);
+  background: rgb(var(--color-line));
+  touch-action: none;
+  cursor: pointer;
+}
+.study-listen-track::before {
+  content: '';
+  position: absolute;
+  inset: calc((var(--tap-min) - var(--audio-line)) / -2) 0;
+}
+.study-listen-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(var(--audio-progress) * 100%);
+  border-radius: inherit;
+  background: rgb(var(--color-brand));
+}
+.study-listen-thumb {
+  position: absolute;
+  top: 50%;
+  left: calc(var(--audio-progress) * 100%);
+  width: var(--audio-knob);
+  height: var(--audio-knob);
+  border-radius: 50%;
+  background: rgb(var(--color-brand));
+  box-shadow: 0 0 0 var(--audio-thumb-ring) rgb(var(--color-paper));
+  translate: -50% -50%;
+  transition:
+    width 0.12s ease-out,
+    height 0.12s ease-out;
+}
+.study-listen-track[data-dragging] {
+  --audio-knob: var(--audio-thumb-drag);
+}
+.study-listen-row:not([data-state='playing'], [data-state='paused'])
+  .study-listen-thumb {
+  display: none;
+}
+.study-listen-track[tabindex='-1'] {
+  cursor: default;
+}
+.study-listen-tip {
+  position: absolute;
+  bottom: calc(100% + var(--audio-gap));
+  left: 50%;
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--radius-pill);
+  background: rgb(var(--color-ink));
+  color: rgb(var(--color-surface));
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  white-space: nowrap;
+  translate: -50% 0;
+}
+/* Times at the bar's two ends; the current time is the darker one. */
+.study-listen-time {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-top: var(--audio-text-space);
+  color: rgb(var(--color-muted));
+  font-size: var(--text-caption-size);
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.study-listen-time b {
+  color: rgb(var(--color-ink));
+  font-weight: 600;
+}
+/* Tools: 44px faces. */
+.study-listen-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.study-listen-chip {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+.study-listen-chip > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-width: var(--tap-min);
+  height: var(--tap-min);
+  padding: 0 0.75rem;
+  border: 1px solid rgb(var(--color-line-strong) / 0.5);
+  border-radius: var(--radius-pill);
+  background: rgb(var(--color-surface));
+  color: rgb(var(--color-ink));
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.study-listen-restart > span {
+  width: var(--tap-min);
+  padding: 0;
+}
+.study-listen-restart-text {
+  display: none;
+}
+.study-listen-chip[aria-disabled='true'] {
+  cursor: default;
+}
+.study-listen-chip[aria-disabled='true'] > span {
+  border-color: rgb(var(--color-line));
+  color: rgb(var(--color-disabled-text));
+}
+/* Ended: the big button is the way back, so the small restart steps aside
+   and keeps its space. Failed looks like before: restart dimmed. */
+.study-listen-row[data-state='ended'] .study-listen-restart {
+  visibility: hidden;
+}
+.study-listen-play:focus-visible,
+.study-listen-chip:focus-visible,
+.study-listen-track:focus-visible {
+  outline: var(--focus-width) solid rgb(var(--focus-color));
+  outline-offset: var(--focus-offset);
+}
+
+@media (min-width: 1024px) {
+  .study-listen-label {
+    font-size: 0.9375rem;
+  }
+  .study-listen-time {
+    font-size: 0.875rem;
+  }
+  /* Listening on PC: the restart says 「처음부터」 beside its icon. */
+  .study-listen-row .study-listen-restart > span {
+    width: auto;
+    padding: 0 0.875rem;
+  }
+  .study-listen-row .study-listen-restart-text {
+    display: inline;
+  }
+}

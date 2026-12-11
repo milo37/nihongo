@@ -13,6 +13,7 @@ import { useFurigana } from '@app/practice/session/useFurigana'
 import type { FuriganaScope } from '@app/practice/session/useFurigana'
 import { usePassageClipped } from '@app/practice/session/usePassageClipped'
 import type { QuestionPush } from '@app/practice/session/components/PracticeQuestionCard'
+import { ListeningAudioBar } from '@app/practice/session/passageAudio/ListeningAudioBar'
 import { PassageAudioBar } from '@app/practice/session/passageAudio/PassageAudioBar'
 import { paragraphMark } from '@app/practice/session/passageAudio/paragraphMark'
 import { usePassageAudio } from '@app/practice/session/passageAudio/usePassageAudio'
@@ -170,8 +171,8 @@ const SPEAKER_NAMES = { M: '男', F: '女', N: 'ナレーション' } as const
 
 /**
  * #1368: a listening question's audio — the passage head named 「음성」 and
- * the same player, without the speed chip or the furigana switch.
- * #1492: the large player, there from the start (no [듣기]).
+ * a player without the speed chip or the furigana switch.
+ * #1492: its own large player, there from the start (no [듣기]).
  */
 export const QuestionListening = ({
   isDecorative,
@@ -219,13 +220,7 @@ export const QuestionListening = ({
         onOpenForAudio={() => undefined}
       />
       {!isDecorative ? (
-        <PassageAudioBar
-          audio={audio}
-          hasRate={false}
-          id={audioRowId}
-          size="listening"
-          onSeekEnd={() => undefined}
-        />
+        <ListeningAudioBar audio={audio} id={audioRowId} />
       ) : null}
       {script ? (
         <div className="study-passage-text study-listening-script" lang="ja">

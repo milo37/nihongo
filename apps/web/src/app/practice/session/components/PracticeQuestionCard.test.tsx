@@ -162,8 +162,7 @@ describe('listening question (#1368)', () => {
     expect(screen.queryByRole('button', { name: '듣기' })).toBeNull()
     expect(screen.getByRole('button', { name: '재생' })).toBeInTheDocument()
     expect(screen.getByText('들어 보세요')).toBeInTheDocument()
-    const row = container.querySelector('.study-audio-row')
-    expect(row).toHaveAttribute('data-size', 'listening')
+    const row = container.querySelector('.study-listen-row')
     expect(row).toHaveAttribute('data-state', 'before')
     // Nothing to go back to yet; no speed choice on listening.
     expect(screen.getByRole('button', { name: '처음부터' })).toHaveAttribute(

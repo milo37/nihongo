@@ -20,7 +20,7 @@
   gap: 4px;
   min-height: 28px;
   padding: 0 12px 0 8px;
-  border-radius: var(--radius-pill);
+  border-radius: 999px;
   background: rgb(var(--color-surface-muted));
   color: rgb(var(--color-ink));
   font-size: 13px;
@@ -47,266 +47,160 @@
   margin-left: 0;
 }
 
-/* #1492 player (spec v5): one part, two sizes. Listening is the large card
-   (data-size="listening"), the reading read-aloud the small one. Three columns
-   [button | bar column | tools] on one row; the bar column is [state line /
-   bar / time], stretched to the button's height so the bar sits on its centre
-   line. Colour B: paper card, brand play button and progress. */
+/* Play row: circle / track with time / speed / back to start. */
 .study-audio-row {
-  --audio-size: var(--audio-btn);
-  --audio-space: var(--audio-pad);
-  --audio-col-gap: var(--audio-gap);
-  --audio-line: var(--audio-bar);
-  --audio-knob: var(--audio-thumb);
-  --audio-text-space: var(--audio-text-gap);
   display: grid;
-  grid-template-columns: var(--audio-size) minmax(0, 1fr) auto;
+  grid-template-columns: auto 1fr auto auto;
   align-items: center;
-  column-gap: var(--audio-col-gap);
-  margin: 0;
-  padding: var(--audio-space);
-  border-radius: var(--radius-card);
-  background: rgb(var(--color-paper));
-  box-shadow: inset 0 0 0 1px rgb(var(--color-line-strong) / 0.45);
-}
-.study-audio-row[data-size='reading'] {
-  --audio-size: var(--audio-btn-sm);
-  --audio-space: var(--audio-pad-sm);
-  --audio-col-gap: var(--audio-gap-sm);
-  --audio-line: var(--audio-bar-sm);
-  --audio-knob: var(--audio-thumb-sm);
-  --audio-text-space: var(--audio-text-gap-sm);
-  margin-bottom: var(--audio-gap);
-}
-/* Graded listening: the dialogue starts one gap under the card. */
-.study-audio-row + .study-listening-script {
-  margin-top: var(--audio-gap);
+  gap: 4px;
+  min-height: 44px;
+  margin: -6px 0 12px;
+  padding: 0 4px 0 6px;
+  border-radius: 999px;
+  background: rgb(var(--color-surface-muted));
 }
 .study-audio-icon {
   display: block;
-  width: var(--audio-icon);
-  height: var(--audio-icon);
+  width: 12px;
+  height: 12px;
 }
 
-/* The play button: a brand circle, round, so it never reads as 「다음」. */
+/* Paused: a lighter brand face with a dark brand icon; playing: brand with
+   a white icon. Same shape and size in both. */
 .study-audio-play {
+  position: relative;
   display: grid;
   place-items: center;
-  width: var(--audio-size);
-  height: var(--audio-size);
+  width: 32px;
+  height: 32px;
+  margin-inline: 6px 2px;
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: rgb(var(--color-brand));
+  background: rgb(var(--color-play-rest));
   box-shadow: none;
-  color: rgb(var(--color-on-accent));
+  color: rgb(var(--color-play-rest-icon));
 }
-.study-audio-play .study-audio-icon {
-  width: 40%;
-  height: 40%;
+.study-audio-play::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
 }
-.study-audio-play[aria-disabled='true'] {
-  background: rgb(var(--color-brand-soft));
-  color: rgb(var(--color-brand));
-  cursor: default;
-}
-.study-audio-spin {
-  animation: study-audio-spin 0.9s linear infinite;
+.study-audio-row[data-playing] .study-audio-play {
+  background: rgb(var(--color-brand));
+  color: rgb(var(--color-surface));
 }
 
-/* Bar column: state line / bar / time. */
+/* Track and time on one line, the track on the circle's centre line. */
 .study-audio-seek {
   display: grid;
-  grid-template-rows: 1fr auto 1fr;
-  align-self: stretch;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 8px;
   min-width: 0;
+  padding-inline: 4px;
 }
-.study-audio-label {
-  display: flex;
-  align-items: flex-end;
-  padding-bottom: var(--audio-text-space);
-  color: rgb(var(--color-ink));
-  font-size: 0.875rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-.study-audio-row:is([data-state='paused'], [data-state='loading'])
-  .study-audio-label {
-  color: rgb(var(--color-muted));
-  font-weight: 600;
-}
-.study-audio-eq {
-  display: inline-flex;
-  align-items: flex-end;
-  gap: 0.125rem;
-  height: 0.75em;
-  margin-right: var(--audio-text-space);
-}
-.study-audio-eq > span {
-  width: 0.1875rem;
-  background: rgb(var(--color-brand));
-}
-.study-audio-eq > span:nth-child(1) {
-  height: 55%;
-}
-.study-audio-eq > span:nth-child(2) {
-  height: 100%;
-}
-.study-audio-eq > span:nth-child(3) {
-  height: 75%;
-}
-
-/* The line; its 44px tap strip is drawn around it. */
+/* The slider is the whole 44px-tall strip; the line is drawn in it. */
 .study-audio-track {
+  --audio-track: 4px;
+  --audio-thumb: 12px;
   position: relative;
-  height: var(--audio-line);
-  border-radius: var(--radius-pill);
-  background: rgb(var(--color-line));
+  min-height: 44px;
   touch-action: none;
   cursor: pointer;
 }
-.study-audio-track::before {
+.study-audio-track::before,
+.study-audio-fill {
   content: '';
   position: absolute;
-  inset: calc((var(--tap-min) - var(--audio-line)) / -2) 0;
+  top: 50%;
+  left: 0;
+  height: var(--audio-track);
+  border-radius: 999px;
+  translate: 0 -50%;
+}
+.study-audio-track::before {
+  right: 0;
+  background: rgb(var(--color-line-strong) / 0.35);
 }
 .study-audio-fill {
-  position: absolute;
-  inset: 0 auto 0 0;
   width: calc(var(--audio-progress) * 100%);
-  border-radius: inherit;
-  background: rgb(var(--color-brand));
+  background: rgb(var(--color-line-strong));
 }
 .study-audio-thumb {
   position: absolute;
   top: 50%;
   left: calc(var(--audio-progress) * 100%);
-  width: var(--audio-knob);
-  height: var(--audio-knob);
+  width: var(--audio-thumb);
+  height: var(--audio-thumb);
+  border: 2px solid rgb(var(--color-surface));
   border-radius: 50%;
-  background: rgb(var(--color-brand));
-  box-shadow: 0 0 0 var(--audio-thumb-ring) rgb(var(--color-paper));
+  background: rgb(var(--color-muted));
   translate: -50% -50%;
   transition:
     width 0.12s ease-out,
     height 0.12s ease-out;
 }
+.study-audio-row[data-playing] .study-audio-fill,
+.study-audio-row[data-playing] .study-audio-thumb {
+  background: rgb(var(--color-brand));
+}
 .study-audio-track[data-dragging] {
-  --audio-knob: var(--audio-thumb-drag);
-}
-.study-audio-row:not([data-state='playing'], [data-state='paused'])
-  .study-audio-thumb {
-  display: none;
-}
-.study-audio-track[tabindex='-1'] {
-  cursor: default;
+  --audio-thumb: 18px;
 }
 .study-audio-tip {
   position: absolute;
-  bottom: calc(100% + var(--audio-gap));
+  bottom: calc(100% + 10px);
   left: 50%;
-  padding: 0.125rem 0.5rem;
-  border-radius: var(--radius-pill);
+  padding: 2px 8px;
+  border-radius: 999px;
   background: rgb(var(--color-ink));
   color: rgb(var(--color-surface));
-  font-size: 0.75rem;
+  font-size: 12px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  line-height: 1.3;
+  line-height: 16px;
   white-space: nowrap;
   translate: -50% 0;
 }
-/* Times at the bar's two ends; the current time is the darker one. */
 .study-audio-time {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  padding-top: var(--audio-text-space);
   color: rgb(var(--color-muted));
-  font-size: var(--text-caption-size);
-  line-height: 1.2;
+  font-size: 11px;
+  line-height: 14px;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-.study-audio-time b {
-  color: rgb(var(--color-ink));
-  font-weight: 600;
-}
-.study-audio-row[data-size='reading'] .study-audio-time {
-  font-size: 0.6875rem;
-}
 
-/* Tools: 44px faces on listening; 36px faces with a 44px tap on reading. */
-.study-audio-tools {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-}
+/* Speed and back-to-start chips: small faces, 44px taps. */
 .study-audio-chip {
-  position: relative;
   display: grid;
   place-items: center;
+  min-width: 44px;
+  min-height: 44px;
   padding: 0;
   border: 0;
   background: none;
   box-shadow: none;
 }
 .study-audio-chip > span {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.375rem;
-  min-width: var(--tap-min);
-  height: var(--tap-min);
-  padding: 0 0.75rem;
-  border: 1px solid rgb(var(--color-line-strong) / 0.5);
-  border-radius: var(--radius-pill);
+  display: grid;
+  place-items: center;
+  min-width: 34px;
+  height: 24px;
+  padding: 0 8px;
+  border: 1px solid rgb(var(--color-line));
+  border-radius: 999px;
   background: rgb(var(--color-surface));
   color: rgb(var(--color-ink));
-  font-size: 0.8125rem;
+  font-size: 12px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  white-space: nowrap;
 }
 .study-audio-restart > span {
-  width: var(--tap-min);
+  width: 24px;
+  min-width: 0;
   padding: 0;
-}
-.study-audio-restart-text {
-  display: none;
-}
-.study-audio-row[data-size='reading'] .study-audio-chip > span {
-  min-width: var(--audio-tool-sm);
-  height: var(--audio-tool-sm);
-  padding: 0 0.625rem;
-  font-size: 0.75rem;
-}
-.study-audio-row[data-size='reading'] .study-audio-restart > span {
-  width: var(--audio-tool-sm);
-  padding: 0;
-}
-.study-audio-row[data-size='reading'] .study-audio-chip::after {
-  content: '';
-  position: absolute;
-  inset: calc((var(--tap-min) - var(--audio-tool-sm)) / -2);
-}
-.study-audio-chip[aria-disabled='true'] {
-  cursor: default;
-}
-.study-audio-chip[aria-disabled='true'] > span {
-  border-color: rgb(var(--color-line));
-  color: rgb(var(--color-disabled-text));
-}
-/* Ended: the big button is the way back, so the small restart steps aside
-   and keeps its space. Failed looks like before: restart dimmed. */
-.study-audio-row[data-state='ended'] .study-audio-restart {
-  visibility: hidden;
-}
-.study-audio-play:focus-visible,
-.study-audio-chip:focus-visible,
-.study-audio-track:focus-visible {
-  outline: var(--focus-width) solid rgb(var(--focus-color));
-  outline-offset: var(--focus-offset);
+  color: rgb(var(--color-muted));
 }
 
 /* The word being read: a soft face behind it, text color unchanged. */
@@ -318,21 +212,45 @@
 }
 
 @media (min-width: 1024px) {
-  .study-audio-label {
-    font-size: 0.9375rem;
+  .study-audio-row {
+    gap: 8px;
+    margin: -4px 0 14px;
+    padding: 6px;
+  }
+  .study-audio-play {
+    width: 44px;
+    height: 44px;
+    margin-inline: 0;
+  }
+  .study-audio-play::after {
+    content: none;
+  }
+  .study-audio-row .study-audio-icon {
+    width: 16px;
+    height: 16px;
+  }
+  .study-audio-track {
+    --audio-track: 6px;
+    --audio-thumb: 16px;
+  }
+  .study-audio-track[data-dragging] {
+    --audio-thumb: 22px;
   }
   .study-audio-time {
-    font-size: 0.875rem;
+    font-size: 12px;
+    line-height: 16px;
   }
-  .study-audio-row[data-size='reading'] .study-audio-time {
-    font-size: 0.75rem;
+  .study-audio-chip > span {
+    min-width: 40px;
+    height: 28px;
+    font-size: 13px;
   }
-  /* Listening on PC: the restart says 「처음부터」 beside its icon. */
-  .study-audio-row[data-size='listening'] .study-audio-restart > span {
-    width: auto;
-    padding: 0 0.875rem;
+  .study-audio-restart > span {
+    width: 28px;
+    min-width: 0;
   }
-  .study-audio-row[data-size='listening'] .study-audio-restart-text {
-    display: inline;
+  .study-audio-restart .study-audio-icon {
+    width: 14px;
+    height: 14px;
   }
 }
