@@ -134,9 +134,9 @@ export const bundleCeilings = Object.freeze({
   // #1433 graded furigana on top of #1401: operator approved 2026-12-02 (JLP-1010).
   // #1409 listening in the subject picker on top of #1433: operator approved 2026-12-02 (JLP-1010).
   // #1492 listening player beside the unchanged reading read-aloud (operator:
-  // keep reading as it is): 1,622,912 measured after trimming. Inside the
+  // keep reading as it is): 1,621,318 measured after trimming. Inside the
   // operator cap of 1,624,000 (2026-12-11).
-  totalRawBytes: 1_623_000
+  totalRawBytes: 1_622_000
 })
 
 export const approvedStaticAssetPaths = Object.freeze([

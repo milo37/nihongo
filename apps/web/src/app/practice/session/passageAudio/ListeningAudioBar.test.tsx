@@ -66,7 +66,8 @@ describe('listening player states (#1492)', () => {
       })
     const row = player()
     expect(row).toHaveAttribute('data-state', 'before')
-    expect(screen.getByText('들어 보세요')).toBeInTheDocument()
+    // No state line (v7 A): the button and the bar say it.
+    expect(screen.queryByText('들어 보세요')).toBeNull()
 
     await user.click(screen.getByRole('button', { name: '재생' }))
     const loading = screen.getByRole('button', { name: '불러오는 중' })
@@ -82,7 +83,7 @@ describe('listening player states (#1492)', () => {
       audio.dispatchEvent(new Event('playing'))
     })
     expect(screen.getByRole('button', { name: '멈춤' })).toBeInTheDocument()
-    expect(screen.getByText('듣는 중')).toBeInTheDocument()
+    expect(row).toHaveAttribute('data-state', 'playing')
 
     act(() => {
       audio.dispatchEvent(new Event('ended'))
@@ -90,7 +91,7 @@ describe('listening player states (#1492)', () => {
     expect(
       screen.getByRole('button', { name: '다시 듣기' })
     ).toBeInTheDocument()
-    expect(screen.getByText('다 들었어요')).toBeInTheDocument()
+    expect(row).toHaveAttribute('data-state', 'ended')
     expect(screen.getByRole('slider')).toHaveAttribute(
       'aria-valuetext',
       '1:02 / 1:02'

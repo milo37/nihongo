@@ -40,18 +40,9 @@ const BUTTON = {
   error: { icon: PlayIcon, label: 'session.question.audio.play' }
 } as const
 
-const LABEL = {
-  before: 'session.question.audio.stateBefore',
-  loading: 'session.question.audio.stateLoading',
-  playing: 'session.question.audio.statePlaying',
-  paused: 'session.question.audio.statePaused',
-  ended: 'session.question.audio.stateEnded',
-  error: 'session.question.audio.stateBefore'
-} as const
-
 /**
- * #1492: the listening player, always open, with a state line above the bar.
- * Three columns, [button | bar | tools], the bar on the button's centre line
+ * #1492: the listening player, always open. No state line (operator, v7 A):
+ * the button icon, the bar and the times say it. Three columns, [button | bar | tools], the bar on the button's centre line
  * and the times at its two ends. No speed choice (#1368, operator). The
  * reading read-aloud keeps its own bar (PassageAudioBar, operator).
  */
@@ -122,16 +113,6 @@ export const ListeningAudioBar = ({
         <ButtonIcon />
       </button>
       <div className="study-listen-seek">
-        <span className="study-listen-label">
-          {state === 'playing' ? (
-            <span aria-hidden="true" className="study-listen-eq">
-              <span />
-              <span />
-              <span />
-            </span>
-          ) : null}
-          {t(LABEL[state])}
-        </span>
         <div
           aria-label={t('session.question.audio.position')}
           aria-valuemax={Math.floor(durationMs / 1000)}

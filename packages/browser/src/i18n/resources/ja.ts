@@ -800,11 +800,7 @@ export const jaCoreResources = {
           failedTitle: '音声を読み込めませんでした',
           failedDescription: '少し待ってからもう一度お試しください。',
           // #1492: the player's state line and button names.
-          stateBefore: '聞いてみましょう',
           stateLoading: '読み込み中',
-          statePlaying: '再生中',
-          statePaused: '一時停止中',
-          stateEnded: '聞き終わりました',
           resume: '続きを聞く',
           replay: 'もう一度聞く'
         },

@@ -56,50 +56,17 @@
   animation: study-audio-spin 0.9s linear infinite;
 }
 
-/* Bar column: state line / bar / time. */
+/* Bar column: an empty row, the bar, the time row; the two outer rows share
+   the button's height so the bar sits on its centre line (v7 A). */
 .study-listen-seek {
   display: grid;
   grid-template-rows: 1fr auto 1fr;
   align-self: stretch;
   min-width: 0;
 }
-.study-listen-label {
-  display: flex;
-  align-items: flex-end;
-  padding-bottom: var(--audio-text-space);
-  color: rgb(var(--color-ink));
-  font-size: 0.875rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-.study-listen-row:is([data-state='paused'], [data-state='loading'])
-  .study-listen-label {
-  color: rgb(var(--color-muted));
-  font-weight: 600;
-}
-.study-listen-eq {
-  display: inline-flex;
-  align-items: flex-end;
-  gap: 0.125rem;
-  height: 0.75em;
-  margin-right: var(--audio-text-space);
-}
-.study-listen-eq > span {
-  width: 0.1875rem;
-  background: rgb(var(--color-brand));
-}
-.study-listen-eq > span:nth-child(1) {
-  height: 55%;
-}
-.study-listen-eq > span:nth-child(2) {
-  height: 100%;
-}
-.study-listen-eq > span:nth-child(3) {
-  height: 75%;
-}
-
 /* The line; its 44px tap strip is drawn around it. */
 .study-listen-track {
+  grid-row: 2;
   position: relative;
   height: var(--audio-line);
   border-radius: var(--radius-pill);
@@ -233,9 +200,6 @@
 }
 
 @media (min-width: 1024px) {
-  .study-listen-label {
-    font-size: 0.9375rem;
-  }
   .study-listen-time {
     font-size: 0.875rem;
   }

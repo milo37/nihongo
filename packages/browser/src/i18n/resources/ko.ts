@@ -762,11 +762,7 @@ export const koCoreResources = {
           failedTitle: '음성을 불러오지 못했어요',
           failedDescription: '잠시 뒤 다시 눌러 주세요.',
           // #1492: the player's state line and button names.
-          stateBefore: '들어 보세요',
           stateLoading: '불러오는 중',
-          statePlaying: '듣는 중',
-          statePaused: '멈췄어요',
-          stateEnded: '다 들었어요',
           resume: '이어 듣기',
           replay: '다시 듣기'
         },
