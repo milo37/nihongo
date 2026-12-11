@@ -30,6 +30,12 @@ export type PassageAudio = {
   readonly isPlaying: boolean
   /** The audio failed a moment ago; [듣기] waits before it tries again. */
   readonly isWaiting: boolean
+  /** #1492: a play was asked for and the sound has not started yet. */
+  readonly isLoading: boolean
+  /** #1492: it played to the end and has not moved since. */
+  readonly isEnded: boolean
+  /** #1492: it failed and has not played since (the wait may be over). */
+  readonly hasFailed: boolean
   readonly isDragging: boolean
   /** The position shown: the dragged spot while dragging. */
   readonly timeMs: number
@@ -55,6 +61,8 @@ export type PassageAudio = {
  *
  * #1246: a file that will not load or play closes the bar, calls `onFailure`
  * once and makes [듣기] wait; the next press after the wait loads it afresh.
+ * #1492: a listening player has no [듣기]; it stays open and its play button
+ * waits instead.
  */
 export const usePassageAudio = (
   passageAudio: Pick<PassageAudioRef, 'key' | 'durationMs'> | null,
@@ -78,6 +86,9 @@ export const usePassageAudio = (
   const [isOpen, setOpen] = useState(isOpenAtStart)
   const [isPlaying, setPlaying] = useState(false)
   const [isWaiting, setWaiting] = useState(false)
+  const [isLoading, setLoading] = useState(false)
+  const [isEnded, setEnded] = useState(false)
+  const [hasFailed, setFailed] = useState(false)
   const [rate, setRate] = useState<AudioRate>(1)
   const [timeMs, setTimeMs] = useState(0)
   const [dragMs, setDragMs] = useState<number | null>(null)
@@ -102,9 +113,11 @@ export const usePassageAudio = (
   const fail = (audio: HTMLAudioElement): void => {
     if (audioRef.current !== audio) return
     drop()
-    setOpen(false)
+    if (kind !== 'listening') setOpen(false)
     setPlaying(false)
+    setLoading(false)
     setDragMs(null)
+    setFailed(true)
     failuresRef.current += 1
     setWaiting(true)
     clearTimeout(waitTimerRef.current)
@@ -124,6 +137,9 @@ export const usePassageAudio = (
       setOpen(isOpenAtStart)
       setPlaying(false)
       setWaiting(false)
+      setLoading(false)
+      setEnded(false)
+      setFailed(false)
       setTimeMs(0)
       setDragMs(null)
       setMediaDurationMs(0)
@@ -155,14 +171,24 @@ export const usePassageAudio = (
     )
     audio.preload = 'auto'
     audio.playbackRate = rate
-    audio.addEventListener('play', () => setPlaying(true))
+    audio.addEventListener('play', () => {
+      setPlaying(true)
+      setEnded(false)
+    })
     // A file that plays starts the waits over (10s again next time).
     audio.addEventListener('playing', () => {
       failuresRef.current = 0
+      setLoading(false)
+      setFailed(false)
     })
-    audio.addEventListener('pause', () => setPlaying(false))
+    audio.addEventListener('pause', () => {
+      setPlaying(false)
+      setLoading(false)
+    })
     audio.addEventListener('ended', () => {
       setPlaying(false)
+      setLoading(false)
+      setEnded(true)
       setTimeMs(Math.round(audio.currentTime * 1000))
     })
     audio.addEventListener('loadedmetadata', () => {
@@ -191,6 +217,8 @@ export const usePassageAudio = (
   }
 
   const start = (audio: HTMLAudioElement): void => {
+    // Loading until the sound actually starts (`playing`).
+    if (audio.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) setLoading(true)
     // A refused play (autoplay rules) or one cut short by a pause leaves it
     // paused; the button still works. Any other refusal is a failure. (jsdom
     // returns nothing.)
@@ -198,6 +226,7 @@ export const usePassageAudio = (
       (error: unknown) => {
         const name = error instanceof DOMException ? error.name : ''
         if (name !== 'NotAllowedError' && name !== 'AbortError') fail(audio)
+        else setLoading(false)
       }
     )
   }
@@ -226,6 +255,7 @@ export const usePassageAudio = (
     cancelPendingPlay()
     setDragMs(null)
     setTimeMs(next)
+    setEnded(false)
     const audio = audioRef.current
     if (audio) audio.currentTime = next / 1000
   }
@@ -236,6 +266,9 @@ export const usePassageAudio = (
     isOpen,
     isPlaying,
     isWaiting,
+    isLoading,
+    isEnded,
+    hasFailed,
     isDragging: dragMs !== null,
     timeMs: shownMs,
     durationMs,
@@ -254,6 +287,8 @@ export const usePassageAudio = (
       setOpen(false)
     },
     togglePlay: () => {
+      // #1492: after a failure the button waits like [듣기].
+      if (isWaiting) return
       // A row open from the start loads on its first press.
       const audio =
         audioRef.current ?? (audioKey && isOpen ? load(audioKey) : null)
@@ -272,6 +307,7 @@ export const usePassageAudio = (
       }
       setDragMs(null)
       setTimeMs(0)
+      setEnded(false)
       playFrom(audio, 0)
     },
     cycleRate: () => {

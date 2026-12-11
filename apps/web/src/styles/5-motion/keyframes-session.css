@@ -19,3 +19,10 @@
     transform: translateX(100vw);
   }
 }
+
+/* #1492: the player's loading turn (stopped under reduced motion). */
+@keyframes study-audio-spin {
+  to {
+    rotate: 1turn;
+  }
+}

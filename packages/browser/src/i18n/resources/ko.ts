@@ -744,6 +744,8 @@ export const koCoreResources = {
         passageLabel: '지문',
         listeningLabel: '음성',
         listeningPrompt: '잘 듣고 알맞은 대답을 고르세요.',
+        // #1492: above the number-only options of a listening question.
+        listeningOptionsHint: '보기는 음성으로 나와요. 듣고 번호를 고르세요.',
         questionLabel: '문제',
         furiganaLabel: 'ふりがな 보기',
         furiganaNone: '이 지문은 아직 후리가나가 없어요.',
@@ -758,7 +760,11 @@ export const koCoreResources = {
           restart: '처음부터',
           speed: '속도 {{rate}}배',
           failedTitle: '음성을 불러오지 못했어요',
-          failedDescription: '잠시 뒤 다시 눌러 주세요.'
+          failedDescription: '잠시 뒤 다시 눌러 주세요.',
+          // #1492: the player's state line and button names.
+          stateLoading: '불러오는 중',
+          resume: '이어 듣기',
+          replay: '다시 듣기'
         },
         numberLabel: '{{ordinal}}번 문제.',
         answerLegend: '보기'

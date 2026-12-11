@@ -60,13 +60,15 @@ export const PracticeSessionPage = (): ReactElement => {
 
   const { data, question } = view
   const leaving = push.from === null ? undefined : session.questions[push.from]
+  // #1492: a listening question sits in two columns like a passage.
+  const isWide = Boolean(question.passage || question.listeningAudio)
   return (
     <section
-      className={`learning-note study-session ${question.passage ? 'study-session-wide' : ''} ${reviewContext ? 'study-review-session' : ''}`}
+      className={`learning-note study-session ${isWide ? 'study-session-wide' : ''} ${reviewContext ? 'study-review-session' : ''}`}
     >
       <PracticeSessionHeader
         answeredCount={session.answeredCount}
-        hasPassage={Boolean(question.passage)}
+        hasPassage={isWide}
         progressStates={session.questions.map((item, index) =>
           index === session.safeQuestionIndex
             ? 'current'
