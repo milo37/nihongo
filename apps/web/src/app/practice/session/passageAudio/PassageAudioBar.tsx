@@ -33,6 +33,9 @@ export const PassageAudioBar = ({
   /** After a drag or key move, so the passage can show the reading word. */
   onSeekEnd: () => void
 }): ReactElement => {
+  // It draws again on every clock tick while playing, so the compiler's
+  // caches would only add code (#1492 bundle; markup and styles unchanged).
+  'use no memo'
   const { t } = useTranslation('practice')
   const { durationMs, timeMs } = audio
   const progress = durationMs > 0 ? Math.min(1, timeMs / durationMs) : 0
