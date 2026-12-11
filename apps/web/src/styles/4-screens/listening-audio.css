@@ -127,6 +127,7 @@
 }
 /* Times at the bar's two ends; the current time is the darker one. */
 .study-listen-time {
+  grid-row: 3;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
