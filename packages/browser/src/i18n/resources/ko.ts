@@ -767,7 +767,6 @@ export const koCoreResources = {
           statePlaying: '듣는 중',
           statePaused: '멈췄어요',
           stateEnded: '다 들었어요',
-          loading: '불러오는 중',
           resume: '이어 듣기',
           replay: '다시 듣기'
         },

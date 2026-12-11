@@ -101,15 +101,10 @@
   width: 40%;
   height: 40%;
 }
-.study-audio-row[data-state='loading'] .study-audio-play {
+.study-audio-play[aria-disabled='true'] {
   background: rgb(var(--color-brand-soft));
   color: rgb(var(--color-brand));
-  cursor: progress;
-}
-.study-audio-row[data-state='error'] .study-audio-play {
-  background: rgb(var(--color-brand-soft));
-  color: rgb(var(--color-brand));
-  cursor: not-allowed;
+  cursor: default;
 }
 .study-audio-spin {
   animation: study-audio-spin 0.9s linear infinite;
@@ -131,8 +126,8 @@
   font-weight: 700;
   line-height: 1.2;
 }
-.study-audio-row[data-state='paused'] .study-audio-label,
-.study-audio-row[data-state='loading'] .study-audio-label {
+.study-audio-row:is([data-state='paused'], [data-state='loading'])
+  .study-audio-label {
   color: rgb(var(--color-muted));
   font-weight: 600;
 }
@@ -195,14 +190,11 @@
 .study-audio-track[data-dragging] {
   --audio-knob: var(--audio-thumb-drag);
 }
-.study-audio-row[data-state='before'] .study-audio-thumb,
-.study-audio-row[data-state='ended'] .study-audio-thumb,
-.study-audio-row[data-state='loading'] .study-audio-thumb,
-.study-audio-row[data-state='error'] .study-audio-thumb {
+.study-audio-row:not([data-state='playing'], [data-state='paused'])
+  .study-audio-thumb {
   display: none;
 }
-.study-audio-row[data-state='loading'] .study-audio-track,
-.study-audio-row[data-state='error'] .study-audio-track {
+.study-audio-track[tabindex='-1'] {
   cursor: default;
 }
 .study-audio-tip {
@@ -303,8 +295,8 @@
 }
 /* Ended or failed: the big button is the way back, so the small restart
    steps aside and keeps its space. */
-.study-audio-row[data-state='ended'] .study-audio-restart,
-.study-audio-row[data-state='error'] .study-audio-restart {
+.study-audio-row:is([data-state='ended'], [data-state='error'])
+  .study-audio-restart {
   visibility: hidden;
 }
 .study-audio-play:focus-visible,

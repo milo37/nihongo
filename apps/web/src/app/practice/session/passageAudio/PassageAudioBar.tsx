@@ -31,7 +31,7 @@ export const passageAudioState = (audio: PassageAudio): PassageAudioState => {
 
 const BUTTON = {
   before: { icon: PlayIcon, label: 'session.question.audio.play' },
-  loading: { icon: LoadingIcon, label: 'session.question.audio.loading' },
+  loading: { icon: LoadingIcon, label: 'session.question.audio.stateLoading' },
   playing: { icon: PauseIcon, label: 'session.question.audio.pause' },
   paused: { icon: PlayIcon, label: 'session.question.audio.resume' },
   ended: { icon: RestartIcon, label: 'session.question.audio.replay' },
@@ -68,6 +68,9 @@ export const PassageAudioBar = ({
   onSeekEnd: () => void
   size?: 'listening' | 'reading'
 }): ReactElement => {
+  // It draws again on every clock tick while playing, so the compiler's
+  // caches would only add code (#1492 bundle).
+  'use no memo'
   const { t } = useTranslation('practice')
   const { durationMs, timeMs } = audio
   const state = passageAudioState(audio)

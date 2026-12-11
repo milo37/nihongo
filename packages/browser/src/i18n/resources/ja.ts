@@ -805,7 +805,6 @@ export const jaCoreResources = {
           statePlaying: '再生中',
           statePaused: '一時停止中',
           stateEnded: '聞き終わりました',
-          loading: '読み込み中',
           resume: '続きを聞く',
           replay: 'もう一度聞く'
         },
