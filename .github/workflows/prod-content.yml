@@ -83,7 +83,7 @@ jobs:
           persist-credentials: false
 
       - name: Assume the preview role (OIDC, dry run only)
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ vars.PRODUCTION_CONTENT_PREVIEW_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -113,7 +113,7 @@ jobs:
 
       - name: Assume the STAGING audio role (read the files to copy)
         if: endsWith(inputs.task, '-audio')
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ vars.STAGING_AUDIO_GENERATOR_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -189,7 +189,7 @@ jobs:
 
       - name: Assume the deploy role (environment production)
         if: ${{ !endsWith(inputs.task, '-audio') }}
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ vars.PRODUCTION_AWS_DEPLOY_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -212,7 +212,7 @@ jobs:
 
       - name: Assume the audio copy role (IAM allows new keys only)
         if: endsWith(inputs.task, '-audio')
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ vars.PRODUCTION_CONTENT_AUDIO_COPY_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -238,7 +238,7 @@ jobs:
           persist-credentials: false
 
       - name: Assume the preview role
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ vars.PRODUCTION_CONTENT_PREVIEW_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
