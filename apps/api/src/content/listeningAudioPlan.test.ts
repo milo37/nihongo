@@ -110,7 +110,7 @@ describe('listening audio command (#1368)', () => {
       ])
     ).toEqual([
       ['Tomoko', 0],
-      ['Kazuha', 1000],
+      ['Kazuha', 1450],
       ['Tomoko', 2000],
       ['Tomoko', 2000],
       ['Tomoko', 1000],
@@ -126,8 +126,8 @@ describe('listening audio command (#1368)', () => {
       speech.map(({ voice, pauseBeforeMs }) => [voice, pauseBeforeMs])
     ).toEqual([
       ['Tomoko', 0],
-      ['Takumi', 1000],
-      ['Kazuha', 500],
+      ['Takumi', 1450],
+      ['Kazuha', 1050],
       ['Tomoko', 2000]
     ])
     expect(speech.map(({ text }) => text)).toEqual(
@@ -136,6 +136,22 @@ describe('listening audio command (#1368)', () => {
     expect(billedCharacters(speech)).toBe(
       point.script.reduce((sum, { text }) => sum + Array.from(text).length, 0)
     )
+  })
+
+  it('gives an easier level a longer pause between speakers (#1502)', () => {
+    const pauses = (level: string) => {
+      const [question] = collectListeningQuestions([
+        file([{ ...point, level }])
+      ])
+      return listeningSpeech(question!, voices).map(
+        ({ pauseBeforeMs }) => pauseBeforeMs
+      )
+    }
+    expect(pauses('N5')).toEqual([0, 1750, 1350, 2000])
+    expect(pauses('N4')).toEqual([0, 1650, 1250, 2000])
+    expect(pauses('N3')).toEqual([0, 1450, 1050, 2000])
+    expect(pauses('N2')).toEqual([0, 1250, 900, 2000])
+    expect(pauses('N1')).toEqual([0, 1250, 750, 2000])
   })
 
   it('writes the pause as a leading SSML break and escapes the text', () => {
