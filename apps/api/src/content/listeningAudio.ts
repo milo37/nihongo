@@ -15,7 +15,7 @@ import { z } from 'zod'
  * the options read as 「1、… 2、…」. Any change to the lines, the spoken
  * options, the voices, the engine or the version is a new file.
  */
-export const LISTENING_AUDIO_VERSION = 1
+export const LISTENING_AUDIO_VERSION = 2
 
 export type ListeningVoices = Readonly<Record<'M' | 'F' | 'N', string>>
 

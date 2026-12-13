@@ -1,4 +1,4 @@
-import type { QuestionType } from '@nihongo/contracts/common/enum'
+import type { JlptLevel, QuestionType } from '@nihongo/contracts/common/enum'
 import { validateQuestionImportRequestSchema } from '@nihongo/contracts/admin/content-operations'
 import {
   type ListeningScript,
@@ -15,17 +15,26 @@ import {
  * script line in its speaker's voice, then for a number-button question the
  * options read as 「1、…」. The pauses below are part of the sound but not of
  * the key, so changing one needs a new LISTENING_AUDIO_VERSION.
+ *
+ * #1502: the pause between speakers and after the scene line is longer for
+ * an easier level. A break is heard about 250 ms longer than its value (the
+ * voice's own trailing silence), so 1050 ms sounds like 1.3 s.
  */
 export const LISTENING_PAUSES_MS = {
-  /** Between two lines of the dialogue (same as a passage line break). */
-  turn: 500,
-  /** After the opening narrator line that sets the scene. */
-  afterScene: 1000,
+  /** Between two lines of the dialogue, by level. */
+  turn: { N5: 1350, N4: 1250, N3: 1050, N2: 900, N1: 750 },
+  /** After the opening narrator line that sets the scene, by level. */
+  afterScene: { N5: 1750, N4: 1650, N3: 1450, N2: 1250, N1: 1250 },
   /** Before the closing narrator question, and before the first option. */
   aroundQuestion: 2000,
   /** Between two spoken options. */
   betweenOptions: 1000
-} as const
+} as const satisfies {
+  turn: Record<JlptLevel, number>
+  afterScene: Record<JlptLevel, number>
+  aroundQuestion: number
+  betweenOptions: number
+}
 
 export type ListeningSpeech = {
   /** A Polly voice id. */
@@ -38,6 +47,7 @@ export type ListeningSpeech = {
 
 export type ListeningQuestion = {
   readonly clientItemId: string
+  readonly level: JlptLevel
   readonly questionType: QuestionType
   readonly script: ListeningScript
   readonly optionTexts: readonly string[]
@@ -52,7 +62,10 @@ const OTHER_SPEAKER = { M: 'F', F: 'M', N: 'F' } as const
  * narrator.
  */
 export const listeningSpeech = (
-  question: Pick<ListeningQuestion, 'questionType' | 'script' | 'optionTexts'>,
+  question: Pick<
+    ListeningQuestion,
+    'level' | 'questionType' | 'script' | 'optionTexts'
+  >,
   voices: ListeningVoices
 ): ListeningSpeech[] => {
   const { script } = question
@@ -60,9 +73,9 @@ export const listeningSpeech = (
   const pieces: ListeningSpeech[] = script.map((line, index) => {
     let pauseBeforeMs = 0
     if (index > 0) {
-      pauseBeforeMs = LISTENING_PAUSES_MS.turn
+      pauseBeforeMs = LISTENING_PAUSES_MS.turn[question.level]
       if (index === 1 && script[0]?.speaker === 'N') {
-        pauseBeforeMs = LISTENING_PAUSES_MS.afterScene
+        pauseBeforeMs = LISTENING_PAUSES_MS.afterScene[question.level]
       }
       if (index === last && line.speaker === 'N') {
         pauseBeforeMs = LISTENING_PAUSES_MS.aroundQuestion
@@ -121,6 +134,7 @@ export const collectListeningQuestions = (
       }
       questions.push({
         clientItemId: item.clientItemId,
+        level: content.level,
         questionType: content.questionType,
         script: content.script,
         optionTexts: content.options.map(({ text }) => text)

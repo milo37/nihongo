@@ -16,6 +16,7 @@ import {
   collectListeningQuestions,
   planListeningAudio
 } from './listeningAudioPlan.js'
+import { assertListeningEncoder } from './listeningAudioEncode.js'
 import { pollyListeningSynthesizer } from './listeningAudioPolly.js'
 
 /**
@@ -26,7 +27,9 @@ import { pollyListeningSynthesizer } from './listeningAudioPolly.js'
  * go to LISTENING_AUDIO_OUT/audio/listening/; the list in content/audio is
  * rewritten. With LISTENING_AUDIO_BUCKET set, a key the list does not know is
  * first looked up in that bucket and not made again when it is there. Upload
- * the files before the list reaches a release. Prints one JSON line.
+ * the files before the list reaches a release. Making needs ffmpeg with
+ * libmp3lame (#1502); it is checked before the first Polly call. Prints one
+ * JSON line.
  */
 const VOICES: ListeningVoices = { M: 'Takumi', F: 'Kazuha', N: 'Tomoko' }
 const CONFIRM = 'GENERATE_LISTENING_AUDIO'
@@ -72,6 +75,7 @@ const run = async (): Promise<void> => {
   if (confirmed && !out) throw new Error('LISTENING_AUDIO_OUT is required.')
 
   if (confirmed && out) {
+    if (missing.length > 0) await assertListeningEncoder()
     const next: ListeningAudioList = {
       schemaVersion: 1,
       engine: synthesizer.engine,
