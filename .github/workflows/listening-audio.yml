@@ -75,6 +75,15 @@ jobs:
           pnpm install --frozen-lockfile
           pnpm --filter @nihongo/contracts --filter @nihongo/domain build
 
+      # #1502: the generator encodes the mp3 with ffmpeg (libmp3lame).
+      - name: Install ffmpeg
+        if: env.CONFIRM_INPUT == 'GENERATE_LISTENING_AUDIO'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends ffmpeg
+          ffmpeg -hide_banner -encoders | grep -q libmp3lame
+          ffmpeg -version | head -1
+
       - name: AWS credentials (audio generator role)
         uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
