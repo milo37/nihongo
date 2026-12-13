@@ -41,9 +41,15 @@ any change makes a new file.
 - One file per question: each script line in its speaker's voice (M Takumi,
   F Kazuha, N Tomoko; Polly neural), then for a number-button question the
   options read as 「1、…」 (a quick response by the other speaker, a summary by
-  the narrator). Pauses: 1 s after the opening scene line, 2 s before the
-  closing question and before the first option, 1 s between options, 0.5 s
-  between other lines. A pause change needs a new `LISTENING_AUDIO_VERSION`.
+  the narrator). Pauses (#1502, version 2): between speakers and after the
+  opening scene line they depend on the level (`LISTENING_PAUSES_MS`, heard
+  about N5 1.6 s / 2.0 s down to N1 1.0 s / 1.5 s); 2 s before the closing
+  question and before the first option, 1 s between options. A pause change
+  needs a new `LISTENING_AUDIO_VERSION`.
+- Sound (#1502): each piece comes from Polly as ogg_vorbis 24 kHz; ffmpeg
+  joins them, sets the loudness (-18 LUFS, true peak -1.5 dB, two passes) and
+  writes one mp3, 64 kbps 24 kHz mono, with no tag. Making needs ffmpeg with
+  libmp3lame; the command checks it before the first Polly call.
 - Preview: `pnpm --filter @nihongo/api content:generate-listening-audio`
   reads the listening items of `content/question-imports` and prints how many
   files are missing and how many characters making them bills.
