@@ -1,6 +1,11 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { fixNumberCounters, groupKanjiCounters } from './furiganaRuby.js'
+import {
+  fixNumberCounters,
+  groupKanjiCounters,
+  parseRuby
+} from './furiganaRuby.js'
+import { listeningAudioKey } from './listeningAudio.js'
 
 const furiganaDirectory = new URL(
   '../../../../content/furigana/',
@@ -19,8 +24,9 @@ type Entry = {
 }
 
 // #1523: every list keeps numbers with counters in the content standard. A
-// recorded text (a passage with read-aloud audio, a listening script, option
-// or question) keeps the readings its recording was made from.
+// passage with read-aloud audio keeps the readings its recording was made
+// from (the audio key holds them). Listening audio is made from the plain
+// text, so listening scripts and options follow the standard too.
 describe('furigana number standard (#1523)', () => {
   const recordedPassages = new Set(
     (
@@ -39,17 +45,26 @@ describe('furigana number standard (#1523)', () => {
     ) as { texts?: Entry[]; passages?: Entry[] }
     const passages = list.passages !== undefined
     const off = (list.passages ?? list.texts ?? [])
-      .filter((entry) =>
-        passages
-          ? !recordedPassages.has(entry.textMd5)
-          : entry.subject !== 'LISTENING' ||
-            (entry.target ?? '').startsWith('EXPLANATION')
-      )
+      .filter((entry) => !passages || !recordedPassages.has(entry.textMd5))
       .filter(
         (entry) =>
           groupKanjiCounters(fixNumberCounters(entry.ruby)) !== entry.ruby
       )
       .map((entry) => entry.textMd5)
     expect(off).toEqual([])
+  })
+
+  it('a listening audio key does not change with the readings', () => {
+    const key = (ruby: string) =>
+      listeningAudioKey({
+        questionType: 'QUICK_RESPONSE',
+        script: [{ speaker: 'M', text: parseRuby(ruby).text }],
+        optionTexts: [parseRuby(ruby).text],
+        engine: 'polly-neural',
+        voices: { M: 'Takumi', F: 'Kazuha', N: 'Tomoko' }
+      })
+    expect(key('9{時|くじ}に{三十分|さんじゅっぷん}')).toBe(
+      key('9{時|じ}に{三|さん}{十|じゅう}{分|ぶん}')
+    )
   })
 })
