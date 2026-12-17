@@ -388,6 +388,22 @@ describe('#1523 kanji number standard', () => {
     expect(fixCounterReadings(fraction)).toBe(fraction)
   })
 
+  it.each(['{二|に}{十|じゅう}{分|ふん}の{一|いち}', '{三|さん}{分|ぷん}の1'])(
+    'does not group the fraction %s',
+    (fraction) => {
+      expect(groupKanjiCounters(fraction)).toBe(fraction)
+    }
+  )
+
+  it('groups minutes before の (電車で二十分の町, 3dc43302)', () => {
+    expect(groupKanjiCounters('{二|に}{十|じゅっ}{分|ぷん}の{町|まち}')).toBe(
+      '{二十分|にじゅっぷん}の{町|まち}'
+    )
+    expect(fixCounterReadings('{二|に}{十|じゅう}{分|ふん}の{町|まち}')).toBe(
+      '{二十分|にじゅっぷん}の{町|まち}'
+    )
+  })
+
   it('reads kanji numbers', () => {
     expect(
       ['一', '十', '二十', '三百二十', '千', '二千二十四', '十十', '万'].map(
