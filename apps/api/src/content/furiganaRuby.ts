@@ -308,6 +308,60 @@ const REVIEWED_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   ...RETIRED_REVIEW_READINGS
 ]
 
+const WEEKDAY_READINGS: ReadonlyArray<readonly [string, string]> = [
+  ['月', 'げつ'],
+  ['火', 'か'],
+  ['水', 'すい'],
+  ['木', 'もく'],
+  ['金', 'きん'],
+  ['土', 'ど'],
+  ['日', 'にち']
+]
+
+/**
+ * #1521: readings the reading round four reviewers corrected again and again
+ * (2026-12-17), only where the reviewed texts agree: 日本 にほん; 〜の 日 ひ
+ * with the space of N5/N4 texts; a spaced 行った・行って い (会が行った stays
+ * おこなった); 一 いっ before 回・階・冊・件・杯・本・分・泊・匹 (ぱい・ぽん・
+ * ぷん・ぱく・ぴき; 一回り stays); 三百 さんびゃく, 六百・八百 ろっぴゃく・
+ * はっぴゃく, 三階 さんがい, 三本 さんぼん; X0分 ぷん, 1本 ぽん, 20日 はつか; a
+ * weekday alone in brackets (水) すい; 時 after a digit じ, not とき. The
+ * reviewed texts disagree on a number inside the reading (9{時|じ} 59 times,
+ * 9{時|くじ} 8) and on day digits after a month (1{日|ついたち} and
+ * {1日|ついたち}), so no rule changes those.
+ */
+const ROUND_FOUR_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
+  [/\{日本\|にっぽん\}/gu, '{日本|にほん}'],
+  [/\{日本人\|にっぽんじん\}/gu, '{日本人|にほんじん}'],
+  [/の([ \u3000])\{日\|にち\}(?!よう\{日)/gu, 'の$1{日|ひ}'],
+  [/(?<=[ \u3000])\{行\|おこな\}(?=っ[たて])/gu, '{行|い}'],
+  [
+    /\{一\|いち\}(?=\{(?:[回階]\|かい|冊\|さつ|件\|けん)\}|ぴき)/gu,
+    '{一|いっ}'
+  ],
+  [/\{一\|いち\}\{杯\|はい\}/gu, '{一|いっ}{杯|ぱい}'],
+  [/\{一\|いち\}\{本\|ほん\}/gu, '{一|いっ}{本|ぽん}'],
+  [/\{一\|いち\}\{分\|[ふぶ]ん\}/gu, '{一|いっ}{分|ぷん}'],
+  [/\{一\|いち\}\{泊\|はく\}/gu, '{一|いっ}{泊|ぱく}'],
+  [/\{一\|いち\}\{匹\|ひき\}/gu, '{一|いっ}{匹|ぴき}'],
+  [/(\{三\|さん\})\{百\|ひゃく\}/gu, '$1{百|びゃく}'],
+  [/\{六\|ろく\}\{百\|ひゃく\}/gu, '{六|ろっ}{百|ぴゃく}'],
+  [/\{八\|はち\}\{百\|ひゃく\}/gu, '{八|はっ}{百|ぴゃく}'],
+  [/(\{三\|さん\})\{階\|かい\}/gu, '$1{階|がい}'],
+  [/(\{三\|さん\})\{本\|ほん\}/gu, '$1{本|ぼん}'],
+  [/(?<=[0-9０-９][0０])\{分\|[ふぶ]ん\}/gu, '{分|ぷん}'],
+  [/(?<![0-9０-９])1\{本\|ほん\}/gu, '1{本|ぽん}'],
+  [/(?<![0-9０-９])20\{日\|にち\}/gu, '20{日|はつか}'],
+  ...WEEKDAY_READINGS.map(
+    ([day, reading]) =>
+      [
+        new RegExp(String.raw`([（(])\{${day}\|[ぁ-ゖ]+\}(?=[）)])`, 'gu'),
+        `$1{${day}|${reading}}`
+      ] as const
+  ),
+  [/(?<=[0-9０-９])\{時\|とき\}/gu, '{時|じ}']
+]
+
 /**
  * JLP-1006: words the analyzer reads as a person's name. A kanji quoted alone
  * in an explanation takes its on reading; the rest are the words the texts
@@ -330,7 +384,7 @@ const NAME_READINGS: ReadonlyMap<string, readonly [string, string]> = new Map([
 
 /** Applies the counter and reviewed readings to a draft ruby string. */
 export const fixCounterReadings = (ruby: string): string =>
-  [...COUNTER_READINGS, ...REVIEWED_READINGS].reduce(
+  [...COUNTER_READINGS, ...REVIEWED_READINGS, ...ROUND_FOUR_READINGS].reduce(
     (current, [pattern, replacement]) => current.replace(pattern, replacement),
     ruby
   )
