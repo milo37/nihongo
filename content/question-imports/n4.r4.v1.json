@@ -56,14 +56,14 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "四十五分"
+            "text": "三十分"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "三十分"
+            "text": "四十五分"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-3"
       }
     },
     {
@@ -81,22 +81,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "ふくろが いるか どうか お客さんに 聞くこと"
-          },
-          {
-            "clientOptionKey": "option-2",
             "text": "お金の けいさんを すること"
           },
           {
+            "clientOptionKey": "option-2",
+            "text": "自分の バッグを もって くること"
+          },
+          {
             "clientOptionKey": "option-3",
-            "text": "自分の バッグを 店に もって くること"
+            "text": "レジの 前に 紙を はること"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "レジの 前に 紙を はること"
+            "text": "ふくろが いるか 聞くこと"
           }
         ],
-        "correctOptionKey": "option-1"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -147,11 +147,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "毎日 はしの つかいかたを いっしょに れんしゅうした。"
+            "text": "夕ごはんの とき、はしを かして くれた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "夕ごはんの とき、小さい 豆も つかめるように なった。"
+            "text": "毎日 はしの れんしゅうを 見て くれた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -162,7 +162,7 @@
             "text": "国へ 帰る とき、メールを くれた。"
           }
         ],
-        "correctOptionKey": "option-1"
+        "correctOptionKey": "option-2"
       }
     },
     {
@@ -180,11 +180,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "「わたし」が 大きな 魚を つって、みんなで 食べた。"
+            "text": "お父さんだけ 魚が つれて、それを 食べた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "「わたし」は 魚が つれなかったが、お父さんの 魚を みんなで 食べた。"
+            "text": "「わたし」が 大きな 魚を つって、みんなで 食べた。"
           },
           {
             "clientOptionKey": "option-3",
@@ -192,10 +192,10 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "お父さんが つった 魚を、みんなで やいて 店で 売った。"
+            "text": "お父さんが つった 魚を、店で 売った。"
           }
         ],
-        "correctOptionKey": "option-2"
+        "correctOptionKey": "option-1"
       }
     },
     {
@@ -287,14 +287,14 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "先生が もうすぐ ひっこしを するから"
+            "text": "クラスの みんなが カードを 書きたかったから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "クラスの みんなが カードを 書きたかったから"
+            "text": "先生が もうすぐ ひっこしを するから"
           }
         ],
-        "correctOptionKey": "option-3"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -312,22 +312,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "はじめて 日本語で 電話が できた 日の こと"
-          },
-          {
-            "clientOptionKey": "option-2",
             "text": "来月 先生が 遠くの 町へ ひっこしを する こと"
           },
           {
-            "clientOptionKey": "option-3",
+            "clientOptionKey": "option-2",
             "text": "クラスの みんなで 大きな 花を 買った こと"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "はじめて 日本語で 電話が できた 日の こと"
           },
           {
             "clientOptionKey": "option-4",
             "text": "先生の たんじょう日の パーティーの こと"
           }
         ],
-        "correctOptionKey": "option-1"
+        "correctOptionKey": "option-3"
       }
     },
     {
@@ -345,22 +345,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "公園の 道を 歩くのを いやがった。"
+            "text": "「わたし」を 見て 大きな 声で ほえた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "さんぽに 行きたがらないで、家で ずっと ねて いた。"
+            "text": "公園の 道を 歩くのを いやがった。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "「わたし」を 見て 大きな 声で ほえた。"
+            "text": "さんぽに 行きたがらないで、家で ずっと ねて いた。"
           },
           {
             "clientOptionKey": "option-4",
             "text": "いない 田中さんを さがして、一人で 外へ 出て 行った。"
           }
         ],
-        "correctOptionKey": "option-3"
+        "correctOptionKey": "option-1"
       }
     },
     {
@@ -404,29 +404,29 @@
         "questionType": "MEDIUM_READING",
         "difficulty": "NORMAL",
         "questionText": "山を のぼって いる とき、こまった ことは 何ですか。",
-        "passage": "八月に、友だちと 二人で 富士山に のぼりました。夜の 九時に 山の とちゅうから 歩きはじめて、ちょうじょうで 朝日を 見る 計画でした。\n山の 上は、夏でも とても さむかったです。わたしは うすい 服しか もって いかなかったので、ふるえながら 歩きました。友だちが 自分の 上着を 一まい かして くれて、たすかりました。\n朝の 四時半ごろ、やっと ちょうじょうに 着きました。少し 待つと、雲の 向こうから 赤い たいようが 出て きました。まわりの 人たちも みんな 声を 出して よろこびました。つかれて いましたが、のぼって よかったと 思いました。\nつぎに 山に のぼる ときは、あたたかい 服を わすれないように しようと 思います。",
-        "explanationKo": "핵심: 「わたしは うすい 服しか もって いかなかったので、ふるえながら 歩きました」\n친구가 겉옷을 빌려줘서 도움을 받았습니다. 길을 잃거나 비가 온 이야기는 없습니다.",
-        "explanationJa": "ポイント：「わたしは うすい 服しか もって いかなかったので、ふるえながら 歩きました」\n友だちが 上着を かして くれました。道に まよった、雨が ふったという 話は ありません。",
+        "passage": "八月に、友だちと 二人で 富士山に のぼりました。夜の 九時に 山の とちゅうから 歩きはじめて、山の いちばん 上で 朝日を 見る 計画でした。\n山の 上は、夏でも とても さむかったです。わたしは うすい 服しか もって いかなかったので、とても つらかったです。友だちが 自分の 上着を 一まい かして くれて、たすかりました。\n朝の 四時半ごろ、やっと 山の いちばん 上に 着きました。少し 待つと、雲の 向こうから 赤い たいようが 出て きました。まわりの 人たちも みんな 声を 出して よろこびました。つかれて いましたが、のぼって よかったと 思いました。\nつぎに 山に のぼる ときは、あたたかい 服を わすれないように しようと 思います。",
+        "explanationKo": "핵심: 「わたしは うすい 服しか もって いかなかったので、とても つらかったです」\n친구가 겉옷을 빌려줘서 도움을 받았습니다. 길을 잃거나 비가 온 이야기는 없습니다.",
+        "explanationJa": "ポイント：「わたしは うすい 服しか もって いかなかったので、とても つらかったです」\n友だちが 上着を かして くれました。道に まよった、雨が ふったという 話は ありません。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "うすい 服しか なくて、さむかった こと"
-          },
-          {
-            "clientOptionKey": "option-2",
             "text": "道が 分からなくて、まよった こと"
           },
           {
-            "clientOptionKey": "option-3",
+            "clientOptionKey": "option-2",
             "text": "雨が ふって、服が ぬれた こと"
           },
           {
-            "clientOptionKey": "option-4",
+            "clientOptionKey": "option-3",
             "text": "友だちが つかれて、歩けなく なった こと"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "うすい 服しか なくて、さむかった こと"
           }
         ],
-        "correctOptionKey": "option-1"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -436,30 +436,30 @@
         "subject": "READING",
         "questionType": "MEDIUM_READING",
         "difficulty": "EASY",
-        "questionText": "ちょうじょうに 着いたのは 何時ごろですか。",
-        "passage": "八月に、友だちと 二人で 富士山に のぼりました。夜の 九時に 山の とちゅうから 歩きはじめて、ちょうじょうで 朝日を 見る 計画でした。\n山の 上は、夏でも とても さむかったです。わたしは うすい 服しか もって いかなかったので、ふるえながら 歩きました。友だちが 自分の 上着を 一まい かして くれて、たすかりました。\n朝の 四時半ごろ、やっと ちょうじょうに 着きました。少し 待つと、雲の 向こうから 赤い たいようが 出て きました。まわりの 人たちも みんな 声を 出して よろこびました。つかれて いましたが、のぼって よかったと 思いました。\nつぎに 山に のぼる ときは、あたたかい 服を わすれないように しようと 思います。",
-        "explanationKo": "핵심: 「朝の 四時半ごろ、やっと ちょうじょうに 着きました」\n9시는 걷기 시작한 시각입니다.",
-        "explanationJa": "ポイント：「朝の 四時半ごろ、やっと ちょうじょうに 着きました」\n九時は 歩きはじめた 時間です。",
+        "questionText": "山の いちばん 上に 着いたのは 何時ごろですか。",
+        "passage": "八月に、友だちと 二人で 富士山に のぼりました。夜の 九時に 山の とちゅうから 歩きはじめて、山の いちばん 上で 朝日を 見る 計画でした。\n山の 上は、夏でも とても さむかったです。わたしは うすい 服しか もって いかなかったので、とても つらかったです。友だちが 自分の 上着を 一まい かして くれて、たすかりました。\n朝の 四時半ごろ、やっと 山の いちばん 上に 着きました。少し 待つと、雲の 向こうから 赤い たいようが 出て きました。まわりの 人たちも みんな 声を 出して よろこびました。つかれて いましたが、のぼって よかったと 思いました。\nつぎに 山に のぼる ときは、あたたかい 服を わすれないように しようと 思います。",
+        "explanationKo": "핵심: 「朝の 四時半ごろ、やっと 山の いちばん 上に 着きました」\n9시는 걷기 시작한 시각입니다.",
+        "explanationJa": "ポイント：「朝の 四時半ごろ、やっと 山の いちばん 上に 着きました」\n九時は 歩きはじめた 時間です。",
         "tagNames": ["reading.detail"],
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "九時"
-          },
-          {
-            "clientOptionKey": "option-2",
             "text": "四時半"
           },
           {
-            "clientOptionKey": "option-3",
+            "clientOptionKey": "option-2",
             "text": "八時"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "九時"
           },
           {
             "clientOptionKey": "option-4",
             "text": "十二時"
           }
         ],
-        "correctOptionKey": "option-2"
+        "correctOptionKey": "option-1"
       }
     },
     {
@@ -477,22 +477,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "お医者さんの 名前と 時間"
+            "text": "どこが いつから いたいか など"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "のみたい くすりの 名前"
+            "text": "お医者さんの 名前と 時間"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "どこが いつから いたいか など"
+            "text": "のみたい くすりの 名前"
           },
           {
             "clientOptionKey": "option-4",
             "text": "スマートフォンの 番号"
           }
         ],
-        "correctOptionKey": "option-3"
+        "correctOptionKey": "option-1"
       }
     },
     {
@@ -547,18 +547,18 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "さくらさんの お母さん"
-          },
-          {
-            "clientOptionKey": "option-3",
             "text": "知らない 人"
           },
           {
-            "clientOptionKey": "option-4",
+            "clientOptionKey": "option-3",
             "text": "祭りの 店の 人"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "さくらさんの お母さん"
           }
         ],
-        "correctOptionKey": "option-2"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -584,14 +584,14 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "子どもたちの おどりを おぼえるのが たいへんだった。"
+            "text": "ゆかたで 歩くのが 少し たいへんだった。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "ゆかたで 歩くのが 少し たいへんだった。"
+            "text": "子どもたちの おどりを おぼえるのが たいへんだった。"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-3"
       }
     },
     {
@@ -613,18 +613,18 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "すし屋で たくさん 食べたから"
+            "text": "大きな はこを 一人で もとうと したから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "友だち 三人で にもつを 車に のせはじめたから"
+            "text": "すし屋で たくさん 食べたから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "大きな はこを 一人で もとうと したから"
+            "text": "友だち 三人で にもつを 車に のせはじめたから"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-2"
       }
     },
     {
@@ -642,22 +642,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "八時"
+            "text": "三時"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "十二時"
-          },
-          {
-            "clientOptionKey": "option-3",
             "text": "五時"
           },
           {
+            "clientOptionKey": "option-3",
+            "text": "八時"
+          },
+          {
             "clientOptionKey": "option-4",
-            "text": "三時"
+            "text": "十二時"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-1"
       }
     },
     {
@@ -708,22 +708,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "祖母が 作った おまもり"
-          },
-          {
-            "clientOptionKey": "option-2",
             "text": "「ピアノ、がんばってね」と 書いた 本"
           },
           {
-            "clientOptionKey": "option-3",
+            "clientOptionKey": "option-2",
             "text": "へんじを 書く ための はがき"
           },
           {
-            "clientOptionKey": "option-4",
+            "clientOptionKey": "option-3",
             "text": "祖母と 母が うつって いる 写真"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "祖母が 作った おまもり"
           }
         ],
-        "correctOptionKey": "option-1"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -778,18 +778,18 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "山下さんに、質問を しないように 言う。"
+            "text": "説明の あとで、分かりにくかった ところを 聞く。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "山下さんに 書類を 作って もらって、まちがいを 聞いて みる。"
+            "text": "山下さんに、質問を しないように 言う。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "説明の あとで、分かりにくかった ところを 聞く。"
+            "text": "山下さんに 書類を 作って もらって、まちがいを 聞いて みる。"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-2"
       }
     }
   ]

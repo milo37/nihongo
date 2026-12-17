@@ -15,22 +15,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "くだものと お茶"
-          },
-          {
-            "clientOptionKey": "option-2",
             "text": "おにぎりを 6こ"
           },
           {
-            "clientOptionKey": "option-3",
+            "clientOptionKey": "option-2",
             "text": "ボール"
           },
           {
-            "clientOptionKey": "option-4",
+            "clientOptionKey": "option-3",
             "text": "コーヒー"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "くだものと お茶"
           }
         ],
-        "correctOptionKey": "option-1"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -60,7 +60,7 @@
           },
           {
             "clientOptionKey": "option-4",
-            "text": "こうえんの そとの みせ"
+            "text": "駅の 中の パンや"
           }
         ],
         "correctOptionKey": "option-1"
@@ -81,22 +81,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "たまごや やさいの すし"
-          },
-          {
-            "clientOptionKey": "option-2",
             "text": "なまの さかなの すし"
           },
           {
-            "clientOptionKey": "option-3",
+            "clientOptionKey": "option-2",
             "text": "やいた さかなの すし"
           },
           {
-            "clientOptionKey": "option-4",
+            "clientOptionKey": "option-3",
             "text": "あまい おかし"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "たまごや やさいの すし"
           }
         ],
-        "correctOptionKey": "option-1"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -122,14 +122,14 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "12こ"
+            "text": "10こ"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "10こ"
+            "text": "12こ"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-3"
       }
     },
     {
@@ -151,18 +151,18 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "マイクさんは てぶくろを もって いないから"
+            "text": "さむい 日に 手が つめたいと 言うから"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "マイクさんは まいにち 学校まで 車で 来るから"
+            "text": "マイクさんは てぶくろを もって いないから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "さむい 日に 手が つめたいと 言うから"
+            "text": "マイクさんは まいにち 学校まで 車で 来るから"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-2"
       }
     },
     {
@@ -180,11 +180,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "あおい てぶくろだけ"
+            "text": "てぶくろと ケーキ"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "てぶくろと ケーキ"
+            "text": "あおい てぶくろだけ"
           },
           {
             "clientOptionKey": "option-3",
@@ -195,7 +195,7 @@
             "text": "ケーキだけ"
           }
         ],
-        "correctOptionKey": "option-2"
+        "correctOptionKey": "option-1"
       }
     },
     {
@@ -221,14 +221,14 @@
           },
           {
             "clientOptionKey": "option-3",
-            "text": "少し 小さかったから"
+            "text": "母が すきでは なかったから"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "母が すきでは なかったから"
+            "text": "少し 小さかったから"
           }
         ],
-        "correctOptionKey": "option-3"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -312,22 +312,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "たなかさんが かさを かして くれて、一人で かえった。"
+            "text": "二人で 一つの かさで かえって、かたが ぬれた。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "雨が やむまで、学校で 待って いた。"
+            "text": "たなかさんが かさを かして くれて、一人で かえった。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "たなかさんの うちは わたしの うちの ちかくなので、たなかさんの うちに とまった。"
+            "text": "雨が やむまで、学校で 待って いた。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "二人で 一つの かさで かえって、かたが ぬれた。"
+            "text": "たなかさんの うちは わたしの うちの ちかくなので、たなかさんの うちに とまった。"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-1"
       }
     },
     {
@@ -378,22 +378,22 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "3じかん"
-          },
-          {
-            "clientOptionKey": "option-2",
             "text": "1じかん"
           },
           {
-            "clientOptionKey": "option-3",
+            "clientOptionKey": "option-2",
             "text": "2じかん"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "3じかん"
           },
           {
             "clientOptionKey": "option-4",
             "text": "4じかん"
           }
         ],
-        "correctOptionKey": "option-1"
+        "correctOptionKey": "option-3"
       }
     },
     {
@@ -481,18 +481,18 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "一人で ふねに のった。"
+            "text": "母と すなで しろを つくった。"
           },
           {
             "clientOptionKey": "option-3",
-            "text": "おとうとと とりを 見に 行った。"
+            "text": "一人で ふねに のった。"
           },
           {
             "clientOptionKey": "option-4",
-            "text": "母と すなで しろを つくった。"
+            "text": "おとうとと とりを 見に 行った。"
           }
         ],
-        "correctOptionKey": "option-4"
+        "correctOptionKey": "option-2"
       }
     },
     {
@@ -536,9 +536,9 @@
         "questionType": "MEDIUM_READING",
         "difficulty": "NORMAL",
         "questionText": "「わたし」は どうして いっしょに 歩いて 行きましたか。",
-        "passage": "きのう、駅で 外国の 人に みちを 聞かれました。その 人は「さくら びじゅつかんは どこですか」と 日本語で 言いました。\nびじゅつかんは 駅から 歩いて 15分ぐらいの ところに あります。でも、みちが 少し むずかしいです。わたしは ことばで せつめいするのが 大へんだと 思いました。それで、わたしも その 人と いっしょに 歩いて 行きました。\n歩きながら、その 人と いろいろ 話しました。その 人は フランスから 来て、日本の えが すきだと 言いました。\nびじゅつかんの 前で、その 人は「ありがとう」と 言って、小さい チョコレートを くれました。わたしも うれしかったです。",
-        "explanationKo": "핵심: 「わたしは ことばで せつめいするのが 大へんだと 思いました」\n그 사람은 일본어로 물었습니다.",
-        "explanationJa": "ポイント：「わたしは ことばで せつめいするのが 大へんだと 思いました」\nその 人は 日本語で 聞きました。",
+        "passage": "きのう、駅で 外国の 人に みちを 聞かれました。その 人は「さくら びじゅつかんは どこですか」と 日本語で 言いました。\nびじゅつかんは 駅から 歩いて 15分ぐらいの ところに あります。でも、みちが 少し むずかしいです。わたしは ことばで みちを 言うのは むずかしいと 思いました。それで、わたしも その 人と いっしょに 歩いて 行きました。\n歩きながら、その 人と いろいろ 話しました。その 人は フランスから 来て、日本の えが すきだと 言いました。\nびじゅつかんの 前で、その 人は「ありがとう」と 言って、小さい チョコレートを くれました。わたしも うれしかったです。",
+        "explanationKo": "핵심: 「わたしは ことばで みちを 言うのは むずかしいと 思いました」\n그 사람은 일본어로 물었습니다.",
+        "explanationJa": "ポイント：「わたしは ことばで みちを 言うのは むずかしいと 思いました」\nその 人は 日本語で 聞きました。",
         "tagNames": ["reading.reason-purpose"],
         "options": [
           {
@@ -547,18 +547,18 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "みちを ことばで せつめいするのが 大へんだったから"
-          },
-          {
-            "clientOptionKey": "option-3",
             "text": "その 人が いっしょに 来て くださいと わたしに 言ったから"
           },
           {
-            "clientOptionKey": "option-4",
+            "clientOptionKey": "option-3",
             "text": "その 人の 日本語が 分からなかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "どう 行くか 言うのは むずかしいと 思ったから"
           }
         ],
-        "correctOptionKey": "option-2"
+        "correctOptionKey": "option-4"
       }
     },
     {
@@ -569,7 +569,7 @@
         "questionType": "MEDIUM_READING",
         "difficulty": "NORMAL",
         "questionText": "びじゅつかんは 駅から 歩いて どのぐらいですか。",
-        "passage": "きのう、駅で 外国の 人に みちを 聞かれました。その 人は「さくら びじゅつかんは どこですか」と 日本語で 言いました。\nびじゅつかんは 駅から 歩いて 15分ぐらいの ところに あります。でも、みちが 少し むずかしいです。わたしは ことばで せつめいするのが 大へんだと 思いました。それで、わたしも その 人と いっしょに 歩いて 行きました。\n歩きながら、その 人と いろいろ 話しました。その 人は フランスから 来て、日本の えが すきだと 言いました。\nびじゅつかんの 前で、その 人は「ありがとう」と 言って、小さい チョコレートを くれました。わたしも うれしかったです。",
+        "passage": "きのう、駅で 外国の 人に みちを 聞かれました。その 人は「さくら びじゅつかんは どこですか」と 日本語で 言いました。\nびじゅつかんは 駅から 歩いて 15分ぐらいの ところに あります。でも、みちが 少し むずかしいです。わたしは ことばで みちを 言うのは むずかしいと 思いました。それで、わたしも その 人と いっしょに 歩いて 行きました。\n歩きながら、その 人と いろいろ 話しました。その 人は フランスから 来て、日本の えが すきだと 言いました。\nびじゅつかんの 前で、その 人は「ありがとう」と 言って、小さい チョコレートを くれました。わたしも うれしかったです。",
         "explanationKo": "핵심: 「駅から 歩いて 15分ぐらいの ところに あります」",
         "explanationJa": "ポイント：「駅から 歩いて 15分ぐらいの ところに あります」",
         "tagNames": ["reading.detail"],
@@ -613,18 +613,18 @@
           },
           {
             "clientOptionKey": "option-2",
-            "text": "学校の かえりに あそびに 来る 中学生"
-          },
-          {
-            "clientOptionKey": "option-3",
             "text": "いぬと さんぽを する おじいさん"
           },
           {
+            "clientOptionKey": "option-3",
+            "text": "学校の かえりに あそびに 来る 中学生"
+          },
+          {
             "clientOptionKey": "option-4",
-            "text": "しんぶんを くばる 人"
+            "text": "しんぶんを もって くる 人"
           }
         ],
-        "correctOptionKey": "option-3"
+        "correctOptionKey": "option-2"
       }
     },
     {
@@ -642,11 +642,11 @@
         "options": [
           {
             "clientOptionKey": "option-1",
-            "text": "まどから 中学生と 話す。"
+            "text": "こうえんで 本を 読む。"
           },
           {
             "clientOptionKey": "option-2",
-            "text": "こうえんで 本を 読む。"
+            "text": "まどから 中学生と 話す。"
           },
           {
             "clientOptionKey": "option-3",
@@ -657,7 +657,7 @@
             "text": "子どもと すべりだいで あそぶ。"
           }
         ],
-        "correctOptionKey": "option-2"
+        "correctOptionKey": "option-1"
       }
     }
   ]

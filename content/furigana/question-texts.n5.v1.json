@@ -10133,6 +10133,14 @@
     },
     {
       "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4b06addb18cd83c76c6a09715b2d5c3e",
+      "ruby": "{駅|えき}の {中|なか}の パンや",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_JA",
       "textMd5": "b398ed9762f3edefa27ea286dd115f2a",
       "ruby": "ポイント：「いそいで {駅|えき}の {前|まえ}の きっさてんに {入|はい}りました」\n{木|き}の {下|した}では、{雨|あめ}の {前|まえ}に おにぎりを {食|た}べました。",
@@ -10198,16 +10206,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e7106fff83a0ac1bdb782c325b9d73eb",
-      "ruby": "マイクさんは まいにち {学校|がっこう}まで {車|くるま}で {来|く}るから",
+      "textMd5": "aced23d812c95853a44ed970bba35f86",
+      "ruby": "さむい {日|ひ}に {手|て}が つめたいと {言|い}うから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "aced23d812c95853a44ed970bba35f86",
-      "ruby": "さむい {日|ひ}に {手|て}が つめたいと {言|い}うから",
+      "textMd5": "e7106fff83a0ac1bdb782c325b9d73eb",
+      "ruby": "マイクさんは まいにち {学校|がっこう}まで {車|くるま}で {来|く}るから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10278,16 +10286,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c759538c2b04d1951d4286b99ff05189",
-      "ruby": "{少|すこ}し {小|ちい}さかったから",
+      "textMd5": "afa6ff2426bf7dffa96eefc6f5d0a9e6",
+      "ruby": "{母|はは}が すきでは なかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "afa6ff2426bf7dffa96eefc6f5d0a9e6",
-      "ruby": "{母|はは}が すきでは なかったから",
+      "textMd5": "c759538c2b04d1951d4286b99ff05189",
+      "ruby": "{少|すこ}し {小|ちい}さかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10390,6 +10398,14 @@
     {
       "subject": "READING",
       "target": "OPTION",
+      "textMd5": "fd0a43454e20bed088cff2a0c1d22fd2",
+      "ruby": "{二人|ふたり}で {一|ひと}つの かさで かえって、かたが ぬれた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
       "textMd5": "01d75b5b949858674f52e0a65f3ee905",
       "ruby": "たなかさんが かさを かして くれて、{一人|ひとり}で かえった。",
       "reviewedBy": null,
@@ -10400,14 +10416,6 @@
       "target": "OPTION",
       "textMd5": "6c7b7940066513927eeb21e79f494104",
       "ruby": "{雨|あめ}が やむまで、{学校|がっこう}で {待|ま}って いた。",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
-      "textMd5": "fd0a43454e20bed088cff2a0c1d22fd2",
-      "ruby": "{二人|ふたり}で {一|ひと}つの かさで かえって、かたが ぬれた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10574,6 +10582,14 @@
     {
       "subject": "READING",
       "target": "OPTION",
+      "textMd5": "4172864bed4cf3ef691279552eca53d7",
+      "ruby": "{母|はは}と すなで しろを つくった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
       "textMd5": "fbfb70b351fa37cc989e776c397d4ee8",
       "ruby": "{一人|ひとり}で ふねに のった。",
       "reviewedBy": null,
@@ -10584,14 +10600,6 @@
       "target": "OPTION",
       "textMd5": "9a7e12c0eb0114764c02ab328accd73f",
       "ruby": "おとうとと とりを {見|み}に {行|おこな}った。",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
-      "textMd5": "4172864bed4cf3ef691279552eca53d7",
-      "ruby": "{母|はは}と すなで しろを つくった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10654,14 +10662,6 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7fa3a31ea57a978820a31e4485d0d04d",
-      "ruby": "みちを ことばで せつめいするのが {大|だい}へんだったから",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
       "textMd5": "ec5cc694831ec59b91b1db9213dbb70f",
       "ruby": "その {人|ひと}が いっしょに {来|き}て くださいと わたしに {言|い}ったから",
       "reviewedBy": null,
@@ -10677,17 +10677,25 @@
     },
     {
       "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7fbff59a9bb6d6b2c318c91e09829720",
+      "ruby": "どう {行|い}くか {言|い}うのは むずかしいと {思|おも}ったから",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "4a0b9fbfe40f513f2398f47bfeb596c9",
-      "ruby": "ポイント：「わたしは ことばで せつめいするのが {大|だい}へんだと {思|おも}いました」\nその {人|ひと}は {日本語|にほんご}で {聞|き}きました。",
+      "textMd5": "3d1e80e7966b2001cf04fb6966b6ebe4",
+      "ruby": "ポイント：「わたしは ことばで みちを {言|い}うのは むずかしいと {思|おも}いました」\nその {人|ひと}は {日本語|にほんご}で {聞|き}きました。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "a750154ed6158dc3ff8e51ac23c8bb09",
-      "ruby": "핵심: 「わたしは ことばで せつめいするのが {大|だい}へんだと {思|おも}いました」\n그 사람은 일본어로 물었습니다.",
+      "textMd5": "29032e0e5934cb6006336e4350cb843e",
+      "ruby": "핵심: 「わたしは ことばで みちを {言|い}うのは むずかしいと {思|おも}いました」\n그 사람은 일본어로 물었습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10758,8 +10766,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "b9a6cd1d2180f8b0d223a1acd15e7550",
-      "ruby": "しんぶんを くばる {人|ひと}",
+      "textMd5": "cd5188d9a2ad15d509874b2728ecbb19",
+      "ruby": "しんぶんを もって くる {人|ひと}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -10790,16 +10798,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "855dfa62c47de287a05fe30103aa6c80",
-      "ruby": "まどから {中学生|ちゅうがくせい}と {話|はな}す。",
+      "textMd5": "d15b150072c16291f43e1ce6ec39cdae",
+      "ruby": "こうえんで {本|ほん}を {読|よ}む。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d15b150072c16291f43e1ce6ec39cdae",
-      "ruby": "こうえんで {本|ほん}を {読|よ}む。",
+      "textMd5": "855dfa62c47de287a05fe30103aa6c80",
+      "ruby": "まどから {中学生|ちゅうがくせい}と {話|はな}す。",
       "reviewedBy": null,
       "reviewedAt": null
     },

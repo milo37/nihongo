@@ -17614,16 +17614,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8dfe3518183ddbd87c15fc5499f442bc",
-      "ruby": "{四|よん}{十|じゅう}{五|ご}{分|ふん}",
+      "textMd5": "d08d3e8574dc8d41394849dca5b957c2",
+      "ruby": "{三|さん}{十|じゅっ}{分|ぷん}",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "d08d3e8574dc8d41394849dca5b957c2",
-      "ruby": "{三|さん}{十|じゅっ}{分|ぷん}",
+      "textMd5": "8dfe3518183ddbd87c15fc5499f442bc",
+      "ruby": "{四|よん}{十|じゅう}{五|ご}{分|ふん}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17654,14 +17654,6 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "a4aea1aa6ffc842089fd10726f389218",
-      "ruby": "ふくろが いるか どうか お{客|きゃく}さんに {聞|き}くこと",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
       "textMd5": "c9733d4efe30310ed675cab161885861",
       "ruby": "お{金|かね}の けいさんを すること",
       "reviewedBy": null,
@@ -17670,8 +17662,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "3213fa53b42799eb1ca1afa1f22a283a",
-      "ruby": "{自分|じぶん}の バッグを {店|みせ}に もって くること",
+      "textMd5": "f03761dad610158f130fb6b49d2ea9f8",
+      "ruby": "{自分|じぶん}の バッグを もって くること",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17680,6 +17672,14 @@
       "target": "OPTION",
       "textMd5": "20f57d31fac35e0d94e0dedce3bd5c47",
       "ruby": "レジの {前|まえ}に {紙|かみ}を はること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a72c7cdfd06100022ffe47cda593ba57",
+      "ruby": "ふくろが いるか {聞|き}くこと",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17766,16 +17766,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e1b7c511d20d53276f818b9b5203d491",
-      "ruby": "{毎日|まいにち} はしの つかいかたを いっしょに れんしゅうした。",
+      "textMd5": "672b2027f40e5d059ea8d9ff0e6eaeab",
+      "ruby": "{夕|ゆう}ごはんの とき、はしを かして くれた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "5644d51e26c872f67c6eeb941162fbbe",
-      "ruby": "{夕|ゆう}ごはんの とき、{小|ちい}さい {豆|まめ}も つかめるように なった。",
+      "textMd5": "f712b2f627638ff2996e52eeb4afae54",
+      "ruby": "{毎日|まいにち} はしの れんしゅうを {見|み}て くれた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17822,16 +17822,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "c7d16645d7be35c939c72b6483447bbf",
-      "ruby": "「わたし」が {大|おお}きな {魚|さかな}を つって、みんなで {食|た}べた。",
+      "textMd5": "aadc7d3275adacee8a97f6a601e82745",
+      "ruby": "お{父|とう}さんだけ {魚|さかな}が つれて、それを {食|た}べた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "8288829887194f9f2befa608ec694562",
-      "ruby": "「わたし」は {魚|さかな}が つれなかったが、お{父|とう}さんの {魚|さかな}を みんなで {食|た}べた。",
+      "textMd5": "c7d16645d7be35c939c72b6483447bbf",
+      "ruby": "「わたし」が {大|おお}きな {魚|さかな}を つって、みんなで {食|た}べた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17846,8 +17846,8 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "e3696bda05c8d34e24adaaf4ea28b803",
-      "ruby": "お{父|とう}さんが つった {魚|さかな}を、みんなで やいて {店|みせ}で {売|う}った。",
+      "textMd5": "d2e2bdeab6827cd4b9951c2443daaf5f",
+      "ruby": "お{父|とう}さんが つった {魚|さかな}を、{店|みせ}で {売|う}った。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -17982,16 +17982,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "0ed66a805ba70d2fe02ba5e2debf0496",
-      "ruby": "{先生|せんせい}が もうすぐ ひっこしを するから",
+      "textMd5": "cf6ece04f796e2e3789e56a475b096ea",
+      "ruby": "クラスの みんなが カードを {書|か}きたかったから",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "cf6ece04f796e2e3789e56a475b096ea",
-      "ruby": "クラスの みんなが カードを {書|か}きたかったから",
+      "textMd5": "0ed66a805ba70d2fe02ba5e2debf0496",
+      "ruby": "{先生|せんせい}が もうすぐ ひっこしを するから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18022,14 +18022,6 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "2b94c8a0c255bf946814d5837e276788",
-      "ruby": "はじめて {日本語|にほんご}で {電話|でんわ}が できた {日|にち}の こと",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
       "textMd5": "1ef01d0f800f671b72ff9987470eb4c4",
       "ruby": "{来月|らいげつ} {先生|せんせい}が {遠|とお}くの {町|まち}へ ひっこしを する こと",
       "reviewedBy": null,
@@ -18040,6 +18032,14 @@
       "target": "OPTION",
       "textMd5": "278caa26d7b8f69fd21e7990dd22b55a",
       "ruby": "クラスの みんなで {大|おお}きな {花|はな}を {買|か}った こと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "2b94c8a0c255bf946814d5837e276788",
+      "ruby": "はじめて {日本語|にほんご}で {電話|でんわ}が できた {日|にち}の こと",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18078,6 +18078,14 @@
     {
       "subject": "READING",
       "target": "OPTION",
+      "textMd5": "4b42699ab88eefce62ac5636996ed2af",
+      "ruby": "「わたし」を {見|み}て {大|おお}きな {声|こえ}で ほえた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
       "textMd5": "f56b7adb198d128ca2619d3a96e4f11a",
       "ruby": "{公園|こうえん}の {道|みち}を {歩|ある}くのを いやがった。",
       "reviewedBy": null,
@@ -18088,14 +18096,6 @@
       "target": "OPTION",
       "textMd5": "73c52ef11dbc444c245989e1a63bb3f1",
       "ruby": "さんぽに {行|い}きたがらないで、{家|いえ}で ずっと ねて いた。",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
-      "textMd5": "4b42699ab88eefce62ac5636996ed2af",
-      "ruby": "「わたし」を {見|み}て {大|おお}きな {声|こえ}で ほえた。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18190,14 +18190,6 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "761b01b1be773953b98c58a86c82190f",
-      "ruby": "うすい {服|ふく}しか なくて、さむかった こと",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
       "textMd5": "7000431825b416ad818b10b780269b28",
       "ruby": "{道|みち}が {分|わ}からなくて、まよった こと",
       "reviewedBy": null,
@@ -18221,25 +18213,33 @@
     },
     {
       "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "761b01b1be773953b98c58a86c82190f",
+      "ruby": "うすい {服|ふく}しか なくて、さむかった こと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "485d74123dda13132afd474da8b7f63c",
-      "ruby": "ポイント：「わたしは うすい {服|ふく}しか もって いかなかったので、ふるえながら {歩|ある}きました」\n{友|とも}だちが {上着|うわぎ}を かして くれました。{道|みち}に まよった、{雨|あめ}が ふったという {話|はなし}は ありません。",
+      "textMd5": "42a9b3f8acabcb1e5870534ce964be5e",
+      "ruby": "ポイント：「わたしは うすい {服|ふく}しか もって いかなかったので、とても つらかったです」\n{友|とも}だちが {上着|うわぎ}を かして くれました。{道|みち}に まよった、{雨|あめ}が ふったという {話|はなし}は ありません。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "93fcfedc20aaa2ee6e379d1fce3efc06",
-      "ruby": "핵심: 「わたしは うすい {服|ふく}しか もって いかなかったので、ふるえながら {歩|ある}きました」\n친구가 겉옷을 빌려줘서 도움을 받았습니다. 길을 잃거나 비가 온 이야기는 없습니다.",
+      "textMd5": "cdc10f9a3c2a9caddf0958d74b7e134a",
+      "ruby": "핵심: 「わたしは うすい {服|ふく}しか もって いかなかったので、とても つらかったです」\n친구가 겉옷을 빌려줘서 도움을 받았습니다. 길을 잃거나 비가 온 이야기는 없습니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "QUESTION_TEXT",
-      "textMd5": "cdc94ed8f2144db5fed7cb7f6d9a0cd4",
-      "ruby": "ちょうじょうに {着|つ}いたのは {何|なん}{時|じ}ごろですか。",
+      "textMd5": "05f55759883186f00900b3af8dd56604",
+      "ruby": "{山|やま}の いちばん {上|うえ}に {着|つ}いたのは {何|なん}{時|じ}ごろですか。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18270,16 +18270,16 @@
     {
       "subject": "READING",
       "target": "EXPLANATION_JA",
-      "textMd5": "b239e7bca16860917f72cc35bd8ae987",
-      "ruby": "ポイント：「{朝|あさ}の {四|よ}{時半|じはん}ごろ、やっと ちょうじょうに {着|つ}きました」\n{九|く}{時|じ}は {歩|ある}きはじめた {時間|じかん}です。",
+      "textMd5": "72543e4b80c5b86b5912ca3f8443e41b",
+      "ruby": "ポイント：「{朝|あさ}の {四|よ}{時半|じはん}ごろ、やっと {山|やま}の いちばん {上|うえ}に {着|つ}きました」\n{九|く}{時|じ}は {歩|ある}きはじめた {時間|じかん}です。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "EXPLANATION_KO",
-      "textMd5": "80ac620af080bf74fd381040c0d7c215",
-      "ruby": "핵심: 「{朝|あさ}の {四|よ}{時半|じはん}ごろ、やっと ちょうじょうに {着|つ}きました」\n9시는 걷기 시작한 시각입니다.",
+      "textMd5": "ef758f2aaf90012d6ebdec3293b823fd",
+      "ruby": "핵심: 「{朝|あさ}の {四|よ}{時半|じはん}ごろ、やっと {山|やま}の いちばん {上|うえ}に {着|つ}きました」\n9시는 걷기 시작한 시각입니다.",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18398,14 +18398,6 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "41af35413082a8886fc079e9c3af42dc",
-      "ruby": "さくらさんの お{母|かあ}さん",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
       "textMd5": "0c994904b9c6a1667d825a8bc727f003",
       "ruby": "{知|し}らない {人|ひと}",
       "reviewedBy": null,
@@ -18416,6 +18408,14 @@
       "target": "OPTION",
       "textMd5": "33e850e41b7339451504a027f470e6da",
       "ruby": "{祭|まつ}りの {店|みせ}の {人|ひと}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "41af35413082a8886fc079e9c3af42dc",
+      "ruby": "さくらさんの お{母|かあ}さん",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18462,16 +18462,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "452a103f6744750cb3afafb7451b4958",
-      "ruby": "{子|こ}どもたちの おどりを おぼえるのが たいへんだった。",
+      "textMd5": "55f06a6dced44675ffcb18e9ea8262ff",
+      "ruby": "ゆかたで {歩|ある}くのが {少|すこ}し たいへんだった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "55f06a6dced44675ffcb18e9ea8262ff",
-      "ruby": "ゆかたで {歩|ある}くのが {少|すこ}し たいへんだった。",
+      "textMd5": "452a103f6744750cb3afafb7451b4958",
+      "ruby": "{子|こ}どもたちの おどりを おぼえるのが たいへんだった。",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18502,6 +18502,14 @@
     {
       "subject": "READING",
       "target": "OPTION",
+      "textMd5": "a5b622fe2e2b3aa70a0289705b1fea65",
+      "ruby": "{大|おお}きな はこを {一人|ひとり}で もとうと したから",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
       "textMd5": "da22edce7d3d9e79cdc466660e1de760",
       "ruby": "すし{屋|や}で たくさん {食|た}べたから",
       "reviewedBy": null,
@@ -18512,14 +18520,6 @@
       "target": "OPTION",
       "textMd5": "78f1b284e94c477285d240b7dc2c1564",
       "ruby": "{友|とも}だち {三|さん}{人|にん}で にもつを {車|くるま}に のせはじめたから",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
-      "textMd5": "a5b622fe2e2b3aa70a0289705b1fea65",
-      "ruby": "{大|おお}きな はこを {一人|ひとり}で もとうと したから",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18550,16 +18550,16 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "7d7d5655d38823a1c0f945f43027be81",
-      "ruby": "{五|ご}{時|じ}",
+      "textMd5": "44359d7f873d419c6df270dfd152cdac",
+      "ruby": "{三時|さんじ}",
       "reviewedBy": null,
       "reviewedAt": null
     },
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "44359d7f873d419c6df270dfd152cdac",
-      "ruby": "{三時|さんじ}",
+      "textMd5": "7d7d5655d38823a1c0f945f43027be81",
+      "ruby": "{五|ご}{時|じ}",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18646,14 +18646,6 @@
     {
       "subject": "READING",
       "target": "OPTION",
-      "textMd5": "ba6b3fe08fd1a46fa978ddc53e08537e",
-      "ruby": "{祖母|そぼ}が {作|つく}った おまもり",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
       "textMd5": "ebb22a1db76680cfb8337b66b8e580ae",
       "ruby": "「ピアノ、がんばってね」と {書|か}いた {本|ほん}",
       "reviewedBy": null,
@@ -18672,6 +18664,14 @@
       "target": "OPTION",
       "textMd5": "a18707d3ffd8aea6a83d1695a63de7bd",
       "ruby": "{祖母|そぼ}と {母|はは}が うつって いる {写真|しゃしん}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ba6b3fe08fd1a46fa978ddc53e08537e",
+      "ruby": "{祖母|そぼ}が {作|つく}った おまもり",
       "reviewedBy": null,
       "reviewedAt": null
     },
@@ -18758,6 +18758,14 @@
     {
       "subject": "READING",
       "target": "OPTION",
+      "textMd5": "abf7fed6104c00ca53c50828c0efcf6a",
+      "ruby": "{説明|せつめい}の あとで、{分|わ}かりにくかった ところを {聞|き}く。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
       "textMd5": "5c0115a8d34392b88999914ed779df15",
       "ruby": "{山下|やました}さんに、{質問|しつもん}を しないように {言|い}う。",
       "reviewedBy": null,
@@ -18768,14 +18776,6 @@
       "target": "OPTION",
       "textMd5": "96d0f11faadda859864cbda75e1c4d78",
       "ruby": "{山下|やました}さんに {書類|しょるい}を {作|つく}って もらって、まちがいを {聞|き}いて みる。",
-      "reviewedBy": null,
-      "reviewedAt": null
-    },
-    {
-      "subject": "READING",
-      "target": "OPTION",
-      "textMd5": "abf7fed6104c00ca53c50828c0efcf6a",
-      "ruby": "{説明|せつめい}の あとで、{分|わ}かりにくかった ところを {聞|き}く。",
       "reviewedBy": null,
       "reviewedAt": null
     },
