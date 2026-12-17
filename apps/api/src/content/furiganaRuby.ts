@@ -741,6 +741,10 @@ const KANJI_NUMBER_RUBY = String.raw`\{[〇一二三四五六七八九十百千]
 // さんにち) and the counter after them.
 const KANJI_COUNTER_RUBY = String.raw`(?<!${KANJI_NUMBER_RUBY}|\{第\|だい\})((?:${KANJI_NUMBER_RUBY})+)\{(${COUNTER_NAMES})\|([ぁ-ゖ]+)\}`
 
+// 二十分の一 (a twentieth) is a fraction, not minutes: it stays as it is.
+const isFraction = (name: string, rest: string): boolean =>
+  name === '分' && /^\{?の/u.test(rest)
+
 type KanjiCounter = {
   kanji: string
   name: string
@@ -784,7 +788,15 @@ const readKanjiCounter = (
 export const groupKanjiCounters = (ruby: string): string =>
   ruby.replace(
     new RegExp(KANJI_COUNTER_RUBY, 'gu'),
-    (match, numberRuby: string, name: string, reading: string) => {
+    (
+      match,
+      numberRuby: string,
+      name: string,
+      reading: string,
+      offset: number,
+      whole: string
+    ) => {
+      if (isFraction(name, whole.slice(offset + match.length))) return match
       const found = readKanjiCounter(numberRuby, name, reading)
       return !found || found.joined === found.plain
         ? match
@@ -800,7 +812,15 @@ export const groupKanjiCounters = (ruby: string): string =>
 const fixKanjiCounterReadings = (ruby: string): string =>
   ruby.replace(
     new RegExp(KANJI_COUNTER_RUBY, 'gu'),
-    (match, numberRuby: string, name: string, reading: string) => {
+    (
+      match,
+      numberRuby: string,
+      name: string,
+      reading: string,
+      offset: number,
+      text: string
+    ) => {
+      if (isFraction(name, text.slice(offset + match.length))) return match
       const found = readKanjiCounter(numberRuby, name, reading)
       // 十分 alone may be じゅうぶん (enough): the reviewer decides.
       if (

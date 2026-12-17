@@ -369,7 +369,8 @@ describe('#1523 kanji number standard', () => {
     '{七|なな}{時|じ}',
     '{十分|じゅうぶん}',
     '{第|だい}{三|さん}{日|にち}',
-    '{一|いち}{回|まわ}り'
+    '{一|いち}{回|まわ}り',
+    '{二|に}{十|じゅう}{分|ぶん}の{一|いち}'
   ])('keeps %s', (ruby) => {
     expect(groupKanjiCounters(ruby)).toBe(ruby)
   })
@@ -380,6 +381,11 @@ describe('#1523 kanji number standard', () => {
     ['{三|さん}{十|じゅう}{分|ふん}', '{三十分|さんじゅっぷん}']
   ])('the generator reads %s as %s', (draft, fixed) => {
     expect(fixCounterReadings(draft)).toBe(fixed)
+  })
+
+  it('leaves a fraction (二十分の一) to the reviewer', () => {
+    const fraction = '{二|に}{十|じゅう}{分|ぶん}の{一|いち}'
+    expect(fixCounterReadings(fraction)).toBe(fraction)
   })
 
   it('reads kanji numbers', () => {
