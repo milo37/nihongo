@@ -175,7 +175,7 @@ export const EXPLANATION_JA_SET_FILE_NAMES = [
   'n1.b8.v1.json'
 ] as const
 
-/** The fixed 2546 question set, in import order (JLP-816, JLP-828, #1081, #1043, #1239, #1364, R3, #1368, G4, R4). */
+/** The fixed 2614 question set, in import order (JLP-816, JLP-828, #1081, #1043, #1239, #1364, R3, #1368, G4, R4). */
 export const QUESTION_SET_FILE_NAMES = [
   ...EXPLANATION_JA_SET_FILE_NAMES,
   'n4.b9.v1.json',
@@ -205,12 +205,15 @@ export const QUESTION_SET_FILE_NAMES = [
   'n3.g4.v1.json',
   'n2.g4.v1.json',
   'n1.g4.v1.json',
+  'n5.r4.v1.json',
+  'n4.r4.v1.json',
+  'n3.r4.v1.json',
   'n2.r4.v1.json',
   'n1.r4.v1.json'
 ] as const
 
 /**
- * The set without the five listening files (2368 questions, JLP-1001), for an
+ * The set without the five listening files (2436 questions, JLP-1001), for an
  * environment whose app has no listening yet. The listening files are left out
  * as a whole; the order of the others is kept.
  */

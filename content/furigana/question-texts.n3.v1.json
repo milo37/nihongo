@@ -19260,6 +19260,1350 @@
       "reviewedAt": "2026-12-03"
     },
     {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "2cffe444ff19e96556b58d0864012dc8",
+      "ruby": "{祖父|そふ}は、パンクした{自転車|じてんしゃ}を{持|も}ってきた{中学生|ちゅうがくせい}に{何|なに}をしたか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8e2d7e29408a3ac3bbd88aea24ee0873",
+      "ruby": "{道具|どうぐ}を{渡|わた}して、{教|おし}えながら{自分|じぶん}で{直|なお}させた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7bbb360f210a8362de6f723212f8d781",
+      "ruby": "すぐに{自分|じぶん}で{直|なお}して、{修理|しゅうり}{代|だい}をもらわなかった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "842f18b60b3b746fc61e9a3170ab9d4b",
+      "ruby": "{直|なお}し{方|かた}を{書|か}いた{紙|かみ}を{渡|わた}して、{家|いえ}で{直|なお}すように{言|い}った。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "21782bb9e6ec59e3a71b62bcab3a75f5",
+      "ruby": "{新|あたら}しいタイヤに{替|か}えて、いつもの{半分|はんぶん}の{修理|しゅうり}{代|だい}にした。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ef8eb966ae5042ef75056608942443a6",
+      "ruby": "ポイント：「{道具|どうぐ}を{中学生|ちゅうがくせい}に{渡|わた}して、「{自分|じぶん}でやってごらん」と{言|い}った」\n{祖父|そふ}は{教|おし}えながら、{中学生|ちゅうがくせい}に{自分|じぶん}で{直|なお}させました。{修理|しゅうり}{代|だい}は{半分|はんぶん}もらっていて、{家|いえ}で{直|なお}すように{言|い}ったのでもありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "b4e00bcce94b2785935ff86faeebfd03",
+      "ruby": "핵심: 「{道具|どうぐ}を{中学生|ちゅうがくせい}に{渡|わた}して、「{自分|じぶん}でやってごらん」と{言|い}った」\n할아버지는 가르쳐 주면서 중학생이 직접 구멍을 막게 했습니다. 수리비는 반만 받았고, 집에서 고치라고 한 것도 아닙니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "042898baf3a6a61757088bf2bd84af87",
+      "ruby": "{祖父|そふ}が{自分|じぶん}で{直|なお}さなかったのはなぜか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ba816cc08a928d959d15e7b7992ef89b",
+      "ruby": "{自分|じぶん}で{直|なお}すより、{中学生|ちゅうがくせい}のほうが{早|はや}く{直|なお}せるから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4a421d0f0576e25da3133c8aa124de39",
+      "ruby": "{自分|じぶん}で{直|なお}すと、{大事|だいじ}に{乗|の}るようになるから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "78607ac5f8f94cda37bb9095bf3ed83b",
+      "ruby": "その{日|ひ}は{忙|いそが}しくて、{修理|しゅうり}をする{時間|じかん}がなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "1cf66a0b10c1eb3af51b808ccac8cbb9",
+      "ruby": "{中学生|ちゅうがくせい}が、{修理|しゅうり}{代|だい}を{全部|ぜんぶ}{払|はら}えなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ff581f0075d1e4c0b3a35c08f21b8434",
+      "ruby": "ポイント：「{一度|いちど}{自分|じぶん}で{直|なお}した{自転車|じてんしゃ}は、{大事|だいじ}に{乗|の}るようになるんだ」\n{祖父|そふ}は「{早|はや}く{直|なお}すのは{簡単|かんたん}だよ」と{言|い}っているので、{中学生|ちゅうがくせい}のほうが{早|はや}いのではありません。{忙|いそが}しい、お{金|かね}がないという{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "5270814a7b2504c0163e518f9228c83c",
+      "ruby": "핵심: 「{一度|いちど}{自分|じぶん}で{直|なお}した{自転車|じてんしゃ}は、{大事|だいじ}に{乗|の}るようになるんだ」\n할아버지는 빨리 고치는 것은 쉽다고 했으므로, 중학생이 더 빠르다는 이유가 아닙니다. 바쁘다거나 돈이 없다는 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "cbff2669b7c501ea9ed1fb3b20eaa347",
+      "ruby": "{自分|じぶん}でパンクを{直|なお}してから、「{私|わたし}」はどう{変|か}わったか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "99405496fe877b9feba34c87dd26b227",
+      "ruby": "{自転車|じてんしゃ}の{修理|しゅうり}が{上手|じょうず}になり、{近所|きんじょ}の{人|ひと}の{自転車|じてんしゃ}も{直|なお}すようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6a929e61be50ef985574b525b3011d3c",
+      "ruby": "{自転車|じてんしゃ}に{乗|の}るのをやめて、{歩|ある}いて{出|で}かけるようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f84c18d1360ab35741b9ee634337b746",
+      "ruby": "{祖父|そふ}の{店|みせ}を、もう{一度|いちど}{開|ひら}きたいと{思|おも}うようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "49e6ad1c2d4c5f63c70e88c19bab0cc2",
+      "ruby": "{自転車|じてんしゃ}の{様子|ようす}によく{気|き}がつき、{手入|てい}れをするようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8ebd7d16137e7c22f439fcb4b21d0936",
+      "ruby": "ポイント：「それ{以来|いらい}、{私|わたし}は{前|まえ}よりも{自転車|じてんしゃ}をよく{見|み}るようになった」\n{空気|くうき}が{少|すく}ないとすぐ{気|き}づき、{雨|あめ}の{後|あと}はふいていると{述|の}べています。{近所|きんじょ}の{人|ひと}の{自転車|じてんしゃ}を{直|なお}す{話|はなし}や、{店|みせ}を{開|ひら}く{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "dc53acc577a0690660a8af5f106d8d23",
+      "ruby": "핵심: 「それ{以来|いらい}、{私|わたし}は{前|まえ}よりも{自転車|じてんしゃ}をよく{見|み}るようになった」\n공기가 적으면 바로 알아채고, 비 온 뒤에는 닦는다고 했습니다. 이웃 자전거를 고치거나 가게를 다시 열려는 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "f6fea1e937c226c98d2de33a2204f467",
+      "ruby": "{乗|の}り{換|か}えの{駅|えき}で{電車|でんしゃ}に{乗|の}り{遅|おく}れたとき、「{私|わたし}」はどんな{気持|きも}ちになったか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "542d7c3063124406a850b2bd723cd8fc",
+      "ruby": "{思|おも}っていたとおりに{進|すす}まず、つらい{気持|きも}ちになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "52bb497b737029a7f777fd9f311e6afa",
+      "ruby": "{時間|じかん}ができたので、{市場|しじょう}に{行|い}けるとうれしくなった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c540e381e003d976fa6f67dcb5dab81a",
+      "ruby": "{家|いえ}に{帰|かえ}ろうと{思|おも}って、{帰|かえ}りの{電車|でんしゃ}を{調|しら}べた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "dd6e1ba21b1333c3b2b198268dd7dd6a",
+      "ruby": "{次|つぎ}の{電車|でんしゃ}は{一|いち}{時間|じかん}{後|ご}なので、ノートに{細|こま}かく{書|か}いた{計画|けいかく}を{書|か}き{直|なお}そうと{思|おも}った。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f3d8b4b966e58438017b75092600c001",
+      "ruby": "ポイント：「{私|わたし}はホームで{泣|な}きたい{気持|きも}ちになった」\n{市場|しじょう}は、しかたなく{駅|えき}の{外|そと}に{出|で}て{偶然|ぐうぜん}{見|み}つけたものです。{帰|かえ}ろうとした{話|はなし}や、{計画|けいかく}を{書|か}き{直|なお}す{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2148095bdcfae27322c49e72a9231d8e",
+      "ruby": "핵심: 「{私|わたし}はホームで{泣|な}きたい{気持|きも}ちになった」\n시장은 어쩔 수 없이 역 밖으로 나갔다가 우연히 발견한 것입니다. 집에 가거나 계획을 고쳐 쓰려 했다는 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "b98309a19ee5f7412f43ec93d06ba7ef",
+      "ruby": "{果物|くだもの}{屋|や}のおばあさんは、「{私|わたし}」に{何|なに}をしてくれたか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "524709cb7fb241333cd3cd5180ed16b4",
+      "ruby": "{駅|えき}まで{案内|あんない}して、{次|つぎ}の{電車|でんしゃ}の{時間|じかん}を{調|しら}べてくれた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "cb29303b00efd9fa0f78886916d13046",
+      "ruby": "くだものを{分|わ}けてくれたうえに、{食事|しょくじ}ができる{店|みせ}のことも{話|はな}してくれた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4f9af272ef11200728542f8aa3f4e196",
+      "ruby": "{市場|しじょう}の{野菜|やさい}や{魚|さかな}を、{安|やす}い{値段|ねだん}で{売|う}ってくれた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "cb71352de0856a2b39d52376639c63f1",
+      "ruby": "{自分|じぶん}の{家|いえ}に{呼|よ}んで、{昼|ひる}ご{飯|はん}を{食|た}べさせてくれた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "48971a0a1f14ffd98bd03aeaa5540a76",
+      "ruby": "ポイント：「おばあさんはももを{一|ひと}つくれて、{私|わたし}が{行|い}く{町|まち}のおいしい{店|みせ}も{教|おし}えてくれた」\n{電車|でんしゃ}の{時間|じかん}を{調|しら}べた、{安|やす}く{売|う}った、{家|いえ}に{呼|よ}んだという{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "469bad569bd53859041c4549cd24035c",
+      "ruby": "핵심: 「おばあさんはももを{一|ひと}つくれて、{私|わたし}が{行|い}く{町|まち}のおいしい{店|みせ}も{教|おし}えてくれた」\n전철 시간 조사나 싸게 판 이야기, 집에 부른 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "7d433fb0e31aebd739c7027ca3b51795",
+      "ruby": "この{旅行|りょこう}の{後|あと}、「{私|わたし}」の{旅行|りょこう}の{仕方|しかた}はどう{変|か}わったか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a0049a3cfa2736248f288500cd81bddb",
+      "ruby": "{計画|けいかく}を{立|た}てないで、{行|ゆ}き{先|さき}も{決|き}めずに{出|で}かけるようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "77613e85345c07db8198a914496e8b5d",
+      "ruby": "{計画|けいかく}は{立|た}てるが、{細|こま}かく{決|き}めすぎないようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "52342926260640f6002c2ee5983b9b61",
+      "ruby": "{電車|でんしゃ}に{乗|の}り{遅|おく}れないように、もっと{細|こま}かく{計画|けいかく}を{立|た}てるようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "878c71d6ddbad2245ab2fae471099704",
+      "ruby": "{一人|ひとり}で{行|い}くのをやめて、{友達|ともだち}と{一緒|いっしょ}に{旅行|りょこう}するようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a4d8d70bdda4b9beb2b6f41a88bed026",
+      "ruby": "ポイント：「{今|いま}でも{旅行|りょこう}の{計画|けいかく}は{立|た}てる。でも、{前|まえ}のように{細|こま}かくは{決|き}めない」\n{計画|けいかく}を{全|まった}く{立|た}てないのではなく、もっと{細|こま}かくするようになったのでもありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "b9e2109ff5ed964213b1a58999a4bfe9",
+      "ruby": "핵심: 「{今|いま}でも{旅行|りょこう}の{計画|けいかく}は{立|た}てる。でも、{前|まえ}のように{細|こま}かくは{決|き}めない」\n계획을 아예 세우지 않는 것은 아니고, 더 자세하게 세우게 된 것도 아닙니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "4a5146dfb8cca45f617bc827dda20c84",
+      "ruby": "{火|ひ}がなかなかもえなかったのはなぜか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "db1572337c377bbc368d8da2f1e814d9",
+      "ruby": "{新聞紙|しんぶんし}がぬれていて、{火|ひ}がつかなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "1999128d0bd7031b51b6f9dd496563ee",
+      "ruby": "{風|かぜ}が{強|つよ}くて、{火|ひ}がすぐに{消|き}えてしまったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9c6abdf4ed4cae4313be00715d20dbe6",
+      "ruby": "{最初|さいしょ}から{太|ふと}い{木|き}を{入|い}れていたから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f52f6133527aa82fd29b3269d7f8800f",
+      "ruby": "{暗|くら}くなってしまい、よく{見|み}えなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "e0086ec3cda724a0fa8a6806b84edcc1",
+      "ruby": "ポイント：「{最初|さいしょ}から{太|ふと}い{木|き}を{入|い}れてもだめですよ」\n{隣|となり}のテントのお{父|とう}さんが、{細|ほそ}いえだから{入|い}れるように{教|おし}えてくれました。{新聞紙|しんぶんし}がぬれていた、{風|かぜ}が{強|つよ}かったという{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "f9c26b11402fdca0b86b0326f4eb27ee",
+      "ruby": "핵심: 「{最初|さいしょ}から{太|ふと}い{木|き}を{入|い}れてもだめですよ」\n옆 텐트의 아버지가 가는 가지부터 넣으라고 알려 줬습니다. 신문지가 젖었다거나 바람 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "d149feffcade85b4b5b32990a973614e",
+      "ruby": "{筆者|ひっしゃ}は、その{夜|よる}みんなで{自然|しぜん}に{話|はなし}ができた{理由|りゆう}をどう{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "65be45b8825c6a664f479b04f4335efc",
+      "ruby": "{会社|かいしゃ}では{話|はな}せない{仕事|しごと}のなやみを、{相談|そうだん}できたからではないか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ae0d5e575303e4a911bd147918d783db",
+      "ruby": "{隣|となり}のテントの{家族|かぞく}が、{話|はなし}の{中心|ちゅうしん}になってくれたからではないか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "75e6dd02bc80443cf14e30b927adf3a4",
+      "ruby": "うまくいかずに{困|こま}る{時間|じかん}を、みんなでいっしょにすごしたからではないか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "11ad3dd142760064504efb2aeb4a95d7",
+      "ruby": "{会社|かいしゃ}ではあまり{話|はな}したことのない{人|ひと}とも、{自然|しぜん}に{話|はなし}ができたからではないか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "95eb2e8423b4d9c8ec483c0dd6a7fd50",
+      "ruby": "ポイント：「{失敗|しっぱい}して{困|こま}った{時間|じかん}を{一緒|いっしょ}に{過|す}ごしたからかもしれない」\n{会社|かいしゃ}であまり{話|はな}したことのない{人|ひと}とも{自然|しぜん}に{話|はな}せたのは{結果|けっか}で、{筆者|ひっしゃ}が{考|かんが}える{理由|りゆう}は、{失敗|しっぱい}して{困|こま}った{時間|じかん}を{一緒|いっしょ}に{過|す}ごしたことです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "ac73bc6f15c6b48509acec89b45cd801",
+      "ruby": "핵심: 「{失敗|しっぱい}して{困|こま}った{時間|じかん}を{一緒|いっしょ}に{過|す}ごしたからかもしれない」\n회사에서 별로 이야기하지 않던 사람과도 자연스럽게 이야기한 것은 결과이고, 필자가 생각하는 이유는 함께 실패하고 곤란했던 시간입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "80756da429d8477035867c70f1ef3728",
+      "ruby": "{先輩|せんぱい}が{言|い}った「{細|ほそ}いえだからだよ」とは、どういう{意味|いみ}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "30b9598853b3794422e53ff9ec17b386",
+      "ruby": "{仕事|しごと}は、{経験|けいけん}の{少|すく}ない{人|ひと}から{順番|じゅんばん}に{担当|たんとう}しようということ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d715f14325f1d37485b3b81c1167fe78",
+      "ruby": "{大|おお}きな{仕事|しごと}は、{細|こま}かく{分|わ}けてみんなでやろうということ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "90febd6a641ceb0faea375d294fedc67",
+      "ruby": "また{会社|かいしゃ}のみんなでキャンプに{行|い}こうということ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "429b46daeacc5cb8756a0fe52c04f8a9",
+      "ruby": "{小|ちい}さな{作業|さぎょう}から、{一|ひと}つずつかたづけていこうということ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4a148ad666f2bb1b20077af350fcea39",
+      "ruby": "ポイント：「まずは{小|ちい}さな{作業|さぎょう}から{一|ひと}つずつかたづけていこう、という{意味|いみ}だ」\n{経験|けいけん}の{少|すく}ない{人|ひと}から、みんなで{分|わ}けて、という{意味|いみ}ではありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "73ea4315ba2558e2c500ffc948f6b2ac",
+      "ruby": "핵심: 「まずは{小|ちい}さな{作業|さぎょう}から{一|ひと}つずつかたづけていこう、という{意味|いみ}だ」\n경험이 적은 사람 순서나, 다 함께 나누자는 이야기가 아닙니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "5bc6003d391a16621c8779c3e3f2bd4f",
+      "ruby": "{練習|れんしゅう}が{始|はじ}まったころ、「{私|わたし}」はどんなことでなやんでいたか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7f3035c4af472f61fd06de8ccd3ac3ab",
+      "ruby": "{男子|だんし}の{声|こえ}が{大|おお}きすぎて、ピアノの{音|おと}が{聞|き}こえなかった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8b54d97b5c993febe23d3ea1ad06b427",
+      "ruby": "クラスをまとめようとして、しきをする{友達|ともだち}とけんかをしてしまった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0857d6ca68dec59b66071fa7ec2be55f",
+      "ruby": "ピアノを{練習|れんしゅう}する{場所|ばしょ}が、{家|いえ}になかった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f7bda9de67885e40b1cf9be2f1ded1ee",
+      "ruby": "{自分|じぶん}がばんそうをまちがえて、{練習|れんしゅう}が{進|すす}まないと{思|おも}っていた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6cc68d778496b7d16cd3c201eb374644",
+      "ruby": "ポイント：「{自分|じぶん}のせいで{練習|れんしゅう}が{進|すす}まないような{気|き}がしていた」\n{男子|だんし}は{声|こえ}が{小|ちい}さかったのです。しきの{友達|ともだち}とのけんかの{話|はなし}はなく、「{毎日|まいにち}{家|か}で{練習|れんしゅう}している」と{言|い}っています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "501fe0424b698082a5f7dd5515c21217",
+      "ruby": "핵심: 「{自分|じぶん}のせいで{練習|れんしゅう}が{進|すす}まないような{気|き}がしていた」\n남학생은 목소리가 작았고, 지휘자와 싸웠다거나 집에서 연습할 수 없다는 이야기는 없습니다. 오히려 「{毎日|まいにち}{家|か}で{練習|れんしゅう}している」고 했습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "dd78a1f3f753d844054666749c349aae",
+      "ruby": "「{私|わたし}」が{話|はな}した{次|つぎ}の{日|ひ}から、クラスの{様子|ようす}が{変|か}わったのはなぜか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7c42577771fedf002fc63ccbd9a43be7",
+      "ruby": "「{私|わたし}」が{一人|ひとり}でなやんでいたことに、みんなが{初|はじ}めて{気|き}づいたから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "aca598963f82499cb8fe0c1452ddaedf",
+      "ruby": "しきをする{友達|ともだち}が、もっと{厳|きび}しく{注意|ちゅうい}するようになったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d4ee0d8827f0274941a1887f48680f23",
+      "ruby": "{先生|せんせい}が、{一|いち}{位|い}になったらごほうびがあると{言|い}ったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0cb70e0399a9283109bbb50f331e426c",
+      "ruby": "「{私|わたし}」のピアノが、{急|きゅう}に{上手|じょうず}になったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a699a800b542425912697f76d76fce87",
+      "ruby": "ポイント：「{私|わたし}が{一人|ひとり}でなやんでいることに、みんな{初|はじ}めて{気|き}がついたのだという」\nしきの{友達|ともだち}がもっと{厳|きび}しくなった{話|はなし}や、{先生|せんせい}のごほうびの{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "edcdf16c8a9a0827fb26efe387f10ae1",
+      "ruby": "핵심: 「{私|わたし}が{一人|ひとり}でなやんでいることに、みんな{初|はじ}めて{気|き}がついたのだという」\n지휘자가 더 엄하게 주의를 줬다거나 선생님의 상 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "d3b2899282c848bb2c86e6ec8d974472",
+      "ruby": "{筆者|ひっしゃ}がこの{経験|けいけん}から{最|もっと}も{言|い}いたいことは{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "21f2fe32445d4dc47f54a40cb2a40259",
+      "ruby": "うまくできないとかくさず{話|はな}したことで、クラスがまとまった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a17101f4c41567725be0b181915ce9c5",
+      "ruby": "コンクールでは、{一|いち}{位|い}をとることがいちばん{大切|たいせつ}だ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b3c3e3a5930c60f876b3985446730bc0",
+      "ruby": "ばんそうをする{人|ひと}は、クラスのみんなより{歌|うた}もピアノも{上手|じょうず}でなければならない。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c6cbedf49451b836445d06987f0db47f",
+      "ruby": "クラスをまとめて{練習|れんしゅう}を{進|すす}めるのは、しきをする{人|ひと}の{大切|たいせつ}な{仕事|しごと}だ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3330bf31209fcadba2c670c526b0e09b",
+      "ruby": "ポイント：「それを{言|い}ったから、みんなと{一|ひと}つになれたのだと{思|おも}う」\n{三|さん}{位|い}で{一|いち}{位|い}ではなかったが、みんなが{笑|わら}ってくれたと{書|か}いているので、{一|いち}{位|い}が{大切|たいせつ}だという{考|かんが}えではありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "0604670ebbd7e2b271b4211aa60d960f",
+      "ruby": "핵심: 「それを{言|い}ったから、みんなと{一|ひと}つになれたのだと{思|おも}う」\n결과는 3위였지만 1위가 아니어도 모두 웃어 주었다고 했으므로, 1위가 가장 중요하다는 것은 반대입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "4641d0323985b41a0d3fe3c69eca8f64",
+      "ruby": "「{私|わたし}」が{隣|となり}の{人|ひと}にあいさつに{行|い}ったきっかけは{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ec03536dcb3c64322758d79c633c0df8",
+      "ruby": "{前|まえ}の{町|まち}で、{隣|となり}の{人|ひと}と{仲|なか}がよかったこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "71d068180bec95a606f2bb8b24c67d53",
+      "ruby": "{母|はは}に{電話|でんわ}で{言|い}われたこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "20841a6b211e66967e60a50ef489f107",
+      "ruby": "{隣|となり}の{女性|じょせい}が、{先|さき}にあいさつに{来|き}てくれたこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8c2dede8c2e9662d6c1124858ade165b",
+      "ruby": "アパートの{管理|かんり}{会社|かいしゃ}に、あいさつするように{言|い}われたこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "447452fd271dc4d01a9d20f835f62826",
+      "ruby": "ポイント：「{隣|となり}の{人|ひと}にあいさつはした？{何|なに}かあったとき、{困|こま}るのは{自分|じぶん}よ」\n{母|はは}の{電話|でんわ}がきっかけです。{前|まえ}の{町|まち}では、{隣|となり}の{人|ひと}をよく{知|し}らなかったと{書|か}いています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "b175683815976ebc62698fe87a9b0b5b",
+      "ruby": "핵심: 「{隣|となり}の{人|ひと}にあいさつはした？{何|なに}かあったとき、{困|こま}るのは{自分|じぶん}よ」\n어머니의 전화로 귀찮아하면서도 인사하러 갔습니다. 전에 살던 곳에서는 이웃을 잘 몰랐다고 했습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "e9b4278d8100f003294e7215c8d3db4a",
+      "ruby": "{隣|となり}の{女性|じょせい}が「{私|わたし}」の{部屋|へや}に{来|き}たのはなぜか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "afc339d1dbc3a15a803f9b8f35737f3c",
+      "ruby": "「{私|わたし}」が{熱|ねつ}を{出|だ}したことを、{会社|かいしゃ}の{人|ひと}から{聞|き}いたから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "19603e0c6d698abd732f464a29ff3055",
+      "ruby": "おかゆを{作|つく}りすぎたので、{分|わ}けてあげようと{思|おも}ったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "93280bfe2f9e6eb561621546c43ccebc",
+      "ruby": "「{私|わたし}」がごみを{出|だ}しに{来|こ}なかったので、{心配|しんぱい}したから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "03c576b38d8dc60735d06ec787e614fc",
+      "ruby": "{荷物|にもつ}を{運|はこ}ぶのを、{手伝|てつだ}ってほしかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1492b005479c73dda523ee9ebbf169b6",
+      "ruby": "ポイント：「{朝|あさ}、{私|わたし}がごみを{出|だ}しに{来|こ}なかったので、{心配|しんぱい}して{来|き}てくれたのだという」\nおかゆはその{日|ひ}の{夕方|ゆうがた}に{持|も}ってきたもので、{荷物|にもつ}を{運|はこ}ぶのは{今|いま}「{私|わたし}」が{手伝|てつだ}っていることです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "a32388be3ff1ac5e4392c6f2e647ad33",
+      "ruby": "핵심: 「{朝|あさ}、{私|わたし}がごみを{出|だ}しに{来|こ}なかったので、{心配|しんぱい}して{来|き}てくれたのだという」\n죽은 그날 저녁에 따로 가져온 것이고, 짐 나르기는 지금 「{私|わたし}」가 돕는 일입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "010f1931dacd40786a533200d482a883",
+      "ruby": "{筆者|ひっしゃ}は、あいさつについてどう{考|かんが}えるようになったか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "73cd3a1846cc48ab36f149f086b524b7",
+      "ruby": "{短|みじか}いあいさつが、{知|し}らない{人|ひと}どうしを{近所|きんじょ}の{付|つ}き{合|あ}いのある{関係|かんけい}に{変|か}える。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "05d221cb52d93c7102be420da71ad13a",
+      "ruby": "あいさつはただの{決|き}まりなので、したい{人|じん}だけがすればいい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "72a1a392445fadb92873b4ac0ef21ae7",
+      "ruby": "{引|ひ}っ{越|こ}しのあいさつには、{高|たか}いお{菓子|かし}を{持|も}っていくべきだ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "69c7889afdbeec687a4cc0af3aa399ac",
+      "ruby": "{若|わか}い{人|ひと}より、{年|とし}を{取|と}った{人|ひと}のほうがあいさつを{大切|たいせつ}にしている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8cc3ad3cc815519dddc532e0fd9601a5",
+      "ruby": "ポイント：「ほんの{数|すう}{分|ぶん}のあいさつが、{知|し}らない{人|ひと}どうしを「お{隣|となり}さん」に{変|か}えるのだ」\n「ただの{決|き}まり」は、{筆者|ひっしゃ}が{前|まえ}に{思|おも}っていたことです。お{菓子|かし}の{値段|ねだん}や{年齢|ねんれい}を{比|くら}べる{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "5e1fbcf6349841e64d9153c525df434e",
+      "ruby": "핵심: 「ほんの{数|すう}{分|ぶん}のあいさつが、{知|し}らない{人|ひと}どうしを「お{隣|となり}さん」に{変|か}えるのだ」\n「ただの{決|き}まり」라는 것은 필자가 예전에 했던 생각입니다. 과자 값이나 나이 비교 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "4a419ab7a799a89972ecf93db3e86815",
+      "ruby": "グエンさんに{質問|しつもん}されたとき、「{私|わたし}」がすぐに{答|こた}えられなかったのはなぜか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d74cbc6c94675e7fac60b3e4c49af443",
+      "ruby": "ふだん{口|ぐち}にしているのに、{使|つか}い{分|わ}けを{気|き}にしたことがなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f9e3d4f69d550491a63c566004233b89",
+      "ruby": "「すみません」という{言葉|ことば}を、ふだんあまり{使|つか}わなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "3f3cee96951061b9bed2849507a28974",
+      "ruby": "グエンさんの{日本語|にほんご}が、よく{聞|き}き{取|と}れなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e05f067bbdcf5c80863395dce2170e46",
+      "ruby": "その{日|ひ}は{仕事|しごと}がとても{忙|いそが}しくて、ゆっくり{話|はなし}をする{時間|じかん}がなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0d1a7c187019cb435c45b7fc13e07872",
+      "ruby": "ポイント：「{毎日|まいにち}{使|つか}っている{言葉|ことば}なのに、{違|ちが}いを{考|かんが}えたことがなかったのだ」\n{毎日|まいにち}{使|つか}っていると{書|か}いているので、あまり{使|つか}わないのではありません。グエンさんの{日本語|にほんご}はとても{上手|じょうず}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "1d62c4d668e54c8aa33e24c329722f72",
+      "ruby": "핵심: 「{毎日|まいにち}{使|つか}っている{言葉|ことば}なのに、{違|ちが}いを{考|かんが}えたことがなかったのだ」\n매일 쓰는 말이라고 했으므로 잘 안 쓴다는 것은 맞지 않습니다. 구엔 씨는 일본어를 아주 잘합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "0ddaad06f602bcb8195e9c32cf928cac",
+      "ruby": "「{私|わたし}」が{調|しら}べて{分|わ}かったことはどれか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d93977459702e9d0aa1ca7ac5346a123",
+      "ruby": "{友達|ともだち}に{謝|あやま}るときは、「すみません」を{使|つか}わなければならない。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0cefc78aad82c850e684058a25e207ac",
+      "ruby": "お{店|みせ}で{人|ひと}を{呼|よ}ぶときは、「ごめんなさい」を{使|つか}うのが{正|ただ}しい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "355922d5e6ae2a36375b53bfca1c7b79",
+      "ruby": "{会社|かいしゃ}で{謝|あやま}るときは、「ごめんなさい」と{言|い}うのが{正|ただ}しい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "72048d0e604a2cd08fd630e81eebed27",
+      "ruby": "{目上|めうえ}の{人|ひと}に{謝|あやま}るときは、「{申|もう}し{訳|わけ}ありません」のほうが{合|あ}うことが{多|おお}い。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8ea21c151f13e1cd5dccd475d8803e27",
+      "ruby": "ポイント：「{目上|めうえ}の{人|ひと}に{謝|あやま}るときには、「ごめんなさい」より「{申|もう}し{訳|わけ}ありません」のほうが{合|あ}っていることが{多|おお}い」\nお{店|みせ}で{人|ひと}を{呼|よ}ぶときは「すみません」だと{最初|さいしょ}に{言|い}っています。ほかの{答|こた}えは{本文|ほんぶん}と{合|あ}いません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "a87e27f397fcc5b1b09950fbc44c49d9",
+      "ruby": "핵심: 「{目上|めうえ}の{人|ひと}に{謝|あやま}るときには、「ごめんなさい」より「{申|もう}し{訳|わけ}ありません」のほうが{合|あ}っていることが{多|おお}い」\n가게에서 사람을 부를 때는 「すみません」이라고 「{私|わたし}」가 처음에 말했고, 다른 보기는 본문 내용과 맞지 않습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "c133ea44d9959f3b76e1c523c8047ee0",
+      "ruby": "{筆者|ひっしゃ}は、グエンさんに{質問|しつもん}されることについて、{今|いま}どう{思|おも}っているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9461dd9e35691d7069516b47603d993a",
+      "ruby": "うまく{答|こた}えられないことがあるので、{質問|しつもん}されるのは{恥|は}ずかしくていやだ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6995849767e6300c626ff645805b0f4b",
+      "ruby": "{答|こた}えを{調|しら}べるのに{時間|じかん}がかかるので、{仕事|しごと}のじゃまになると{思|おも}う。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e11a70091b6c2c091769f0d14c22a6f4",
+      "ruby": "{日本人|にっぽんじん}なら{誰|だれ}でも{答|こた}えられるので、{簡単|かんたん}だと{思|おも}っている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e102ef1d6734c9930a029f5b8a0d73a0",
+      "ruby": "{自分|じぶん}の{日本語|にほんご}を{見直|みなお}すきっかけになり、{楽|たの}しみにしている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "8366b0bf3f835aa01b00f01ce0a6a8a9",
+      "ruby": "ポイント：「それから、グエンさんに{質問|しつもん}されるのが{楽|たの}しみになった」\n{少|すこ}し{恥|は}ずかしかったが、その{後|ご}は{質問|しつもん}が{楽|たの}しみになったと{述|の}べています。{仕事|しごと}のじゃまだという{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "92f2848f1d95654f9652346804a6e915",
+      "ruby": "핵심: 「それから、グエンさんに{質問|しつもん}されるのが{楽|たの}しみになった」\n조금 부끄러웠다고 했지만, 그 뒤로는 질문을 기다리게 되었습니다. 일에 방해가 된다는 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "8c6c8edd5481f40effea1b5554c0fb75",
+      "ruby": "{初|はじ}めての{日|ひ}、どんなことがあったか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "36f76f8b1ca7b9bf7a89653c91a1cbd0",
+      "ruby": "{前|まえ}の{晩|ばん}に{練習|れんしゅう}をしていなかったので、{読|よ}みまちがえてばかりだった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "129fc3264219e69eed9521a060741b74",
+      "ruby": "{子|こ}どもたちが「もう{一|いち}{回|かい}{読|よ}んで」と{言|い}ってくれた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e7d3b09c8fe6d1b1003ef88846eeb0ec",
+      "ruby": "{緊張|きんちょう}して{声|こえ}が{小|ちい}さくなり、{後|うし}ろの{子|こ}どもたちがあきてしまった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b1a90d9d9b0eb8b45775fe57ea80a6ee",
+      "ruby": "{先輩|せんぱい}が、{緊張|きんちょう}している{筆者|ひっしゃ}の{代|か}わりに、{最後|さいご}まで{絵本|えほん}を{読|よ}んでくれた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1b4257d0525ef913d943f532526437ee",
+      "ruby": "ポイント：「{子|こ}どもたちの{前|まえ}に{座|すわ}ると、{声|こえ}が{小|ちい}さくなってしまった」\n{前|まえ}の{晩|ばん}に{何|なん}{度|ど}も{練習|れんしゅう}したと{書|か}いています。「もう{一|いち}{回|かい}{読|よ}んで」は{今|いま}のことです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "731d94a9401dbef21e26140bb986a08b",
+      "ruby": "핵심: 「{子|こ}どもたちの{前|まえ}に{座|すわ}ると、{声|こえ}が{小|ちい}さくなってしまった」\n전날 밤에 여러 번 연습했다고 했습니다. 「もう{一|いち}{回|かい}{読|よ}んで」는 지금의 이야기입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "2873555f09f2b9bc2e6f7b0376124d39",
+      "ruby": "{先輩|せんぱい}は、{筆者|ひっしゃ}にどんなことを{教|おし}えたか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "45d185b1215c266998924fc574c8a646",
+      "ruby": "{上手|じょうず}に{読|よ}もうとして、{前|まえ}の{晩|ばん}に{何|なん}{度|ど}も{練習|れんしゅう}すること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "afe3e8962133af60a8d7130ca1706e45",
+      "ruby": "{子|こ}どもたちが{途中|とちゅう}であきないように、なるべく{短|みじか}い{絵本|えほん}を{選|えら}ぶこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7864f1117cff580cddcf15ccb55585a6",
+      "ruby": "ページから{目|め}をはなして、{聞|き}いている{子|こ}どもの{様子|ようす}をたしかめること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8c405070810789c27e0c2dd1aab0569b",
+      "ruby": "こわい{場面|ばめん}は、{読|よ}まずに{飛|と}ばしてしまうこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "37668fde57493f5bcf987ae841e172f9",
+      "ruby": "ポイント：「ときどき{本|ほん}から{顔|かお}を{上|あ}げて、{子|こ}どもたちの{顔|かお}を{見|み}てごらん」\n{先輩|せんぱい}は「{上手|じょうず}に{読|よ}もうとしなくていい」と{言|い}っているので、{上手|じょうず}に{読|よ}む{練習|れんしゅう}は{反対|はんたい}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "eb4b0a73507162a57af2050249df9fe8",
+      "ruby": "핵심: 「ときどき{本|ほん}から{顔|かお}を{上|あ}げて、{子|こ}どもたちの{顔|かお}を{見|み}てごらん」\n선배는 「{上手|じょうず}に{読|よ}もうとしなくていい」고 했으므로 더 잘 읽도록 연습하라는 것은 반대입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "bbb560e459852ff6cefc06054becaaf1",
+      "ruby": "{筆者|ひっしゃ}は、{初|はじ}めての{日|ひ}にうまくいかなかった{理由|りゆう}をどう{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "04dea7eb783ddc5020783169e232e4c7",
+      "ruby": "{選|えら}んだ{絵本|えほん}が、{子|こ}どもたちには{難|むずか}しすぎたから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6ab419c2d7e4beb1c7f21638f7bc81eb",
+      "ruby": "{上手|じょうず}に{読|よ}むことばかり{考|かんが}えて、{子|こ}どもたちを{見|み}ていなかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4b98bb3ce613582d32ada67174093bed",
+      "ruby": "{母|はは}に{読|よ}んでもらったときと、{同|おな}じ{読|よ}み{方|かた}をしたから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "47601c90398429ca4b1468b6077b636d",
+      "ruby": "{前|まえ}の{晩|ばん}に{練習|れんしゅう}をしすぎて、{疲|つか}れていたから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "51b90d8bef6c5a28349a647332c6dfe0",
+      "ruby": "ポイント：「{私|わたし}は、{上手|じょうず}に{読|よ}むことばかり{考|かんが}えて、{聞|き}いている{子|こ}どもたちを{見|み}ていなかったのだ」\n{絵本|えほん}が{難|むずか}しかった、{疲|つか}れていたという{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2e7a1866aa692a8e8bb9ab95f7be6e73",
+      "ruby": "핵심: 「{私|わたし}は、{上手|じょうず}に{読|よ}むことばかり{考|かんが}えて、{聞|き}いている{子|こ}どもたちを{見|み}ていなかったのだ」\n그림책이 어려웠다거나 피곤했다는 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "a684598d078afd4a09b4a89ccfd01eb6",
+      "ruby": "スマートフォンがなくて、{会社|かいしゃ}で{困|こま}ったことは{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8e8a0a7b02ff8b376428f28e1ca9679b",
+      "ruby": "{同僚|どうりょう}とお{昼|ひる}ご{飯|はん}を{食|た}べられなかったこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "30258ea7f068f3cf83eb153cfaee3c7e",
+      "ruby": "{会社|かいしゃ}のパソコンが{使|つか}えなかったこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b2c10974fea212df423b0e49246cd9b8",
+      "ruby": "{取引|とりひき}{先|さき}と{会|あ}う{場所|ばしょ}が{分|わ}からなかったこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a2d66e76df5473c9ac8050bbfe8052e1",
+      "ruby": "{友達|ともだち}のメッセージにすぐ{返|かえ}せなかったこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "29c897a8ce8f695dfc92f980dbd80863",
+      "ruby": "ポイント：「{場所|ばしょ}をスマートフォンのメモに{書|か}いていたのだ」\n{昼|ひる}ご{飯|はん}は{同僚|どうりょう}と{楽|たの}しく{食|た}べ、{会社|かいしゃ}のパソコンでメールを{調|しら}べて{間|ま}に{合|あ}いました。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "d6a5f2c4e809f905735ff06110d00702",
+      "ruby": "핵심: 「{場所|ばしょ}をスマートフォンのメモに{書|か}いていたのだ」\n점심은 오히려 동료와 즐겁게 먹었고, 회사 컴퓨터로 메일을 찾아 시간에 맞췄습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "b58461dde08ea038f60f2f9b3b2d69e7",
+      "ruby": "{夜|よる}、{家|いえ}に{帰|かえ}ってスマートフォンを{見|み}たとき、どうだったか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "00c77c6a8d068db25bdc2a49643b73b9",
+      "ruby": "{急|いそ}ぎのメッセージが{多|おお}くて、すぐに{返|かえ}さなければならなかった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "95550bf8e412ad84cd92bdfecfa84538",
+      "ruby": "メッセージは{多|おお}かったが、{急|いそ}ぎのものはなかった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b71c40bb7615b87afa83fa835e321054",
+      "ruby": "メッセージは{一|ひと}つも{届|とど}いていなかった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "cf8f4ee8c9306971d803866eb7657a43",
+      "ruby": "{取引|とりひき}{先|さき}から、{場所|ばしょ}を{聞|き}くメッセージが{届|とど}いていた。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f7eb936d3be3a0bdc182b91d955af48e",
+      "ruby": "ポイント：「でも、{急|いそ}いで{返|かえ}さなければならないものは、{一|ひと}つもなかった」\nメッセージは「たくさん」{届|とど}いていましたが、{急|いそ}ぎのものはありませんでした。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "d001f634996d3f98d29eb80ca41e7180",
+      "ruby": "핵심: 「でも、{急|いそ}いで{返|かえ}さなければならないものは、{一|ひと}つもなかった」\n메시지는 「たくさん」 와 있었지만 급한 것은 없었습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "96c468ed1ab16fe47b6f7fc29c5e33aa",
+      "ruby": "この{経験|けいけん}の{後|あと}、{筆者|ひっしゃ}はどうするようになったか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "28fd4188739c020f9fcb0bf5d9229549",
+      "ruby": "スマートフォンを{持|も}たずに、{会社|かいしゃ}に{行|い}くようにしている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d30d412ca9c48d132e025fdcfd1ec1fe",
+      "ruby": "スマートフォンのメモをやめて、てちょうに{書|か}くようにしている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "11cece1c23b7fd893329cce28da8a591",
+      "ruby": "{昼休|ひるやす}みには、{必|かなら}ず{同僚|どうりょう}とご{飯|はん}を{食|た}べるようにしている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8e1c047a02c7f43c9e9128b1b09fe262",
+      "ruby": "ときどきスマートフォンをしまって、{窓|まど}の{外|そと}を{見|み}るようにしている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3040710a66195c46f5b8759883eb0fad",
+      "ruby": "ポイント：「ときどきスマートフォンをかばんにしまって、{窓|まど}の{外|そと}を{見|み}るようにしている」\nスマートフォンは「なくては{困|こま}る{道具|どうぐ}」なので、{持|も}たないのではありません。てちょうや{昼休|ひるやす}みの{話|はなし}は、{今|いま}の{習慣|しゅうかん}としては{出|で}てきません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "6c443f1ca2c752684f92cc75a8c21b96",
+      "ruby": "핵심: 「ときどきスマートフォンをかばんにしまって、{窓|まど}の{外|そと}を{見|み}るようにしている」\n스마트폰은 「なくては{困|こま}る{道具|どうぐ}」라고 했으므로 안 가지고 다니는 것은 아닙니다. 수첩이나 점심 이야기는 지금의 습관으로 나오지 않습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "86e4fc5650008e704dc5eb768168587e",

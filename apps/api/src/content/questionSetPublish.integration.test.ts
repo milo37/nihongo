@@ -181,9 +181,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(false)
     expect(report).toMatchObject({
       execute: false,
-      items: 2546,
+      items: 2614,
       pending: {
-        IMPORT: 2546,
+        IMPORT: 2614,
         REVIEW_REQUEST: 0,
         APPROVAL: 0,
         PUBLICATION: 0
@@ -195,7 +195,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       issues: [],
       failures: []
     })
-    expect(report.files).toHaveLength(57)
+    expect(report.files).toHaveLength(60)
     expect(await contentRowCounts()).toEqual(before)
   })
 
@@ -253,7 +253,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       }))
     })
     expect((await run(false)).pending).toEqual({
-      IMPORT: 2496,
+      IMPORT: 2564,
       REVIEW_REQUEST: 30,
       APPROVAL: 10,
       PUBLICATION: 10
@@ -263,10 +263,10 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
     const report = await run(true, runId)
     expect(report).toMatchObject({
       execute: true,
-      imported: 2496,
-      reviewRequested: 2526,
-      approved: 2536,
-      published: 2546,
+      imported: 2564,
+      reviewRequested: 2594,
+      approved: 2604,
+      published: 2614,
       skippedPublished: 0,
       failures: []
     })
@@ -283,9 +283,9 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         ])
       )
     ).toMatchObject({
-      'IMPORT_APPLY:true': 56,
-      'APPROVAL:true': 2536,
-      'PUBLICATION:true': 2546
+      'IMPORT_APPLY:true': 59,
+      'APPROVAL:true': 2604,
+      'PUBLICATION:true': 2614
     })
     const published = await database.client.questionVersion.count({
       where: {
@@ -293,7 +293,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
         createdByUserId: adminId
       }
     })
-    expect(published).toBe(2546)
+    expect(published).toBe(2614)
   }, 300_000)
 
   it('skips the published set on a rerun', async () => {
@@ -304,7 +304,7 @@ describe.sequential('question set publish operator command (JLP-828)', () => {
       reviewRequested: 0,
       approved: 0,
       published: 0,
-      skippedPublished: 2546,
+      skippedPublished: 2614,
       conflicts: [],
       failures: []
     })
