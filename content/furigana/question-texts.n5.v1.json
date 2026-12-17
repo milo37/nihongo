@@ -8575,9 +8575,9 @@
       "subject": "LISTENING",
       "target": "OPTION",
       "textMd5": "4785ce5b80f77f1402240fdb76a7b1e5",
-      "ruby": "はい。あしたの {九|く}{時|じ}からです。",
+      "ruby": "はい。あしたの {九時|くじ}からです。",
       "reviewedBy": "content",
-      "reviewedAt": "2026-12-04"
+      "reviewedAt": "2026-12-17"
     },
     {
       "subject": "LISTENING",
