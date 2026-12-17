@@ -1334,7 +1334,8 @@ test('workflow and command budgets preserve the three protected contexts', () =>
     'portable',
     'release_smoke'
   ])
-  assert.equal(steps(normal).length, 54)
+  // 55: the plan job's lockfile workspace-link check (#1506/#1507).
+  assert.equal(steps(normal).length, 55)
   for (const name of [
     'Quality and production build',
     'Browser and regression acceptance',
