@@ -387,7 +387,7 @@ export const createApiErrorHandler =
 
     logger.error('http.request.failed', {
       requestId,
-      routeTemplate: routePath(context, -1),
+      routeTemplate: routePath(context),
       statusClass: toHttpStatusClass(status),
       durationMs: toBoundedDurationMs(context.get('requestStartedAt')),
       errorCode:
