@@ -4,15 +4,10 @@ import { fileURLToPath } from 'node:url'
 // #1100: development-only exceptions to `pnpm audit --audit-level=high`. The
 // production audit never reads this list. An exception stops applying on its
 // expiry date (UTC), so the audit fails again without anyone editing the list.
-export const DEV_AUDIT_EXCEPTIONS = [
-  {
-    ghsa: 'GHSA-fc5q-39xc-vjpf',
-    module: 'picomatch',
-    expires: '2026-12-18',
-    reason:
-      'No fixed picomatch exists yet; only build, test and lint tools (vite, vitest, tinyglobby, typescript-eslint) reach it.'
-  }
-]
+// GHSA-fc5q-39xc-vjpf (picomatch) was withdrawn on 2026-11-18, so the audit
+// no longer reports it and its exception is gone. Add an entry here only with
+// a module, an expiry date and a reason.
+export const DEV_AUDIT_EXCEPTIONS = []
 
 const BLOCKING_SEVERITIES = new Set(['high', 'critical'])
 
