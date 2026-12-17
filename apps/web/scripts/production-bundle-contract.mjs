@@ -1145,7 +1145,7 @@ const assertArtifactEvidence = (value, artifact) => {
     !exactKeys(value.metadata.versions, ['node', 'pnpm', 'vite']) ||
     value.metadata.versions.node !== 'v22.23.0' ||
     value.metadata.versions.pnpm !== '10.2.1' ||
-    value.metadata.versions.vite !== '8.4.1' ||
+    value.metadata.versions.vite !== '8.4.4' ||
     !Array.isArray(value.graph) ||
     value.graph.length === 0 ||
     !exactKeys(value.inventory, ['payloadSha256', 'rows', 'sha256']) ||
