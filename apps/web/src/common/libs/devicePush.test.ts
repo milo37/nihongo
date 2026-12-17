@@ -1,5 +1,3 @@
-import { readFileSync } from 'node:fs'
-import { resolve } from 'node:path'
 import { putPushSubscription } from '@api/push'
 import { getCurrentUser } from '@nihongo/browser/api/auth/getCurrentUser/index'
 import {
@@ -7,6 +5,8 @@ import {
   turnOffDevicePush,
   turnOnDevicePush
 } from '@common/libs/devicePush'
+// The worker as served, read as text (public/ is not a module).
+import swSource from '/public/sw.js?raw'
 
 vi.mock('@api/push', () => ({
   putPushSubscription: vi.fn(() => Promise.resolve()),
@@ -173,11 +173,11 @@ describe('sw.js pushsubscriptionchange (#1515)', () => {
       registration: { pushManager: { subscribe } },
       location: { origin: 'https://app.example' }
     }
-    const source = readFileSync(
-      resolve(__dirname, '../../../public/sw.js'),
-      'utf8'
+    new Function('self', 'caches', 'fetch', swSource)(
+      self,
+      fakeCaches,
+      fetchStub
     )
-    new Function('self', 'caches', 'fetch', source)(self, fakeCaches, fetchStub)
     let done: Promise<unknown> = Promise.resolve()
     listeners.pushsubscriptionchange?.({
       newSubscription,
