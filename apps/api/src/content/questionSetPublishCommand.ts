@@ -28,7 +28,7 @@ const write = (
 }
 
 /**
- * Publishes the fixed 2518 question set from QUESTION_SET_DIR as the one ACTIVE
+ * Publishes the fixed 2546 question set from QUESTION_SET_DIR as the one ACTIVE
  * ADMIN, without a login (JLP-828). Without QUESTION_SET_CONFIRM it only
  * plans. QUESTION_SET_FILE_GROUP=without-listening reads the set without the
  * five listening files instead (JLP-1001). The target is checked like the tag list load; the commands run on the

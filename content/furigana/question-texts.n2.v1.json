@@ -20748,6 +20748,1526 @@
       "reviewedAt": "2026-12-03"
     },
     {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "099b570ed7c27adc6a71cdceeffcb9d5",
+      "ruby": "{社員|しゃいん}は、{金曜日|きんようび}に{帰|かえ}る{前|まえ}に{何|なに}をしなければならないか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8061aec635fcdef42a7c7b303a29653f",
+      "ruby": "パソコンの{電源|でんげん}を{切|き}ってから、{情報|じょうほう}システム{課|か}に{連絡|れんらく}する。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "fc482919b914f5ce5759726c0bc8b82d",
+      "ruby": "{自分|じぶん}で{基本|きほん}ソフトの{更新|こうしん}{作業|さぎょう}をして、{終|お}わったら{電源|でんげん}を{切|き}る。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4bbe634ed8d532b3ffb267e1dbc53df5",
+      "ruby": "{書類|しょるい}を{保存|ほぞん}して{閉|と}じ、{電源|でんげん}は{切|き}らずにおく。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f87782da6cba17e3f70fb8675c559882",
+      "ruby": "{作成|さくせい}{中|ちゅう}の{書類|しょるい}を{情報|じょうほう}システム{課|か}に{送|おく}ってから、{電源|でんげん}を{切|き}る。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "45b8ef362977abe7b3b2ade0c33233a8",
+      "ruby": "ポイント：「パソコンの{電源|でんげん}を{切|き}らずに、{作成|さくせい}{中|ちゅう}の{書類|しょるい}を{保存|ほぞん}して{閉|と}じておいてください」\n{更新|こうしん}は{自動|じどう}なので、{電源|でんげん}を{切|き}ってはいけません。{情報|じょうほう}システム{課|か}への{連絡|れんらく}は、{月曜日|げつようび}に{正|ただ}しく{起動|きどう}しない{場合|ばあい}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "741165208b52571f1df633d9d087cffb",
+      "ruby": "핵심: 「パソコンの{電源|でんげん}を{切|き}らずに、{作成|さくせい}{中|ちゅう}の{書類|しょるい}を{保存|ほぞん}して{閉|と}じておいてください」\n갱신은 자동으로 이루어지므로 전원을 끄면 안 됩니다. 정보시스템과에 연락하는 것은 월요일에 컴퓨터가 제대로 켜지지 않을 때입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "6d0dff453747f0b4ab3e4e7273de2a32",
+      "ruby": "このメールを{受|う}け{取|と}った{人|ひと}は、これから{何|なに}をすればよいか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6d3dacd1f16d59659383e65ab72e39d4",
+      "ruby": "{正|ただ}しい{色|いろ}の{品物|しなもの}を、もう{一度|いちど}{店|みせ}に{注文|ちゅうもん}し{直|なお}す。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0138bd9d9f50790f6bb3c239847ccae3",
+      "ruby": "{品物|しなもの}を{返|かえ}す{前|まえ}に、{送料|そうりょう}を{店|みせ}に{払|はら}っておく。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8e2b66220882d9698c35e6ae5a429831",
+      "ruby": "{届|とど}いた{品物|しなもの}を{返送|へんそう}{用|よう}の{袋|ふくろ}に{入|い}れて、{郵便|ゆうびん}{局|きょく}から{送|おく}る。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f047c5614396267cd303bab2b0641650",
+      "ruby": "{新|あたら}しい{品物|しなもの}が{届|とど}くのを{待|ま}たずに、{手元|てもと}の{品物|しなもの}をすぐに{送|おく}り{返|かえ}す。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "7541b3703645263bf987a2b672c4693c",
+      "ruby": "ポイント：「お{手元|てもと}の{品物|しなもの}は、{同封|どうふう}した{返送|へんそう}{用|よう}の{袋|ふくろ}に{入|い}れて、{近|ちか}くの{郵便|ゆうびん}{局|きょく}からお{送|おく}りください」\n{送料|そうりょう}は{店|みせ}が{負担|ふたん}し、{新|あたら}しい{品物|しなもの}が{届|とど}いてからの{返送|へんそう}でかまいません。{注文|ちゅうもん}し{直|なお}す{必要|ひつよう}もありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "5caf347948d055362472e698d658d76e",
+      "ruby": "핵심: 「お{手元|てもと}の{品物|しなもの}は、{同封|どうふう}した{返送|へんそう}{用|よう}の{袋|ふくろ}に{入|い}れて、{近|ちか}くの{郵便|ゆうびん}{局|きょく}からお{送|おく}りください」\n송료는 가게가 부담하고, 새 물건이 도착한 뒤에 보내도 됩니다. 다시 주문할 필요도 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "0cadff7061bc4a034c74dcf62adf4afe",
+      "ruby": "このお{知|し}らせで、{入居|にゅうきょ}{者|しゃ}が{求|もと}められていることは{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "5d1303520090a0d847fff6be6d6ceb96",
+      "ruby": "{長|なが}く{留守|るす}にするときは、{荷物|にもつ}を{宅配|たくはい}ボックスに{入|い}れてもらう。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c3b9b65c009bbf25f917f07120c648f1",
+      "ruby": "ボックスが{足|た}りないときは、{管理|かんり}{会社|かいしゃ}に{連絡|れんらく}して{数|かず}を{増|ふ}やしてもらう。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0c78c04448df5b755c98e640efa7f450",
+      "ruby": "{荷物|にもつ}が{届|とど}いたら、{管理|かんり}{会社|かいしゃ}に{知|し}らせる。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "732c12a7bf280f6e37cb26de820be56f",
+      "ruby": "{宅配|たくはい}ボックスに{入|はい}った{荷物|にもつ}は、{届|とど}いた{日|ひ}のうちに{取|と}り{出|だ}す。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c925a1317ff364b8cc3619ea994371ca",
+      "ruby": "ポイント：「{荷物|にもつ}が{届|とど}いたという{通知|つうち}があったら、その{日|ひ}のうちに{取|と}り{出|だ}すようにしてください」\n{長|なが}く{留守|るす}にする{場合|ばあい}は、ボックスを{使|つか}わない{方法|ほうほう}をとるように{書|か}かれています。ボックスを{増|ふ}やす{話|はなし}や、{管理|かんり}{会社|かいしゃ}に{知|し}らせる{話|はなし}はありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "b5e98800db38e24ba4965f0f240cef69",
+      "ruby": "핵심: 「{荷物|にもつ}が{届|とど}いたという{通知|つうち}があったら、その{日|ひ}のうちに{取|と}り{出|だ}すようにしてください」\n오래 집을 비울 때는 오히려 택배 보관함을 쓰지 않는 방법을 쓰라고 했습니다. 보관함을 늘리거나 관리회사에 알리는 이야기는 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "917c4ff043c688f5e93f7dd6d86b2db7",
+      "ruby": "{筆者|ひっしゃ}が{紙|かみ}の{手帳|てちょう}を{使|つか}い{続|つづ}けている{理由|りゆう}は{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8a87ffa328c922622077b14a80e07960",
+      "ruby": "スマートフォンで{入力|にゅうりょく}するより、{予定|よてい}を{早|はや}く{書|か}き{込|こ}むことができるから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "639d592411a4ee9c2d9519658d126b1f",
+      "ruby": "スマートフォンの{使|つか}い{方|かた}が{分|わ}からず、{予定|よてい}を{管理|かんり}できないから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d6da1fc19ffba66d067986f5a19225fe",
+      "ruby": "{何|なに}でも{引|ひ}き{受|う}けても、{予定|よてい}がいっぱいにならないから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8e502c735119b6934ec70b08574f6946",
+      "ruby": "{書|か}く{手間|てま}があることで、{予定|よてい}が{本当|ほんとう}に{必要|ひつよう}か{考|かんが}えるようになるから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "bfd559fe7aa29030e3e141c4a332438a",
+      "ruby": "ポイント：「{手|て}で{書|か}こうとすると、「この{予定|よてい}は{本当|ほんとう}に{必要|ひつよう}か」と{一瞬|いっしゅん}{考|かんが}える」\nスマートフォンが{便利|べんり}なことは{分|わ}かったうえで、{手間|てま}がかかることを{理由|りゆう}に{挙|あ}げています。{早|はや}く{書|か}けるというのは{反対|はんたい}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "9f05e391f9767759c28cc792aa3f67e7",
+      "ruby": "핵심: 「{手|て}で{書|か}こうとすると、「この{予定|よてい}は{本当|ほんとう}に{必要|ひつよう}か」と{一瞬|いっしゅん}{考|かんが}える」\n필자는 스마트폰이 편리하다는 것을 알면서도, 수고가 드는 점을 이유로 수첩을 씁니다. 더 빨리 쓸 수 있다는 이야기는 반대입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "f0c1fe66d8efdc6edf988ffa17d4e91b",
+      "ruby": "{筆者|ひっしゃ}は、ゆっくり{歩|ある}くようになってどう{変|か}わったと{言|い}っているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7ba98d21ca276b3cbbdf29a9916aa17e",
+      "ruby": "{速|はや}く{歩|ある}いていたときより、{体|からだ}の{調子|ちょうし}がよくなった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "3cf43e0523810689267fe3ae15daf3a6",
+      "ruby": "{決|き}まった{道|みち}を、{前|まえ}より{短|みじか}い{時間|じかん}で{歩|ある}けるようになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "022122654709389d1b26f1dfcd8b7899",
+      "ruby": "{新|あたら}しいパン{屋|や}に{行|い}くことが、{散歩|さんぽ}の{目的|もくてき}になった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "471099a40c445fedb7994e24378d5f22",
+      "ruby": "{周|まわ}りに{気|き}づき、{散歩|さんぽ}が{楽|たの}しみになった。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "6e7910f4084294f3f8bf313b29dad2c3",
+      "ruby": "ポイント：「{速|はや}さを{気|き}にしなくなってから、{散歩|さんぽ}が{運動|うんどう}ではなく{楽|たの}しみになった」\nゆっくり{歩|ある}くと、{花|はな}や{新|あたら}しいパン{屋|や}など{周|まわ}りのものに{気|き}づくと{述|の}べています。{体|からだ}の{調子|ちょうし}の{話|はなし}はなく、パン{屋|や}は{気|き}づいたものの{一|いち}{例|れい}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "05e7b6f2466cc522bdc015f3dbdbb1ec",
+      "ruby": "핵심: 「{速|はや}さを{気|き}にしなくなってから、{散歩|さんぽ}が{運動|うんどう}ではなく{楽|たの}しみになった」\n천천히 걸으니 꽃이나 새 빵집 같은 주변 것이 보이게 되었다고 했습니다. 건강이 더 좋아졌다는 말은 없고, 빵집은 알아챈 것의 예일 뿐입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "917f37bfb2cfcc41aa4f54b14ca29540",
+      "ruby": "{短|みじか}い{距離|きょり}をゆっくり{走|はし}るなら、ヘルメットはかぶらなくてもよい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4a5f59eea6272c707b65073fbea8738d",
+      "ruby": "ヘルメットは{持|も}ち{歩|ある}くのが{面倒|めんどう}なので、{決|き}まりを{変|か}えるべきだ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9fcbd0459f3d009e452bb95724968061",
+      "ruby": "{自転車|じてんしゃ}の{事故|じこ}は、ほとんどが{乗|の}る{人|ひと}の{不注意|ふちゅうい}で{起|お}こる。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d0134ebd5e4239cd327139ec1229ad3a",
+      "ruby": "{自分|じぶん}が{気|き}をつけていても{事故|じこ}は{起|お}こるので、ヘルメットはかぶったほうがよい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3428ecffc6730f34c92db88676e01508",
+      "ruby": "ポイント：「{自分|じぶん}がどれだけ{気|き}をつけていても、{防|ふせ}げない{場合|ばあい}がある」\n{短|みじか}い{距離|きょり}だから{大丈夫|だいじょうぶ}という{考|かんが}えに、{筆者|ひっしゃ}は{反対|はんたい}しています。{事故|じこ}は「{相手|あいて}があって{起|お}こる」としているので、{本人|ほんにん}の{不注意|ふちゅうい}だけが{原因|げんいん}ではありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "625e55c6348687bbb8cff236be3c3091",
+      "ruby": "핵심: 「{自分|じぶん}がどれだけ{気|き}をつけていても、{防|ふせ}げない{場合|ばあい}がある」\n짧은 거리·천천히 달리니까 괜찮다는 생각은 필자가 경계하는 생각입니다. 사고는 「{相手|あいて}があって{起|お}こる」고 했으므로 본인 부주의 탓이라는 것도 맞지 않습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "4ddb9124f7fc715b6f49a52f3dbd83a1",
+      "ruby": "{筆者|ひっしゃ}は、スマートフォンが{戻|もど}ってくることについて、どう{気|き}づいたのか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f2a4ef736170a14fc924dadac0738eee",
+      "ruby": "{駅|えき}の{窓口|まどぐち}に{行|い}けば、{必|かなら}ずその{日|ひ}のうちに{戻|もど}ってくるということ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0460cc01ac9205a7a03b536da37f1266",
+      "ruby": "{電車|でんしゃ}の{中|なか}に{忘|わす}れた{物|もの}は、{終点|しゅうてん}の{駅|えき}でしか{受|う}け{取|と}れないということ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6ecda064bfea187cceed7690ce23579e",
+      "ruby": "{多|おお}くの{人|ひと}の{手|て}を{経|へ}て、{初|はじ}めて{戻|もど}ってくるということ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "47ba53f3f08c977387e9f0e8281ade2b",
+      "ruby": "{落|お}とした{物|もの}が{戻|もど}ってくるのは、{電車|でんしゃ}の{会社|かいしゃ}の{決|き}まりだということ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1b3557a1e68f507d8706e37419cf4199",
+      "ruby": "ポイント：「そのどれか{一|ひと}つが{欠|か}けても、スマートフォンは{戻|もど}らなかったのである」\n{届|とど}けた{人|ひと}や{保管|ほかん}した{人|ひと}がいて{戻|もど}ってくると{気|き}づいています。「{必|かなら}ず」{戻|もど}る、{決|き}まりだという{話|はなし}はなく、{終点|しゅうてん}の{駅|えき}は{今回|こんかい}の{場合|ばあい}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "3c71efc13c465f4104fa4556632a3470",
+      "ruby": "핵심: 「そのどれか{一|ひと}つが{欠|か}けても、スマートフォンは{戻|もど}らなかったのである」\n주운 사람, 기록·보관한 사람 덕분에 돌아온다는 것을 깨달았습니다. 「{必|かなら}ず」나 규칙 이야기는 없고, 종점 역은 이번 경우일 뿐입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "672de1cb57b8da6ecad0a37596420d3d",
+      "ruby": "{筆者|ひっしゃ}は、{天気|てんき}の{話|はなし}についてどう{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "397484cb4c2459ad3c4b30712ae694af",
+      "ruby": "{話|はなし}が{広|ひろ}がらないので、{初|はじ}めて{会|あ}う{人|ひと}とはしないほうがよい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "52e9c87f7d5c3c55b0c599cd07d2ed7f",
+      "ruby": "{話|はなし}を{始|はじ}めるための、{安全|あんぜん}な{入|い}り{口|くち}になる。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7fa5d577a98610aa22c0dae5a417f2ca",
+      "ruby": "{仕事|しごと}や{家族|かぞく}の{話|はなし}をする{前|まえ}に、{必|かなら}ずしなければならない。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "bf91c92973df3c3247d2bd04f81cc39f",
+      "ruby": "{天気|てんき}の{話|はなし}をすれば、{相手|あいて}のことがよく{分|わ}かるようになる。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "98cf5077a5fb54b69d3458970569c385",
+      "ruby": "ポイント：「{天気|てんき}の{話|はなし}は、そのための{安全|あんぜん}な{入|い}り{口|くち}なのだと{思|おも}う」\n{話|はなし}が{広|ひろ}がらないことは{認|みと}めつつ、{誰|だれ}でも{答|こた}えられるので{話|はなし}の{始|はじ}めに{良|よ}いと{考|かんが}えています。「{必|かなら}ず」しなければならないとは{言|い}っていません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "a7ec2c9993ef184e38b06218f0c08601",
+      "ruby": "핵심: 「{天気|てんき}の{話|はなし}は、そのための{安全|あんぜん}な{入|い}り{口|くち}なのだと{思|おも}う」\n필자는 날씨 이야기가 지루하다는 의견을 일부 인정하면서도, 누구나 대답할 수 있어 대화를 시작하기에 좋다고 봅니다. 「{必|かなら}ず」 해야 한다는 말은 없습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "25d1391a32f15cc9c541464bb0ba61d8",
+      "ruby": "{店長|てんちょう}は、なぜ「この{店|みせ}のどこが{好|す}きですか」と{聞|き}いたのか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f1f31dbb36490e24cd72bf28e0cd5f07",
+      "ruby": "{働|はたら}く{前|まえ}に、{店|みせ}にどれだけ{関心|かんしん}を{持|も}っているかを{知|し}りたかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "cd7a7d9a41b27cdd6866b3034f0568c5",
+      "ruby": "{時給|じきゅう}や{家|いえ}からの{近|ちか}さなど、{働|はたら}く{条件|じょうけん}についての{希望|きぼう}を{聞|き}きたかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e5919ae751460a370ad81dccb5ebe3d9",
+      "ruby": "{正|ただ}しい{答|こた}えを{言|い}えるかどうかで、{採用|さいよう}するか{決|き}めたかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7a4d669f9e332604e120560544ec60cb",
+      "ruby": "{店|みせ}の{良|よ}いところを、うまく{説明|せつめい}できるか{試|ため}したかったから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a67c5c897e3b89f972bb7e42b97349c0",
+      "ruby": "ポイント：「{働|はたら}く{前|まえ}にどれだけ{関心|かんしん}を{持|も}ってくれているかだそうだ」\n{店長|てんちょう}は「{正|ただ}しい{答|こた}えはない」と{言|い}い、うまくなくてもいいと{話|はな}しています。{時給|じきゅう}と{近|ちか}さは、{筆者|ひっしゃ}が{店|みせ}を{選|えら}んだ{理由|りゆう}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "4daa02c33d5c4321912da26ad5354312",
+      "ruby": "핵심: 「{働|はたら}く{前|まえ}にどれだけ{関心|かんしん}を{持|も}ってくれているかだそうだ」\n점장은 그 질문에 「{正|ただ}しい{答|こた}えはない」고 했고, 답이 서툴러도 된다고 했습니다. 시급이나 거리는 필자가 가게를 고른 이유입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "5b5c76d703c8c88c442ff2c55b87136f",
+      "ruby": "{筆者|ひっしゃ}は、おすそわけのどのような{点|てん}に{価値|かち}があると{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "1d7b1f024461690bfc5c73208c92537e",
+      "ruby": "{物|もの}のやり{取|と}りを{通|とお}して、{近所|きんじょ}の{人|ひと}と{声|こえ}をかけ{合|あ}えるようになる{点|てん}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a5be02a030f812cce28cd608951a3eb7",
+      "ruby": "もらった{物|もの}より、{高|たか}い{物|もの}をお{返|かえ}しできる{点|てん}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "93cbf6ce081b87d013e8fc0050e97ee8",
+      "ruby": "{余|あま}った{野菜|やさい}を{捨|す}てずに、{損|そん}をしないで{済|す}む{点|てん}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "52cae4c3eb70ffd0d5a6a75cc0863feb",
+      "ruby": "{手作|てづく}りのジャムなど、{店|みせ}では{買|か}えない{物|もの}がもらえる{点|てん}",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f1501be0a7e1abf49e26826c11c9ee81",
+      "ruby": "ポイント：「{物|もの}そのものより、「{多|おお}くもらったので、{少|すこ}しどうぞ」と{声|こえ}をかけ{合|あ}えることのほうに{価値|かち}がある」\n{損|そん}か{得|とく}かで{考|かんが}えるのは{違|ちが}うと{述|の}べています。ジャムは{隣|となり}の{人|ひと}のお{礼|れい}の{一|いち}{例|れい}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "47e7f8bbad9df69aabe1b15e49166ca3",
+      "ruby": "핵심: 「{物|もの}そのものより、「{多|おお}くもらったので、{少|すこ}しどうぞ」と{声|こえ}をかけ{合|あ}えることのほうに{価値|かち}がある」\n필자는 손해·이득으로 생각하는 것은 아니라고 했습니다. 잼은 이웃이 가져온 답례의 예일 뿐입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "ecba9f9f29412543a242321c95f9eabc",
+      "ruby": "{筆者|ひっしゃ}が、{迷|まよ}ったときにどちらも{買|か}わないのはなぜか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f55eb32d84feaed1dd1cdc1ec8004799",
+      "ruby": "{二|ふた}つの{品物|しなもの}を{比|くら}べるのに、{時間|じかん}がかかりすぎるから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "18d0633e9414b0eb02cc6ce3e24d2d26",
+      "ruby": "{店|みせ}を{出|で}ると、どちらの{品物|しなもの}も{売|う}り{切|き}れてしまうから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "1081d6aa1f4749bca9447825f720cac5",
+      "ruby": "{両方|りょうほう}{買|か}うと、お{金|かね}が{足|た}りなくなることが{多|おお}いから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b8a3921c6ed3c04da878ec39d477bd32",
+      "ruby": "どちらにも{決|き}め{手|て}がないから。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5da38af3243c5aabd61582becbc1edc5",
+      "ruby": "ポイント：「{迷|まよ}うということは、どちらにも{決|き}め{手|て}がないということだからだ」\n{両方|りょうほう}{買|か}ってもあまり{使|つか}わなかった{経験|けいけん}はありますが、お{金|かね}の{話|はなし}はありません。{店|みせ}を{出|で}ても{気|き}になれば、{改|あらた}めて{買|か}いに{行|い}けばいいと{述|の}べています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "0472a07f152f01af21ae16c7ac70ac31",
+      "ruby": "핵심: 「{迷|まよ}うということは、どちらにも{決|き}め{手|て}がないということだからだ」\n둘 다 샀을 때 별로 쓰지 않았던 경험도 말하지만, 돈이 모자란다는 이야기는 없습니다. 가게를 나와도 계속 생각나면 다시 사러 가면 된다고 했습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "875443987c22f8ccaff27962cd91ce5b",
+      "ruby": "{若|わか}い{人|ひと}は、{年配|ねんぱい}の{人|ひと}に{合|あ}わせて{声|こえ}のメッセージを{残|のこ}すべきだ。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6b09919264e290b73345c45d7916fe4c",
+      "ruby": "{留守番|るすばん}{電話|でんわ}は{時間|じかん}がかかるので、{使|つか}わないほうがよい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "88491567cd4633ee0f56a9dc9a6b7076",
+      "ruby": "{文字|もじ}と{声|こえ}は、{伝|つた}えたい{内容|ないよう}に{合|あ}わせて{使|つか}い{分|わ}ければよい。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "5c0546bbfbf8ea2cc5b0cd634a37cd99",
+      "ruby": "{謝|あやま}りたいときでも、{文字|もじ}で{送|おく}るほうが{相手|あいて}に{伝|つた}わる。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "736d36fd67467571d0cec98944a0efd4",
+      "ruby": "ポイント：「そうした{使|つか}い{分|わ}けができれば{十分|じゅうぶん}ではないだろうか」\n{文字|もじ}で{送|おく}ることを{悪|わる}いとは{考|かんが}えていませんが、{急|いそ}ぎや{謝|あやま}りたいときは「{短|みじか}くても{声|こえ}を{残|のこ}す」と{述|の}べています。{使|つか}わないほうがよい、{文字|もじ}のほうが{伝|つた}わる、という{考|かんが}えではありません。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "199a2984afbd3c8384c4f8b25c8a77ad",
+      "ruby": "핵심: 「そうした{使|つか}い{分|わ}けができれば{十分|じゅうぶん}ではないだろうか」\n필자는 문자로 보내는 것을 나쁘게 보지 않지만, 급한 일이나 사과할 때는 「{短|みじか}くても{声|こえ}を{残|のこ}す」고 했습니다. 음성을 아예 쓰지 말자는 것도, 문자가 더 잘 전해진다는 것도 아닙니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "8fbfb53c4170cf17f7fa429f0b02e269",
+      "ruby": "AとBのどちらの{文章|ぶんしょう}でも{触|ふ}れられている{点|てん}は{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "fb20019ed147ffe9d4c238e3bbc7c6fa",
+      "ruby": "{電車|でんしゃ}の{中|なか}で、{隣|となり}の{人|ひと}どうしの{会話|かいわ}と{電話|でんわ}を{比|くら}べていること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e917aece2ca371d11da07493e343fd8f",
+      "ruby": "{会話|かいわ}の{半分|はんぶん}しか{聞|き}こえないと、かえって{気|き}になること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8f6a8cd98897f5fb5e8a9b71c63c4682",
+      "ruby": "{急|きゅう}な{用事|ようじ}は、{次|つぎ}の{駅|えき}で{降|お}りてからかけ{直|なお}せばいいということ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c8f12889ecaeccfccdc78ddae84bc9bb",
+      "ruby": "{声|こえ}の{大|おお}きさが{同|おな}じなら、{周|まわ}りの{迷惑|めいわく}も{変|か}わらないということ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "7ae315f79f8b5228923d7b08b30d7db6",
+      "ruby": "ポイント：「{隣|となり}の{人|ひと}どうしの{会話|かいわ}は{許|ゆる}されているのに」「{隣|となり}の{人|ひと}どうしの{会話|かいわ}とは、そこが{違|ちが}う」\nAもBも、{隣|となり}の{人|ひと}どうしの{会話|かいわ}と{電話|でんわ}を{比|くら}べています。{会話|かいわ}の{半分|はんぶん}しか{聞|き}こえない{話|はなし}と{次|つぎ}の{駅|えき}でかけ{直|なお}す{話|はなし}はBだけ、{声|こえ}の{大|おお}きさはAだけです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2b91e6f1b24cf2d6aad064a1cd85a9b3",
+      "ruby": "핵심: 「{隣|となり}の{人|ひと}どうしの{会話|かいわ}は{許|ゆる}されているのに」「{隣|となり}の{人|ひと}どうしの{会話|かいわ}とは、そこが{違|ちが}う」\nA·B 모두 옆 사람끼리의 대화와 통화를 비교합니다. 대화의 반만 들린다는 것과 다음 역에서 다시 걸라는 것은 B만, 목소리 크기는 A만 말합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "e04b60526bfea5c6df4baca2b6cb0732",
+      "ruby": "{電車|でんしゃ}の{中|なか}の{電話|でんわ}について、AとBはどのように{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9e0f16ea2994785a10e2bf1c4095fdb2",
+      "ruby": "Aは{今|いま}の{決|き}まりをもっと{厳|きび}しくするべきだと{考|かんが}え、Bは{小|ちい}さな{声|こえ}なら{話|はな}してもいいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "216b1240eea00487983786d6633d3ff4",
+      "ruby": "AもBも、{急|きゅう}な{仕事|しごと}や{家族|かぞく}からの{電話|でんわ}なら、{車内|しゃない}で{話|はな}してもかまわないと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4e3d476b3f04c52133fe5b61e18e4b4b",
+      "ruby": "Aは{短|みじか}く{小|ちい}さな{声|こえ}なら{認|みと}めてもいいと{考|かんが}え、Bは{今|いま}の{決|き}まりには{理由|りゆう}があると{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "876c10355e14cb520187706701cab0c4",
+      "ruby": "AもBも、{電話|でんわ}がいけない{理由|りゆう}をはっきり{説明|せつめい}できる{人|ひと}は{少|すく}ないと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "67c3291c055c1ba89446727998ff138c",
+      "ruby": "ポイント：「{短|みじか}く{小|ちい}さな{声|こえ}で{話|はな}すくらいは、{認|みと}めてもいいのではないだろうか」「{今|いま}の{決|き}まりには、それなりの{理由|りゆう}があるのだ」\nAは{短|みじか}く{小|ちい}さな{声|こえ}なら{認|みと}めてもいいとし、Bは{今|いま}の{決|き}まりには{理由|りゆう}があると{考|かんが}えています。Bは{急|いそ}ぎなら{降|お}りてかけ{直|なお}すか{文字|もじ}で、と{述|の}べています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "015fba37035a0fcf319a3191669c3a93",
+      "ruby": "핵심: 「{短|みじか}く{小|ちい}さな{声|こえ}で{話|はな}すくらいは、{認|みと}めてもいいのではないだろうか」「{今|いま}の{決|き}まりには、それなりの{理由|りゆう}があるのだ」\nA는 짧고 작은 목소리라면 허용하자고 하고, B는 지금 규칙에 이유가 있다고 봅니다. B는 급한 일이면 내려서 걸거나 문자로 하라고 했습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "111a932d0af9a36e427c9e92f0b53322",
+      "ruby": "Bだけが{述|の}べていることは{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "302eab1b28bc9cc28fe606caee5f8f0c",
+      "ruby": "{通学|つうがく}にかかっていた{時間|じかん}を、{勉強|べんきょう}やアルバイトに{使|つか}えること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "95973f8261e9bab911efebf9398faf80",
+      "ruby": "{友人|ゆうじん}ができなかった{学生|がくせい}がいること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "dee0abe8f96769fd6535e7866bc92ee6",
+      "ruby": "{録画|ろくが}された{授業|じゅぎょう}なら、{分|わ}からないところを{何|なん}{度|ど}も{見直|みなお}せること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6b021cafc86e53d780a75956328a1947",
+      "ruby": "インターネットで{授業|じゅぎょう}を{受|う}けられるのは、{便利|べんり}だということ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ea67a9d7256f043da1b38ffba92b8a06",
+      "ruby": "ポイント：「{友人|ゆうじん}が{一人|ひとり}もできなかったという{話|はなし}を{聞|き}いた」\n{友人|ゆうじん}ができなかった{話|はなし}はBだけです。{通学|つうがく}{時間|じかん}と{見直|みなお}しはAだけで、{便利|べんり}さはBも「{確|たし}かに{便利|べんり}にはなった」と{認|みと}めているので、{両方|りょうほう}の{内容|ないよう}です。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "b41eae569e7f73735c2b746b21cfb00e",
+      "ruby": "핵심: 「{友人|ゆうじん}が{一人|ひとり}もできなかったという{話|はなし}を{聞|き}いた」\n친구가 생기지 않았다는 이야기는 B만 합니다. 통학 시간과 다시 보기는 A만 말하고, 편리하다는 점은 B도 「{確|たし}かに{便利|べんり}にはなった」고 인정하므로 두 글 모두의 내용입니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "f66953a5e97024878c02c17522e7f208",
+      "ruby": "AとBの{筆者|ひっしゃ}の{考|かんが}えとして、{合|あ}うものはどれか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "8d0104f0ff964d5ee0c47cc90f07d81e",
+      "ruby": "Aは{授業|じゅぎょう}はすべて{教室|きょうしつ}で{受|う}けるべきだと{考|かんが}え、Bは{画面|がめん}{越|ご}しの{授業|じゅぎょう}のほうが{質問|しつもん}しやすいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "16b6f88f9740228ff8e33850397c993a",
+      "ruby": "Aは{学生|がくせい}が{受|う}け{方|かた}を{選|えら}べるようにするべきだと{考|かんが}え、Bは{人|ひと}と{直接|ちょくせつ}{関|かか}わる{中|なか}での{学|まな}びも{大切|たいせつ}だと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "5204b79a2f9194d8a9c8d6cfe07ebf61",
+      "ruby": "AもBも、{画面|がめん}{越|ご}しの{授業|じゅぎょう}は{不便|ふべん}なので、なくしたほうがいいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "2532d2e5c5ffb95a5272ebbd73f4725c",
+      "ruby": "AもBも、{大学|だいがく}は{知識|ちしき}を{受|う}け{取|と}るための{場所|ばしょ}だと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4b5df78fd055f4c2a4e0a8c25430e460",
+      "ruby": "ポイント：「{学生|がくせい}の{事情|じじょう}に{合|あ}わせて{選|えら}べるようにすることが、これからの{大学|だいがく}には{必要|ひつよう}だろう」「{大学|だいがく}は{知識|ちしき}を{受|う}け{取|と}るだけの{場所|ばしょ}ではない」\nAは{選|えら}べるようにするべきだとし、Bは{便利|べんり}さを{認|みと}めつつ、{人|ひと}と{直接|ちょくせつ}{関|かか}わる{学|まな}びを{大切|たいせつ}にしています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "1cb17fefb12aae52c90432545d3a0430",
+      "ruby": "핵심: 「{学生|がくせい}の{事情|じじょう}に{合|あ}わせて{選|えら}べるようにすることが、これからの{大学|だいがく}には{必要|ひつよう}だろう」「{大学|だいがく}は{知識|ちしき}を{受|う}け{取|と}るだけの{場所|ばしょ}ではない」\nA는 사정에 맞게 고를 수 있어야 한다고 하고, B는 편리함을 인정하면서도 직접 만나며 배우는 것을 중시합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "24d8fb3d233ebb78a35862d1d00776c2",
+      "ruby": "{保護|ほご}された{動物|どうぶつ}を{引|ひ}き{取|と}ることについて、AとBのどちらの{文章|ぶんしょう}でも{触|ふ}れられている{点|てん}は{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "3550b9256b18e6a01be8bb257ffe1214",
+      "ruby": "{団体|だんたい}が{引|ひ}き{取|と}る{人|ひと}を{選|えら}んでいること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ef388664b8e8089170cae5e1299c4e65",
+      "ruby": "{飼|か}い{始|はじ}めてからも、{団体|だんたい}に{相談|そうだん}に{乗|の}ってもらえること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "2d786a9cd7d0edb4c1da64a1f0e5ce5e",
+      "ruby": "{一人暮|ひとりぐ}らしの{人|ひと}や{高齢|こうれい}の{人|ひと}には、{譲|ゆず}らない{団体|だんたい}があること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "37603b1d21421c1a414789a0b06daf74",
+      "ruby": "{店|みせ}なら、{動物|どうぶつ}の{健康|けんこう}{状態|じょうたい}や{性格|せいかく}を{詳|くわ}しく{説明|せつめい}してもらえること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ca94de0b8b873d5a79bbfc858fe2bdc6",
+      "ruby": "ポイント：「{飼|か}える{環境|かんきょう}かどうかを{確|たし}かめてくれる」「{一人暮|ひとりぐ}らしの{人|ひと}や{高齢|こうれい}の{人|ひと}には{譲|ゆず}らないという{条件|じょうけん}がある」\nAもBも、{団体|だんたい}が{引|ひ}き{取|と}る{人|ひと}を{確|たし}かめたり{条件|じょうけん}を{付|つ}けたりすることに{触|ふ}れています。{相談|そうだん}はAだけ、{条件|じょうけん}の{具体|ぐたい}{例|れい}と{店|みせ}の{説明|せつめい}はBだけです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "710d75fcc6d0aebb6d2f2787d5a871fc",
+      "ruby": "핵심: 「{飼|か}える{環境|かんきょう}かどうかを{確|たし}かめてくれる」「{一人暮|ひとりぐ}らしの{人|ひと}や{高齢|こうれい}の{人|ひと}には{譲|ゆず}らないという{条件|じょうけん}がある」\nA·B 모두 단체가 데려가는 사람을 확인하거나 조건을 둔다는 점을 말합니다. 입양 후 상담은 A만, 조건의 구체적인 예와 가게 설명은 B만 말합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "7dac92140f5dbd4c20ca7d3bbcecf49d",
+      "ruby": "AとBの{筆者|ひっしゃ}は、{動物|どうぶつ}を{迎|むか}えることについてどのように{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "38df0a13e83629cdd2a2c08dddf86359",
+      "ruby": "Aは{信頼|しんらい}できるペットショップで{買|か}うことを{勧|すす}め、Bはどんな{人|ひと}でも{保護|ほご}された{動物|どうぶつ}を{引|ひ}き{取|と}るべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e27da77565c9adaae7ba4139c34e1ab9",
+      "ruby": "Aは{保護|ほご}された{動物|どうぶつ}を{引|ひ}き{取|と}ることを{勧|すす}め、Bはどこから{迎|むか}えるかより{最後|さいご}まで{飼|か}えるかが{大事|だいじ}だと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "83b84120ad2c45a4bd7b6df8cb1d13b3",
+      "ruby": "AもBも、{仕事|しごと}が{忙|いそが}しくて{決|き}まった{時間|じかん}に{面会|めんかい}に{行|い}けないような{人|ひと}は、{最初|さいしょ}から{動物|どうぶつ}を{飼|か}わないほうがいいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "72896bedb3482bf00918ce0ad1291f2d",
+      "ruby": "AもBも、{保護|ほご}された{動物|どうぶつ}は{初|はじ}めて{飼|か}う{人|ひと}には{向|む}かないと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f320397cb8ee9cb234e53070111be6a0",
+      "ruby": "ポイント：「{保護|ほご}された{動物|どうぶつ}を{引|ひ}き{取|と}ることも{考|かんが}えてほしい」「どこから{迎|むか}えるかよりも、{最後|さいご}まで{責任|せきにん}を{持|も}って{飼|か}えるかどうかではないか」\nAは{引|ひ}き{取|と}ることを{勧|すす}め、Bは{難|むずか}しさを{挙|あ}げたうえで、{最後|さいご}まで{責任|せきにん}を{持|も}てるかが{大事|だいじ}だと{考|かんが}えています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "5c904ce2f3745896b84ac69fb35daf7c",
+      "ruby": "핵심: 「{保護|ほご}された{動物|どうぶつ}を{引|ひ}き{取|と}ることも{考|かんが}えてほしい」「どこから{迎|むか}えるかよりも、{最後|さいご}まで{責任|せきにん}を{持|も}って{飼|か}えるかどうかではないか」\nA는 보호 동물 입양을 권하고, B는 입양의 어려움을 들며 어디서 데려오느냐보다 끝까지 책임지는 것이 중요하다고 봅니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b0c553bcc2bbd9c16070e9bc35b402b7",
+      "ruby": "{結婚式|けっこんしき}にはお{金|かね}がかかるということ",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a1a08b012be49a126cacabae920d6987",
+      "ruby": "{結婚式|けっこんしき}の{準備|じゅんび}に{何|なん}か{月|げつ}も{追|お}われること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "65849f0bc277687bb225d99794f2d423",
+      "ruby": "{親|おや}に{勧|すす}められて{小|ちい}さな{式|しき}を{挙|あ}げたこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d186dfef35c7f48a6c762d106f60cac3",
+      "ruby": "{遠|とお}くから{友人|ゆうじん}が{来|き}てくれたこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "7fb37e613f78f10848320f64d869d26d",
+      "ruby": "ポイント：「{式|しき}には{何|なん}{百|ひゃく}{万|まん}{円|えん}もかかることがあり」「{結婚式|けっこんしき}なんて、お{金|かね}がかかるだけだと{思|おも}っていた」\nAもBも、{結婚式|けっこんしき}にお{金|かね}がかかることに{触|ふ}れています。{準備|じゅんび}の{話|はなし}はAだけ、{親|おや}の{勧|すす}めと{友人|ゆうじん}の{話|はなし}はBだけです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "84400cf21689b9864ba80e96d89937f6",
+      "ruby": "핵심: 「{式|しき}には{何|なん}{百|ひゃく}{万|まん}{円|えん}もかかることがあり」「{結婚式|けっこんしき}なんて、お{金|かね}がかかるだけだと{思|おも}っていた」\nA·B 모두 결혼식에 돈이 든다는 점을 말합니다. 준비에 쫓기는 것은 A만, 부모의 권유와 친구 이야기는 B만 말합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "fc3a20740f7223917e1040edeb534044",
+      "ruby": "{結婚式|けっこんしき}について、AとBはどのように{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "34b75846e1f5538cd49e6d666db13529",
+      "ruby": "Aはお{金|かね}をかけて{豪華|ごうか}な{式|しき}を{挙|あ}げるべきだと{考|かんが}え、Bは{式|しき}は{自分|じぶん}たちのためにするものだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a3e6b616fbae230e0bf6a806adf0060d",
+      "ruby": "AもBも、{結婚式|けっこんしき}はお{金|かね}がかかるだけで{意味|いみ}がないと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ae7f4fe119eaf9e4fa562705e18b0750",
+      "ruby": "Aは{挙|あ}げない{選択|せんたく}も{良|よ}いと{考|かんが}え、Bは{周|まわ}りの{人|ひと}にお{礼|れい}を{伝|つた}える{場|ば}として{意味|いみ}があると{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f18c696b4d2dde1266278e6a4bee3b0d",
+      "ruby": "AもBも、{式|しき}を{挙|あ}げるかどうかは{親|おや}が{決|き}めるべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f8e2f48301373c652bcf2aa1137ef090",
+      "ruby": "ポイント：「{自分|じぶん}たちに{合|あ}った{始|はじ}め{方|かた}を{選|えら}べるようになったのは{良|よ}いことだ」「お{世話|せわ}になった{人|ひと}たちにお{礼|れい}を{伝|つた}える{場|ば}なのだと{思|おも}う」\nAは{挙|あ}げない{選択|せんたく}も{良|よ}いとし、Bはお{礼|れい}を{伝|つた}える{場|ば}として{意味|いみ}があると{考|かんが}えています。Bも「{豪華|ごうか}である{必要|ひつよう}はない」と{述|の}べています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "0b023e55dc3c9de3d94e9e2453d3b3d0",
+      "ruby": "핵심: 「{自分|じぶん}たちに{合|あ}った{始|はじ}め{方|かた}を{選|えら}べるようになったのは{良|よ}いことだ」「お{世話|せわ}になった{人|ひと}たちにお{礼|れい}を{伝|つた}える{場|ば}なのだと{思|おも}う」\nA는 식을 올리지 않는 선택도 좋다고 보고, B는 감사를 전하는 자리로서 의미가 있다고 봅니다. B도 「{豪華|ごうか}である{必要|ひつよう}はない」고 했습니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d7a2c9b1b76b2ee399f3d68c44ca29ee",
+      "ruby": "{掃除|そうじ}をしない{日|ひ}には、{飲|の}み{物|もの}の{券|けん}がもらえること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ded65cf12e1913fbd9e6cea41b614a3d",
+      "ruby": "ホテルは{人手|ひとで}が{足|た}りず、{負担|ふたん}が{減|へ}ること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "070e976848fda84383ecd8a3881de4c7",
+      "ruby": "{宿泊|しゅくはく}{料金|りょうきん}が{変|か}わらないこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "01c9630a325fa2022fb19b2e678440fa",
+      "ruby": "{掃除|そうじ}をしない{取|と}り{組|く}みが、{環境|かんきょう}のためだとされていること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3aaf69aab573e8d4b81a34613e21c47a",
+      "ruby": "ポイント：「{環境|かんきょう}にもいい」「{環境|かんきょう}のためと{説明|せつめい}されれば」\nAもBも、{環境|かんきょう}のためという{点|てん}に{触|ふ}れています。{券|けん}と{人手|ひとで}の{話|はなし}はAだけ、{料金|りょうきん}の{話|はなし}はBだけです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "db99cbe034058f29872f0138ec4af06b",
+      "ruby": "핵심: 「{環境|かんきょう}にもいい」「{環境|かんきょう}のためと{説明|せつめい}されれば」\nA·B 모두 환경을 위한 일이라는 점을 말합니다. 음료권과 일손 부족은 A만, 숙박료는 B만 말합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "d7ce6445f00643e5c3d9e5faf0f03d69",
+      "ruby": "AとBの{考|かんが}えとして、{合|あ}うものはどれか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "cf17db3f1adf86a3279ce39d44e6971d",
+      "ruby": "Aは{客|きゃく}にとって{面倒|めんどう}な{仕組|しく}みだと{考|かんが}え、Bは{環境|かんきょう}のためにすべての{客|きゃく}が{掃除|そうじ}を{断|ことわ}るべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7961252bd0be1e66d7690a5d3f79aacb",
+      "ruby": "Aは{誰|だれ}も{損|そん}をしない{仕組|しく}みだと{評価|ひょうか}し、Bは{客|きゃく}が{自由|じゆう}に{選|えら}べるなら{協力|きょうりょく}したいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "700c0c3bb7aa1f770b33e451346f4272",
+      "ruby": "AもBも、ホテルは{毎日|まいにち}シーツやタオルを{替|か}えるべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "40f8273747ae5c96b7cc6914e11b6f0d",
+      "ruby": "AもBも、{掃除|そうじ}を{断|ことわ}った{客|きゃく}の{宿泊|しゅくはく}{料金|りょうきん}を{下|さ}げるべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "2ea6aa839bcef3153fa604d88a8565e9",
+      "ruby": "ポイント：「{誰|だれ}も{損|そん}をしない、うまい{仕組|しく}みだと{思|おも}う」「{選|えら}べるなら、{私|わたし}も{喜|よろこ}んで{協力|きょうりょく}する」\nAは{誰|だれ}も{損|そん}をしない{仕組|しく}みだと{評価|ひょうか}し、Bは{決|き}まりになっていることを{面倒|めんどう}に{感|かん}じ、{選|えら}べるようにしてほしいと{考|かんが}えています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "1847c9a9ab7c1b05119e2a014bc43b37",
+      "ruby": "핵심: 「{誰|だれ}も{損|そん}をしない、うまい{仕組|しく}みだと{思|おも}う」「{選|えら}べるなら、{私|わたし}も{喜|よろこ}んで{協力|きょうりょく}する」\nA는 손해 보는 사람이 없는 구조라고 평가하고, B는 청소를 안 하는 것이 정해진 규칙인 점을 불편해하며 선택할 수 있기를 바랍니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "a4037301c18b3b2721325e1b33fe7876",
+      "ruby": "{年賀状|ねんがじょう}について、AとBのどちらの{文章|ぶんしょう}でも{触|ふ}れられている{点|てん}は{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d023f4c3d5a6d1b69a3d7c3fb6fcd14a",
+      "ruby": "{年賀状|ねんがじょう}にやめることを{書|か}き{添|そ}えたこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "28edaf856f82c42b917df559594cade6",
+      "ruby": "{学生|がくせい}{時代|じだい}の{先生|せんせい}と{年賀状|ねんがじょう}だけが{続|つづ}いていること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9fc7c4198a0e8c8bcee663d371f45e8b",
+      "ruby": "{友人|ゆうじん}とはメッセージで{挨拶|あいさつ}をすれば{十分|じゅうぶん}なこと",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e028c49dffb1e393215ee5e3e130bb7e",
+      "ruby": "{年賀状|ねんがじょう}を{書|か}くのには{手間|てま}がかかること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "caeb33add72cce584ffbc8a194239ba0",
+      "ruby": "ポイント：「{大|おお}きな{負担|ふたん}だった」「{確|たし}かに{手間|てま}はかかるし」\nAもBも、{年賀状|ねんがじょう}に{手間|てま}がかかることに{触|ふ}れています。やめると{書|か}き{添|そ}えた{話|はなし}とメッセージはAだけ、{先生|せんせい}の{話|はなし}はBだけです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "6dbec57a638874fa853c171d89f86466",
+      "ruby": "핵심: 「{大|おお}きな{負担|ふたん}だった」「{確|たし}かに{手間|てま}はかかるし」\nA·B 모두 연하장이 손이 많이 간다고 말합니다. 그만둔다고 적은 것과 메시지는 A만, 선생님 이야기는 B만 말합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "c64a208800cc31e7ce59413d7080c401",
+      "ruby": "AとBの{筆者|ひっしゃ}は、{年賀状|ねんがじょう}についてどのように{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f1271f50dfd76379cf19561d25b18d80",
+      "ruby": "Aは{枚数|まいすう}を{減|へ}らして{続|つづ}けたいと{考|かんが}え、Bはメッセージに{変|か}えたほうがいいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ada5ee6c5470fc879a5b948ef60650af",
+      "ruby": "AもBも、{年賀状|ねんがじょう}は{形|かたち}だけのやり{取|と}りなのでやめたほうがいいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "1a3f2283f658287ad52c2df472ac9f30",
+      "ruby": "Aはやめて{会|あ}いたい{人|ひと}との{時間|じかん}を{大事|だいじ}にしたいと{考|かんが}え、Bは{枚数|まいすう}を{減|へ}らしても{続|つづ}けたいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "b1f14908e738615c6fb7426aacfc7e95",
+      "ruby": "AもBも、{年賀状|ねんがじょう}は{普段|ふだん}から{連絡|れんらく}を{取|と}り{合|あ}う{人|ひと}にだけ{出|だ}せばいいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "a595b22ab5c1513740d088f4853be6a9",
+      "ruby": "ポイント：「{本当|ほんとう}に{会|あ}いたい{人|ひと}と{会|あ}う{時間|じかん}を{大事|だいじ}にしたい」「{出|だ}す{枚数|まいすう}を{減|へ}らすのはかまわない」\nAはやめて{会|あ}いたい{人|ひと}との{時間|じかん}を{大事|だいじ}にし、Bは{枚数|まいすう}を{減|へ}らしても、つながりを{切|き}りたくないと{考|かんが}えています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "bb91c893cd77d1add9e925ea54ee3f01",
+      "ruby": "핵심: 「{本当|ほんとう}に{会|あ}いたい{人|ひと}と{会|あ}う{時間|じかん}を{大事|だいじ}にしたい」「{出|だ}す{枚数|まいすう}を{減|へ}らすのはかまわない」\nA는 연하장을 그만두고 만나고 싶은 사람과의 시간을 중시하고, B는 수를 줄여도 가느다란 연결은 끊고 싶지 않다고 봅니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "5033554e57c049a93508a259b291d176",
+      "ruby": "{苦手|にがて}な{物|もの}を{一|いち}{口|くち}{食|た}べて、{食|た}べられるようになる{子|こ}どもがいること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f09adfd969c4f7851cdfd89750dc30fb",
+      "ruby": "{食|た}べ{物|もの}を{大切|たいせつ}にする{気持|きも}ちを{育|そだ}てること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "2ac2205402bdc9f4040e94ed408771f2",
+      "ruby": "{給食|きゅうしょく}は{栄養|えいよう}を{考|かんが}えて{作|つく}られていること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "029075774b7dce333652062732278d79",
+      "ruby": "{給食|きゅうしょく}がきっかけで{食|た}べることが{嫌|きら}いになった{人|ひと}がいること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0065a0c153fe353e2020b7673fc814bb",
+      "ruby": "ポイント：「{食|た}べ{物|もの}を{大切|たいせつ}にする{気持|きも}ちを{教|おし}えることは、やはり{必要|ひつよう}だと{思|おも}う」「{食|た}べ{物|もの}を{大切|たいせつ}にする{気持|きも}ちは、{無理|むり}に{食|た}べさせることでは{育|そだ}たない」\nAもBも、{食|た}べ{物|もの}を{大切|たいせつ}にする{気持|きも}ちに{触|ふ}れています。{一|いち}{口|くち}{食|た}べてみる{話|はなし}と{栄養|えいよう}はAだけ、{嫌|きら}いになった{人|ひと}はBだけです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "801bcd2d029286231ecfb85de7f8c8f0",
+      "ruby": "핵심: 「{食|た}べ{物|もの}を{大切|たいせつ}にする{気持|きも}ちを{教|おし}えることは、やはり{必要|ひつよう}だと{思|おも}う」「{食|た}べ{物|もの}を{大切|たいせつ}にする{気持|きも}ちは、{無理|むり}に{食|た}べさせることでは{育|そだ}たない」\nA·B 모두 음식을 소중히 여기는 마음을 말합니다. 한 입 먹어 보기와 영양은 A만, 먹는 것이 싫어진 사람은 B만 말합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "5a002ed39a684942be22dd279ed64277",
+      "ruby": "{給食|きゅうしょく}の{指導|しどう}について、AとBはどのように{考|かんが}えているか。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "79e9ad46e6440d69ce73516b9fdc4ffd",
+      "ruby": "Aは{全部|ぜんぶ}{食|た}べるまで{席|せき}を{立|た}たせない{指導|しどう}に{戻|もど}すべきだと{考|かんが}え、Bは{給食|きゅうしょく}をなくすべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f14e303816da1535ee7518cf66a4c228",
+      "ruby": "Aは「{残|のこ}してもいい」が{当|あ}たり{前|まえ}になるのを{心配|しんぱい}し、Bは{自分|じぶん}で{量|りょう}を{決|き}めて{食|た}べ{切|き}る{経験|けいけん}を{重|かさ}ねるほうがよいと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "31424798a2985d7d3d29afa6b30e6229",
+      "ruby": "AもBも、{子|こ}どもに{苦手|にがて}な{物|もの}を{無理|むり}にでも{全部|ぜんぶ}{食|た}べさせるべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "25497c382d2a22828e5418054febe223",
+      "ruby": "AもBも、{給食|きゅうしょく}は{残|のこ}してもいいことを{子|こ}どもに{教|おし}えるべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "c545b8337148cecffebb1b8efb529a6b",
+      "ruby": "ポイント：「「{残|のこ}してもいい」が{当|あ}たり{前|まえ}になってしまうのも{心配|しんぱい}だ」「{食|た}べ{切|き}る{経験|けいけん}を{重|かさ}ねるほうが、よほど{身|み}につくのではないか」\nAは{無理|むり}に{全部|ぜんぶ}{食|た}べさせる{必要|ひつよう}はないとしつつ、{残|のこ}すのが{当|あ}たり{前|まえ}になるのを{心配|しんぱい}し、Bは{自分|じぶん}で{量|りょう}を{決|き}めて{食|た}べ{切|き}る{経験|けいけん}を{勧|すす}めています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "8e330d6c62968969ebe71fc054c8999d",
+      "ruby": "핵심: 「「{残|のこ}してもいい」が{当|あ}たり{前|まえ}になってしまうのも{心配|しんぱい}だ」「{食|た}べ{切|き}る{経験|けいけん}を{重|かさ}ねるほうが、よほど{身|み}につくのではないか」\nA는 억지로 다 먹일 필요는 없지만 남기는 것이 당연해지는 것을 걱정하고, B는 먹을 수 있는 양을 스스로 담아 다 먹는 경험을 권합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "c2bb2968709431216e17b06f6ec41444",
+      "ruby": "{水泳|すいえい}の{授業|じゅぎょう}を{外|そと}で{行|おこな}うことについて、AとBのどちらの{文章|ぶんしょう}でも{触|ふ}れられている{点|てん}は{何|なに}か。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d61de750cee593f538098580180cbea1",
+      "ruby": "{費用|ひよう}のことが{問題|もんだい}になっていること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "3e375c49d965df4bc8c6b4be57850992",
+      "ruby": "{天気|てんき}に{左右|さゆう}されずに{授業|じゅぎょう}ができること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9d4131415d312aa7560294922710d0b6",
+      "ruby": "{専門|せんもん}のコーチに{教|おし}えてもらえること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d74e21c0c65c545ef9635e9adfbbfcc1",
+      "ruby": "プールまでの{移動|いどう}に{時間|じかん}がかかること",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "bb0d53b1b6f6620eb82299c3ec9e11c9",
+      "ruby": "ポイント：「{直|なお}すには{多額|たがく}の{費用|ひよう}がかかる」「{費用|ひよう}の{面|めん}だけを{見|み}て{決|き}めるのではなく」\nAもBも、{費用|ひよう}のことに{触|ふ}れています。{天気|てんき}とコーチはAだけ、{移動|いどう}の{時間|じかん}はBだけです。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "de8ebcc3ce1e1efb46e969a069616452",
+      "ruby": "핵심: 「{直|なお}すには{多額|たがく}の{費用|ひよう}がかかる」「{費用|ひよう}の{面|めん}だけを{見|み}て{決|き}めるのではなく」\nA·B 모두 비용 문제를 말합니다. 날씨·코치는 A만, 이동 시간은 B만 말합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "22121f976f115685bb146a29fd083eb5",
+      "ruby": "Aは{予算|よさん}を{考|かんが}えれば{賢|かしこ}い{選択|せんたく}だと{考|かんが}え、Bは{移動|いどう}や{地域|ちいき}でのプールの{役割|やくわり}も{含|ふく}めて{考|かんが}えるべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "70496529694f1879f331205acbeb1295",
+      "ruby": "Aは{移動|いどう}に{時間|じかん}がかかるので{反対|はんたい}し、Bは{専門|せんもん}のコーチに{教|おし}えてもらえるので{賛成|さんせい}している。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c0b6e8fb5eee0547270598fc80c5744c",
+      "ruby": "AもBも、{古|ふる}くなった{学校|がっこう}のプールはすぐに{直|なお}すべきだと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "dc7ae6c683662d9830d0a56137809712",
+      "ruby": "AもBも、{水泳|すいえい}の{授業|じゅぎょう}はなくしてもかまわないと{考|かんが}えている。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3e0234c9375df34c74f7316b3280f85f",
+      "ruby": "ポイント：「{賢|かしこ}い{選択|せんたく}だと{言|い}えるだろう」「{地域|ちいき}にとってのプールの{役割|やくわり}も{含|ふく}めて{考|かんが}えるべきではないか」\nAは{予算|よさん}を{考|かんが}えれば{賢|かしこ}い{選択|せんたく}だとし、Bは{費用|ひよう}だけでなく{移動|いどう}や{地域|ちいき}での{役割|やくわり}も{含|ふく}めて{考|かんが}えるべきだとしています。",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "a74c9a55bffff7b3e819baf50849b648",
+      "ruby": "핵심: 「{賢|かしこ}い{選択|せんたく}だと{言|い}えるだろう」「{地域|ちいき}にとってのプールの{役割|やくわり}も{含|ふく}めて{考|かんが}えるべきではないか」\nA는 예산을 생각하면 현명한 선택이라고 보고, B는 비용만이 아니라 이동 시간과 지역에서의 역할도 함께 생각하자고 합니다.",
+      "reviewedBy": null,
+      "reviewedAt": null
+    },
+    {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "73fb2d558350febb4b35bd9cfd8d8a17",
