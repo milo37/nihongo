@@ -320,38 +320,31 @@ const WEEKDAY_READINGS: ReadonlyArray<readonly [string, string]> = [
 
 /**
  * #1521: readings the reading round four reviewers corrected again and again
- * (2026-12-17), only where the reviewed texts agree: 日本 にほん; 〜の 日 ひ
- * with the space of N5/N4 texts; a spaced 行った・行って い (会が行った stays
- * おこなった); 一 いっ before 回・階・冊・件・杯・本・分・泊・匹 (ぱい・ぽん・
- * ぷん・ぱく・ぴき; 一回り stays); 三百 さんびゃく, 六百・八百 ろっぴゃく・
- * はっぴゃく, 三階 さんがい, 三本 さんぼん; X0分 ぷん, 1本 ぽん, 20日 はつか; a
- * weekday alone in brackets (水) すい; 時 after a digit じ, not とき. The
- * reviewed texts disagree on a number inside the reading (9{時|じ} 59 times,
- * 9{時|くじ} 8) and on day digits after a month (1{日|ついたち} and
- * {1日|ついたち}), so no rule changes those.
+ * (2026-12-17): 日本 にほん; 〜の 日 ひ with the space of N5/N4 texts; a spaced
+ * 行った・行って い (会が行った stays おこなった); a kanji 一 with its counter in
+ * one ruby when the sound changes ({一回|いっかい}, 一回り stays); 三百
+ * さんびゃく, 六百・八百 ろっぴゃく・はっぴゃく, 三階 さんがい, 三本 さんぼん; a
+ * weekday alone in brackets (水) すい; 時 after a digit じ, not とき.
  */
 const ROUND_FOUR_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/\{日本\|にっぽん\}/gu, '{日本|にほん}'],
   [/\{日本人\|にっぽんじん\}/gu, '{日本人|にほんじん}'],
   [/の([ \u3000])\{日\|にち\}(?!よう\{日)/gu, 'の$1{日|ひ}'],
   [/(?<=[ \u3000])\{行\|おこな\}(?=っ[たて])/gu, '{行|い}'],
-  [
-    /\{一\|いち\}(?=\{(?:[回階]\|かい|冊\|さつ|件\|けん)\}|ぴき)/gu,
-    '{一|いっ}'
-  ],
-  [/\{一\|いち\}\{杯\|はい\}/gu, '{一|いっ}{杯|ぱい}'],
-  [/\{一\|いち\}\{本\|ほん\}/gu, '{一|いっ}{本|ぽん}'],
-  [/\{一\|いち\}\{分\|[ふぶ]ん\}/gu, '{一|いっ}{分|ぷん}'],
-  [/\{一\|いち\}\{泊\|はく\}/gu, '{一|いっ}{泊|ぱく}'],
-  [/\{一\|いち\}\{匹\|ひき\}/gu, '{一|いっ}{匹|ぴき}'],
+  [/\{一\|いち\}\{([回階])\|かい\}/gu, '{一$1|いっかい}'],
+  [/\{一\|いち\}\{冊\|さつ\}/gu, '{一冊|いっさつ}'],
+  [/\{一\|いち\}\{件\|けん\}/gu, '{一件|いっけん}'],
+  [/\{一\|いち\}\{杯\|はい\}/gu, '{一杯|いっぱい}'],
+  [/\{一\|いち\}\{本\|ほん\}/gu, '{一本|いっぽん}'],
+  [/\{一\|いち\}\{分\|[ふぶ]ん\}/gu, '{一分|いっぷん}'],
+  [/\{一\|いち\}\{泊\|はく\}/gu, '{一泊|いっぱく}'],
+  [/\{一\|いち\}\{匹\|ひき\}/gu, '{一匹|いっぴき}'],
+  [/\{一\|いち\}(?=ぴき)/gu, '{一|いっ}'],
   [/(\{三\|さん\})\{百\|ひゃく\}/gu, '$1{百|びゃく}'],
   [/\{六\|ろく\}\{百\|ひゃく\}/gu, '{六|ろっ}{百|ぴゃく}'],
   [/\{八\|はち\}\{百\|ひゃく\}/gu, '{八|はっ}{百|ぴゃく}'],
-  [/(\{三\|さん\})\{階\|かい\}/gu, '$1{階|がい}'],
-  [/(\{三\|さん\})\{本\|ほん\}/gu, '$1{本|ぼん}'],
-  [/(?<=[0-9０-９][0０])\{分\|[ふぶ]ん\}/gu, '{分|ぷん}'],
-  [/(?<![0-9０-９])1\{本\|ほん\}/gu, '1{本|ぽん}'],
-  [/(?<![0-9０-９])20\{日\|にち\}/gu, '20{日|はつか}'],
+  [/\{三\|さん\}\{階\|かい\}/gu, '{三階|さんがい}'],
+  [/\{三\|さん\}\{本\|ほん\}/gu, '{三本|さんぼん}'],
   ...WEEKDAY_READINGS.map(
     ([day, reading]) =>
       [
@@ -361,6 +354,330 @@ const ROUND_FOUR_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   ),
   [/(?<=[0-9０-９])\{時\|とき\}/gu, '{時|じ}']
 ]
+
+const DIGIT_READINGS = [
+  '',
+  'いち',
+  'に',
+  'さん',
+  'よん',
+  'ご',
+  'ろく',
+  'なな',
+  'はち',
+  'きゅう'
+] as const
+
+const digitReading = (digit: number): string => DIGIT_READINGS[digit] ?? ''
+
+/** The reading of 1-9999 written in Arabic digits, e.g. 300 さんびゃく. */
+export const numberReading = (value: number): string | null => {
+  if (!Number.isInteger(value) || value < 1 || value > 9999) return null
+  const thousands = Math.floor(value / 1000)
+  const hundreds = Math.floor(value / 100) % 10
+  const tens = Math.floor(value / 10) % 10
+  const thousand =
+    thousands === 0
+      ? ''
+      : thousands === 3
+        ? 'さんぜん'
+        : thousands === 8
+          ? 'はっせん'
+          : `${thousands === 1 ? '' : digitReading(thousands)}せん`
+  const hundred =
+    hundreds === 0
+      ? ''
+      : hundreds === 3
+        ? 'さんびゃく'
+        : hundreds === 6
+          ? 'ろっぴゃく'
+          : hundreds === 8
+            ? 'はっぴゃく'
+            : `${hundreds === 1 ? '' : digitReading(hundreds)}ひゃく`
+  const ten = tens === 0 ? '' : `${tens === 1 ? '' : digitReading(tens)}じゅう`
+  return thousand + hundred + ten + digitReading(value % 10)
+}
+
+type Counter = {
+  /** The counter's own reading, e.g. かい. */
+  base: string
+  /** Readings the analyzer or a reviewer gives the counter alone. */
+  readings: readonly string[]
+  /** The last digit with the counter when its sound changes, e.g. 1 いっかい. */
+  ones?: Readonly<Record<number, string>>
+  /** A number ending in ten (10, 20, 110) with the counter, e.g. じゅっかい. */
+  tens?: string
+  /** Whole numbers with their own reading, e.g. 1人 ひとり. */
+  whole?: Readonly<Record<number, string>>
+}
+
+const POP = { 1: 'いっ', 6: 'ろっ', 8: 'はっ' } as const
+const counterOnes = (
+  changed: string,
+  extra: Readonly<Record<number, string>> = {}
+): Record<number, string> => ({
+  ...Object.fromEntries(
+    Object.entries(POP).map(([digit, head]) => [digit, `${head}${changed}`])
+  ),
+  ...extra
+})
+
+const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
+  [
+    '時間',
+    {
+      base: 'じかん',
+      readings: ['じかん'],
+      ones: { 4: 'よじかん', 7: 'しちじかん', 9: 'くじかん' }
+    }
+  ],
+  [
+    '時',
+    {
+      base: 'じ',
+      readings: ['じ'],
+      ones: { 4: 'よじ', 7: 'しちじ', 9: 'くじ' }
+    }
+  ],
+  [
+    '分間',
+    {
+      base: 'ふんかん',
+      readings: ['ふんかん', 'ぷんかん'],
+      ones: counterOnes('ぷんかん', {
+        3: 'さんぷんかん',
+        4: 'よんぷんかん'
+      }),
+      tens: 'じゅっぷんかん'
+    }
+  ],
+  [
+    '分',
+    {
+      base: 'ふん',
+      readings: ['ふん', 'ぶん', 'ぷん'],
+      ones: counterOnes('ぷん', { 3: 'さんぷん', 4: 'よんぷん' }),
+      tens: 'じゅっぷん'
+    }
+  ],
+  [
+    '回',
+    {
+      base: 'かい',
+      readings: ['かい'],
+      ones: counterOnes('かい'),
+      tens: 'じゅっかい'
+    }
+  ],
+  [
+    '階',
+    {
+      base: 'かい',
+      readings: ['かい', 'がい'],
+      ones: counterOnes('かい', { 3: 'さんがい' }),
+      tens: 'じゅっかい'
+    }
+  ],
+  [
+    '本',
+    {
+      base: 'ほん',
+      readings: ['ほん', 'ぽん', 'ぼん'],
+      ones: counterOnes('ぽん', { 3: 'さんぼん' }),
+      tens: 'じゅっぽん'
+    }
+  ],
+  [
+    '杯',
+    {
+      base: 'はい',
+      readings: ['はい', 'ぱい', 'ばい'],
+      ones: counterOnes('ぱい', { 3: 'さんばい' }),
+      tens: 'じゅっぱい'
+    }
+  ],
+  [
+    '匹',
+    {
+      base: 'ひき',
+      readings: ['ひき', 'ぴき', 'びき'],
+      ones: counterOnes('ぴき', { 3: 'さんびき' }),
+      tens: 'じゅっぴき'
+    }
+  ],
+  [
+    '泊',
+    {
+      base: 'はく',
+      readings: ['はく', 'ぱく'],
+      ones: counterOnes('ぱく', { 3: 'さんぱく', 4: 'よんぱく' }),
+      tens: 'じゅっぱく'
+    }
+  ],
+  [
+    '冊',
+    {
+      base: 'さつ',
+      readings: ['さつ'],
+      ones: { 1: 'いっさつ', 8: 'はっさつ' },
+      tens: 'じゅっさつ'
+    }
+  ],
+  [
+    '件',
+    {
+      base: 'けん',
+      readings: ['けん'],
+      ones: counterOnes('けん'),
+      tens: 'じゅっけん'
+    }
+  ],
+  [
+    '個',
+    {
+      base: 'こ',
+      readings: ['こ'],
+      ones: counterOnes('こ'),
+      tens: 'じゅっこ'
+    }
+  ],
+  [
+    '歳',
+    {
+      base: 'さい',
+      readings: ['さい'],
+      ones: { 1: 'いっさい', 8: 'はっさい' },
+      tens: 'じゅっさい',
+      whole: { 20: 'はたち' }
+    }
+  ],
+  [
+    '人',
+    {
+      base: 'にん',
+      readings: ['にん'],
+      ones: { 4: 'よにん' },
+      whole: { 1: 'ひとり', 2: 'ふたり' }
+    }
+  ],
+  [
+    '日',
+    {
+      base: 'にち',
+      readings: ['にち'],
+      ones: { 4: 'よっか', 7: 'しちにち', 9: 'くにち' },
+      whole: {
+        2: 'ふつか',
+        3: 'みっか',
+        4: 'よっか',
+        5: 'いつか',
+        6: 'むいか',
+        7: 'なのか',
+        8: 'ようか',
+        9: 'ここのか',
+        10: 'とおか',
+        20: 'はつか'
+      }
+    }
+  ],
+  ['年', { base: 'ねん', readings: ['ねん'], ones: { 4: 'よねん' } }],
+  [
+    '月',
+    {
+      base: 'がつ',
+      readings: ['がつ'],
+      ones: { 4: 'しがつ', 7: 'しちがつ', 9: 'くがつ' }
+    }
+  ],
+  ['円', { base: 'えん', readings: ['えん'], ones: { 4: 'よえん' } }],
+  [
+    '週間',
+    {
+      base: 'しゅうかん',
+      readings: ['しゅうかん'],
+      ones: { 1: 'いっしゅうかん', 8: 'はっしゅうかん' },
+      tens: 'じゅっしゅうかん'
+    }
+  ]
+])
+
+/** The whole reading of an Arabic number with its counter, e.g. 30分 さんじゅっぷん. */
+export const counterReading = (
+  value: number,
+  counter: Counter
+): string | null => {
+  const whole = counter.whole?.[value]
+  if (whole !== undefined) return whole
+  const ones = value % 10
+  if (ones !== 0) {
+    const head = value - ones === 0 ? '' : numberReading(value - ones)
+    if (head === null) return null
+    return head + (counter.ones?.[ones] ?? digitReading(ones) + counter.base)
+  }
+  if (value % 100 === 0) return null
+  const tensDigit = Math.floor(value / 10) % 10
+  const rest = value - (value % 100)
+  const head = rest === 0 ? '' : numberReading(rest)
+  if (head === null) return null
+  return (
+    head +
+    (tensDigit === 1 ? '' : digitReading(tensDigit)) +
+    (counter.tens ?? `じゅう${counter.base}`)
+  )
+}
+
+const toAsciiDigits = (digits: string): number =>
+  Number(
+    digits.replace(/[０-９]/gu, (char) =>
+      String.fromCodePoint((char.codePointAt(0) ?? 0) - 0xfee0)
+    )
+  )
+
+const COUNTER_NAMES = [...COUNTERS.keys()].join('|')
+// Not part of a larger number (4,000円, 1.5時間) or an ordinal (第3日).
+const NUMBER_START = String.raw`(?<![0-9０-９.,，．]|\{第\|だい\})`
+
+/**
+ * #1521 number standard (content, 2026-12-17): an Arabic number stays out of
+ * the ruby and the counter's ruby holds the whole reading when the number
+ * changes its sound (9{時|くじ}, 30{分|さんじゅっぷん}, 1{人|ひとり},
+ * 6{日|むいか}), only the counter's reading when it does not (3{時|じ},
+ * 15{分|ふん}, 1{日|にち}). A reading the table does not know stays.
+ */
+export const fixNumberCounters = (ruby: string): string =>
+  ruby
+    .replace(
+      new RegExp(
+        String.raw`${NUMBER_START}\{([0-9０-９]+)(${COUNTER_NAMES})\|([ぁ-ゖ]+)\}`,
+        'gu'
+      ),
+      (match, digits: string, name: string, reading: string) => {
+        const counter = COUNTERS.get(name)
+        const number = numberReading(toAsciiDigits(digits))
+        if (!counter || number === null) return match
+        return `${digits}{${name}|${reading === number + counter.base ? counter.base : reading}}`
+      }
+    )
+    .replace(
+      new RegExp(
+        String.raw`${NUMBER_START}([0-9０-９]+)\{(${COUNTER_NAMES})\|([ぁ-ゖ]+)\}`,
+        'gu'
+      ),
+      (match, digits: string, name: string, reading: string) => {
+        const counter = COUNTERS.get(name)
+        const value = toAsciiDigits(digits)
+        const number = numberReading(value)
+        if (!counter || number === null) return match
+        const whole = counterReading(value, counter)
+        if (
+          whole === null ||
+          (!counter.readings.includes(reading) && reading !== whole)
+        ) {
+          return match
+        }
+        return `${digits}{${name}|${whole === number + counter.base ? counter.base : whole}}`
+      }
+    )
 
 /**
  * JLP-1006: words the analyzer reads as a person's name. A kanji quoted alone
@@ -384,9 +701,12 @@ const NAME_READINGS: ReadonlyMap<string, readonly [string, string]> = new Map([
 
 /** Applies the counter and reviewed readings to a draft ruby string. */
 export const fixCounterReadings = (ruby: string): string =>
-  [...COUNTER_READINGS, ...REVIEWED_READINGS, ...ROUND_FOUR_READINGS].reduce(
-    (current, [pattern, replacement]) => current.replace(pattern, replacement),
-    ruby
+  fixNumberCounters(
+    [...COUNTER_READINGS, ...REVIEWED_READINGS, ...ROUND_FOUR_READINGS].reduce(
+      (current, [pattern, replacement]) =>
+        current.replace(pattern, replacement),
+      ruby
+    )
   )
 
 /**
