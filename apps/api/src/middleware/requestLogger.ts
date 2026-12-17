@@ -20,7 +20,7 @@ export const createRequestLogger = (logger: StructuredLogger) =>
       if (completed) {
         logger.info('http.request.completed', {
           requestId: context.get('requestId'),
-          routeTemplate: routePath(context, -1),
+          routeTemplate: routePath(context),
           statusClass: toHttpStatusClass(context.res.status),
           durationMs: toBoundedDurationMs(startedAt)
         })
