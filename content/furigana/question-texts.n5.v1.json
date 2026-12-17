@@ -10076,6 +10076,774 @@
       "reviewedAt": "2026-12-01"
     },
     {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "cd1d197edf7b27d10fa555d2d351601d",
+      "ruby": "リンさんは {何|なに}を もって きましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "25987606b88d95fe653052923c1ce63f",
+      "ruby": "くだものと お{茶|ちゃ}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "faa5f897aa01856cc8e129a42e637971",
+      "ruby": "ポイント：「リンさんは くだものと お{茶|ちゃ}を もって きました」\nおにぎりは 「わたし」が つくりました。コーヒーは きっさてんで {飲|の}みました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "118bdb65d3046a04cb5a7fe2e7c7c535",
+      "ruby": "핵심: 「リンさんは くだものと お{茶|ちゃ}を もって きました」\n주먹밥은 「{私|わたし}」가 만들었고, 커피는 찻집에서 마셨습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "845a06e831c1f76e108f027118692e98",
+      "ruby": "{雨|あめ}が ふって きて から、{二人|ふたり}は どこへ {行|い}きましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4d0ad5a9cd998bf8b507e7bf1c8717a4",
+      "ruby": "{駅|えき}の {前|まえ}の きっさてん",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "64ce9e9056a27d164defe419bffaebb9",
+      "ruby": "こうえんの {大|おお}きな {木|き}の {下|した}で",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4b06addb18cd83c76c6a09715b2d5c3e",
+      "ruby": "{駅|えき}の {中|なか}の パンや",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "b398ed9762f3edefa27ea286dd115f2a",
+      "ruby": "ポイント：「いそいで {駅|えき}の {前|まえ}の きっさてんに {入|はい}りました」\n{木|き}の {下|した}では、{雨|あめ}の {前|まえ}に おにぎりを {食|た}べました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "5800960e1c3f84cc8745c869a89304fd",
+      "ruby": "핵심: 「いそいで {駅|えき}の {前|まえ}の きっさてんに {入|はい}りました」\n나무 아래에서는 비가 오기 전에 주먹밥을 먹었습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "773f2643acfe363c4f35880a5507d9ac",
+      "ruby": "みせの {人|ひと}は {何|なに}を すすめて くれましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "22151c418f96f6df9fbbf6554958c629",
+      "ruby": "ともだちは さかなの すしを いくつ {食|た}べましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "f3fab4a8e350e79c395e356cd9486b7a",
+      "ruby": "ポイント：「ともだちは さかなの すしを 10こも {食|た}べました」",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "03b14aaea335aa5ce6a562f25de6888c",
+      "ruby": "핵심: 「ともだちは さかなの すしを 10こも {食|た}べました」",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "2a33bdbf35ea65302091c12688ad8bb7",
+      "ruby": "どうして てぶくろを {買|か}いましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4a63c2ab0cfaa7f4cc9534f8eb244793",
+      "ruby": "マイクさんは {本|ほん}を {読|よ}むのが すきだから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "aced23d812c95853a44ed970bba35f86",
+      "ruby": "さむい {日|ひ}に {手|て}が つめたいと {言|い}うから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e7106fff83a0ac1bdb782c325b9d73eb",
+      "ruby": "マイクさんは まいにち {学校|がっこう}まで {車|くるま}で {来|く}るから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1e977b03a8553ce26b5f585963a93b2d",
+      "ruby": "ポイント：「さむい {日|ひ}は、いつも {手|て}が つめたいと {言|い}って います」\n{本|ほん}は どんな {本|ほん}を もって いるか {分|わ}からないので やめました。マイクさんは {歩|ある}いて {来|き}ます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "c10be582e20006777fd1a1f85112b386",
+      "ruby": "핵심: 「さむい {日|ひ}は、いつも {手|て}が つめたいと {言|い}って います」\n책은 어떤 책을 가졌는지 몰라서 고르지 않았습니다. 마이크 씨는 걸어서 옵니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "01ea14bc616a1eeaee931c8814ea1974",
+      "ruby": "{金|きん}よう{日|び}に、「わたし」は {何|なに}を もって {行|い}きますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "5fc3c3e0371f019ecdb688040f62a96c",
+      "ruby": "{本|ほん}と ケーキ",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5671d1552079084c79c036a779e6e1db",
+      "ruby": "ポイント：「わたしは ケーキも つくって もって {行|い}く つもりです」\nてぶくろを {買|か}って、ケーキも もって {行|い}きます。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "c873da7585d18df00b4fb4053a19e57c",
+      "ruby": "핵심: 「わたしは ケーキも つくって もって {行|い}く つもりです」\n장갑을 사고 케이크도 만들어 갑니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "d94d796318d7b74d50211ff8c62fc7a4",
+      "ruby": "どうして {白|しろ}い くつを {買|か}いませんでしたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c7040daa2abcec263db17bf88d5cb828",
+      "ruby": "ねだんが とても {高|たか}かったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "afa6ff2426bf7dffa96eefc6f5d0a9e6",
+      "ruby": "{母|はは}が すきでは なかったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "c759538c2b04d1951d4286b99ff05189",
+      "ruby": "{少|すこ}し {小|ちい}さかったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "dc83e2deab3442084a27d5c28f710a68",
+      "ruby": "ポイント：「はいて みると、{少|すこ}し {小|ちい}さかったです」\n{高|たか}かったのは くろい くつです。{白|しろ}い くつは かわいかったです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "305410f114e7ab5624bc405197a02665",
+      "ruby": "핵심: 「はいて みると、{少|すこ}し {小|ちい}さかったです」\n가격이 비싼 것은 검은 신발입니다. 흰 신발은 귀여웠습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "29e1ec4aed76a28c63a15bbd2cece5db",
+      "ruby": "「わたし」が {買|か}った くつは いくらですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a15cad76df0a58ab599a847a17e6cb9e",
+      "ruby": "9000{円|えん}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "46cb94ba09cb730e8f903903b7508460",
+      "ruby": "14000{円|えん}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1619eaae1de11b2ecc281a562f42df33",
+      "ruby": "ポイント：「ねだんは 5000{円|えん}でした。わたしは この くつを {買|か}いました」\n9000{円|えん}は くろい くつです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "d567f223a6014fc93744a9c8807a2b97",
+      "ruby": "핵심: 「ねだんは 5000{円|えん}でした。わたしは この くつを {買|か}いました」\n9000엔은 검은 신발입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "c233348306a2a0655d380e2a813aa7af",
+      "ruby": "どうして かさを もって {行|い}きませんでしたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "e19a8b0c68b2487da8f791a04d4e8892",
+      "ruby": "あさは {天気|てんき}が よかったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "a41422d75f4270eaf5a97d7eb9b39fcc",
+      "ruby": "たなかさんが もって {来|く}ると {言|い}ったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "4450bbcd6cf1b9f3a3fca356a26b10ca",
+      "ruby": "ポイント：「{天気|てんき}が よかったので、かさを もたないで {学校|がっこう}へ {行|い}きました」\nほかの りゆうは ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "cb42355e6d3993758d7a8ec189782680",
+      "ruby": "핵심: 「{天気|てんき}が よかったので、かさを もたないで {学校|がっこう}へ {行|い}きました」\n다른 이유는 나오지 않습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "fd0a43454e20bed088cff2a0c1d22fd2",
+      "ruby": "{二人|ふたり}で {一|ひと}つの かさで かえって、かたが ぬれた。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "01d75b5b949858674f52e0a65f3ee905",
+      "ruby": "たなかさんが かさを かして くれて、{一人|ひとり}で かえった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6c7b7940066513927eeb21e79f494104",
+      "ruby": "{雨|あめ}が やむまで、{学校|がっこう}で {待|ま}って いた。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "d61b5c29a51b7e3d1d74ff7003b7bbdd",
+      "ruby": "ポイント：「わたしたちは {一|ひと}つの かさで {歩|ある}いて かえりました」「{二人|ふたり}とも かたが ぬれました」\nかさを かした、{車|くるま}で むかえに {来|き}たという {話|はなし}は ありません。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "e6dbcd86126686a568160c4fd540c699",
+      "ruby": "핵심: 「わたしたちは {一|ひと}つの かさで {歩|ある}いて かえりました」「{二人|ふたり}とも かたが ぬれました」\n우산을 빌려주거나 차로 데리러 온 이야기는 없습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "96e8be4a31e0c089daf1c91ef60b09d5",
+      "ruby": "テストは {何|なん}{時|じ}に おわりますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "98135be127816c1545d6a86abc71c153",
+      "ruby": "10{時半|じはん}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "234be46779a390b1115f7fbca4441ec2",
+      "ruby": "11{時|じ}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "5b406c1f03df7a046ecb88b5ef538bd6",
+      "ruby": "ポイント：「テストは 9{時|くじ}から 10{時半|じはん}までです」\n11{時|じ}は ねる {時間|じかん}です。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "7428834589374e69c6a411258afd0951",
+      "ruby": "핵심: 「テストは 9{時|くじ}から 10{時|じ}{半|はん}までです」\n11시는 자려는 시각입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "2c35e6f73df378e84b9e3049205d8e56",
+      "ruby": "「わたし」は きょう、ぜんぶで {何|なん}じかん かんじを べんきょうしましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "46e51fea11ace43a869104e4503f446d",
+      "ruby": "ポイント：「としょかんで 2じかん べんきょうしました」「もう 1じかん かんじを {書|か}きました」\n2じかんと 1じかんで、3じかんです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "600cf5282181401d3f08378720dbb9cc",
+      "ruby": "핵심: 「としょかんで 2じかん べんきょうしました」「もう 1じかん かんじを {書|か}きました」\n2시간과 1시간을 합쳐 3시간입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "44f3d55c5151452dce35085f675cc28e",
+      "ruby": "ミケは どうして あさ「わたし」の へやに {来|き}ますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6e2cbff54ca8c968cc49b9d7c0a7440a",
+      "ruby": "わたしの かおの {上|うえ}に のりたいから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "523417b985c57e7bf8ff4623dbc5db44",
+      "ruby": "そとへ {行|い}きたいから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "dd162bc53ab494870715c413a3a13b54",
+      "ruby": "あさ 5{時|じ}に、ミケが わたしの かおの {上|うえ}に のる とき",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6e5e91fc42fe2292e972c30b1406ae66",
+      "ruby": "あさ ミケに ごはんを あげて、いっしょに {食|た}べる とき",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6821e8d3c05fbee58c6cc7b6f9c5a5c9",
+      "ruby": "{学校|がっこう}から かえると、ミケが げんかんまで {来|く}る とき",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "497ed384d81ae2f5432fa57895366da0",
+      "ruby": "ポイント：「げんかんまで {来|き}て くれます。それが いちばん うれしいです」\nあさ 5{時|じ}に かおに のるのは、ねむい ことです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "abbafec24a381599e9e34527df607311",
+      "ruby": "핵심: 「げんかんまで {来|き}て くれます。それが いちばん うれしいです」\n아침 5시에 얼굴 위에 올라오는 것은 졸린 일입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "7ae5fa7e93759d2898344bdafe0f3ab5",
+      "ruby": "「わたし」は うみで {何|なに}を しましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "08363870224ac55625d4b4542da48d44",
+      "ruby": "{父|ちち}と おとうとと {長|なが}い じかん およいだ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "4172864bed4cf3ef691279552eca53d7",
+      "ruby": "{母|はは}と すなで しろを つくった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "fbfb70b351fa37cc989e776c397d4ee8",
+      "ruby": "{一人|ひとり}で ふねに のった。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9a7e12c0eb0114764c02ab328accd73f",
+      "ruby": "おとうとと とりを {見|み}に {行|い}った。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "1f82e556cb5473c48b22fd3f2c7e3de1",
+      "ruby": "ポイント：「{母|はは}と すなで {大|おお}きな しろを つくりました」\n{長|なが}く およいだのは {父|ちち}と おとうとです。ふねには みんなで のりました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "26a487c3e421683d309ff8db888b36f7",
+      "ruby": "핵심: 「{母|はは}と すなで {大|おお}きな しろを つくりました」\n오래 수영한 것은 아버지와 남동생입니다. 배는 가족 모두 탔습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "d95de1402c49ade6162fcd47dc29022b",
+      "ruby": "ひるごはんに {何|なに}を {食|た}べましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "0a67c5fbd06747337422d94bfa30ca14",
+      "ruby": "ポイント：「うみの ちかくの みせで ラーメンを {食|た}べました」",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "2608695dd67bca49282846d23c3aa64a",
+      "ruby": "핵심: 「うみの ちかくの みせで ラーメンを {食|た}べました」",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "8d666373a0be8ccfef7fcc26f1f8c844",
+      "ruby": "「わたし」は どうして いっしょに {歩|ある}いて {行|い}きましたか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f824ea64cc9638fad31ec3625661af68",
+      "ruby": "びじゅつかんは {駅|えき}から {歩|ある}いて 15{分|ふん}ぐらいの ところに あるから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "ec5cc694831ec59b91b1db9213dbb70f",
+      "ruby": "その {人|ひと}が いっしょに {来|き}て くださいと わたしに {言|い}ったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "f6111fd5ca72353a216cce4affb2d3d3",
+      "ruby": "その {人|ひと}の {日本語|にほんご}が {分|わ}からなかったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "7fbff59a9bb6d6b2c318c91e09829720",
+      "ruby": "どう {行|い}くか {言|い}うのは むずかしいと {思|おも}ったから",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "3d1e80e7966b2001cf04fb6966b6ebe4",
+      "ruby": "ポイント：「わたしは ことばで みちを {言|い}うのは むずかしいと {思|おも}いました」\nその {人|ひと}は {日本語|にほんご}で {聞|き}きました。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "29032e0e5934cb6006336e4350cb843e",
+      "ruby": "핵심: 「わたしは ことばで みちを {言|い}うのは むずかしいと {思|おも}いました」\n그 사람은 일본어로 물었습니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "8ba1828660ba1530e1375d224b877ecb",
+      "ruby": "びじゅつかんは {駅|えき}から {歩|ある}いて どのぐらいですか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "bddefd66b49cca240e013124cccf26bf",
+      "ruby": "5{分|ふん}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "6e715d075c6e15c9adb2a3d2e9662b12",
+      "ruby": "50{分|ごじゅっぷん}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ab8df2284283a1b51a5a2691fb78fe42",
+      "ruby": "ポイント：「{駅|えき}から {歩|ある}いて 15{分|ふん}ぐらいの ところに あります」",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "0d8bbbbf54164eae0668c7236326133c",
+      "ruby": "핵심: 「{駅|えき}から {歩|ある}いて 15{分|ふん}ぐらいの ところに あります」",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "9d9fa2c3786bd0b51fe4d7cbe096c1fc",
+      "ruby": "あさ、こうえんに だれが {来|き}ますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "40c9e4c98d5fb42fe114c8b26f5ecae7",
+      "ruby": "{小|ちい}さい {子|こ}どもと おかあさんたち",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "93967e0f48fd14501c29ffd7b2739ec8",
+      "ruby": "{学校|がっこう}の かえりに あそびに {来|く}る {中学生|ちゅうがくせい}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "0aaba8fe710c02a8b77f96ab09c5ed7f",
+      "ruby": "パンを うりに {来|く}る {人|ひと}",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "ea4ff3686e175b740aa45c57c858b882",
+      "ruby": "ポイント：「あさ 7{時|しちじ}ごろ、おじいさんが いぬと さんぽに {来|き}ます」\n{子|こ}どもと おかあさんは ひる、{中学生|ちゅうがくせい}は ゆうがたです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "fd8ce9e234403811c4b56fe99a60bcd2",
+      "ruby": "핵심: 「あさ 7{時|しちじ}ごろ、おじいさんが いぬと さんぽに {来|き}ます」\n아이와 엄마는 낮, 중학생은 저녁에 옵니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "QUESTION_TEXT",
+      "textMd5": "f7292dcf21a3b2c248dd428d41892e4f",
+      "ruby": "「わたし」は {日|にち}よう{日|び}に {何|なに}を しますか。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "d15b150072c16291f43e1ce6ec39cdae",
+      "ruby": "こうえんで {本|ほん}を {読|よ}む。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "855dfa62c47de287a05fe30103aa6c80",
+      "ruby": "まどから {中学生|ちゅうがくせい}と {話|はな}す。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "456e39c5b9a0fa1253735c7eadc8837a",
+      "ruby": "こうえんで しんぶんを {読|よ}む。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "OPTION",
+      "textMd5": "9057bbc726d0c0b2d144b88a13ae557f",
+      "ruby": "{子|こ}どもと すべりだいで あそぶ。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_JA",
+      "textMd5": "746f7924829c9588efe7790ace218201",
+      "ruby": "ポイント：「{日|にち}よう{日|び}には、わたしも こうえんで {本|ほん}を {読|よ}みます」\nしんぶんを {読|よ}むのは おじいさんです。",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "subject": "READING",
+      "target": "EXPLANATION_KO",
+      "textMd5": "d1dad0740d030ee458083b6bd1a21bce",
+      "ruby": "핵심: 「{日|にち}よう{日|び}には、わたしも こうえんで {本|ほん}を {読|よ}みます」\n신문을 읽는 것은 할아버지입니다.",
+      "reviewedBy": "content",
+      "reviewedAt": "2026-12-17"
+    },
+    {
       "subject": "VOCABULARY",
       "target": "QUESTION_TEXT",
       "textMd5": "d6f00a794e86994dd07a85e5e75523d9",
