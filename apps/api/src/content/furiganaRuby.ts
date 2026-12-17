@@ -407,6 +407,8 @@ type Counter = {
   ones?: Readonly<Record<number, string>>
   /** A number ending in ten (10, 20, 110) with the counter, e.g. じゅっかい. */
   tens?: string
+  /** After a number ending in hundred (100, 300), e.g. 100回 ひゃっかい. */
+  hundreds?: string
   /** Whole numbers with their own reading, e.g. 1人 ひとり. */
   whole?: Readonly<Record<number, string>>
 }
@@ -448,7 +450,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
         3: 'さんぷんかん',
         4: 'よんぷんかん'
       }),
-      tens: 'じゅっぷんかん'
+      tens: 'じゅっぷんかん',
+      hundreds: 'ぷんかん'
     }
   ],
   [
@@ -457,7 +460,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'ふん',
       readings: ['ふん', 'ぶん', 'ぷん'],
       ones: counterOnes('ぷん', { 3: 'さんぷん', 4: 'よんぷん' }),
-      tens: 'じゅっぷん'
+      tens: 'じゅっぷん',
+      hundreds: 'ぷん'
     }
   ],
   [
@@ -466,7 +470,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'かい',
       readings: ['かい'],
       ones: counterOnes('かい'),
-      tens: 'じゅっかい'
+      tens: 'じゅっかい',
+      hundreds: 'かい'
     }
   ],
   [
@@ -475,7 +480,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'かい',
       readings: ['かい', 'がい'],
       ones: counterOnes('かい', { 3: 'さんがい' }),
-      tens: 'じゅっかい'
+      tens: 'じゅっかい',
+      hundreds: 'かい'
     }
   ],
   [
@@ -484,7 +490,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'ほん',
       readings: ['ほん', 'ぽん', 'ぼん'],
       ones: counterOnes('ぽん', { 3: 'さんぼん' }),
-      tens: 'じゅっぽん'
+      tens: 'じゅっぽん',
+      hundreds: 'ぽん'
     }
   ],
   [
@@ -493,7 +500,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'はい',
       readings: ['はい', 'ぱい', 'ばい'],
       ones: counterOnes('ぱい', { 3: 'さんばい' }),
-      tens: 'じゅっぱい'
+      tens: 'じゅっぱい',
+      hundreds: 'ぱい'
     }
   ],
   [
@@ -502,7 +510,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'ひき',
       readings: ['ひき', 'ぴき', 'びき'],
       ones: counterOnes('ぴき', { 3: 'さんびき' }),
-      tens: 'じゅっぴき'
+      tens: 'じゅっぴき',
+      hundreds: 'ぴき'
     }
   ],
   [
@@ -511,7 +520,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'はく',
       readings: ['はく', 'ぱく'],
       ones: counterOnes('ぱく', { 3: 'さんぱく', 4: 'よんぱく' }),
-      tens: 'じゅっぱく'
+      tens: 'じゅっぱく',
+      hundreds: 'ぱく'
     }
   ],
   [
@@ -529,7 +539,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'けん',
       readings: ['けん'],
       ones: counterOnes('けん'),
-      tens: 'じゅっけん'
+      tens: 'じゅっけん',
+      hundreds: 'けん'
     }
   ],
   [
@@ -538,7 +549,8 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
       base: 'こ',
       readings: ['こ'],
       ones: counterOnes('こ'),
-      tens: 'じゅっこ'
+      tens: 'じゅっこ',
+      hundreds: 'こ'
     }
   ],
   [
@@ -565,7 +577,7 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
     {
       base: 'にち',
       readings: ['にち'],
-      ones: { 4: 'よっか', 7: 'しちにち', 9: 'くにち' },
+      ones: { 4: 'よっか', 7: 'しちにち' },
       whole: {
         2: 'ふつか',
         3: 'みっか',
@@ -601,7 +613,7 @@ const COUNTERS: ReadonlyMap<string, Counter> = new Map<string, Counter>([
   ]
 ])
 
-/** The whole reading of an Arabic number with its counter, e.g. 30分 さんじゅっぷん. */
+/** The whole reading of a number with its counter, e.g. 30分 さんじゅっぷん. */
 export const counterReading = (
   value: number,
   counter: Counter
@@ -614,7 +626,15 @@ export const counterReading = (
     if (head === null) return null
     return head + (counter.ones?.[ones] ?? digitReading(ones) + counter.base)
   }
-  if (value % 100 === 0) return null
+  if (value % 100 === 0) {
+    const number = numberReading(value)
+    if (number === null) return null
+    if (!counter.hundreds) return number + counter.base
+    // 100本 ひゃっぽん; 1000本 and up are left to the reviewer.
+    return value % 1000 === 0
+      ? null
+      : `${number.slice(0, -1)}っ${counter.hundreds}`
+  }
   const tensDigit = Math.floor(value / 10) % 10
   const rest = value - (value % 100)
   const head = rest === 0 ? '' : numberReading(rest)
@@ -679,6 +699,145 @@ export const fixNumberCounters = (ruby: string): string =>
       }
     )
 
+const KANJI_DIGITS: Readonly<Record<string, number>> = {
+  〇: 0,
+  一: 1,
+  二: 2,
+  三: 3,
+  四: 4,
+  五: 5,
+  六: 6,
+  七: 7,
+  八: 8,
+  九: 9
+}
+const KANJI_UNITS: Readonly<Record<string, number>> = {
+  十: 10,
+  百: 100,
+  千: 1000
+}
+
+/** 1-9999 written in kanji (三百二十, 十) as a number; null otherwise. */
+export const kanjiNumberValue = (kanji: string): number | null => {
+  let total = 0
+  let digit: number | null = null
+  for (const char of kanji) {
+    const unit = KANJI_UNITS[char]
+    if (unit !== undefined) {
+      total += (digit ?? 1) * unit
+      digit = null
+      continue
+    }
+    const value = KANJI_DIGITS[char]
+    if (value === undefined || digit !== null) return null
+    digit = value
+  }
+  total += digit ?? 0
+  return total >= 1 && total <= 9999 ? total : null
+}
+
+const KANJI_NUMBER_RUBY = String.raw`\{[〇一二三四五六七八九十百千]+\|[ぁ-ゖ]+\}`
+// Kanji number rubies (not part of a longer one or an ordinal: 第三日 stays
+// さんにち) and the counter after them.
+const KANJI_COUNTER_RUBY = String.raw`(?<!${KANJI_NUMBER_RUBY}|\{第\|だい\})((?:${KANJI_NUMBER_RUBY})+)\{(${COUNTER_NAMES})\|([ぁ-ゖ]+)\}`
+
+// 二十分の一 (a twentieth) is a fraction, not minutes: it stays as it is.
+const isFraction = (name: string, rest: string): boolean =>
+  name === '分' && /^\{?の/u.test(rest)
+
+type KanjiCounter = {
+  kanji: string
+  name: string
+  joined: string
+  plain: string
+  counter: Counter
+  value: number
+}
+
+const readKanjiCounter = (
+  numberRuby: string,
+  name: string,
+  reading: string
+): KanjiCounter | null => {
+  const parts = [...numberRuby.matchAll(/\{([^|]+)\|([^}]+)\}/gu)]
+  const kanji = parts.map((part) => part[1]).join('')
+  const value = kanjiNumberValue(kanji)
+  const counter = COUNTERS.get(name)
+  const number = value === null ? null : numberReading(value)
+  if (!counter || value === null || number === null) return null
+  // 一回り ひとまわり: not the counter.
+  if (!counter.readings.includes(reading)) {
+    return null
+  }
+  return {
+    kanji,
+    name,
+    joined: parts.map((part) => part[2]).join('') + reading,
+    plain: number + counter.base,
+    counter,
+    value
+  }
+}
+
+/**
+ * #1523 number standard for kanji numbers (content, 2026-12-17): a number
+ * and its counter whose sound changes share one ruby ({九時|くじ},
+ * {十分|じゅっぷん}, {一回|いっかい}); one that does not change stays split
+ * ({五|ご}{時|じ}). Only the brackets move: the readings stay as they are.
+ */
+export const groupKanjiCounters = (ruby: string): string =>
+  ruby.replace(
+    new RegExp(KANJI_COUNTER_RUBY, 'gu'),
+    (
+      match,
+      numberRuby: string,
+      name: string,
+      reading: string,
+      offset: number,
+      whole: string
+    ) => {
+      if (isFraction(name, whole.slice(offset + match.length))) return match
+      const found = readKanjiCounter(numberRuby, name, reading)
+      return !found || found.joined === found.plain
+        ? match
+        : `{${found.kanji}${found.name}|${found.joined}}`
+    }
+  )
+
+/**
+ * The generator's side of #1523: a kanji number with its counter read digit
+ * by digit (八回 はちかい) takes the whole reading the table gives (はっかい)
+ * when the counter's reading is one the table knows.
+ */
+const fixKanjiCounterReadings = (ruby: string): string =>
+  ruby.replace(
+    new RegExp(KANJI_COUNTER_RUBY, 'gu'),
+    (
+      match,
+      numberRuby: string,
+      name: string,
+      reading: string,
+      offset: number,
+      text: string
+    ) => {
+      if (isFraction(name, text.slice(offset + match.length))) return match
+      const found = readKanjiCounter(numberRuby, name, reading)
+      // 十分 alone may be じゅうぶん (enough): the reviewer decides.
+      if (
+        !found ||
+        found.joined !== found.plain ||
+        !found.counter.readings.includes(reading) ||
+        found.kanji + found.name === '十分'
+      ) {
+        return match
+      }
+      const whole = counterReading(found.value, found.counter)
+      return whole === null || whole === found.plain
+        ? match
+        : `{${found.kanji}${found.name}|${whole}}`
+    }
+  )
+
 /**
  * JLP-1006: words the analyzer reads as a person's name. A kanji quoted alone
  * in an explanation takes its on reading; the rest are the words the texts
@@ -700,14 +859,17 @@ const NAME_READINGS: ReadonlyMap<string, readonly [string, string]> = new Map([
 ])
 
 /** Applies the counter and reviewed readings to a draft ruby string. */
-export const fixCounterReadings = (ruby: string): string =>
-  fixNumberCounters(
-    [...COUNTER_READINGS, ...REVIEWED_READINGS, ...ROUND_FOUR_READINGS].reduce(
-      (current, [pattern, replacement]) =>
-        current.replace(pattern, replacement),
-      ruby
-    )
+export const fixCounterReadings = (ruby: string): string => {
+  const ruled = [
+    ...COUNTER_READINGS,
+    ...REVIEWED_READINGS,
+    ...ROUND_FOUR_READINGS
+  ].reduce(
+    (current, [pattern, replacement]) => current.replace(pattern, replacement),
+    ruby
   )
+  return groupKanjiCounters(fixKanjiCounterReadings(fixNumberCounters(ruled)))
+}
 
 /**
  * Builds the reviewable ruby string from analyzer tokens. Tokens must cover
