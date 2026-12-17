@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url'
 // on 30 passages per level, N1 to N5) makes 2173. #1368: listening round one
 // (N1 50, N2 50, N3 38, N4 20, N5 20) makes 2351. JLP-1005: grammar and
 // vocabulary round four G4 (N5 38, N4 25, N3 25, N2 31, N1 20) makes 2490.
+// JLP-1004: reading round four R4 (N1 28) makes 2518.
 export const questionImportDirectory = resolve(
   dirname(fileURLToPath(import.meta.url)),
   '../../../content/question-imports'
@@ -79,5 +80,6 @@ export const questionImportFileNames = [
   'n4.g4.v1.json',
   'n3.g4.v1.json',
   'n2.g4.v1.json',
-  'n1.g4.v1.json'
+  'n1.g4.v1.json',
+  'n1.r4.v1.json'
 ] as const
