@@ -1,0 +1,664 @@
+{
+  "items": [
+    {
+      "clientItemId": "n5-r4-reading-01",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "EASY",
+        "questionText": "リンさんは 何を もって きましたか。",
+        "passage": "日よう日に、ともだちの リンさんと こうえんへ ピクニックに 行きました。わたしは おにぎりを 6こ つくりました。リンさんは くだものと お茶を もって きました。\nこうえんには 大きな 木が たくさん ありました。わたしたちは 木の 下で おにぎりを 食べました。そのあと、ボールで あそびました。\n3時ごろ、天気が わるく なって、雨が ふって きました。わたしたちは いそいで 駅の 前の きっさてんに 入りました。そこで あたたかい コーヒーを 飲みながら、たくさん 話しました。\n雨は ざんねんでしたが、とても たのしい 日でした。",
+        "explanationKo": "핵심: 「リンさんは くだものと お茶を もって きました」\n주먹밥은 「私」가 만들었고, 커피는 찻집에서 마셨습니다.",
+        "explanationJa": "ポイント：「リンさんは くだものと お茶を もって きました」\nおにぎりは 「わたし」が つくりました。コーヒーは きっさてんで 飲みました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "おにぎりを 6こ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ボール"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "コーヒー"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "くだものと お茶"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-02",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "雨が ふって きて から、二人は どこへ 行きましたか。",
+        "passage": "日よう日に、ともだちの リンさんと こうえんへ ピクニックに 行きました。わたしは おにぎりを 6こ つくりました。リンさんは くだものと お茶を もって きました。\nこうえんには 大きな 木が たくさん ありました。わたしたちは 木の 下で おにぎりを 食べました。そのあと、ボールで あそびました。\n3時ごろ、天気が わるく なって、雨が ふって きました。わたしたちは いそいで 駅の 前の きっさてんに 入りました。そこで あたたかい コーヒーを 飲みながら、たくさん 話しました。\n雨は ざんねんでしたが、とても たのしい 日でした。",
+        "explanationKo": "핵심: 「いそいで 駅の 前の きっさてんに 入りました」\n나무 아래에서는 비가 오기 전에 주먹밥을 먹었습니다.",
+        "explanationJa": "ポイント：「いそいで 駅の 前の きっさてんに 入りました」\n木の 下では、雨の 前に おにぎりを 食べました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "駅の 前の きっさてん"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "こうえんの 大きな 木の 下で"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "リンさんの うち"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "駅の 中の パンや"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-03",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "みせの 人は 何を すすめて くれましたか。",
+        "passage": "きのう、日本人の ともだちと はじめて すしやへ 行きました。わたしは なまの さかなが あまり すきでは ありません。だから、少し しんぱいでした。\nみせの 人に そう 言うと、たまごや やさいの すしを すすめて くれました。たまごの すしは あまくて、とても おいしかったです。ともだちは さかなの すしを 10こも 食べました。\nさいごに、ともだちが「この さかなは やいて あるから、食べて みて」と 言いました。食べて みると、おいしかったです。こんどは ほかの すしも 食べて みたいです。",
+        "explanationKo": "핵심: 「たまごや やさいの すしを すすめて くれました」\n구운 생선 초밥은 마지막에 친구가 권했습니다.",
+        "explanationJa": "ポイント：「たまごや やさいの すしを すすめて くれました」\nやいた さかなの すしは、さいごに ともだちが すすめました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "なまの さかなの すし"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "やいた さかなの すし"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あまい おかし"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "たまごや やさいの すし"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-04",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "EASY",
+        "questionText": "ともだちは さかなの すしを いくつ 食べましたか。",
+        "passage": "きのう、日本人の ともだちと はじめて すしやへ 行きました。わたしは なまの さかなが あまり すきでは ありません。だから、少し しんぱいでした。\nみせの 人に そう 言うと、たまごや やさいの すしを すすめて くれました。たまごの すしは あまくて、とても おいしかったです。ともだちは さかなの すしを 10こも 食べました。\nさいごに、ともだちが「この さかなは やいて あるから、食べて みて」と 言いました。食べて みると、おいしかったです。こんどは ほかの すしも 食べて みたいです。",
+        "explanationKo": "핵심: 「ともだちは さかなの すしを 10こも 食べました」",
+        "explanationJa": "ポイント：「ともだちは さかなの すしを 10こも 食べました」",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "2こ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "5こ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "10こ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "12こ"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-05",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "どうして てぶくろを 買いましたか。",
+        "passage": "らいしゅうの 金よう日は、ともだちの マイクさんの たんじょう日です。わたしは マイクさんに 何を あげるか、ずっと かんがえて いました。\nマイクさんは 本を 読むのが すきです。でも、どんな 本を もって いるか 分かりません。マイクさんは まいあさ 学校まで 歩いて 来ます。さむい 日は、いつも 手が つめたいと 言って います。\nそれで、わたしは あたたかい てぶくろを 買いました。あおい てぶくろです。マイクさんは あおが すきです。\n金よう日に、マイクさんの うちで パーティーが あります。わたしは ケーキも つくって もって 行く つもりです。",
+        "explanationKo": "핵심: 「さむい 日は、いつも 手が つめたいと 言って います」\n책은 어떤 책을 가졌는지 몰라서 고르지 않았습니다. 마이크 씨는 걸어서 옵니다.",
+        "explanationJa": "ポイント：「さむい 日は、いつも 手が つめたいと 言って います」\n本は どんな 本を もって いるか 分からないので やめました。マイクさんは 歩いて 来ます。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "マイクさんは 本を 読むのが すきだから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "さむい 日に 手が つめたいと 言うから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "マイクさんは てぶくろを もって いないから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "マイクさんは まいにち 学校まで 車で 来るから"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-06",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "金よう日に、「わたし」は 何を もって 行きますか。",
+        "passage": "らいしゅうの 金よう日は、ともだちの マイクさんの たんじょう日です。わたしは マイクさんに 何を あげるか、ずっと かんがえて いました。\nマイクさんは 本を 読むのが すきです。でも、どんな 本を もって いるか 分かりません。マイクさんは まいあさ 学校まで 歩いて 来ます。さむい 日は、いつも 手が つめたいと 言って います。\nそれで、わたしは あたたかい てぶくろを 買いました。あおい てぶくろです。マイクさんは あおが すきです。\n金よう日に、マイクさんの うちで パーティーが あります。わたしは ケーキも つくって もって 行く つもりです。",
+        "explanationKo": "핵심: 「わたしは ケーキも つくって もって 行く つもりです」\n장갑을 사고 케이크도 만들어 갑니다.",
+        "explanationJa": "ポイント：「わたしは ケーキも つくって もって 行く つもりです」\nてぶくろを 買って、ケーキも もって 行きます。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "てぶくろと ケーキ"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "あおい てぶくろだけ"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "本と ケーキ"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "ケーキだけ"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-07",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "どうして 白い くつを 買いませんでしたか。",
+        "passage": "わたしは あたらしい くつが ほしかったので、土よう日に 母と デパートへ 行きました。\nくつの みせで、白い くつを 見つけました。とても かわいかったですが、はいて みると、少し 小さかったです。みせの 人に 聞くと、大きい サイズは もう ありませんでした。\nつぎに、くろい くつを はいて みました。大きさは ちょうど よかったです。でも、ねだんが 9000円で、高かったです。\nさいごに、ちゃいろの くつを はきました。大きさも よくて、ねだんは 5000円でした。わたしは この くつを 買いました。らいしゅう この くつで 山へ 行きます。",
+        "explanationKo": "핵심: 「はいて みると、少し 小さかったです」\n가격이 비싼 것은 검은 신발입니다. 흰 신발은 귀여웠습니다.",
+        "explanationJa": "ポイント：「はいて みると、少し 小さかったです」\n高かったのは くろい くつです。白い くつは かわいかったです。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "ねだんが とても 高かったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "あまり かわいく なかったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "母が すきでは なかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "少し 小さかったから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-08",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "EASY",
+        "questionText": "「わたし」が 買った くつは いくらですか。",
+        "passage": "わたしは あたらしい くつが ほしかったので、土よう日に 母と デパートへ 行きました。\nくつの みせで、白い くつを 見つけました。とても かわいかったですが、はいて みると、少し 小さかったです。みせの 人に 聞くと、大きい サイズは もう ありませんでした。\nつぎに、くろい くつを はいて みました。大きさは ちょうど よかったです。でも、ねだんが 9000円で、高かったです。\nさいごに、ちゃいろの くつを はきました。大きさも よくて、ねだんは 5000円でした。わたしは この くつを 買いました。らいしゅう この くつで 山へ 行きます。",
+        "explanationKo": "핵심: 「ねだんは 5000円でした。わたしは この くつを 買いました」\n9000엔은 검은 신발입니다.",
+        "explanationJa": "ポイント：「ねだんは 5000円でした。わたしは この くつを 買いました」\n9000円は くろい くつです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "3000円"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "5000円"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "9000円"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "14000円"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-09",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "どうして かさを もって 行きませんでしたか。",
+        "passage": "けさ、うちを 出る とき、天気が よかったので、かさを もたないで 学校へ 行きました。でも、ごごから 雨が ふって きました。\n学校が おわった とき、雨は まだ ふって いました。わたしは こまって、げんかんで たって いました。すると、おなじ クラスの たなかさんが「いっしょに かえろう」と 言いました。たなかさんの うちは、わたしの うちの ちかくです。\nわたしたちは 一つの かさで 歩いて かえりました。かさが 小さかったので、二人とも かたが ぬれました。でも、たくさん 話を して、たのしかったです。\nあした、たなかさんに おかしを もって 行こうと 思います。",
+        "explanationKo": "핵심: 「天気が よかったので、かさを もたないで 学校へ 行きました」\n다른 이유는 나오지 않습니다.",
+        "explanationJa": "ポイント：「天気が よかったので、かさを もたないで 学校へ 行きました」\nほかの りゆうは ありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "あさは 天気が よかったから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "かさが こわれて いたから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "たなかさんが もって 来ると 言ったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "うちに かさが なかったから"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-10",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "かえる とき、どう なりましたか。",
+        "passage": "けさ、うちを 出る とき、天気が よかったので、かさを もたないで 学校へ 行きました。でも、ごごから 雨が ふって きました。\n学校が おわった とき、雨は まだ ふって いました。わたしは こまって、げんかんで たって いました。すると、おなじ クラスの たなかさんが「いっしょに かえろう」と 言いました。たなかさんの うちは、わたしの うちの ちかくです。\nわたしたちは 一つの かさで 歩いて かえりました。かさが 小さかったので、二人とも かたが ぬれました。でも、たくさん 話を して、たのしかったです。\nあした、たなかさんに おかしを もって 行こうと 思います。",
+        "explanationKo": "핵심: 「わたしたちは 一つの かさで 歩いて かえりました」「二人とも かたが ぬれました」\n우산을 빌려주거나 차로 데리러 온 이야기는 없습니다.",
+        "explanationJa": "ポイント：「わたしたちは 一つの かさで 歩いて かえりました」「二人とも かたが ぬれました」\nかさを かした、車で むかえに 来たという 話は ありません。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "二人で 一つの かさで かえって、かたが ぬれた。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "たなかさんが かさを かして くれて、一人で かえった。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "雨が やむまで、学校で 待って いた。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "たなかさんの うちは わたしの うちの ちかくなので、たなかさんの うちに とまった。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-11",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "テストは 何時に おわりますか。",
+        "passage": "あしたは 日本語の テストです。テストは 9時から 10時半までです。かんじと ことばと ぶんぽうの もんだいが あります。\nわたしは かんじが にがてです。それで、きょうは 学校の あとで、としょかんで 2じかん べんきょうしました。としょかんは しずかで、よく べんきょうが できました。\nうちへ かえって から、ばんごはんを 食べて、もう 1じかん かんじを 書きました。母が「あしたは はやく おきるから、はやく ねなさい」と 言いました。だから、11時に ねる つもりです。\nテストの あとは、ともだちと えいがを 見に 行きます。",
+        "explanationKo": "핵심: 「テストは 9時から 10時半までです」\n11시는 자려는 시각입니다.",
+        "explanationJa": "ポイント：「テストは 9時から 10時半までです」\n11時は ねる 時間です。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "9時"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "10時"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "10時半"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "11時"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-12",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "「わたし」は きょう、ぜんぶで 何じかん かんじを べんきょうしましたか。",
+        "passage": "あしたは 日本語の テストです。テストは 9時から 10時半までです。かんじと ことばと ぶんぽうの もんだいが あります。\nわたしは かんじが にがてです。それで、きょうは 学校の あとで、としょかんで 2じかん べんきょうしました。としょかんは しずかで、よく べんきょうが できました。\nうちへ かえって から、ばんごはんを 食べて、もう 1じかん かんじを 書きました。母が「あしたは はやく おきるから、はやく ねなさい」と 言いました。だから、11時に ねる つもりです。\nテストの あとは、ともだちと えいがを 見に 行きます。",
+        "explanationKo": "핵심: 「としょかんで 2じかん べんきょうしました」「もう 1じかん かんじを 書きました」\n2시간과 1시간을 합쳐 3시간입니다.",
+        "explanationJa": "ポイント：「としょかんで 2じかん べんきょうしました」「もう 1じかん かんじを 書きました」\n2じかんと 1じかんで、3じかんです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "1じかん"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "2じかん"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "3じかん"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "4じかん"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-13",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "ミケは どうして あさ「わたし」の へやに 来ますか。",
+        "passage": "先月から、うちで ねこを かって います。名前は ミケです。ミケは 白と くろと ちゃいろの ねこです。\nミケは よる、よく ねて いますが、あさ 5時ごろに おきて、わたしの へやに 来ます。そして、わたしの かおの 上に のって、なきます。ごはんが ほしいのです。わたしは まだ ねむいですが、おきて ミケに ごはんを あげます。\nひるは、まどの ちかくで ずっと ねて います。わたしが 学校から かえると、げんかんまで 来て くれます。それが いちばん うれしいです。\nミケが 来て から、わたしは まいあさ はやく おきるように なりました。",
+        "explanationKo": "핵심: 「ごはんが ほしいのです」\n다른 이유는 나오지 않습니다.",
+        "explanationJa": "ポイント：「ごはんが ほしいのです」\nほかの りゆうは ありません。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "わたしの かおの 上に のりたいから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ごはんが ほしいから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "そとへ 行きたいから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "まどの ちかくが さむいから"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-14",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "「わたし」が いちばん うれしいのは どんな ときですか。",
+        "passage": "先月から、うちで ねこを かって います。名前は ミケです。ミケは 白と くろと ちゃいろの ねこです。\nミケは よる、よく ねて いますが、あさ 5時ごろに おきて、わたしの へやに 来ます。そして、わたしの かおの 上に のって、なきます。ごはんが ほしいのです。わたしは まだ ねむいですが、おきて ミケに ごはんを あげます。\nひるは、まどの ちかくで ずっと ねて います。わたしが 学校から かえると、げんかんまで 来て くれます。それが いちばん うれしいです。\nミケが 来て から、わたしは まいあさ はやく おきるように なりました。",
+        "explanationKo": "핵심: 「げんかんまで 来て くれます。それが いちばん うれしいです」\n아침 5시에 얼굴 위에 올라오는 것은 졸린 일입니다.",
+        "explanationJa": "ポイント：「げんかんまで 来て くれます。それが いちばん うれしいです」\nあさ 5時に かおに のるのは、ねむい ことです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "あさ 5時に、ミケが わたしの かおの 上に のる とき"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "ひるは、まどの ちかくで ずっと ねて いる とき"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "あさ ミケに ごはんを あげて、いっしょに 食べる とき"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "学校から かえると、ミケが げんかんまで 来る とき"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-15",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "「わたし」は うみで 何を しましたか。",
+        "passage": "なつやすみに、かぞくで うみへ 行きました。うちから 車で 3じかん かかりました。\nうみは とても きれいで、水が つめたくて きもちが よかったです。父と おとうとは 長い じかん およいで いました。わたしは およぐのが あまり 上手では ないので、母と すなで 大きな しろを つくりました。\nひるごはんは、うみの ちかくの みせで ラーメンを 食べました。そのあと、みんなで 小さい ふねに のりました。ふねの 上から、白い とりが たくさん 見えました。\nかえりの 車の 中で、おとうとは すぐに ねて しまいました。らいねんも また 行きたいです。",
+        "explanationKo": "핵심: 「母と すなで 大きな しろを つくりました」\n오래 수영한 것은 아버지와 남동생입니다. 배는 가족 모두 탔습니다.",
+        "explanationJa": "ポイント：「母と すなで 大きな しろを つくりました」\n長く およいだのは 父と おとうとです。ふねには みんなで のりました。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "父と おとうとと 長い じかん およいだ。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "母と すなで しろを つくった。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "一人で ふねに のった。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "おとうとと とりを 見に 行った。"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-16",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "EASY",
+        "questionText": "ひるごはんに 何を 食べましたか。",
+        "passage": "なつやすみに、かぞくで うみへ 行きました。うちから 車で 3じかん かかりました。\nうみは とても きれいで、水が つめたくて きもちが よかったです。父と おとうとは 長い じかん およいで いました。わたしは およぐのが あまり 上手では ないので、母と すなで 大きな しろを つくりました。\nひるごはんは、うみの ちかくの みせで ラーメンを 食べました。そのあと、みんなで 小さい ふねに のりました。ふねの 上から、白い とりが たくさん 見えました。\nかえりの 車の 中で、おとうとは すぐに ねて しまいました。らいねんも また 行きたいです。",
+        "explanationKo": "핵심: 「うみの ちかくの みせで ラーメンを 食べました」",
+        "explanationJa": "ポイント：「うみの ちかくの みせで ラーメンを 食べました」",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "すし"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "おにぎり"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "ラーメン"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "カレー"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-17",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "「わたし」は どうして いっしょに 歩いて 行きましたか。",
+        "passage": "きのう、駅で 外国の 人に みちを 聞かれました。その 人は「さくら びじゅつかんは どこですか」と 日本語で 言いました。\nびじゅつかんは 駅から 歩いて 15分ぐらいの ところに あります。でも、みちが 少し むずかしいです。わたしは ことばで みちを 言うのは むずかしいと 思いました。それで、わたしも その 人と いっしょに 歩いて 行きました。\n歩きながら、その 人と いろいろ 話しました。その 人は フランスから 来て、日本の えが すきだと 言いました。\nびじゅつかんの 前で、その 人は「ありがとう」と 言って、小さい チョコレートを くれました。わたしも うれしかったです。",
+        "explanationKo": "핵심: 「わたしは ことばで みちを 言うのは むずかしいと 思いました」\n그 사람은 일본어로 물었습니다.",
+        "explanationJa": "ポイント：「わたしは ことばで みちを 言うのは むずかしいと 思いました」\nその 人は 日本語で 聞きました。",
+        "tagNames": ["reading.reason-purpose"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "びじゅつかんは 駅から 歩いて 15分ぐらいの ところに あるから"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "その 人が いっしょに 来て くださいと わたしに 言ったから"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "その 人の 日本語が 分からなかったから"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "どう 行くか 言うのは むずかしいと 思ったから"
+          }
+        ],
+        "correctOptionKey": "option-4"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-18",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "びじゅつかんは 駅から 歩いて どのぐらいですか。",
+        "passage": "きのう、駅で 外国の 人に みちを 聞かれました。その 人は「さくら びじゅつかんは どこですか」と 日本語で 言いました。\nびじゅつかんは 駅から 歩いて 15分ぐらいの ところに あります。でも、みちが 少し むずかしいです。わたしは ことばで みちを 言うのは むずかしいと 思いました。それで、わたしも その 人と いっしょに 歩いて 行きました。\n歩きながら、その 人と いろいろ 話しました。その 人は フランスから 来て、日本の えが すきだと 言いました。\nびじゅつかんの 前で、その 人は「ありがとう」と 言って、小さい チョコレートを くれました。わたしも うれしかったです。",
+        "explanationKo": "핵심: 「駅から 歩いて 15分ぐらいの ところに あります」",
+        "explanationJa": "ポイント：「駅から 歩いて 15分ぐらいの ところに あります」",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "5分"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "10分"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "15分"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "50分"
+          }
+        ],
+        "correctOptionKey": "option-3"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-19",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "あさ、こうえんに だれが 来ますか。",
+        "passage": "わたしの へやの まどから、小さい こうえんが 見えます。こうえんには ベンチが 二つと、すべりだいが あります。\nあさ 7時ごろ、おじいさんが いぬと さんぽに 来ます。おじいさんは いつも ベンチで しんぶんを 読みます。ひるは、小さい 子どもと おかあさんたちが あそびに 来ます。子どもたちは すべりだいが 大すきです。\nゆうがたに なると、学校の かえりの 中学生が 来て、ベンチで 話して います。よるは だれも いません。とても しずかです。\nわたしは まどから こうえんを 見るのが すきです。日よう日には、わたしも こうえんで 本を 読みます。",
+        "explanationKo": "핵심: 「あさ 7時ごろ、おじいさんが いぬと さんぽに 来ます」\n아이와 엄마는 낮, 중학생은 저녁에 옵니다.",
+        "explanationJa": "ポイント：「あさ 7時ごろ、おじいさんが いぬと さんぽに 来ます」\n子どもと おかあさんは ひる、中学生は ゆうがたです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "小さい 子どもと おかあさんたち"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "いぬと さんぽを する おじいさん"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "学校の かえりに あそびに 来る 中学生"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "パンを うりに 来る 人"
+          }
+        ],
+        "correctOptionKey": "option-2"
+      }
+    },
+    {
+      "clientItemId": "n5-r4-reading-20",
+      "content": {
+        "level": "N5",
+        "subject": "READING",
+        "questionType": "MEDIUM_READING",
+        "difficulty": "NORMAL",
+        "questionText": "「わたし」は 日よう日に 何を しますか。",
+        "passage": "わたしの へやの まどから、小さい こうえんが 見えます。こうえんには ベンチが 二つと、すべりだいが あります。\nあさ 7時ごろ、おじいさんが いぬと さんぽに 来ます。おじいさんは いつも ベンチで しんぶんを 読みます。ひるは、小さい 子どもと おかあさんたちが あそびに 来ます。子どもたちは すべりだいが 大すきです。\nゆうがたに なると、学校の かえりの 中学生が 来て、ベンチで 話して います。よるは だれも いません。とても しずかです。\nわたしは まどから こうえんを 見るのが すきです。日よう日には、わたしも こうえんで 本を 読みます。",
+        "explanationKo": "핵심: 「日よう日には、わたしも こうえんで 本を 読みます」\n신문을 읽는 것은 할아버지입니다.",
+        "explanationJa": "ポイント：「日よう日には、わたしも こうえんで 本を 読みます」\nしんぶんを 読むのは おじいさんです。",
+        "tagNames": ["reading.detail"],
+        "options": [
+          {
+            "clientOptionKey": "option-1",
+            "text": "こうえんで 本を 読む。"
+          },
+          {
+            "clientOptionKey": "option-2",
+            "text": "まどから 中学生と 話す。"
+          },
+          {
+            "clientOptionKey": "option-3",
+            "text": "こうえんで しんぶんを 読む。"
+          },
+          {
+            "clientOptionKey": "option-4",
+            "text": "子どもと すべりだいで あそぶ。"
+          }
+        ],
+        "correctOptionKey": "option-1"
+      }
+    }
+  ]
+}
