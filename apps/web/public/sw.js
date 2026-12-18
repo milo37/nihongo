@@ -1,8 +1,6 @@
-// #1045: the service worker that lets the site be added to the home screen
-// and, later, receive the daily push (#1046). It has no fetch handler on
-// purpose: pages, files and API calls always go to the network, so nothing is
-// cached offline and a new release shows on the next load.
-/* global self, URL */
+// #1045 home screen, #1046 push. No fetch handler on purpose (see
+// src/common/libs/homeScreenWorker.ts).
+/* global self, URL, caches, fetch */
 self.addEventListener('install', () => {
   self.skipWaiting()
 })
@@ -11,8 +9,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(self.clients.claim())
 })
 
-// #1046: the daily goal push. The server sends { kind, title?, body, url };
-// without a title the app name heads it.
+// #1046: { kind, title?, body, url }
 self.addEventListener('push', (event) => {
   let message = null
   try {
@@ -44,12 +41,34 @@ self.addEventListener('notificationclick', (event) => {
       .then((windows) => {
         const open = windows.find((client) => 'navigate' in client)
         if (!open) return self.clients.openWindow(url.href)
-        // Focus while the click still allows it; navigate() rejects for a
-        // tab this worker does not control, so open a new one then.
+        // navigate() rejects for a tab this worker does not control.
         return open
           .focus()
           .then((client) => client.navigate(url.href))
           .catch(() => self.clients.openWindow(url.href))
       })
   )
+})
+
+// #1515: a new subscription from the browser (see devicePush.ts).
+const json = (url) => fetch(url).then((response) => response.json())
+const resubscribe = async (event) => {
+  const saved = await (await caches.open('push-owner')).match('/push-owner')
+  const owner = await saved?.json()
+  if (!owner || (await json('/api/v1/me')).user?.id !== owner.userId) return
+  const { endpoint, keys } = (
+    event.newSubscription ??
+    (await self.registration.pushManager.subscribe({
+      userVisibleOnly: true,
+      applicationServerKey: (await json('/api/v1/push/config')).publicKey
+    }))
+  ).toJSON()
+  await fetch('/api/v1/push/subscription', {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ endpoint, keys, locale: owner.locale })
+  })
+}
+self.addEventListener('pushsubscriptionchange', (event) => {
+  event.waitUntil(resubscribe(event).catch(() => undefined))
 })
