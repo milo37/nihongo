@@ -97,6 +97,20 @@ describe('resendDevicePush (#1515)', () => {
     expect(put).toHaveBeenLastCalledWith(sent)
   })
 
+  it('keeps the member on Safari 16, which has no Response.json()', async () => {
+    vi.spyOn(Response, 'json').mockImplementation(() => {
+      throw new TypeError('Response.json is not a function')
+    })
+    put.mockClear()
+    vi.useFakeTimers({ toFake: ['Date'] })
+    vi.setSystemTime(new Date(2026, 11, 17, 9))
+    await turnOnDevicePush('key', 'ja', 'u1')
+    vi.setSystemTime(new Date(2026, 11, 18, 9))
+    await resendDevicePush()
+    expect(put).toHaveBeenCalledTimes(2)
+    vi.mocked(Response.json).mockRestore()
+  })
+
   it('sends nothing for another member, signed out, no permission, no subscription or never turned on', async () => {
     vi.useFakeTimers({ toFake: ['Date'] })
     vi.setSystemTime(new Date(2026, 11, 17, 9))
