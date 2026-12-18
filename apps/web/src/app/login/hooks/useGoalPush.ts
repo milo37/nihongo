@@ -15,7 +15,7 @@ import type { DevicePushState } from '@common/libs/devicePush'
  * once (the tap is what allows the prompt); [저장]/[시작하기] then saves it
  * with the goal. Leaving without saving changes nothing.
  */
-export const useGoalPush = () => {
+export const useGoalPush = (userId: string) => {
   const { i18n } = useTranslation()
   const locale = i18n.language === 'ja' ? 'ja' : 'ko'
   const config = useQuery({
@@ -65,7 +65,7 @@ export const useGoalPush = () => {
   /** Runs after the goal is saved; a failed subscription throws. */
   const apply = async (): Promise<void> => {
     if (!open || publicKey === null) return
-    if (checked) await turnOnDevicePush(publicKey, locale)
+    if (checked) await turnOnDevicePush(publicKey, locale, userId)
     else if (state === 'on') await turnOffDevicePush()
   }
   return { state, checked, toggle, apply }

@@ -30,7 +30,7 @@ export const StudyGoalForm = ({
 }): ReactElement | null => {
   const { t } = useTranslation('auth')
   const heading = useRef<HTMLHeadingElement>(null)
-  const push = useGoalPush()
+  const push = useGoalPush(userId)
   const { addToast } = useToast()
   // The goal is saved either way; a failed subscription says so once.
   const page = useStudyGoalPage(userId, redirect, async () => {

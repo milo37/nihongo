@@ -1,5 +1,6 @@
 import type { PushLocale } from '@nihongo/contracts/notification/web-push'
 import { deletePushSubscription, putPushSubscription } from '@api/push'
+import { getCurrentUser } from '@nihongo/browser/api/auth/getCurrentUser/index'
 
 /**
  * #1046: this device's daily goal push. A subscription belongs to the
@@ -48,10 +49,53 @@ const keyBytes = (key: string): Uint8Array<ArrayBuffer> => {
   return Uint8Array.from(text, (char) => char.charCodeAt(0))
 }
 
+/**
+ * #1515: who turned push on here, in which language, and the day it was last
+ * sent. Cache Storage, so public/sw.js reads the same entry on
+ * pushsubscriptionchange and puts the browser's new subscription in that
+ * language. Only that member's visits (and only while that member is signed
+ * in, for the worker) send it again: on a shared device another member must
+ * not take over the first one's push. Failures stay quiet; the next visit
+ * sends it again.
+ */
+interface PushOwner {
+  userId: string
+  locale: PushLocale
+  sentOn?: string
+}
+
+const OWNER_CACHE = 'push-owner'
+const OWNER_KEY = '/push-owner'
+
+const saveOwner = async (owner: PushOwner): Promise<void> => {
+  const cache = await caches.open(OWNER_CACHE)
+  await cache.put(OWNER_KEY, Response.json(owner))
+}
+
+const readOwner = async (): Promise<PushOwner | null> => {
+  const saved = await (await caches.open(OWNER_CACHE)).match(OWNER_KEY)
+  return saved ? ((await saved.json()) as PushOwner) : null
+}
+
+const sendSubscription = (
+  subscription: PushSubscription,
+  locale: PushLocale
+): Promise<void> => {
+  const { keys } = subscription.toJSON()
+  return putPushSubscription({
+    endpoint: subscription.endpoint,
+    keys: { p256dh: keys?.p256dh ?? '', auth: keys?.auth ?? '' },
+    locale
+  })
+}
+
+const today = (): string => new Date().toDateString()
+
 /** Subscribes this device (or keeps its subscription) and tells the server. */
 export const turnOnDevicePush = async (
   publicKey: string,
-  locale: PushLocale
+  locale: PushLocale,
+  userId: string
 ): Promise<void> => {
   // `ready` never settles on a page whose worker was not registered (the
   // app skips a failed registration quietly), so fail fast instead.
@@ -65,12 +109,28 @@ export const turnOnDevicePush = async (
       userVisibleOnly: true,
       applicationServerKey: keyBytes(publicKey)
     }))
-  const { keys } = subscription.toJSON()
-  await putPushSubscription({
-    endpoint: subscription.endpoint,
-    keys: { p256dh: keys?.p256dh ?? '', auth: keys?.auth ?? '' },
-    locale
-  })
+  await sendSubscription(subscription, locale)
+  await saveOwner({ userId, locale, sentOn: today() }).catch(() => undefined)
+}
+
+/**
+ * #1515: sends this device's subscription again, at most once a day, so a
+ * server row lost on the way comes back (the server upserts by endpoint).
+ * Only for the member who turned it on, with permission and a subscription.
+ * Never fails: the next day's visit tries again.
+ */
+export const resendDevicePush = async (): Promise<void> => {
+  try {
+    if (!canPush() || Notification.permission !== 'granted') return
+    const owner = await readOwner()
+    if (!owner || owner.sentOn === today()) return
+    const subscription = await currentSubscription()
+    if (!subscription || (await getCurrentUser())?.id !== owner.userId) return
+    await sendSubscription(subscription, owner.locale)
+    await saveOwner({ ...owner, sentOn: today() })
+  } catch {
+    // Signed out, offline or no Cache Storage: nothing to do now.
+  }
 }
 
 /**
@@ -79,6 +139,11 @@ export const turnOnDevicePush = async (
  * server's next send with 'gone', which deletes it there too.
  */
 export const turnOffDevicePush = async (): Promise<void> => {
+  try {
+    await caches.delete(OWNER_CACHE)
+  } catch {
+    // No Cache Storage here: nothing was saved.
+  }
   try {
     const subscription = await currentSubscription()
     if (!subscription) return
