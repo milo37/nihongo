@@ -69,7 +69,11 @@ const OWNER_KEY = '/push-owner'
 
 const saveOwner = async (owner: PushOwner): Promise<void> => {
   const cache = await caches.open(OWNER_CACHE)
-  await cache.put(OWNER_KEY, Response.json(owner))
+  // Not Response.json(): Safari only has it from 17, and push works from iOS 16.4.
+  await cache.put(
+    OWNER_KEY,
+    new Response(JSON.stringify(owner), { headers: { 'Content-Type': 'application/json' } })
+  )
 }
 
 const readOwner = async (): Promise<PushOwner | null> => {
