@@ -45,6 +45,11 @@ jobs:
         with:
           node-version: 22.23.0
 
+      # Dependabot lockfiles can copy workspace packages with file:
+      # (#1506/#1507); fail here, before any job installs them.
+      - name: Lockfile keeps workspace packages linked
+        run: node scripts/ci/lockfile-workspace-links.mjs pnpm-lock.yaml
+
       - name: Select affected checks
         id: selection
         run: node scripts/ci/check-selection.mjs plan
