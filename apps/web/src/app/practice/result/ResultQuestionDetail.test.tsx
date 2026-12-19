@@ -257,6 +257,28 @@ it('shows the switch for dialogue readings alone (JLP-1019)', async () => {
   expect(document.querySelector('rt')).toHaveTextContent('おとこ')
 })
 
+it('keeps the 「음성」 switch for question readings when the dialogue has none (JLP-1019)', async () => {
+  const user = userEvent.setup()
+  renderDetail({
+    ...listeningItem,
+    question: {
+      ...listeningItem.question,
+      listeningScriptFurigana: null,
+      furigana: { question: [{ start: 0, length: 1, reading: 'ほん' }] }
+    }
+  } as unknown as StudyResultItemView)
+  expect(await screen.findByText('음성')).toBeInTheDocument()
+  expect(screen.queryByText('문제')).toBeNull()
+  const toggles = screen.getAllByText('ふりがな')
+  expect(toggles).toHaveLength(1)
+  expect(
+    [...document.querySelectorAll('rt')].map((rt) => rt.textContent)
+  ).toEqual(['ほん'])
+  expect(document.querySelector('.study-listening-script rt')).toBeNull()
+  await user.click(toggles[0]!.closest('button')!)
+  expect(document.querySelector('rt')).toBeNull()
+})
+
 it('shows the dialogue as text with no switch when it has no readings (JLP-1019)', async () => {
   renderDetail({
     ...listeningItem,
