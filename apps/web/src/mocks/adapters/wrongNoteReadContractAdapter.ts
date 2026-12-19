@@ -1,6 +1,7 @@
 import type { GetWrongNoteResponse } from '@nihongo/contracts/wrong-note/get-wrong-note'
 import {
   mockPassageFurigana,
+  mockScriptFurigana,
   mockTextFurigana
 } from '@mocks/data/passageFurigana'
 import { normalizeQuestionTagText } from '@nihongo/contracts/question/get-question'
@@ -157,7 +158,10 @@ const toContractReviewedQuestion = (record: MockCanonicalWrongNoteRecord) => {
       record.lastWrongQuestion.explanationKo
     ),
     listeningAudio: mockListeningAudio(record.lastWrongQuestion.id),
-    listeningScript: mockListeningScript(record.lastWrongQuestion.id)
+    listeningScript: mockListeningScript(record.lastWrongQuestion.id),
+    listeningScriptFurigana: mockScriptFurigana(
+      mockListeningScript(record.lastWrongQuestion.id)
+    )
   }
 }
 

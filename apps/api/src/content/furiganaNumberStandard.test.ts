@@ -55,16 +55,21 @@ describe('furigana number standard (#1523)', () => {
   })
 
   it('a listening audio key does not change with the readings', () => {
-    const key = (ruby: string) =>
+    const before = '9{時|じ}に{三|さん}{十|じゅう}{分|ぶん}'
+    const after = '9{時|くじ}に{三十分|さんじゅっぷん}'
+    const text = parseRuby(after).text
+    // Each line carries its readings beside it, as the furigana list does:
+    // the key must read the speaker and the text only.
+    const key = (ruby?: string) =>
       listeningAudioKey({
         questionType: 'QUICK_RESPONSE',
-        script: [{ speaker: 'M', text: parseRuby(ruby).text }],
-        optionTexts: [parseRuby(ruby).text],
+        script: [{ speaker: 'M', text, ...(ruby ? { ruby } : {}) }] as never,
+        optionTexts: [text],
         engine: 'polly-neural',
         voices: { M: 'Takumi', F: 'Kazuha', N: 'Tomoko' }
       })
-    expect(key('9{時|くじ}に{三十分|さんじゅっぷん}')).toBe(
-      key('9{時|じ}に{三|さん}{十|じゅう}{分|ぶん}')
-    )
+    expect(parseRuby(before).text).toBe(text)
+    expect(key(before)).toBe(key())
+    expect(key(after)).toBe(key())
   })
 })

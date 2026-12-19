@@ -201,3 +201,93 @@ it('shows no 「문제」 switch while the question has no readings (furi3)', as
   expect(await screen.findByRole('heading', { level: 2 })).toBeInTheDocument()
   expect(screen.queryByText('ふりがな')).toBeNull()
 })
+
+// JLP-1019: a listening question has no passage; its 「음성」 head holds the
+// one switch, and the dialogue reads like the passage.
+const listeningItem = {
+  ...item,
+  question: {
+    ...item.question,
+    questionType: 'LISTENING_POINT',
+    listeningAudio: { key: 'a'.repeat(64), durationMs: 9000 },
+    listeningScript: [
+      { speaker: 'N', text: '男の人が話しています。' },
+      { speaker: 'F', text: '来月引っ越すの？' }
+    ],
+    listeningScriptFurigana: [
+      [{ start: 0, length: 1, reading: 'おとこ' }],
+      [{ start: 0, length: 2, reading: 'らいげつ' }]
+    ]
+  }
+} as unknown as StudyResultItemView
+
+it('puts one switch on the 「음성」 head over the dialogue and the question readings (JLP-1019)', async () => {
+  const user = userEvent.setup()
+  renderDetail({
+    ...listeningItem,
+    question: {
+      ...listeningItem.question,
+      furigana: { question: [{ start: 0, length: 1, reading: 'ほん' }] }
+    }
+  } as unknown as StudyResultItemView)
+  expect(await screen.findByText('음성')).toBeInTheDocument()
+  // No empty 「문제」 head row above it.
+  expect(screen.queryByText('문제')).toBeNull()
+  const toggles = screen.getAllByText('ふりがな')
+  expect(toggles).toHaveLength(1)
+  const toggle = toggles[0]!.closest('button')
+  if (!toggle) throw new Error('no ふりがな switch')
+  expect(toggle).toHaveAttribute('aria-pressed', 'true')
+  const readings = [...document.querySelectorAll('rt')].map(
+    (rt) => rt.textContent
+  )
+  // The speaker names carry no reading.
+  expect(readings).toEqual(['おとこ', 'らいげつ', 'ほん'])
+  expect(document.querySelector('.study-listening-script p')).toHaveTextContent(
+    /^ナレーション：男/
+  )
+  await user.click(toggle)
+  expect(document.querySelector('rt')).toBeNull()
+  expect(localStorage.getItem('harumaru:furigana-graded:v1')).toBe('0')
+})
+
+it('shows the switch for dialogue readings alone (JLP-1019)', async () => {
+  renderDetail(listeningItem)
+  expect(await screen.findByText('ふりがな')).toBeInTheDocument()
+  expect(document.querySelector('rt')).toHaveTextContent('おとこ')
+})
+
+it('keeps the 「음성」 switch for question readings when the dialogue has none (JLP-1019)', async () => {
+  const user = userEvent.setup()
+  renderDetail({
+    ...listeningItem,
+    question: {
+      ...listeningItem.question,
+      listeningScriptFurigana: null,
+      furigana: { question: [{ start: 0, length: 1, reading: 'ほん' }] }
+    }
+  } as unknown as StudyResultItemView)
+  expect(await screen.findByText('음성')).toBeInTheDocument()
+  expect(screen.queryByText('문제')).toBeNull()
+  const toggles = screen.getAllByText('ふりがな')
+  expect(toggles).toHaveLength(1)
+  expect(
+    [...document.querySelectorAll('rt')].map((rt) => rt.textContent)
+  ).toEqual(['ほん'])
+  expect(document.querySelector('.study-listening-script rt')).toBeNull()
+  await user.click(toggles[0]!.closest('button')!)
+  expect(document.querySelector('rt')).toBeNull()
+})
+
+it('shows the dialogue as text with no switch when it has no readings (JLP-1019)', async () => {
+  renderDetail({
+    ...listeningItem,
+    question: { ...listeningItem.question, listeningScriptFurigana: null }
+  } as unknown as StudyResultItemView)
+  expect(await screen.findByText('음성')).toBeInTheDocument()
+  expect(screen.queryByText('ふりがな')).toBeNull()
+  expect(document.querySelector('rt')).toBeNull()
+  expect(document.querySelector('.study-listening-script')).toHaveTextContent(
+    '女：来月引っ越すの？'
+  )
+})
