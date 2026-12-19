@@ -156,6 +156,20 @@ export const mockTextFurigana = (
 }
 
 /**
+ * JLP-1019 mock: the dialogue's readings, one list per line (an empty list
+ * for a line without readings); null when no line has any.
+ */
+export const mockScriptFurigana = (
+  script: unknown
+): FuriganaSegment[][] | null | undefined => {
+  if (!Array.isArray(script)) return script === undefined ? undefined : null
+  const lines = (script as ReadonlyArray<{ readonly text: string }>).map(
+    (line) => mockTextFurigana(line.text) ?? []
+  )
+  return lines.some((line) => line.length) ? lines : null
+}
+
+/**
  * #1413 mock: a graded question with its readings added, keys in the order
  * the reviewed-question schema gives them (readings before the answer). The
  * result write and the result read both use this, so the two copies stay
@@ -189,5 +203,8 @@ export const withMockGradedFurigana = <
     correctOptionId,
     explanationKo,
     explanationJa,
-    listeningScript
+    listeningScript,
+    ...(listeningScript === undefined
+      ? {}
+      : { listeningScriptFurigana: mockScriptFurigana(listeningScript) })
   }) as unknown as Q

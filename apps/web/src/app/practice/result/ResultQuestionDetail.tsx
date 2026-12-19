@@ -128,9 +128,10 @@ export const ResultQuestionDetail = ({
           passageRef={passageRef}
           push={undefined}
         />
-      ) : furigana.hasOther ? (
+      ) : furigana.hasOther && !item.question.listeningAudio ? (
         // furi3: no passage, so the same head row named 「문제」 holds the
-        // switch for the question, options and explanation.
+        // switch for the question, options and explanation. JLP-1019: a
+        // listening question's 「음성」 head holds it instead.
         <div className="study-passage study-result-passage">
           <PassageHead
             hasAudio={false}
@@ -149,6 +150,8 @@ export const ResultQuestionDetail = ({
           listeningAudio={item.question.listeningAudio}
           push={undefined}
           script={item.question.listeningScript ?? null}
+          scriptFurigana={item.question.listeningScriptFurigana ?? null}
+          hasOtherFurigana={furigana.hasOther}
         />
       ) : null}
       <h2

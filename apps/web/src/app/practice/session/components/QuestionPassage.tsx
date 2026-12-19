@@ -7,7 +7,7 @@ import type {
   ListeningAudioRef,
   ListeningScript
 } from '@nihongo/contracts/question/listening'
-import { paragraphRuby } from '@app/practice/session/passageFurigana'
+import { paragraphRuby, textRuby } from '@app/practice/session/passageFurigana'
 import { passageParagraphs } from '@app/practice/session/passageParagraphs'
 import { useFurigana } from '@app/practice/session/useFurigana'
 import type { FuriganaScope } from '@app/practice/session/useFurigana'
@@ -173,20 +173,31 @@ const SPEAKER_NAMES = { M: '男', F: '女', N: 'ナレーション' } as const
  * #1368: a listening question's audio — the passage head named 「음성」 and
  * a player without the speed chip or the furigana switch.
  * #1492: its own large player, there from the start (no [듣기]).
+ * JLP-1019: after grading its head holds the graded ふりがな switch, which
+ * turns on the dialogue with the question, options and explanation.
  */
 export const QuestionListening = ({
   isDecorative,
   listeningAudio,
   push,
-  script = null
+  script = null,
+  scriptFurigana = null,
+  hasOtherFurigana = false
 }: {
   isDecorative: boolean
   listeningAudio: ListeningAudioRef
   push: QuestionPush | undefined
   /** After grading: the dialogue, one block per speaker line. */
   script?: ListeningScript | null
+  /** JLP-1019: the dialogue's readings, one list per line. */
+  scriptFurigana?: readonly (readonly FuriganaSegment[])[] | null
+  /** JLP-1019: the question, options or explanation have readings. */
+  hasOtherFurigana?: boolean
 }): ReactElement => {
   const { t } = useTranslation('practice')
+  const isFuriganaOn = useFurigana('graded')
+  const hasFurigana =
+    hasOtherFurigana || Boolean(script && scriptFurigana?.some((l) => l.length))
   const { addToast } = useToast()
   const audio = usePassageAudio(
     isDecorative ? null : listeningAudio,
@@ -214,10 +225,11 @@ export const QuestionListening = ({
         audio={audio}
         audioRowId={audioRowId}
         hasAudio={false}
-        hasFurigana={false}
-        isFuriganaOn={false}
+        hasFurigana={hasFurigana}
+        isFuriganaOn={isFuriganaOn}
         label="listening"
         onOpenForAudio={() => undefined}
+        scope="graded"
       />
       {!isDecorative ? (
         <ListeningAudioBar audio={audio} id={audioRowId} />
@@ -226,7 +238,16 @@ export const QuestionListening = ({
         <div className="study-passage-text study-listening-script" lang="ja">
           {script.map((line, index) => (
             <p key={index}>
-              {SPEAKER_NAMES[line.speaker]}：{line.text}
+              {/* The speaker name has no reading (exam style). */}
+              {SPEAKER_NAMES[line.speaker]}：
+              <JaText
+                ruby={textRuby(
+                  line.text,
+                  scriptFurigana?.[index],
+                  isFuriganaOn
+                )}
+                text={line.text}
+              />
             </p>
           ))}
         </div>
