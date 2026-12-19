@@ -1645,6 +1645,9 @@ test('USER completes one setup-to-dashboard journey with an exact mutation ledge
     '오답노트복습할 문제'
   )
 
+  // Submitting re-reads the session, and leaving the screen while that read is
+  // open makes the app cancel it, which the ledger counts as a network error.
+  await waitForLedgerToQuiesce(ledger)
   const dashboardStartIndex = ledger.entries.length
   await page.getByRole('link', { name: '복습 목록으로', exact: true }).click()
   await expect(page).toHaveURL((url) => url.pathname + url.search === returnTo)
