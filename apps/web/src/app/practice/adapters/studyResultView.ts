@@ -55,6 +55,8 @@ interface StudyResultQuestionView {
   listeningAudio?: ListeningAudioRef | null
   /** #1368: the dialogue, after grading. */
   listeningScript?: ListeningScript | null
+  /** JLP-1019: the dialogue's readings, one list per line; null if none. */
+  listeningScriptFurigana?: readonly (readonly FuriganaSegment[])[] | null
   /** #1389: the reviewed readings, as on the solve screen; null if none. */
   passageFurigana?: readonly FuriganaSegment[] | null
   /** #1413: question, option and explanation readings. */
@@ -124,6 +126,7 @@ export const toCanonicalStudyResultView = (
         passageId: item.question.passageId ?? null,
         listeningAudio: item.question.listeningAudio ?? null,
         listeningScript: item.question.listeningScript ?? null,
+        listeningScriptFurigana: item.question.listeningScriptFurigana ?? null,
         passageFurigana: item.question.passageFurigana ?? null,
         furigana: toGradedFurigana(item.question),
         questionText: item.question.questionText,

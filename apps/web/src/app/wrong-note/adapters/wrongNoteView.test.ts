@@ -89,3 +89,25 @@ describe('toCanonicalWrongNoteDetailView furigana (#1413)', () => {
     expect(furigana).toEqual(toGradedFurigana(response.question))
   })
 })
+
+describe('toCanonicalWrongNoteDetailView dialogue readings (JLP-1019)', () => {
+  it('passes the dialogue readings on, and none when absent', async () => {
+    const payload = await wrongNotePayload()
+    const lines = [[{ start: 0, length: 1, reading: 'おとこ' }]]
+    const withReadings = toCanonicalWrongNoteDetailView({
+      ...payload,
+      question: {
+        ...payload.question,
+        listeningScript: [{ speaker: 'M', text: '男です。' }],
+        listeningScriptFurigana: lines
+      }
+    })
+    expect(withReadings.question.listeningScriptFurigana).toEqual(lines)
+    const { listeningScriptFurigana, ...without } = payload.question
+    expect(
+      toCanonicalWrongNoteDetailView({ ...payload, question: without }).question
+        .listeningScriptFurigana
+    ).toBeNull()
+    expect(listeningScriptFurigana ?? null).toBeNull()
+  })
+})

@@ -26,7 +26,8 @@ export const PassageHead = ({
   hasAudio: boolean
   hasFurigana: boolean
   isFuriganaOn: boolean
-  /** #1368: a listening question's head names the audio, with no switch. */
+  /** #1368: a listening question's head names the audio. JLP-1019: after
+   * grading it holds the switch, as the passage head does. */
   label?: 'passage' | 'question' | 'listening'
   /** #986: opens a folded passage before the bar shows. */
   onOpenForAudio?: () => void
@@ -77,7 +78,7 @@ export const PassageHead = ({
       ) : null}
       {/* #1413: a screen with no readings has no switch (no control that
           cannot be used); the head row stays. */}
-      {label === 'listening' || !hasFurigana ? null : (
+      {!hasFurigana ? null : (
         <button
           aria-label={t('session.question.furiganaLabel')}
           aria-pressed={isFuriganaOn}

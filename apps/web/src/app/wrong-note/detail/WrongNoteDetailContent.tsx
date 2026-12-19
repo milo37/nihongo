@@ -127,9 +127,10 @@ export const WrongNoteDetailContent = ({
           passageRef={passageRef}
           push={undefined}
         />
-      ) : furigana.hasOther ? (
+      ) : furigana.hasOther && !data.question.listeningAudio ? (
         // furi3: no passage, so the same head row named 「문제」 holds the
-        // switch for the question, options and explanation.
+        // switch for the question, options and explanation. JLP-1019: a
+        // listening question's 「음성」 head holds it instead.
         <div className="study-passage review-passage">
           <PassageHead
             hasAudio={false}
@@ -148,6 +149,8 @@ export const WrongNoteDetailContent = ({
           listeningAudio={data.question.listeningAudio}
           push={undefined}
           script={data.question.listeningScript ?? null}
+          scriptFurigana={data.question.listeningScriptFurigana ?? null}
+          hasOtherFurigana={furigana.hasOther}
         />
       ) : null}
       <h1

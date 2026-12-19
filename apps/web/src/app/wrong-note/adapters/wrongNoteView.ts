@@ -35,6 +35,8 @@ export interface WrongNoteDetailView {
     /** #1368: a listening question's audio and dialogue. */
     listeningAudio?: ListeningAudioRef | null
     listeningScript?: ListeningScript | null
+    /** JLP-1019: the dialogue's readings, one list per line; null if none. */
+    listeningScriptFurigana?: readonly (readonly FuriganaSegment[])[] | null
     /** #1389: the reviewed readings, as on the solve screen; null if none. */
     passageFurigana?: readonly FuriganaSegment[] | null
     /** #1413: question, option and explanation readings. */
@@ -75,6 +77,7 @@ export const toCanonicalWrongNoteDetailView = (
     passage: response.question.passage,
     listeningAudio: response.question.listeningAudio ?? null,
     listeningScript: response.question.listeningScript ?? null,
+    listeningScriptFurigana: response.question.listeningScriptFurigana ?? null,
     passageFurigana: response.question.passageFurigana ?? null,
     // #1413: toGradedFurigana (studyResultView) written out. Importing it
     // makes this chunk load the result adapters and splits a new file.
