@@ -5,8 +5,6 @@ import userEvent from '@testing-library/user-event'
 import { createMemoryRouter, RouterProvider } from 'react-router'
 import type { ReactElement } from 'react'
 import type { RouteObject } from 'react-router'
-import { http, HttpResponse } from 'msw'
-import { mockServer } from '@/test/server'
 import { appRoutes } from '@/router'
 import { createStudySessionV2 } from '@api/study/createStudySessionV2'
 import { getStudySessionV2 } from '@api/study/getStudySessionV2'
@@ -138,40 +136,6 @@ describe('application router boundaries', () => {
         name: '없는 페이지예요'
       })
     ).toBeInTheDocument()
-  })
-
-  it.each([
-    ['/legal', '이용 안내'],
-    ['/practice', '무엇을 풀까요?']
-  ])(
-    '로그인 확인이 실패해도 공개 화면 %s은 본문을 보여 준다 (Soft 404)',
-    async (entry, heading) => {
-      mockServer.use(http.get('*/api/v1/me', () => HttpResponse.error()))
-      renderRoutes(entry)
-      expect(
-        await screen.findByRole(
-          'heading',
-          { level: 1, name: heading },
-          { timeout: 3000 }
-        )
-      ).toBeInTheDocument()
-      expect(
-        screen.queryByRole('heading', { name: '로그인을 확인하지 못했어요' })
-      ).toBeNull()
-    }
-  )
-
-  it('로그인 확인이 실패하면 공개 화면이 아닌 곳은 지금처럼 다시 시도를 보여 준다', async () => {
-    mockServer.use(http.get('*/api/v1/me', () => HttpResponse.error()))
-    renderRoutes('/wrong-notes')
-    expect(
-      await screen.findByRole(
-        'heading',
-        { name: '로그인을 확인하지 못했어요' },
-        { timeout: 3000 }
-      )
-    ).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: '다시 시도' })).toBeVisible()
   })
 
   it('일반 PUSH navigation에서 main focus, top scroll, 화면 안내를 제공한다', async () => {

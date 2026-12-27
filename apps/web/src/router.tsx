@@ -1,13 +1,11 @@
 import { lazy, Suspense } from 'react'
-import { createBrowserRouter, Outlet, useLocation } from 'react-router'
-import type { ReactElement, ReactNode } from 'react'
+import { createBrowserRouter } from 'react-router'
 import type { RouteObject } from 'react-router'
 import { bookmarkRoutes } from '@app/bookmark/router'
 import { accountRoutes } from '@app/account/router'
 import { dashboardRoutes, homeRoutes } from '@app/dashboard/router'
 import { ForbiddenPage } from '@nihongo/browser/app/forbidden/page'
 import { Layout } from '@app/layout'
-import type { PracticeNavigationContext } from '@app/layout'
 import { AccountRestoreNotice } from '@app/login/components/AccountRestoreNotice'
 import { GuestResultCarry } from '@app/login/components/GuestResultCarry'
 import { OnboardingCheck } from '@app/login/components/OnboardingCheck'
@@ -18,7 +16,6 @@ import { RouteErrorPage } from '@nihongo/browser/app/not-found/route-error'
 import { operationsRoutes } from '@app/operations/router'
 import { practiceRoutes } from '@app/practice/router'
 import { wrongNoteRoutes } from '@app/wrong-note/router'
-import { getRouteIndexingPolicy } from '@app/seo/routeIndexingPolicy'
 import { AuthErrorHandlerProvider } from '@nihongo/browser/provider/AuthErrorHandlerProvider'
 import {
   ProtectedRouteProvider,
@@ -47,32 +44,13 @@ const japanesePublicRoutes: RouteObject[] = publicRoutes.map((route) => ({
   element: route.element
 }))
 
-// When the sign-in check fails (offline, or a crawler that may not
-// read /api/v1/me), the public pages still show their content as a guest; the
-// other screens keep the error with its retry.
-const AuthErrorPage = ({ content }: { content: ReactNode }): ReactElement => {
-  const { pathname } = useLocation()
-  // The layout waits for the check before its outlet, so pass the page in.
-  return getRouteIndexingPolicy(pathname) === 'index,follow' ? (
-    <Layout>
-      <Outlet
-        context={
-          { reviewReturnContext: null } satisfies PracticeNavigationContext
-        }
-      />
-    </Layout>
-  ) : (
-    <Layout>{content}</Layout>
-  )
-}
-
 export const appRoutes: RouteObject[] = [
   ...developmentRoutes,
   {
     path: '/',
     element: (
       <ProtectedRouteProvider
-        renderAuthError={(content) => <AuthErrorPage content={content} />}
+        renderAuthError={(content) => <Layout>{content}</Layout>}
       >
         <AuthErrorHandlerProvider />
         <GuestResultCarry />
