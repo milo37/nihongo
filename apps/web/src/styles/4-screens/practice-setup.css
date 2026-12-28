@@ -105,6 +105,9 @@ section.practice-guest-limit,
 }
 .practice-setup-page .choice-subjects .choice-surface {
   min-height: 0;
+  /* A cell whose description wraps makes the row taller; the other cell
+     fills the row so the rules still line up. */
+  height: 100%;
   padding: 10px 8px 10px 2px;
 }
 .practice-setup-page
@@ -121,6 +124,20 @@ section.practice-guest-limit,
 }
 .practice-setup-page .choice-subjects .choice-label {
   gap: 10px;
+  /* The shared chip rule keeps labels on one line; here the description
+     wraps inside its half-width cell instead of running past it. */
+  min-width: 0;
+  white-space: normal;
+}
+.practice-setup-page .choice-subjects .subject-text {
+  min-width: 0;
+}
+.practice-setup-page .choice-subjects .subject-text > :first-child {
+  white-space: nowrap;
+}
+/* Japanese has no spaces, so keep-all would leave a line with no break. */
+.practice-setup-page .choice-subjects .subject-description:lang(ja) {
+  word-break: normal;
 }
 .practice-setup-page .choice-subjects .subject-glyph {
   width: 36px;
